@@ -915,7 +915,7 @@ test('the contacts’ address: hello@lewydo.com with «Copy», and «Write to us
 
 test('the story: the first streamer to play our game live (22.10.2026) — our own clip, loaded only when needed; the thank-you; his links', async ({ page, request }) => {
   const w = watch(page), media = [];
-  page.on('request', (r) => { if (/\/assets\/story\/(?!(?:twitch|versus|ios|twitch-review|film)\.svg)/.test(r.url())) media.push(new URL(r.url()).pathname); });   // twitch.svg, versus.svg — the dots of the 03.11 and 10.11 entries (1 KB vectors, like the other dots), not media
+  page.on('request', (r) => { if (/\/assets\/story\/(?!(?:twitch|versus|ios|twitch-review|film|million)\.svg)/.test(r.url())) media.push(new URL(r.url()).pathname); });   // twitch.svg, versus.svg — the dots of the 03.11 and 10.11 entries (1 KB vectors, like the other dots), not media
   await page.goto('./?lang=uk');
   const li = page.locator('#first-live');
   await expect(li.locator('h3')).toHaveText('Orbit Dash у прямому ефірі TikTok');
@@ -1160,10 +1160,87 @@ test('the story: our first video from a creator (17.11.2026) — the film emblem
   }
 });
 
+// 11.11.2026 — a million views on TikTok (owner 29.11.2026: «набрало 1 млн за місяць… витратив я на це десь 30к грн»): our clip of THE LAST TOCCATA.
+// In its place by date (after #first-online 10.11, before #first-review 12.11); our own «1M» emblem is the dot and the thumbnail — on the line, centred,
+// at 390 and 1440, either side, RTL; a 1M badge on the date; the clip is our own vertical file: no poster until the story is unfolded, nothing of the
+// video until a tap; TikTok and YouTube — links only (nothing from either before a tap); the founder's sign; the paper plane never sits on the buttons; 320 px
+test('the story: a million views on TikTok (11.11.2026) — the 1M emblem on the line, our own 9:16 clip on a tap, TikTok and YouTube links; RTL; 320 px', async ({ browser, request }) => {
+  test.setTimeout(180_000);
+  const svg = await request.get('./assets/story/million.svg'); expect(svg.status()).toBe(200);
+  const src = await svg.text(); expect(src).toContain('viewBox="0 0 32 32"'); expect(src).toContain('#25F4EE'); expect(src).toContain('#FE2C55'); expect(src).not.toMatch(/https?:\/\/(?!www\.w3\.org)/);
+  const mp4 = await request.get('./assets/story/toccata-million.mp4'), jpg = await request.get('./assets/story/toccata-million.jpg');
+  expect(mp4.status()).toBe(200); expect(jpg.status()).toBe(200); expect((await mp4.body()).length).toBeLessThan(14 * 1024 * 1024);
+  const TITLE = { uk: 'Мільйон переглядів у TikTok', en: 'A million views on TikTok' };
+  const MONEY = { uk: '30\u00a0000\u00a0грн', en: '30,000\u00a0UAH' };
+  for (const [lang, width] of [['uk', 390], ['en', 1440], ['uk', 1440], ['ar', 390], ['he', 1440], ['ta', 320], ['uk', 320]]) {
+    const ctx = await browser.newContext({ viewport: { width, height: 844 } });
+    const page = await ctx.newPage(), w = watch(page), tag = `${lang} ${width}`, media = [];
+    page.on('request', (r) => { if (/\/assets\/story\/toccata-million\./.test(r.url())) media.push(new URL(r.url()).pathname); });
+    await page.goto(`./?lang=${lang}#million`);
+    await expect(page.locator('html')).toHaveAttribute('data-words', lang);
+    const li = page.locator('#million');
+    await expect(li).toHaveClass(/\bopen\b/); await expect(li).toHaveClass(/\bmillion\b/);
+    expect(await li.evaluate((e) => [e.previousElementSibling?.id, e.nextElementSibling?.id]), tag).toEqual(['first-online', 'first-review']);   // by date
+    if (TITLE[lang]) await expect(li.locator('h3')).toHaveText(TITLE[lang]);
+    await expect(li.locator('.tl-when')).toHaveText('11 · 11 · 2026');
+    expect(await li.locator('.tl-when').evaluate((e) => getComputedStyle(e, '::after').content), tag).toBe('"1M"');
+    const d = await li.locator('.tl-pad > p').innerText(), thanks = await li.locator('.tl-thanks p').innerText();
+    for (const k of ['THE LAST TOCCATA', 'DEMON', lang === 'uk' ? 'грн' : 'UAH']) expect(d, tag).toContain(k);   // the views and what the promotion cost
+    if (MONEY[lang]) expect(d, tag).toContain(MONEY[lang]);
+    expect(thanks, tag).toContain('DEMON');
+    if (RTL.includes(lang)) { expect(d, tag).toContain('⁦THE LAST TOCCATA⁩'); expect(thanks, tag).toContain('⁦DEMON⁩'); }
+    await expect(li.locator('.tl-thanks footer')).toHaveText(await page.locator('#first-live .tl-thanks footer').innerText());   // the same sign as the other thank-yous
+    const links = li.locator('.tl-links a');
+    await expect(links).toHaveCount(2);
+    await expect(links.nth(0)).toHaveAttribute('href', 'https://www.tiktok.com/@lewydo_game/video/7706895199229758740');
+    await expect(links.nth(1)).toHaveAttribute('href', 'https://youtube.com/shorts/byGRUYK0C-g'); await expect(links.nth(1)).toHaveText('YouTube Shorts');
+    await expect(links.nth(1).locator('span')).toHaveAttribute('dir', 'ltr');
+    for (let i = 0; i < 2; i++) await expect(links.nth(i).locator('svg')).toHaveCount(1);
+    // the clip: ours, 9:16, never by itself; the poster once unfolded, the video only on a tap
+    const v = li.locator('video');
+    await expect(v).toHaveAttribute('preload', 'none'); await expect(v).toHaveAttribute('controls', '');
+    expect(await v.evaluate((e) => e.autoplay || e.muted), tag).toBe(false);
+    await expect(v.locator('source')).toHaveAttribute('src', '/assets/story/toccata-million.mp4');
+    await expect(v).toHaveAttribute('aria-label', /THE LAST TOCCATA/);
+    await expect.poll(() => v.evaluate((e) => e.getAttribute('poster')), tag).toBe('/assets/story/toccata-million.jpg');
+    expect(media.filter((m) => m.endsWith('.mp4')), tag).toEqual([]);
+    expect(await v.evaluate((e) => { const r = e.getBoundingClientRect(); return Math.round(r.width / r.height * 100); }), tag).toBe(56);
+    const [vb, cb] = await Promise.all([v.boundingBox(), li.locator('.tl-card').boundingBox()]);
+    expect(vb.x >= cb.x - 1 && vb.x + vb.width <= cb.x + cb.width + 1, tag).toBe(true);
+    // the emblem is the dot (32 px, centred like the others) and the thumbnail
+    expect(await li.evaluate((e) => getComputedStyle(e, '::before').backgroundImage), tag).toContain('/assets/story/million.svg');
+    const th = li.locator('.tl-thumb'); await expect(th).toHaveAttribute('src', '/assets/story/million.svg');
+    await expect.poll(() => th.evaluate((e) => e.complete && e.naturalWidth > 0), tag).toBe(true);
+    const dot = await li.evaluate((e) => { const c = getComputedStyle(e, '::before'); return { w: parseFloat(c.width), h: parseFloat(c.height), top: parseFloat(c.top) }; });
+    expect(dot.w, tag).toBe(32); expect(Math.abs(dot.top + dot.h / 2 - 37.5), tag).toBeLessThanOrEqual(.5);
+    const off = await li.evaluate((e) => { const c = getComputedStyle(e, '::before'), tl = e.closest('.tl'), l = getComputedStyle(tl, '::before');
+      const r = e.getBoundingClientRect(), lr = tl.getBoundingClientRect();
+      const dx = (c.left !== 'auto' ? r.left + parseFloat(c.left) : r.right - parseFloat(c.right) - parseFloat(c.width)) + parseFloat(c.marginLeft) + parseFloat(c.width) / 2;
+      const lx = (l.left !== 'auto' ? lr.left + parseFloat(l.left) : lr.right - parseFloat(l.right) - parseFloat(l.width)) + parseFloat(l.marginLeft) + parseFloat(l.width) / 2; return dx - lx; });
+    expect(Math.abs(off), tag).toBeLessThanOrEqual(.5);
+    for (const el of await li.locator('.tl-head, .tl-pad > p, .tl-links a').all()) {                      // nothing spills out of the card
+      const [r, c] = await Promise.all([el.boundingBox(), li.locator('.tl-card').boundingBox()]);
+      expect(r.x >= c.x - 1 && r.x + r.width <= c.x + c.width + 1, tag).toBe(true);
+    }
+    // the paper plane («Write to us») never sits on the card's buttons
+    await li.locator('.tl-links').scrollIntoViewIfNeeded(); await page.waitForTimeout(400);
+    expect(await page.evaluate(() => { const f = document.getElementById('ctPlane'); if (!f || f.classList.contains('off')) return [];
+      const r = f.getBoundingClientRect(); return [...document.querySelectorAll('#million .tl-links a')].filter((e) => { const b = e.getBoundingClientRect();
+        return r.left < b.right && b.left < r.right && r.top < b.bottom && b.top < r.bottom; }).map((e) => e.textContent.trim()); }), tag).toEqual([]);
+    // a tap plays our own file — and still nothing from tiktok.com or youtube.com
+    await v.evaluate((e) => { e.play().catch(() => {}); });
+    await expect.poll(() => media.some((m) => m.endsWith('.mp4')), tag).toBe(true);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth), tag).toBeLessThanOrEqual(width);
+    expect([...w.ext], tag).toEqual([]);
+    expect(w.errs.filter((e) => !/play\(\)|NotAllowedError|NotSupportedError/.test(e)), tag).toEqual([]);
+    await ctx.close();
+  }
+});
+
 // 31.10.2026 (owner): «спочатку перші 3 частини, а потім по 1… або одразу все» — the story folds, and still scales as it grows
 test('the story folds: the first 3, then one more at a time (under the finger) or all of it; collapse; links open their entry; RTL; 320 px; reduced motion', async ({ browser }) => {
   test.setTimeout(240_000);
-  const LINKS = ['languages-82', 'first-live', 'web', 'first-sale', 'app-store', 'first-fan', 'first-twitch', 'first-ios', 'first-online', 'first-review', 'first-video'];
+  const LINKS = ['languages-82', 'first-live', 'web', 'first-sale', 'app-store', 'first-fan', 'first-twitch', 'first-ios', 'first-online', 'million', 'first-review', 'first-video'];
   const vis = (page) => page.evaluate(() => [...document.querySelectorAll('#tl .tl-i')].filter((l) => !l.hidden).length);
   const focused = (page, i) => page.evaluate((i) => document.activeElement === document.querySelectorAll('#tl .tl-i')[i].querySelector('.tl-tog'), i);
   // the reveal's own animations (scripted; CSS transitions such as a dot lighting up don't count)
