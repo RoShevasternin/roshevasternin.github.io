@@ -267,16 +267,7 @@ lewydo, slogan, brand_line, Lewydo/Lockup → lockup.png, Lewydo/Signature → p
    (як ONLINE, `text-transform:none`), картка зі сріблястим краєм і сяйвом. Текст (`story.iosfirst.*`, 82 мови): «тримали кулаки — і дочекалися» (відсилка до `#app-store`), 13 днів, перша гра Lewydo на iPhone та iPad,
    82 мови й РЕЙТИНГ, «онлайн-гонки вже в дорозі» — **без дат і без VERSUS/3.0**. Кнопки — App Store (`{{od.appstore}}` + `{{asIn}}` — та сама кнопка, що у світі гри, `.tl-store`; без `ct`/`pt`) і «Грати в браузері» (тієї ж висоти); запис «Orbit Dash виходить в онлайн» — Google Play так само (`{{gpIn}}`). Тест — «our first game on iPhone»
    (емблема, бейдж, кнопки, порядок, кружок рівно на лінії на 390 і 1440 — і праворуч, і ліворуч, RTL, 320 px).
-   **11.11.2026 — мільйон переглядів у TikTok** (`#million`, між `#first-online` 10.11 і `#first-review` 12.11; власник 29.11.2026: «треба це відео в історію студії додати… вказати що це відео в тікток набрало 1 млн за місяць і в дужках що витратив я на це десь 30к грн, зроби якось гарненько»):
-   ролик THE LAST TOCCATA (перший рівень DEMON, 170 BPM, орган і вампір) — пост https://www.tiktok.com/@lewydo_game/video/7706895199229758740 (11.11.2026 14:49 за Києвом — з id відео), він же на YouTube Shorts
-   https://youtube.com/shorts/byGRUYK0C-g; 600 000+ на 17.11, 1 000 000 — менш ніж за місяць (слово власника 29.11). У тексті (`story.million.*`, 82 мови: `when`, `t`, `d`, `thanks`, `watch`, `label`) — у дужках
-   **«на просування я витратив близько 30 000 грн»** (у всіх мовах — `UAH`; числа з нерозривними пробілами). Кліп — **наш файл**, не з TikTok (без водяного знака): `assets/story/toccata-million.mp4` з оригіналу
-   `market/results/STAR/01-the-last-toccata/od-toccata-9x16.mp4` Orbit Dash PRIVATE (720×1280 H.264 60 к/с CRF 32, AAC 112k, faststart, 12,4 МБ, 91,5 с) і постер `toccata-million.jpg` (кадр SHATTER! — обкладинка STAR);
-   **вертикальний** — `<figure class="tl-live">`, як `#first-live`, постер — коли історію догорнули, відео — лише після тапу. Клас `million`: замість кружечка — **власна емблема** `assets/story/million.svg`
-   (32×32: «1M» білим з блакитно-рожевим зсувом, кільце #25F4EE → #FE2C55 — кольори TikTok, **не його логотип**), вона ж мініатюра; дата блакитна з бейджем **1M** (як ONLINE), картка з сяйвом; слот «Показати ще одну» — `million`.
-   Подяка Влада глядачам (`story.million.thanks`, підпис `story.live.sign`). Кнопки — «Дивитися в TikTok» (`{{ico:tiktok}}`) і «YouTube Shorts» (`{{ico:youtube}}`, `dir="ltr"`); до тапу — жодного запиту на tiktok.com / youtube.com.
-   Тест — «a million views on TikTok».
-   **17.11.2026 — наше перше відео від автора** (`#first-video`, **остання**, після `#first-review` 12.11; власник 17.11.2026: «з Х @FablessBridge запропонував мені безкоштовно зробити відео для Orbit Dash і ось дійсно зробив. Дякую йому велике»):
+   **17.11.2026 — наше перше відео від автора** (`#first-video`, після `#first-review` 12.11, перед `#million`; власник 17.11.2026: «з Х @FablessBridge запропонував мені безкоштовно зробити відео для Orbit Dash і ось дійсно зробив. Дякую йому велике»):
    FablessBridge (автор відео про продукти, X https://x.com/FablessBridge) сам запропонував на X безкоштовне відео й зробив його — «Orbit Dash in 30 seconds», трейлер 16:9 на 30 с
    (пост 17.11.2026 16:11 UTC: https://x.com/FablessBridge/status/2122724243242910002; один тап між орбітами, свій трек на рівні — MOSSLIGHT, THE LAST TOCCATA «вампір за органом», у кінці «Play it in your browser»).
    Кліп — **наш файл** `assets/story/fablessbridge.mp4` (1280×720 H.264 30 к/с, AAC, 30 с, faststart, 3,2 МБ; автор зробив його для нас і виклав публічно, власник попросив на сайт) і постер
@@ -287,6 +278,21 @@ lewydo, slogan, brand_line, Lewydo/Lockup → lockup.png, Lewydo/Signature → p
    FablessBridge, назва ролика, MOSSLIGHT, THE LAST TOCCATA — латиницею в усіх мовах, у RTL — ⁦…⁩. Подяка Влада (`story.video.thanks`, підпис `story.live.sign`). Кнопки — пост на X (`story.video.watch`,
    `{{ico:x}}`) і профіль `@FablessBridge` (`dir="ltr"`); до тапу — жодного запиту на x.com. Тест — «our first video from a creator» (останній, посилання, постер після розгортання, `preload=none`,
    кнопки, емблема рівно на лінії на 390 і 1440 з обох боків, RTL, 320 px, літачок не накриває кнопки). Відео й кнопки — `data-plane-avoid` (літачок «Написати нам» ховається, коли вони під ним). Заодно `#first-review` отримав своє правило ≥ 900 px (стояв на 4,5 px повз лінію).
+   **29.11.2026 — мільйон переглядів у TikTok** (`#million`, **остання**, після `#first-video`; власник 29.11.2026 — дата сьогоднішня: «а те відео що на мільйон сьогоднішня дата»; «треба це відео в історію студії додати… вказати що це відео в тікток набрало 1 млн за місяць і в дужках що витратив я на це десь 30к грн, зроби якось гарненько»):
+   ролик THE LAST TOCCATA (перший рівень DEMON, 170 BPM, орган і вампір) — пост https://www.tiktok.com/@lewydo_game/video/7706895199229758740 (11.11.2026 14:49 за Києвом — з id відео), він же на YouTube Shorts
+   https://youtube.com/shorts/byGRUYK0C-g; 600 000+ на 17.11, 1 000 000 — менш ніж за місяць (слово власника 29.11). У тексті — «11 листопада ми виклали…», минулий час (`story.million.*`, 82 мови: `when`, `t`, `d`, `thanks`, `watch`, `label`) — у дужках
+   **«на просування я витратив близько 30 000 грн»** (у всіх мовах — `UAH`; числа з нерозривними пробілами). Кліп — **наш файл**, не з TikTok (без водяного знака): `assets/story/toccata-million.mp4` з оригіналу
+   `market/results/STAR/01-the-last-toccata/od-toccata-9x16.mp4` Orbit Dash PRIVATE (720×1280 H.264 60 к/с CRF 32, AAC 112k, faststart, 12,4 МБ, 91,5 с) і постер `toccata-million.jpg` (кадр SHATTER! — обкладинка STAR);
+   **вертикальний** — `<figure class="tl-live">`, як `#first-live`, постер — коли історію догорнули, відео — лише після тапу. Клас `million`: замість кружечка — **власна емблема** `assets/story/million.svg`
+   (32×32: «1M» білим з блакитно-рожевим зсувом, кільце #25F4EE → #FE2C55 — кольори TikTok, **не його логотип**), вона ж мініатюра; дата блакитна з бейджем **1M** (як ONLINE), картка з сяйвом; слот «Показати ще одну» — `million`.
+   Подяка Влада глядачам (`story.million.thanks`, підпис `story.live.sign`). Кнопки — «Дивитися в TikTok» (`{{ico:tiktok}}`) і «YouTube Shorts» (`{{ico:youtube}}`, `dir="ltr"`); до тапу — жодного запиту на tiktok.com / youtube.com.
+   Тест — «a million views on TikTok».
+   **29.11.2026 — у `#first-video` два його трейлери замість одного файлу** (власник: «заміни на 2 відео від того автора він зробив для орбіт даш і для куб пікс хай скроляться горизонтально»):
+   YouTube-канал власника — Orbit Dash https://youtu.be/I9x4CkwxJ6A («Orbit Dash: One Tap, Every Beat…») і CubePix https://youtu.be/UEJ5IWtvK1A («CubePix: Famous Paintings, Cube by Cube…»). Карусель `.tl-reel#fbReel`:
+   гортається вбік (scroll-snap, наступне визирає на 48 px, сторінка вбік не їде), під нею пігулки `.tl-reel-nav` (іконка гри + назва, `aria-current`) — тап перекидає карусель, гортання підсвічує пігулку.
+   До тапу — **наш постер** (кадр YouTube, `assets/story/fb-orbitdash.webp` / `fb-cubepix.webp`, 960×540) і червона кнопка з назвою гри; тап — iframe `youtube-nocookie.com/embed/<id>?autoplay=1&rel=0&playsinline=1`
+   (перегляди йдуть на канал); до тапу — жодного запиту на YouTube (privacy.html, «Things that load from other sites»). Слова: `story.video.d2` (друге відео, CubePix, «гортай убік»), `story.video.cp` (aria-label CubePix;
+   Orbit Dash — `story.video.label`). Файли `fablessbridge.mp4/.jpg` прибрано (git). Тест — «our first video from a creator».
    **Емблема замість кружечка на ≥ 900 px потребує свого правила** в медіазапиті (`.tl-i.<клас>::before{margin:0;inset-inline-end:-16px;}` + `:nth-child(even)`), інакше зсунута з лінії на 4,5 px (так було з `versus` 10.11.2026).
    **Згортання (власник 31.10.2026: «спочатку перші 3 частини, а потім по 1… або одразу все»).** Кожна подія — закрита картка (дата, назва,
    мініатюра `data-thumb`; тап відкриває текст, фото, кліп). Спершу видно **перші 3**; під ними рядок `#tlMore`: пунктирна картка-слот
@@ -300,7 +306,7 @@ lewydo, slogan, brand_line, Lewydo/Lockup → lockup.png, Lewydo/Signature → p
    починається з трьох; зміна мови лише перекладає. Видимі події — завжди перші N поспіль (чергування ліворуч/праворуч на комп'ютері — `:nth-child`).
    Сховані — `hidden="until-found"` (Chrome: пошук на сторінці їх знаходить і розкриває), інакше звичайний `hidden`; у HTML усі події є (пошуковики),
    без JS усе відкрито, як раніше. `prefers-reduced-motion` — без анімацій, але кнопка так само під пальцем.
-   **Посилання на подію** (`#languages-82`, `#first-live`, `#web`, `#first-sale`, `#app-store`, `#first-fan`, `#first-twitch`, `#first-ios`, `#first-online`, `#million`, `#first-review`, `#first-video`): показує все до неї включно, відкриває її й ставить
+   **Посилання на подію** (`#languages-82`, `#first-live`, `#web`, `#first-sale`, `#app-store`, `#first-fan`, `#first-twitch`, `#first-ios`, `#first-online`, `#first-review`, `#first-video`, `#million`): показує все до неї включно, відкриває її й ставить
    під шапку (72 px; з холодного завантаження утримує там, доки довантажуються слова й шрифти, поки відвідувач не торкнеться). Так само посилання на сторінці (зміна `#…`), і без `until-found` (Safari, Firefox) — тест перевіряє саме цей шлях. Стереже `npm test`
    («the story folds…»).
    **Нова подія:** новий `<li class="tl-i …">` у `src/index.html` (`section#story`, `ol#tl`) **у хронологічному місці** (зазвичай перед майбутньою

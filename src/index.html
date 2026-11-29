@@ -562,10 +562,30 @@ html:not(.js) .since{display:none;}
 .film .tl-when{color:#5CEFFF;}
 .film .tl-links a{background:rgba(0,229,255,.1);box-shadow:inset 0 0 0 1px rgba(0,229,255,.45);}
 .film .tl-links a:hover{background:rgba(0,229,255,.2);}
-.tl-film{margin:14px 0 0;max-width:640px;border-radius:18px;overflow:hidden;background:#05060f;box-shadow:inset 0 0 0 1px rgba(0,229,255,.38),0 18px 50px rgba(0,0,0,.4);}
-.tl-film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#05060f;}
-/* 11.11.2026 — a million views on TikTok: our clip of THE LAST TOCCATA (the first DEMON level, 170 BPM, the vampire at the organ), posted on
-   @lewydo_game, passed 1,000,000 views in less than a month (owner 29.11.2026: «набрало 1 млн за місяць… витратив я на це десь 30к грн»).
+/* 29.11.2026 (owner: «заміни на 2 відео від того автора… для орбіт даш і для куб пікс, хай скроляться горизонтально»): his two trailers on
+   YouTube — Orbit Dash and CubePix — in a reel that swipes sideways (snaps; the next one peeks in), two game pills under it jump to either
+   and follow the swipe. Each is our own poster (the video's YouTube frame, a local file) until a tap; only then YouTube's own player
+   (youtube-nocookie.com), so every view counts on the channel — nothing loads from YouTube before that (privacy.html). */
+.tl-reel{display:flex;gap:12px;margin:14px 0 0;max-width:640px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;border-radius:18px;}
+.tl-reel::-webkit-scrollbar{display:none;}
+.tl-yt{position:relative;flex:0 0 calc(100% - 48px);margin:0;scroll-snap-align:start;border-radius:18px;overflow:hidden;background:#05060f;aspect-ratio:16/9;box-shadow:inset 0 0 0 1px rgba(0,229,255,.38),0 14px 40px rgba(0,0,0,.4);}
+.tl-yt:last-child{scroll-snap-align:end;}
+.tl-yt.cp{box-shadow:inset 0 0 0 1px rgba(255,79,216,.4),0 14px 40px rgba(0,0,0,.4);}
+.tl-yt > img,.tl-yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;}
+.tl-yt button{position:absolute;inset:0;width:100%;border:0;padding:0;background:linear-gradient(180deg,transparent 45%,rgba(5,6,15,.78));cursor:pointer;color:#fff;font:inherit;}
+.tl-yt button b{position:absolute;inset-inline-start:10px;bottom:10px;display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 14px 0 8px;border-radius:999px;background:#FF0033;font-weight:900;font-size:14px;box-shadow:0 6px 20px rgba(255,0,51,.45);}
+.tl-yt button b img{width:26px;height:26px;border-radius:7px;}
+.tl-yt button b::after{content:"";width:0;height:0;margin-inline-start:2px;border-style:solid;border-width:7px 0 7px 11px;border-color:transparent transparent transparent #fff;}
+.tl-yt button:hover b,.tl-yt button:focus-visible b{background:#ff3355;}
+.tl-yt button small{position:absolute;inset-inline-end:10px;top:10px;padding:3px 9px;border-radius:999px;background:rgba(5,6,15,.62);font-size:11.5px;font-weight:800;color:rgba(255,255,255,.85);}
+.tl-reel-nav{display:flex;gap:8px;margin-top:10px;max-width:640px;}
+.tl-reel-nav button{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:0 13px 0 8px;border:0;border-radius:999px;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);color:rgba(255,255,255,.72);font:inherit;font-weight:800;font-size:14px;cursor:pointer;transition:background-color .15s ease,color .15s ease;}
+.tl-reel-nav button img{width:20px;height:20px;border-radius:6px;}
+.tl-reel-nav button[aria-current="true"]{background:rgba(0,229,255,.14);box-shadow:inset 0 0 0 1px rgba(0,229,255,.55);color:#fff;}
+.tl-reel-nav button[data-i="1"][aria-current="true"]{background:rgba(255,79,216,.14);box-shadow:inset 0 0 0 1px rgba(255,79,216,.55);}
+.tl-reel-nav button:focus-visible{outline:2px solid var(--mint);outline-offset:2px;}
+/* 29.11.2026 — a million views on TikTok: our clip of THE LAST TOCCATA (the first DEMON level, 170 BPM, the vampire at the organ), posted on
+   @lewydo_game on 11.11, passed 1,000,000 views in less than a month (owner 29.11.2026: «набрало 1 млн за місяць… витратив я на це десь 30к грн»).
    In place of the dot — our own emblem (assets/story/million.svg): «1M» in white with a cyan / pink split, a cyan → pink ring (TikTok's colours,
    not its logo — a trademark); a 1M badge on the date (like ONLINE), a glowing card. The clip is our own file (no TikTok watermark), vertical like
    #first-live: the poster once the story is unfolded, the video only on a tap; nothing loads from tiktok.com or youtube.com until a link is followed. */
@@ -728,6 +748,8 @@ html:not(.js) .since{display:none;}
   .tl-i.film::before{margin:0;inset-inline-end:-16px;} .tl-i.film:nth-child(even)::before{inset-inline-start:-16px;inset-inline-end:auto;}
   .tl-i.million::before{margin:0;inset-inline-end:-16px;} .tl-i.million:nth-child(even)::before{inset-inline-start:-16px;inset-inline-end:auto;}
   .tl-i .tl-thanks,.tl-i .tl-links{margin-inline-start:auto;} .tl-i .tl-links{justify-content:flex-end;}
+  .tl-i .tl-reel,.tl-i .tl-reel-nav{margin-inline-start:auto;} .tl-i .tl-reel-nav{justify-content:flex-end;}
+  .tl-i:nth-child(even) .tl-reel,.tl-i:nth-child(even) .tl-reel-nav{margin-inline-start:0;} .tl-i:nth-child(even) .tl-reel-nav{justify-content:flex-start;}
   .tl-i:nth-child(even) .tl-thanks,.tl-i:nth-child(even) .tl-links{margin-inline-start:0;} .tl-i:nth-child(even) .tl-links{justify-content:flex-start;}
   /* the fold: the slot waits on the line like the next card, under the dashed ring; the revealed entry lands on its own side */
   .tl-more{padding:70px 0 0;padding-inline-start:0;}
@@ -1131,20 +1153,23 @@ html.kit #kit{display:flex;flex-wrap:wrap;align-items:flex-start;gap:20px;}
           <div class="tl-links"><a class="tl-store" href="{{od.appstore}}" rel="noopener">{{asIn}}</a><a href="{{od.web}}" data-lang-link="od"><img src="{{od.icon}}" alt="" width="22" height="22"><span data-t="od.browser"></span></a></div></li>
         <li class="tl-i versus rv" id="first-online" data-thumb="/assets/story/versus.svg" data-fit="contain"><p class="tl-when" data-t="story.online.when"></p><h3 data-t="story.online.t"></h3><p data-t="story.online.d"></p>
           <div class="tl-links"><a class="tl-store" href="{{od.play}}" rel="noopener">{{gpIn}}</a><a href="{{od.web}}" data-lang-link="od"><img src="{{od.icon}}" alt="" width="22" height="22"><span data-t="od.browser"></span></a></div></li>
+        <li class="tl-i review rv" id="first-review" data-thumb="/assets/story/atoozan-cam.webp"><p class="tl-when" data-t="story.review.when"></p><h3 data-t="story.review.t"></h3><p data-t="story.review.d"></p>
+          <figure class="tl-tw" data-video="2926629558"><img src="/assets/story/atoozan-review.webp" width="1200" height="592" loading="lazy" decoding="async" alt=""><button type="button" data-ta="aria-label:story.review.watch"><b data-t="story.review.watch"></b><small>Twitch</small></button></figure>
+          <blockquote class="tl-thanks"><p data-t="story.review.thanks"></p><footer data-t="story.live.sign"></footer></blockquote>
+          <div class="tl-links"><a href="https://www.twitch.tv/videos/2926629558" rel="noopener">{{ico:twitch}}<span data-t="story.review.vod"></span></a><a href="https://www.twitch.tv/atoozan" rel="noopener">{{ico:twitch}}<span dir="ltr">atoozan</span></a></div></li>
+        <li class="tl-i film rv" id="first-video" data-thumb="/assets/story/film.svg" data-fit="contain"><p class="tl-when" data-t="story.video.when"></p><h3 data-t="story.video.t"></h3><p data-t="story.video.d"></p><p data-t="story.video.d2"></p>
+          <div class="tl-reel" id="fbReel" data-plane-avoid>
+            <figure class="tl-yt" data-yt="I9x4CkwxJ6A"><img src="/assets/story/fb-orbitdash.webp" width="960" height="540" loading="lazy" decoding="async" alt=""><button type="button" data-ta="aria-label:story.video.label"><b><img src="{{od.icon}}" alt="" width="22" height="22">Orbit Dash</b><small>YouTube</small></button></figure>
+            <figure class="tl-yt cp" data-yt="UEJ5IWtvK1A"><img src="/assets/story/fb-cubepix.webp" width="960" height="540" loading="lazy" decoding="async" alt=""><button type="button" data-ta="aria-label:story.video.cp"><b><img src="{{cp.icon}}" alt="" width="22" height="22">CubePix</b><small>YouTube</small></button></figure>
+          </div>
+          <div class="tl-reel-nav" data-plane-avoid><button type="button" data-i="0" aria-controls="fbReel" aria-current="true" data-ta="aria-label:story.video.label"><img src="{{od.icon}}" alt="" width="20" height="20">Orbit Dash</button><button type="button" data-i="1" aria-controls="fbReel" aria-current="false" data-ta="aria-label:story.video.cp"><img src="{{cp.icon}}" alt="" width="20" height="20">CubePix</button></div>
+          <blockquote class="tl-thanks"><p data-t="story.video.thanks"></p><footer data-t="story.live.sign"></footer></blockquote>
+          <div class="tl-links" data-plane-avoid><a href="https://x.com/FablessBridge/status/2122724243242910002" rel="noopener">{{ico:x}}<span data-t="story.video.watch"></span></a><a href="https://x.com/FablessBridge" rel="noopener">{{ico:x}}<span dir="ltr">@FablessBridge</span></a></div></li>
         <li class="tl-i million rv" id="million" data-thumb="/assets/story/million.svg" data-fit="contain"><p class="tl-when" data-t="story.million.when"></p><h3 data-t="story.million.t"></h3><p data-t="story.million.d"></p>
           <figure class="tl-live"><video data-plane-avoid controls playsinline preload="none" width="720" height="1280" data-poster="/assets/story/toccata-million.jpg" data-ta="aria-label:story.million.label">
             <source src="/assets/story/toccata-million.mp4" type="video/mp4"></video></figure>
           <blockquote class="tl-thanks"><p data-t="story.million.thanks"></p><footer data-t="story.live.sign"></footer></blockquote>
           <div class="tl-links" data-plane-avoid><a href="https://www.tiktok.com/@lewydo_game/video/7706895199229758740" rel="noopener">{{ico:tiktok}}<span data-t="story.million.watch"></span></a><a href="https://youtube.com/shorts/byGRUYK0C-g" rel="noopener">{{ico:youtube}}<span dir="ltr">YouTube Shorts</span></a></div></li>
-        <li class="tl-i review rv" id="first-review" data-thumb="/assets/story/atoozan-cam.webp"><p class="tl-when" data-t="story.review.when"></p><h3 data-t="story.review.t"></h3><p data-t="story.review.d"></p>
-          <figure class="tl-tw" data-video="2926629558"><img src="/assets/story/atoozan-review.webp" width="1200" height="592" loading="lazy" decoding="async" alt=""><button type="button" data-ta="aria-label:story.review.watch"><b data-t="story.review.watch"></b><small>Twitch</small></button></figure>
-          <blockquote class="tl-thanks"><p data-t="story.review.thanks"></p><footer data-t="story.live.sign"></footer></blockquote>
-          <div class="tl-links"><a href="https://www.twitch.tv/videos/2926629558" rel="noopener">{{ico:twitch}}<span data-t="story.review.vod"></span></a><a href="https://www.twitch.tv/atoozan" rel="noopener">{{ico:twitch}}<span dir="ltr">atoozan</span></a></div></li>
-        <li class="tl-i film rv" id="first-video" data-thumb="/assets/story/film.svg" data-fit="contain"><p class="tl-when" data-t="story.video.when"></p><h3 data-t="story.video.t"></h3><p data-t="story.video.d"></p>
-          <figure class="tl-film"><video data-plane-avoid controls playsinline preload="none" width="1280" height="720" data-poster="/assets/story/fablessbridge.jpg" data-ta="aria-label:story.video.label">
-            <source src="/assets/story/fablessbridge.mp4" type="video/mp4"></video></figure>
-          <blockquote class="tl-thanks"><p data-t="story.video.thanks"></p><footer data-t="story.live.sign"></footer></blockquote>
-          <div class="tl-links" data-plane-avoid><a href="https://x.com/FablessBridge/status/2122724243242910002" rel="noopener">{{ico:x}}<span data-t="story.video.watch"></span></a><a href="https://x.com/FablessBridge" rel="noopener">{{ico:x}}<span dir="ltr">@FablessBridge</span></a></div></li>
       </ol>
       <!-- the fold (31.10.2026): only with JS (the script shows it when there are more than 4 entries); without it every entry simply shows -->
       <div class="tl-more" id="tlMore" hidden>
@@ -1728,6 +1753,22 @@ $$('.tl-tw[data-video]').forEach((f) => { const b = f.querySelector('button'); i
   i.allow = 'autoplay; fullscreen'; i.allowFullscreen = true; i.title = b.getAttribute('aria-label') || 'Twitch';
   f.replaceChildren(i);
 }); });
+// [29.11.2026] FablessBridge's two trailers (#first-video): YouTube's own player only on a tap; the pills jump the reel and follow it
+$$('.tl-yt[data-yt]').forEach((f) => { const b = f.querySelector('button'); if (!b) return; b.addEventListener('click', () => {
+  const v = f.dataset.yt; if (!/^[A-Za-z0-9_-]{11}$/.test(v)) return;
+  const i = document.createElement('iframe');
+  i.src = `https://www.youtube-nocookie.com/embed/${v}?autoplay=1&rel=0&playsinline=1`;
+  i.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; i.allowFullscreen = true; i.title = b.getAttribute('aria-label') || 'YouTube';
+  f.replaceChildren(i);
+}); });
+$$('.tl-reel').forEach((r) => { const nav = r.nextElementSibling, items = [...r.children], pills = nav ? [...nav.querySelectorAll('button')] : [];
+  const mark = (k) => pills.forEach((p, j) => p.setAttribute('aria-current', j === k ? 'true' : 'false'));
+  pills.forEach((p, j) => p.addEventListener('click', () => { const it = items[j]; if (!it) return; mark(j);
+    const a = it.getBoundingClientRect(), c = r.getBoundingClientRect(), rtl = getComputedStyle(r).direction === 'rtl';
+    const d = rtl ? (a.right - c.right) + (j === items.length - 1 ? c.width - a.width : 0) : (a.left - c.left) - (j === items.length - 1 ? c.width - a.width : 0);
+    r.scrollBy({ left: d, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }));
+  if ('IntersectionObserver' in window) { const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.intersectionRatio > .6) mark(items.indexOf(e.target)); }), { root: r, threshold: [.6] }); items.forEach((it) => io.observe(it)); }
+});
 $$('video[data-poster]').forEach((v) => new IntersectionObserver((es, o) => es.forEach((e) => { if (e.isIntersecting) { v.poster = v.dataset.poster; o.disconnect(); } }), { rootMargin: '600px 0px' }).observe(v));
 new IntersectionObserver((es, o) => es.forEach((e) => { if (e.isIntersecting) { $('#cubepix').classList.add('seen'); o.disconnect(); } }), { threshold: .25 }).observe($('#cubepix'));
 new IntersectionObserver((es, o) => es.forEach((e) => { if (e.isIntersecting) { beat($('#contactBeat')); o.disconnect(); } }), { threshold: .6 }).observe($('.contact-mark'));
