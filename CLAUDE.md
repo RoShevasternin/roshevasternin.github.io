@@ -343,7 +343,7 @@ lewydo, slogan, brand_line, Lewydo/Lockup → lockup.png, Lewydo/Signature → p
 7. **Контакти й мережі** (власник 03.10.2026): Telegram — робочий **@vlad_libgdx** (картка Влада й кнопка в контактах), у Лілі
    Telegram прибрано; «Lewydo в соцмережах» у контактах і значками в підвалі: TikTok https://www.tiktok.com/@lewydo_game,
    Instagram https://www.instagram.com/lewydo_game/, YouTube https://www.youtube.com/channel/UCn2SbibS30OyiUPHBFhvFpw (канал Влада
-   @veldan1202, де він пише про ігри Lewydo), Facebook https://www.facebook.com/profile.php?id=61594804110096, **Discord** (09.10.2026, сервер Lewydo, канал general)
+   @veldan1202, де він пише про ігри Lewydo), Facebook https://www.facebook.com/profile.php?id=61594969776517, **Discord** (09.10.2026, сервер Lewydo, канал general)
    https://discord.gg/Krkk8bAqDF (постійне, #general; з 06.11.2026 — на всіх сайтах) — `SOCIAL` у `tools/build.mjs` (і `sameAs` у JSON-LD, `brand.json` → `socials`). Сайти ігор ведуть
    туди ж — одне постійне запрошення в #general на всіх трьох сайтах (власник 06.11.2026: «кому треба, самі знайдуть»; канальні запрошення були на 7 днів). **X** (14.10.2026)
    https://x.com/lewydo_game — там само (`SOCIAL`, `sameAs`, `socials.x`); сайти ігор — посилання в підвалі.

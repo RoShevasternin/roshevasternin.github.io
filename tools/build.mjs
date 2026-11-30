@@ -171,7 +171,7 @@ const ICONS = {
 };
 // Lewydo's own pages (owner 03.10.2026: «the brand's networks»; Discord — 09.10.2026; YouTube is Vlad's channel @veldan1202, where he posts about Lewydo's games)
 const SOCIAL = [['tiktok', 'TikTok', 'https://www.tiktok.com/@lewydo_game'], ['insta', 'Instagram', 'https://www.instagram.com/lewydo_game/'],
-  ['youtube', 'YouTube', 'https://www.youtube.com/channel/UCn2SbibS30OyiUPHBFhvFpw'], ['facebook', 'Facebook', 'https://www.facebook.com/profile.php?id=61594804110096'],
+  ['youtube', 'YouTube', 'https://www.youtube.com/channel/UCn2SbibS30OyiUPHBFhvFpw'], ['facebook', 'Facebook', 'https://www.facebook.com/profile.php?id=61594969776517'],
   ['discord', 'Discord', 'https://discord.gg/Krkk8bAqDF'],   // the studio's server, «general» — one permanent invite for every site (owner 06.11.2026)
   ['x', 'X', 'https://x.com/lewydo_game']];   // the studio's X (owner 14.10.2026)
 // ct — the «Contact» section's row: its Discord is counted (data-ct, src/stats.js — owner 17.11.2026: «how many tapped, on which site, from which countries»)
