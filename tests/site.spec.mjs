@@ -769,7 +769,7 @@ test('contacts: the work Telegram and Lewydo\'s own pages, first names only; the
   const hrefs = await page.evaluate(() => [...document.querySelectorAll('a[href]')].map((a) => a.getAttribute('href')));
   expect(hrefs.filter((h) => h.startsWith('https://t.me/'))).toEqual(['https://t.me/vlad_libgdx', 'https://t.me/vlad_libgdx']);   // Vlad's card and the contacts
   for (const u of ['https://www.tiktok.com/@lewydo_game', 'https://www.instagram.com/lewydo_game/', 'https://www.youtube.com/channel/UCn2SbibS30OyiUPHBFhvFpw',
-    'https://www.facebook.com/profile.php?id=61594804110096', 'https://discord.gg/Krkk8bAqDF', 'https://x.com/lewydo_game']) {
+    'https://www.facebook.com/profile.php?id=61594969776517', 'https://discord.gg/Krkk8bAqDF', 'https://x.com/lewydo_game']) {
     await expect(page.locator(`.social a[href="${u}"]`)).toHaveCount(1);
     await expect(page.locator(`.foot-social a[href="${u}"]`)).toHaveCount(1);
   }
