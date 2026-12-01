@@ -28,12 +28,6 @@
 <script>/* the device, for the store buttons' order (docs/ux/store-badges.md): iPhone / iPad (iPadOS says «Macintosh» — its touch gives it away) → ios, Android → android, else desktop */
 (function(){try{var u=navigator.userAgent||'',t=navigator.maxTouchPoints||0;document.documentElement.setAttribute('data-os',/iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&t>1)?'ios':/Android/.test(u)?'android':'desktop')}catch(e){}})();</script>
 <script>document.documentElement.classList.add('js');setTimeout(function(){document.documentElement.classList.add('safe')},5000);if(/[?&]og\b/.test(location.search))document.documentElement.classList.add('og');if(/[?&]kit\b/.test(location.search))document.documentElement.classList.add('kit');</script>
-<script>/* [HALLOWEEN] the season, decided before the first paint: Orbit Dash's Halloween window (src/orbitdash.json → events.halloween, built in;
-   on: false — never), by the visitor's LOCAL date, both days inclusive — on December 1 it is gone by itself. To check: ?halloween=1 | 0,
-   ?today=yyyy-mm-dd. Never on the brand pictures (?og, ?kit). The look — src/halloween.css, the decor — src/halloween.js. */
-(function(){try{var W={{hw.season}},Q=new URLSearchParams(location.search),q=Q.get('halloween'),t=Q.get('today')||'',n=new Date(),z=function(v){return(v<10?'0':'')+v},
-day=/^\d{4}-\d{2}-\d{2}$/.test(t)?t:n.getFullYear()+'-'+z(n.getMonth()+1)+'-'+z(n.getDate());
-if(!Q.has('og')&&!Q.has('kit')&&(q==='1'||(q!=='0'&&W&&W.on!==false&&W.from<=day&&day<=W.to)))document.documentElement.classList.add('halloween');}catch(e){}})();</script>
 {{langBoot}}
 <style>
 /* Lewydo™ — the studio site. The brand is the standard of docs/brand (Figma «00 Brand», «Lewydo / Lockup», «Lewydo / Signature»):
@@ -131,7 +125,7 @@ body[data-world="lewydo"] .w-lewydo,body[data-world="cubepix"] .w-cubepix,body[d
 .hero{position:relative;min-height:calc(100vh - 64px);min-height:calc(100svh - 64px);display:flex;align-items:center;justify-content:center;text-align:center;
   padding:26px var(--gut) 84px;isolation:isolate;}
 #px{position:absolute;left:0;top:0;z-index:-1;pointer-events:none;}
-.hero{overflow-x:hidden;overflow-x:clip;}   /* the heart's pixel canvas keeps its old width for a moment after the window narrows: never a sideways scroll (in season src/halloween.css did this) */
+.hero{overflow-x:hidden;overflow-x:clip;}   /* the heart's pixel canvas keeps its old width for a moment after the window narrows: never a sideways scroll */
 .hero::before{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none;opacity:var(--lamp,0);transition:opacity .6s ease;
   background:radial-gradient(520px circle at var(--mx,50%) var(--my,40%),rgba(109,245,147,.09),transparent 62%);}
 .hero-in{display:flex;flex-direction:column;align-items:center;max-width:780px;}
@@ -218,8 +212,7 @@ body[data-world="lewydo"] .w-lewydo,body[data-world="cubepix"] .w-cubepix,body[d
 .pix-tx b{font-weight:900;font-size:17px;letter-spacing:.06em;text-transform:uppercase;color:#fff;}
 .pix-tx span{color:var(--ink2);font-size:15px;line-height:1.45;}
 .pix-tx em{font-style:normal;font-weight:900;font-size:14px;color:#ff8fc7;}
-/* an Orbit Dash holiday while it is on: a card in the game's own clean-neon style (like «what's new»), Halloween's pumpkin orange → the game in the browser */
-/* [HALLOWEEN-LEVEL] Orbit Dash's holiday levels — not seasonal (the levels stay in the game): name, three covers that play the level above, where */
+/* the base of Orbit Dash's cards under «what's new» (src/orbitdash.json → events): the game's own clean-neon style; an update card — .od-ev.od-up below */
 .od-ev{display:flex;gap:16px;align-items:center;max-width:560px;margin-top:14px;padding:12px 16px 12px 12px;border-radius:18px;text-decoration:none;color:inherit;
   background:linear-gradient(160deg,rgba(74,30,110,.62),rgba(30,18,62,.5) 60%,rgba(60,22,40,.5));box-shadow:inset 0 0 0 1px rgba(255,138,28,.5),0 0 26px rgba(255,138,28,.16);transition:transform .15s,box-shadow .15s;}
 .od-ev[hidden]{display:none;}
@@ -897,8 +890,6 @@ html.kit #kit{display:flex;flex-wrap:wrap;align-items:flex-start;gap:20px;}
   .js .rv{transform:none;transition:opacity .3s ease;}
   .gcard{transform:none !important;}
 }
-/* [HALLOWEEN] the season's look — src/halloween.css (the build puts it here) */
-{{halloweenCss}}
 </style>
 </head>
 <body data-world="lewydo">
@@ -940,7 +931,6 @@ html.kit #kit{display:flex;flex-wrap:wrap;align-items:flex-start;gap:20px;}
     <canvas id="px" aria-hidden="true" width="1" height="1"></canvas>
     <div class="hero-in">
       <h1 class="sr-only" data-t="hero.h1"></h1>
-      <a class="hw-pill" href="#worlds"><span data-t="hw.pill"></span></a><!-- [HALLOWEEN] shown only in season (src/halloween.css) -->
       <p class="eyebrow" data-t="hero.eyebrow"></p>
       <div class="lock" id="lock">{{lockup}}<button class="heart-btn" id="heartBtn" type="button" data-ta="aria-label:hero.replay"></button></div>
       <p class="hero-lead" data-t="hero.lead"></p>
@@ -1781,8 +1771,8 @@ if (!RM && matchMedia('(hover: hover)').matches) { const h = $('#top');
   h.addEventListener('pointermove', (e) => { const r = h.getBoundingClientRect(); h.style.setProperty('--mx', (e.clientX - r.left) + 'px'); h.style.setProperty('--my', (e.clientY - r.top) + 'px'); h.style.setProperty('--lamp', '1'); });
   h.addEventListener('pointerleave', () => h.style.setProperty('--lamp', '0')); }
 
-// an Orbit Dash holiday (the window from its site, src/orbitdash.json → events): the same — first day 00:00 to last day 23:59 on the
-// visitor's own clock, as in the game (on December 1 the Halloween card is gone by itself)
+// an Orbit Dash card (src/orbitdash.json → events): shown only from its first day 00:00 to its last 23:59 on the visitor's own clock, as in
+// the game; an update card (kind "update") gets its Lottie, a holiday one (none now — Halloween 2026 was removed on 1.12.2026) its «days left»
 (() => { const now = Date.now(); let hol = 0;
   for (const a of $$('.od-ev')) { const e = D.odEvents[a.dataset.ev], up = e && e.kind === 'update'; if (!e || e.on === false || (!up && hol)) continue;
     const end = new Date(e.to + 'T23:59:59').getTime(); if (now < new Date(e.from + 'T00:00:00').getTime() || now > end) continue;
@@ -1840,8 +1830,6 @@ const sinceParts = (from, now) => { const [y, m, d] = from.split('-').map(Number
     return now; };
   const tick = () => { const now = draw(); setTimeout(tick, 1000 - (now % 1000) + 5); };   // on the second, every second
   onLang.push(() => draw(true)); document.addEventListener('visibilitychange', () => { if (!document.hidden) draw(); }); tick(); })();
-// [HALLOWEEN] the season's decor — src/halloween.js (the build puts it here)
-{{halloweenJs}}
 startLang();
 if (OG || document.documentElement.classList.contains('kit')) { hero.start(); return; }
 sky.start(); hero.start(); cubepix.start(); orbit.start(); codeDesign(); storyCards(); story();
