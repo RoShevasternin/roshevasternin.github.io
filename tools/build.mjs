@@ -204,7 +204,7 @@ for (const id of ['studio', 'orbitdash', 'cubepix']) { const v = (G.since || {})
 for (const id of read('src/index.html').match(/data-since="\w+"/g) || []) if (!(id.slice(12, -1) in G.since)) { console.error(`✗ src/index.html: ${id} — no such date in src/games.json → since`); process.exit(1); }
 // a CubePix holiday (its site's own dates and words, src/cubepix.json → events): a card in the CubePix world, shown by the page only
 // while the holiday is on (the visitor's clock, like the game) → the holiday on the CubePix site; its picture — assets/games/cubepix-<event>.webp
-// an Orbit Dash holiday (the window its site builds in from the game's prototype, src/orbitdash.json → events; words — od.ev_<event>,
+// an Orbit Dash holiday (src/orbitdash.json → events; none now — Halloween 2026 was removed on 1.12.2026; words — od.ev_<event>,
 // od.evText_<event>, od.evLeft): a card in the Orbit Dash world, shown only while the holiday is on (the visitor's clock, like the game)
 // → the whole game in the browser, where the holiday already is; its picture — assets/games/orbitdash-<event>.webp (the game's Play event art)
 // An update card (kind: "update", owner 22.11.2026 — Orbit Dash 4.0.0, update4; 27.11.2026 — 5.0.0, update5 …): the same window {from, to}, no «days left»; the game's
@@ -305,11 +305,7 @@ const fill = (html) => {
   return html;
 };
 const out = (p, s) => writeFileSync(new URL(p, ROOT), s);
-out('index.html', fill(read('src/index.html').replace('{{langBoot}}', () => langBoot('/lang/', DATA.v))
-  // [HALLOWEEN] the season on the main page: Orbit Dash's window (its site's, src/orbitdash.json → events.halloween) for the <head> switch,
-  // the look (src/halloween.css) and the decor (src/halloween.js). The /brand/ page is the standard — never dressed up. Remove in December.
-  .replace('{{hw.season}}', () => JSON.stringify((OD.events || {}).halloween || null))
-  .replace('{{halloweenCss}}', () => read('src/halloween.css')).replace('{{halloweenJs}}', () => read('src/halloween.js'))));
+out('index.html', fill(read('src/index.html').replace('{{langBoot}}', () => langBoot('/lang/', DATA.v))));
 // the privacy page (English, like the games' policies): what lewydo.com itself does — only the visit counter
 out('privacy.html', fill(read('src/privacy.html')));
 const NF = Object.fromEntries(IDS.map((L) => [L, Object.fromEntries(['nf.title', 'nf.text', 'nf.home', 'contact.mail'].map((k) => [k, S[L][k]]))]));

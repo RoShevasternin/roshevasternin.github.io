@@ -1,7 +1,7 @@
 // npm test — the built site (npm run build first; npm test does it): languages, the heart, both mini-games, links, no third party,
 // and the brand page (/brand/): its splash, About us in every language, every download, brand.json, the kit zip, the sound and «How to say it».
 import { test, expect } from '@playwright/test';
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 
 const LANGS = JSON.parse(readFileSync(new URL('../src/langs.json', import.meta.url), 'utf8')).map((L) => L.id);
@@ -28,9 +28,8 @@ const REAL_OD = !!process.env.OD_SITE;
 const SITE_PORT = +(process.env.SITE_PORT || 5190), OD = `http://localhost:${+(process.env.OD_PORT || SITE_PORT + 1)}`;
 const OD_REAL = 'https://orbitdash.lewydo.com', CP = 'https://cubepix.lewydo.com', MARK = 'utm_source=lewydo&utm_medium=studio_site';
 const ROOT = new URL('../', import.meta.url), disk = (p) => readFileSync(new URL(p, ROOT), 'utf8');
-// Orbit Dash's cards (src/orbitdash.json → events): the Halloween window (on: false since 22.11.2026 — the owner: «хеловін можеш і на сайті
-// прибрати») and the update card (update5 — 5.0.0, 27.11.2026; update4 — 4.0.0 before it)
-const ODEVENTS = JSON.parse(disk('src/orbitdash.json')).events || {}, HW_ON = !!ODEVENTS.halloween && ODEVENTS.halloween.on !== false;
+// Orbit Dash's cards (src/orbitdash.json → events): the update card (update5 — 5.0.0, 27.11.2026; update4 — 4.0.0 before it)
+const ODEVENTS = JSON.parse(disk('src/orbitdash.json')).events || {};
 // CubePix's holiday window (src/cubepix.json → events; on: false — the owner switched it off, 22.11.2026: «хеловін … прибрати»)
 const CPEVENTS = JSON.parse(disk('src/cubepix.json')).events || {}, CP_HW_ON = !!CPEVENTS.halloween && CPEVENTS.halloween.on !== false;
 
@@ -322,47 +321,22 @@ test('a CubePix holiday: its card shows only while it is on, in the visitor’s 
   expect([...w.ext]).toEqual([]);
 });
 
-// owner 29.10.2026: Orbit Dash's Halloween too (29.10–30.11, the window its site builds in from the game) — a card in its world while the
-// season is on, in the visitor's language, leading to the whole game in the browser where Halloween already is; gone by itself on 1.12
-test('an Orbit Dash holiday: its card shows only while it is on, in the visitor’s language, and leads to the game in the browser', async ({ page }) => {
-  test.skip(!HW_ON, 'Halloween is switched off (src/orbitdash.json → events.halloween.on: false)');
-  const w = watch(page);
-  await page.clock.setFixedTime(new Date('2026-10-29T12:00:00'));
-  await page.goto('./?lang=uk');
-  const card = page.locator('.od-ev[data-ev="halloween"]');
-  await expect(card).toBeVisible();
-  await expect(card.locator('b')).toHaveText('Хелловін на орбіті!');
-  await expect(card).toContainText('30 листопада');
-  await expect(card).toContainText('WISP');
-  await expect(card.locator('.od-ev-left')).toHaveText('ще 33 дні');
-  await expect(card.locator('em')).toContainText('Грати в браузері');
-  await expect(card).toHaveAttribute('href', `${OD}/play/?${MARK}&lang=uk`);
-  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
-  await page.goto('./?lang=en');
-  await expect(card.locator('em')).toHaveText('33 days left · Play in your browser →');
-  await expect(card).toHaveAttribute('href', `${OD}/play/?${MARK}&lang=en`);                    // English too: the game's site can't read our choice
-  await page.clock.setFixedTime(new Date('2026-11-30T23:00:00'));                                  // the last evening — still on
-  await page.reload();
-  await expect(card.locator('.od-ev-left')).toHaveText('1 day left');
-  await page.clock.setFixedTime(new Date('2026-12-01T00:00:01'));
-  await page.reload();
-  await expect(card).toBeHidden();
-  expect(w.errs).toEqual([]);
-  expect([...w.ext]).toEqual([]);
-});
-
-// owner 22.11.2026: Halloween is over on lewydo.com — the window is switched off (on: false), so on any day, even one inside the old window,
-// there is no festive page (no html.halloween, no pill, no decor) and no Halloween card in the Orbit Dash world; ?halloween=1 still shows it
-test('Halloween switched off: no festive page and no Halloween card, even inside the old window', async ({ page }) => {
-  test.skip(HW_ON, 'Halloween is on');
+// owner 01.12.2026 («поприбирати хеловінську тему… щоб все чистенько було»): Halloween 2026 is gone from lewydo.com — the code, the words and
+// the picture. On any day, even one inside the old window and with the old switch ?halloween=1, there is no festive page (no html.halloween,
+// no pill, no decor) and no Halloween card in the Orbit Dash world. The next holiday — new code. (CubePix's own holiday card is its site's.)
+test('no Halloween theme at all: no festive page, no pill, no decor, no Orbit Dash Halloween card, even with ?halloween=1', async ({ page }) => {
+  for (const f of ['src/halloween.css', 'src/halloween.js', 'assets/games/orbitdash-halloween.webp']) expect(existsSync(new URL(f, ROOT)), f).toBe(false);
+  expect(ODEVENTS.halloween).toBeUndefined();
+  for (const k of ['hw.pill', 'od.ev_halloween', 'od.evText_halloween']) expect(disk('lang/en.json').includes(`"${k}"`), k).toBe(false);
   const w = watch(page), html = page.locator('html');
-  await page.clock.setFixedTime(new Date('2026-11-25T12:00:00'));
-  await page.goto('./?lang=uk');
-  await expect(page.locator('#orbitdash .od-title')).toBeVisible();
-  await expect(html).not.toHaveClass(/\bhalloween\b/);
-  await expect(page.locator('.hero .hw-pill')).toBeHidden();
-  expect(await page.locator('.hw').count()).toBe(0);
-  expect(await page.locator('.od-ev[data-ev="halloween"]').count()).toBe(0);
+  await page.clock.setFixedTime(new Date('2026-10-31T12:00:00'));
+  for (const q of ['lang=uk', 'lang=uk&halloween=1', 'lang=en&halloween=1&today=2026-10-31']) {
+    await page.goto('./?' + q);
+    await expect(page.locator('#orbitdash .od-title')).toBeVisible();
+    await expect(html, q).not.toHaveClass(/\bhalloween\b/);
+    expect(await page.locator('.hw-pill, .hw, [class*="hw-"]').count(), q).toBe(0);
+    expect(await page.locator('.od-ev[data-ev="halloween"]').count(), q).toBe(0);
+  }
   expect(w.errs).toEqual([]);
   expect([...w.ext]).toEqual([]);
 });
@@ -427,112 +401,6 @@ test('the Orbit Dash 5.0 update card: its window, the visitor’s words, a lazy 
   expect(got).toEqual([]); expect(await c2.locator('.od-up-lot svg').count()).toBe(0);
   expect(w2.errs).toEqual([]);
   await rm.close();
-});
-
-// [HALLOWEEN] owner 31.10.2026 («треба ж і сайт студії зробити в хеловінській тематиці»): the studio page dresses up while Orbit Dash's Halloween
-// is on (its window, src/orbitdash.json → events.halloween, the visitor's own date; src/halloween.css, src/halloween.js): a night sky, cobwebs,
-// pumpkins and candles, one festive line → the worlds. The Lewydo sign is never touched; the decor takes no tap and is hidden from readers;
-// ?halloween=0 / 1 and ?today= switch it; on December 1 it is gone by itself. Remove with the rest of [HALLOWEEN] in December.
-test('Halloween on the studio page: only in season, one festive line in the visitor’s language, decor that takes no tap, the sign untouched', async ({ browser }) => {
-  test.skip(!HW_ON, 'Halloween is switched off (src/orbitdash.json → events.halloween.on: false)');
-  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
-  const page = await ctx.newPage(), w = watch(page), html = page.locator('html'), pill = page.locator('.hero .hw-pill');
-  const decor = () => page.locator('.hw').count();
-  // the Lewydo sign — the hero's Lockup, the header's signature, the footer's pill, the contact card's heart: its markup and its look
-  const sign = async () => { await expect(page.locator('#top')).toHaveClass(/\blit\b/, { timeout: 8000 }); await page.waitForTimeout(1000);   // the one beat is over
-    return page.evaluate(() => [...document.querySelectorAll('#lock .lw-lockup, .top .home, .foot .lw-pill, .contact-mark')].map((e) => [e.outerHTML.replace(/ lw-beating/g, ''),
-      ...[e, ...e.querySelectorAll('*')].map((x) => { const s = getComputedStyle(x); return [s.filter, s.transform, s.mixBlendMode, s.opacity, getComputedStyle(x, '::before').content, getComputedStyle(x, '::after').content].join(' | '); })])); };
-  await page.clock.setFixedTime(new Date('2026-10-31T12:00:00'));
-  await page.goto('./?lang=uk');
-  await expect(html).toHaveClass(/\bhalloween\b/);
-  await expect(pill).toBeVisible();
-  await expect(pill).toHaveText('Щасливого Хелловіну! Наші ігри до 30 листопада в костюмах');
-  await expect(pill).toHaveAttribute('href', '#worlds');
-  for (const k of ['.hw-sky', '.hw-hmoon', '.top .hw-web', '#top .hw-ground', '#top .ctas .hw-flank', '.contact-card .hw-porch', '.foot .hw-hang']) expect(await page.locator(k).count(), k).toBeGreaterThan(0);
-  const bad = await page.evaluate(() => [...document.querySelectorAll('.hw')].filter((e) => e.getAttribute('aria-hidden') !== 'true' || getComputedStyle(e).pointerEvents !== 'none').map((e) => e.className.baseVal ?? e.className));
-  expect(bad).toEqual([]);                                                                         // hidden from readers, takes no tap
-  expect(await page.locator('#lock .hw, .top .home .hw, .foot .lw-pill .hw, .contact-mark .hw').count()).toBe(0);   // nothing on the sign
-  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
-  const inSeason = await sign();
-  for (const L of ['ar', 'he']) {                                                                  // right to left: no sideways scroll either
-    await page.goto(`./?lang=${L}`); await expect(html).toHaveAttribute('data-words', L);
-    expect(await page.evaluate(() => document.documentElement.scrollWidth), L).toBeLessThanOrEqual(390);
-  }
-  await page.goto('./?lang=uk&halloween=0');                                                      // the switches
-  await expect(html).not.toHaveClass(/\bhalloween\b/); await expect(pill).toBeHidden(); expect(await decor()).toBe(0);
-  await page.goto('./?lang=uk&today=2026-12-01');
-  await expect(html).not.toHaveClass(/\bhalloween\b/);
-  await page.goto('./?og');                                                                       // never on the brand pictures (npm run kit)
-  await expect(html).not.toHaveClass(/\bhalloween\b/);
-  await page.clock.setFixedTime(new Date('2026-11-30T23:00:00'));                                  // the last evening — still on
-  await page.goto('./?lang=uk');
-  await expect(html).toHaveClass(/\bhalloween\b/);
-  await page.clock.setFixedTime(new Date('2026-12-01T00:00:01'));                                  // December 1 — gone by itself
-  await page.reload();
-  await expect(html).not.toHaveClass(/\bhalloween\b/); await expect(pill).toBeHidden(); expect(await decor()).toBe(0);
-  expect(await sign()).toEqual(inSeason);                                                          // the sign is the same in season and out of it
-  await page.goto('./?lang=uk&halloween=1');
-  await expect(html).toHaveClass(/\bhalloween\b/); expect(await decor()).toBeGreaterThan(0);
-  // a wide screen: the moon, the cobwebs and the pumpkins keep off the hero's words, buttons, the heart and the language button
-  await page.setViewportSize({ width: 1440, height: 900 });
-  await page.clock.setFixedTime(new Date('2026-10-31T12:00:00'));
-  await page.goto('./?lang=de');
-  await expect(page.locator('#top')).toHaveClass(/\bs3\b/, { timeout: 8000 }); await page.waitForTimeout(800);
-  const hits = await page.evaluate(() => { const box = (e) => e.getBoundingClientRect(), hit = (a, b) => a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom;
-    const content = [...document.querySelectorAll('.hero .hw-pill, .hero .eyebrow, #lock, .hero-lead, .hero .ctas .btn, .hero .hint, #langBtn, .top .home, .nav')];
-    const deco = [...document.querySelectorAll('.hw-sky .hw-moon, .hw-flank .hw-side, .hw-web')].filter((d) => getComputedStyle(d).display !== 'none' && box(d).width);
-    return deco.flatMap((d) => content.filter((c) => hit(box(d), box(c))).map((c) => `${d.className.baseVal ?? d.className} × ${c.id || c.className}`)); });
-  expect(hits).toEqual([]);
-  expect(w.errs).toEqual([]);
-  expect([...w.ext]).toEqual([]);
-  await ctx.close();
-  // less motion: everything stands still — no decor animation runs, nothing flies
-  const rm = await browser.newContext({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' });
-  const p2 = await rm.newPage();
-  await p2.clock.setFixedTime(new Date('2026-10-31T12:00:00'));
-  await p2.goto('./?lang=en');
-  await expect(p2.locator('html')).toHaveClass(/\bhalloween\b/);
-  await expect(p2.locator('.hero .hw-pill')).toHaveText('Happy Halloween! Our games are in costume until November 30');
-  expect(await p2.locator('.hw').count()).toBeGreaterThan(0);
-  await expect(p2.locator('.hw-witch')).toBeHidden();
-  const running = await p2.evaluate(() => document.getAnimations().filter((a) => { const t = a.effect && a.effect.target; return t && t.closest && t.closest('.hw') && a.playState !== 'paused'; })
-    .map((a) => a.animationName || a.transitionProperty || 'animation'));
-  expect(running).toEqual([]);
-  await rm.close();
-});
-
-// [HALLOWEEN] the festive line stays a pill on the narrowest phones (two lines at most, in every language — three made it a slab that pushed
-// the word Lewydo under the music bubble on a 320×568 phone), and on a short screen the sign stands exactly where it does out of season
-test('Halloween’s festive line: two lines at most in all our languages at 320 and 390 px, and the word Lewydo stays put on a short phone', async ({ browser }) => {
-  test.skip(!HW_ON, 'Halloween is switched off (src/orbitdash.json → events.halloween.on: false)');
-  const ctx = await browser.newContext({ viewport: { width: 320, height: 568 } });
-  const page = await ctx.newPage(), w = watch(page), html = page.locator('html');
-  await page.clock.setFixedTime(new Date('2026-10-31T12:00:00'));
-  const name = async (q) => { await page.goto('./?' + q); await expect(page.locator('#top')).toHaveClass(/\bs3\b/, { timeout: 8000 }); await page.waitForTimeout(700);
-    return page.evaluate(() => { const r = document.querySelector('#lock .lw-name').getBoundingClientRect(); return [Math.round(r.top), Math.round(r.bottom)]; }); };
-  for (const L of ['uk', 'en', 'hy', 'mn']) {                                                       // a short phone: the pill comes after the sign
-    const off = await name(`lang=${L}&halloween=0`), on = await name(`lang=${L}`);
-    await expect(html).toHaveClass(/\bhalloween\b/);
-    expect(Math.abs(on[0] - off[0]), `${L}: the word Lewydo ${off} → ${on}`).toBeLessThanOrEqual(4);
-    expect(on[1], L).toBeLessThan(568);
-  }
-  const lines = () => page.evaluate(() => { const s = document.querySelector('.hero .hw-pill span');
-    return [Math.round(s.getBoundingClientRect().height / parseFloat(getComputedStyle(s).lineHeight)), document.documentElement.scrollWidth]; });
-  const bad = [];
-  for (const vw of [320, 390]) {                                                                    // a tall phone: the pill above the eyebrow
-    await page.setViewportSize({ width: vw, height: 844 });
-    await page.goto('./?lang=en'); await expect(html).toHaveClass(/\bhalloween\b/);
-    for (const L of LANGS) {
-      if (await html.getAttribute('data-words') !== L) { await page.locator('#langBtn').click(); await page.locator(`#langMenu button[data-lang="${L}"]`).click(); }
-      await expect(html).toHaveAttribute('data-words', L);
-      const [n, sw] = await lines();
-      if (n > 2 || sw > vw) bad.push(`${vw} ${L}: ${n} lines, page ${sw} px wide`);
-    }
-  }
-  expect(bad).toEqual([]);
-  expect(w.errs).toEqual([]);
-  expect([...w.ext]).toEqual([]);
-  await ctx.close();
 });
 
 test('the pages around it: 404, robots, sitemap, app-ads.txt for AdMob', async ({ page, request }) => {
@@ -1819,7 +1687,7 @@ test('«time since»: the studio, Orbit Dash and CubePix count calendar years ·
   for (const timezoneId of ['Pacific/Kiritimati', 'America/Los_Angeles', 'Europe/Kyiv']) {
     const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 }, timezoneId }), page = await ctx.newPage(), w = watch(page);
     await page.clock.install({ time: new Date(Date.parse(CASES[0][0]) - 60_000) });
-    await page.goto('./?lang=en&halloween=0');
+    await page.goto('./?lang=en');
     for (const [iso, units, clock] of CASES) {
       await page.clock.pauseAt(new Date(Date.parse(iso) - 1000)); await page.clock.runFor(1100);
       const s = await sinceOf(page);
@@ -1837,7 +1705,7 @@ test('«time since»: the studio, Orbit Dash and CubePix count calendar years ·
   }
   // the words follow the page's language and its plural forms (Ukrainian: рік / місяців / днів)
   { const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } }), page = await ctx.newPage();
-    await page.clock.install({ time: new Date('2026-11-18T12:30:00Z') }); await page.goto('./?lang=uk&halloween=0');
+    await page.clock.install({ time: new Date('2026-11-18T12:30:00Z') }); await page.goto('./?lang=uk');
     await expect(page.locator('html')).toHaveAttribute('data-words', 'uk'); await page.clock.pauseAt(new Date('2026-11-18T12:34:55Z')); await page.clock.runFor(1100);
     const s = await sinceOf(page);
     expect(s.studio.u).toEqual(['1 рік', '1 місяць', '30 днів']); expect(s.orbitdash.u).toEqual(['2 місяці', '19 днів']); expect(s.cubepix.u).toEqual(['0 місяців', '19 днів']);
@@ -1846,7 +1714,7 @@ test('«time since»: the studio, Orbit Dash and CubePix count calendar years ·
     await ctx.close(); }
   // reduced motion: the dot stands still, the clock still ticks
   { const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, reducedMotion: 'reduce' }), page = await ctx.newPage();
-    await page.clock.install({ time: new Date('2026-11-18T12:30:00Z') }); await page.goto('./?lang=en&halloween=0');
+    await page.clock.install({ time: new Date('2026-11-18T12:30:00Z') }); await page.goto('./?lang=en');
     await page.clock.pauseAt(new Date('2026-11-18T12:34:55Z')); await page.clock.runFor(1100);
     expect(await page.locator('[data-since="studio"] .since-c').evaluateAll((es) => es.map((e) => getComputedStyle(e, '::before').animationName))).toEqual(['none', 'none']);
     expect((await sinceOf(page)).studio.c).toEqual(['12 hr', '34 min', '56 sec']);
@@ -1869,7 +1737,7 @@ test('«time since»: every language at 320 px — whole words, inside its card,
   const ctx = await browser.newContext({ viewport: { width: 320, height: 700 } }), page = await ctx.newPage(), w = watch(page);
   await page.clock.install({ time: new Date('2029-09-17T23:59:50Z') });   // the longest numbers: the studio 3 years · 11 months · 29 days
   for (const L of LANGS) {
-    await page.goto(`./?lang=${L}&halloween=0`);
+    await page.goto(`./?lang=${L}`);
     await expect(page.locator('html')).toHaveAttribute('data-words', L);
     await page.evaluate(() => document.fonts.ready);
     const bad = await page.evaluate(() => { const out = [], vw = innerWidth;
@@ -1890,7 +1758,7 @@ test('«time since»: every language at 320 px — whole words, inside its card,
   }
   // right to left: the years stand to the right of the days, the card keeps to the right edge of its column
   for (const L of ['ar', 'he', 'fa', 'ur', 'ps']) {
-    await page.setViewportSize({ width: 1280, height: 800 }); await page.goto(`./?lang=${L}&halloween=0`);
+    await page.setViewportSize({ width: 1280, height: 800 }); await page.goto(`./?lang=${L}`);
     await expect(page.locator('html')).toHaveAttribute('dir', 'rtl'); await expect(page.locator('html')).toHaveAttribute('data-words', L);
     const o = await page.evaluate(() => { const e = document.querySelector('[data-since="studio"]'), u = [...e.querySelectorAll('.since-u')].map((s) => s.getBoundingClientRect()),
       col = e.parentElement.getBoundingClientRect(), b = e.getBoundingClientRect(); return { order: u[0].left > u[2].left, right: Math.abs(col.right - b.right) < 1 }; });

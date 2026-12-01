@@ -2,7 +2,7 @@
 // shots/<lang>-desktop-1.png … — to look at before publishing, and to show the owner (he works in web sessions, no localhost).
 // Languages: LANGS=uk,en npm run look (default: uk). REDUCE=1 — with reduced motion (every animation at its end).
 // The brand page: PAGE=brand npm run look → shots/brand-uk-phone-1.png … (LANGS works the same)
-// Q=… — more of the address, e.g. Q=halloween=0 (the page out of season, [HALLOWEEN]) → shots/halloween0-uk-phone-1.png …
+// Q=… — more of the address, e.g. Q=og (the brand picture's look) → shots/og-uk-phone-1.png …
 import { test } from '@playwright/test';
 import { fileURLToPath } from 'node:url';
 import { mkdirSync, readdirSync, rmSync } from 'node:fs';
