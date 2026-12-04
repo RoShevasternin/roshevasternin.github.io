@@ -93,6 +93,7 @@ Game Center saved games (більший сейв); веб — лише брау�
 | «справжній прогрес» (для WHICH PROGRESS?) | ≥ 1 пройдений рівень або ≥ 10 ранів | ≥ 2 картини |
 | SIGN IN, коли не ввійшов | пігулка SIGN IN прямо в картці + велика в листі | лише в листі профілю (SETTINGS 360 × 800 без прокрутки) |
 | EDIT картки (608) | пігулка EDIT; тап — профіль платформи + оновлення імені RANKS | — (CubePix доповнить) |
+| SWITCH ACCOUNT — куди веде | 4 кроки + OPEN SETTINGS (`Settings.ACTION_SETTINGS`); перейти на пряму дорогу — окремим патчем | власник 04.12: пряма дорога туди, де ОС дає змінити: Android — `GamesClient.getSettingsIntent()` → `Intent("com.google.android.gms.games.ui.settings.LAUNCH_GAMES_SETTINGS_V2").setPackage("com.google.android.gms")` (Redmi 10C: «Огляд профілю» → «Обліковий запис для входу» → «Змінити обліковий запис для певної гри») → `Settings.ACTION_SETTINGS`, підказка одним рядком; iPhone — `openSettingsURLString` + рядок «Game Center → вийди й увійди іншим» (профіль Game Center акаунт не змінює, Параметри › Game Center напряму App Review не дозволяє) |
 | iPhone без Game Center | хмара є (iCloud), картка NOT SIGNED IN, лист пояснює | хмари немає — «Only on this phone», SIGN IN → кроки Параметрів |
 | 3 числа в профілі | ◆ · LEVELS · BEST | ★ · картини · монети |
 | старт гаманця | зерно під pid (копії — max, різні pid — сума) | рядок `$start` на лінію |
