@@ -17,13 +17,35 @@ Game Center saved games (більший сейв); веб — лише брау�
 ### Що бачить гравець
 - **Картка профілю — перша плита SETTINGS** (над мовою), лише з меню, не з паузи й не з рівня: фото акаунта (немає — перша літера імені
   на барві гри; не ввійшов — силует) · ім'я · другий рядок «{games} · ☁ стан». Фото — лише показ на телефоні, кеш, нікуди не надсилається.
+- **Акаунт і профіль — однаково в усіх іграх студії (власник 04.12.2026: «як у CubePix, щоб було зручно — це стандарт»):**
+  1. **SETTINGS → перший рядок — акаунт.** Праворуч ›, натиск підсвічує; тап відкриває лист хмарного збереження (PROFILE / «Хмарне збереження»).
+  2. **Панель акаунта в листі (аватар і ім'я) — кнопка.** Праворуч велика › барвою акценту, під іменем рядок **«Change name & photo»**
+     («Змінити ім'я й фото») барвою акценту, натиск підсвічує панель. Окремої кнопки EDIT немає. Тап відкриває профіль гравця:
+     - **Android** — профіль Google Play Ігор у Play Маркеті (олівець для імені й аватара): `ACTION_VIEW https://play.google.com/games/profile`
+       + `setPackage("com.android.vending")`, `FLAG_ACTIVITY_NEW_TASK`. Застосунку «Play Ігри» на нових телефонах немає (профіль з осені 2025 —
+       у Play Маркеті, довідка Google answer/2954594). Запасні по черзі: `PlayersClient.getCompareProfileIntent(себе)` / «Огляд профілю»
+       Сервісів Google Play, застосунок Play Ігор, браузер. Нічого не відкрилось — звук відмови, без глухого кута;
+     - **iPhone** — профіль Game Center поверх гри: `GKGameCenterViewController(state: .localPlayerProfile)` + делегат `didFinish`
+       (тримати посилання), iOS 14+.
+     Не ввійшов — панель просто напис (без › і рядка), головна кнопка листа — SIGN IN.
+  3. **«SWITCH ACCOUNT» / «Змінити акаунт» — тихе посилання зі значком під головною кнопкою, без інструкції з 4 кроків:**
+     - **Android** — одразу налаштування Play Ігор: `Intent("com.google.android.gms.games.ui.settings.LAUNCH_GAMES_SETTINGS_V2")`
+       `.setPackage("com.google.android.gms")` → «Обліковий запис для входу» → «Змінити обліковий запис для певної гри» → гра → «Змінити».
+       (`GamesClient.getSettingsIntent()` у games-v2 22.1.0 недосяжний.) Не відкрилось — запасна картка кроків з OPEN SETTINGS
+       (`Settings.ACTION_SETTINGS`);
+     - **iPhone** — Apple не пускає гру прямо в Параметри › Game Center, тож картка з **одним рядком підказки** і кнопкою **OPEN SETTINGS**
+       (`UIApplication.openSettingsURLString`; інші адреси Параметрів — приватні, App Review відхиляє). Рядок — про те, за чим іде прогрес
+       саме цієї гри (iCloud → Apple Account; Game Center saved games → Game Center).
+  4. **Повернувся в гру — без реклами App Open** (поїздка «наша»: вікно `ReturnGuard` / мітка посилання — частина гри, а не гравець сам
+     вийшов), і гра сама показує нове ім'я, фото чи акаунт: «хто» одразу, ім'я з сервера наживо (Android `getCurrentPlayer(true)`), фото
+     заново (кеш фото геть). Якщо гра має рейтинг з ім'ям платформи — той самий шлях оновлює й його.
+  - Пастки (Redmi 10C, 04.12): фото перепікається за зміною файлу — вид порівнює саму текстуру, не шлях (інакше стара звільнена текстура
+    малюється чорним квадратом); Play Маркет показує профіль **свого** облікового запису Google — якщо гравець увійшов у гру іншим акаунтом,
+    профіль буде не того акаунта (відоме питання; кандидат — спершу `getCompareProfileIntent` власного гравця).
 - Не ввійшов (Android) — NOT SIGNED IN · «Only on this phone» · SIGN IN (`GamesSignInClient.signIn()`). iPhone без Game Center — NOT
   SIGNED IN; якщо хмара — iCloud, прогрес усе одно там, і лист це пояснює (увійти можна лише в Параметрах). Веб — «Guest» · «This browser only».
-- **Лист PROFILE:** шапка (фото, ім'я, платформа, «Progress: …») → колодязь стану (☁ + заголовок + рядок) → 3 числа прогресу гри →
-  1 абзац пояснення → **SYNC NOW** → **SWITCH ACCOUNT** → CLOSE. Стан хмари змінився — лист оновлюється на місці.
-- **SWITCH ACCOUNT** — 4 короткі кроки + головна **OPEN SETTINGS** + тихе **LATER**. Гра не може сама вийти чи змінити акаунт
-  (Play Games v2 без signOut, Game Center — лише Параметри). OPEN SETTINGS: Android `Settings.ACTION_SETTINGS`, iPhone
-  `UIApplication.openSettingsURLString` (інші адреси Параметрів — приватні, App Review відхиляє). Повернення з Параметрів — без App Open.
+- **Лист PROFILE:** панель акаунта-кнопка (п. 2) → стан (☁ + заголовок + рядок) → 3 числа прогресу гри → пояснення → **одна** головна
+  кнопка (SYNC NOW / SIGN IN / UPDATE) → тихе **SWITCH ACCOUNT** → закрити. Стан хмари змінився — лист оновлюється на місці.
 - **Новий телефон / перевстановлення:** завантажувач чекає хмару ≤ 2,5–3 с → картка **WELCOME BACK!** (3 числа, LET'S GO), туторіал не показується.
 - Прогрес прийшов з іншого пристрою — тост **PROGRESS FROM YOUR OTHER DEVICE**.
 - **WHICH PROGRESS?** — лише коли інший акаунт має свій справжній прогрес АБО в хмарі інша справжня гра, і жодна не покриває іншу:
@@ -77,6 +99,7 @@ Game Center saved games (більший сейв); веб — лише брау�
 | сховище iPhone | iCloud Key-Value Store (сейв ≈ 3–52 КБ) | Game Center saved games (сейв до ~450 КБ з полотнами; власник хоче гравця в Game Center) |
 | «справжній прогрес» (для WHICH PROGRESS?) | ≥ 1 пройдений рівень або ≥ 10 ранів | ≥ 2 картини |
 | SIGN IN, коли не ввійшов | пігулка SIGN IN прямо в картці + велика в листі | лише в листі профілю (SETTINGS 360 × 800 без прокрутки) |
+| рядок підказки SWITCH ACCOUNT (iPhone) | «In Settings, sign in with your other Apple Account — your progress follows it in iCloud — then come back.» (прогрес — iCloud) | «Game Center → вийди й увійди іншим обліковим записом Apple, тоді повернись» (прогрес — Game Center saved games) |
 | iPhone без Game Center | хмара є (iCloud), картка NOT SIGNED IN, лист пояснює | хмари немає — «Only on this phone», SIGN IN → кроки Параметрів |
 | 3 числа в профілі | ◆ · LEVELS · BEST | ★ · картини · монети |
 | старт гаманця | зерно під pid (копії — max, різні pid — сума) | рядок `$start` на лінію |
@@ -85,15 +108,14 @@ Game Center saved games (більший сейв); веб — лише брау�
 Назви правил злиття: OD `LWW` = CubePix `CHOICE`, OD `NESTED` = CubePix `DEEP` (решта однакові). Кнопка профілю — **SYNC NOW** в обох
 (CubePix мала SAVE NOW — вирівнює).
 
-**Кроки SWITCH ACCOUNT (англ., ключі перекладу):**
+**Запасна картка SWITCH ACCOUNT на Android** (лише коли налаштування Play Ігор не відкрились; англ., ключі перекладу):
 - Android: Tap OPEN SETTINGS below, then open Google, then All services → Tap Settings for Google apps, then {games}, then Sign in account →
   Under “Change the account by game”, find {game} and tap Change → Come back to {game}. (Шлях — довідка Google answer/14754238.)
-- iPhone: Tap OPEN SETTINGS below, then go back to the main Settings screen → Tap {games} — sign out and sign in with the other account →
-  Your progress follows your Apple Account in iCloud (Settings, then your name) → Come back to {game}.
+- iPhone: кроків немає — один рядок підказки (таблиця вище) + OPEN SETTINGS.
 
 ## Як це зроблено в іграх (для довідки, не для копіювання вигляду)
 
-### Orbit Dash (патчі 600–607, гілка `claude/cloud-save`)
+### Orbit Dash (патчі 600–607 у main `7c31ebab7`; 608 — акаунт і профіль за стандартом, гілка `claude/cloud-profile-608`)
 - Прототип: `prototype/cloud-crdt.mjs` (злиття), `cloud-save.mjs` (рішення, синхронізація, `pullDue` / `STUCK`), `cloud-save.jsx`
   (картка, листи, тост, знак), `cloud-save.test.mjs` (5000 світів, `PROTO_FIELDS` — сторож полів).
 - Гра: `core/…/game/cloud/` — `CloudMeta`, `CloudCrdt`, `CloudSave`, `CloudSync`, `CloudClaims`, **`CloudFields.kt`** (карта полів);
