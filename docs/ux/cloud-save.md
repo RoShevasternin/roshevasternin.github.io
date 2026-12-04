@@ -108,11 +108,10 @@ Game Center saved games (більший сейв); веб — лише брау�
 Назви правил злиття: OD `LWW` = CubePix `CHOICE`, OD `NESTED` = CubePix `DEEP` (решта однакові). Кнопка профілю — **SYNC NOW** в обох
 (CubePix мала SAVE NOW — вирівнює).
 
-**Кроки SWITCH ACCOUNT (англ., ключі перекладу):**
+**Запасна картка SWITCH ACCOUNT на Android** (лише коли налаштування Play Ігор не відкрились; англ., ключі перекладу):
 - Android: Tap OPEN SETTINGS below, then open Google, then All services → Tap Settings for Google apps, then {games}, then Sign in account →
   Under “Change the account by game”, find {game} and tap Change → Come back to {game}. (Шлях — довідка Google answer/14754238.)
-- iPhone: Tap OPEN SETTINGS below, then go back to the main Settings screen → Tap {games} — sign out and sign in with the other account →
-  Your progress follows your Apple Account in iCloud (Settings, then your name) → Come back to {game}.
+- iPhone: кроків немає — один рядок підказки (таблиця вище) + OPEN SETTINGS.
 
 ## Як це зроблено в іграх (для довідки, не для копіювання вигляду)
 
