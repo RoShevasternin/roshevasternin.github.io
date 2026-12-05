@@ -45,12 +45,15 @@ Game Center saved games (більший сейв); веб — лише брау�
   SIGNED IN; якщо хмара — iCloud, прогрес усе одно там, і лист це пояснює (увійти можна лише в Параметрах). Веб — «Guest» · «This browser only».
 - **Лист PROFILE:** панель акаунта-кнопка (п. 2) → стан (☁ + заголовок + рядок) → 3 числа прогресу гри → пояснення → **одна** головна
   кнопка (SYNC NOW / SIGN IN / UPDATE) → тихе **SWITCH ACCOUNT** → закрити. Стан хмари змінився — лист оновлюється на місці.
+  **Рядок стану в листі переноситься** на 2 рядки (кегль той самий, по центру, ніколи не «…»: CubePix 04.12, Redmi — «Увійди — і прогрес
+  збережеться в х…»); рядок стану в картці SETTINGS — один, з «…».
 - **Новий телефон / перевстановлення:** завантажувач чекає хмару ≤ 2,5–3 с → картка **WELCOME BACK!** (3 числа, LET'S GO), туторіал не показується.
 - Прогрес прийшов з іншого пристрою — тост **PROGRESS FROM YOUR OTHER DEVICE**.
 - **WHICH PROGRESS?** — лише коли інший акаунт має свій справжній прогрес АБО в хмарі інша справжня гра, і жодна не покриває іншу:
   дві картки-кнопки (THIS PHONE / CLOUD чи ім'я акаунта) з 3 числами й «played N ago», тап — лишити її; тихе **MERGE BOTH**; тап повз
   і «Назад» не закривають. Відкинуте — у сховок на телефоні (повертається зі старим акаунтом), лінія — у `drop`, другий пристрій не питає вдруге.
 - **Стани (рядок картки):** Saved just now · Saved N min ago · Saving… · Offline · Only on this phone · iCloud off · Update the game · Will retry.
+  **Saving… — лише поки справді входимо, пишемо чи читаємо, ніколи вічно** (див. «Вхід не висить» нижче).
   **Заголовки листа:** Your progress is safe · Saving… · Saved on this phone · Not signed in · iCloud is off · Newer save in the cloud ·
   Couldn't save · Choose a save. «Saved N min ago» оновлюється саме.
 - Знак хмари: ✓ — барва акценту гри, ⚠ — золото, ✕ — сірий. Вимикача CLOUD SAVE немає (хто не хоче — не входить / вимикає iCloud).
@@ -77,6 +80,17 @@ Game Center saved games (більший сейв); веб — лише брау�
   - повернення в гру — читання одразу, якщо щось чекає (незаписане, офлайн / помилка, «не ввійшов», iCloud вимкнено, гравець ходив у
     Параметри з OPEN SETTINGS), інакше не частіше ніж раз на кілька хвилин;
   - вхід / вихід з iCloud чи Play Games деінде — гра бачить на поверненні (iPhone — ще й `NSUbiquityIdentityDidChange`).
+- **Вхід не висить** (CubePix, Патч 143д, iPhone XR 04.12: гравець не в Game Center, `authenticateHandler` не відповів жодного разу — рядок
+  хмари вічно «Saving…»):
+  - відповідь входу («хто ввійшов»: Game Center `authenticateHandler`, Play Ігри `isAuthenticated` / поточний гравець) чекаємо **≤ 6 с**;
+    мовчить → «не ввійшов» (NOT SIGNED IN · Only on this phone, лист — пояснення + SIGN IN), завантажувач не чекає далі;
+  - **пізня відповідь входить** як звичайна (гравець увійшов у вікні Game Center над завантажувачем чи в Параметрах) — і одразу синхронізація;
+  - **сторож входить і зі стану «не ввійшов»**, не лише з офлайну / помилки: Game Center кличе `authenticateHandler` знову, коли гравець
+    увійшов у Параметрах, поки гра жива; мережа повернулась — так само;
+  - **Play Ігри без мережі** не скажуть, хто гравець (`isAuthenticated` = false) → «Offline» з повтором щохвилини, а не «не ввійшов»;
+  - вікно входу Game Center нікому показати (немає контролера) — у журнал; 6 с покривають і це;
+  - тест: «вхід мовчить → за 6 с не ввійшов, нічого не крутиться; пізня відповідь → вхід і синхронізація; сторож зі стану не ввійшов → вхід»;
+    у прототипі — імітація «вхід мовчить» (CubePix: DEBUG «ХМАРА» → «ВХІД · МОВЧИТЬ»). Константа — `signMs` / `SIGN_MS` = 6000 у прототипі й грі.
 - Тести обов'язкові: злиття (вектори прототип = гра, тисячі «світів» 2–3 телефонів: валюта, нагороди, рекорди — правда), сторож полів,
   мережа (офлайн 5 хв → ≤ 1 таймер; мережа назад → хмара = телефон).
 - Аналітика: `cloud_sync {outcome, where}`, `cloud_choice {pick, reason}`.
@@ -121,6 +135,8 @@ Game Center saved games (більший сейв); веб — лише брау�
   Android `PgsCloud`, iOS `ICloudKvs`; вид — `game/actors/panel/cloud/` (`AProfileCard`, листи). Тести `CloudCrdtTest`, `CloudSaveWorldTest`,
   `CloudFieldsGuardTest`, `CloudSyncNetTest`. Задум — `docs/research/cloud-save/DESIGN.md`.
 
-### CubePix (гілка `claude/objective-nobel-b02d95`)
+### CubePix (Патчі 140–143д у `claude/coach-hand`, оновлення 4.0.0; 143д — «вхід не висить» і перенос рядка стану, PR #594)
 - Прототип: хмарне збереження Play Games Saved Games / Game Center, картка акаунта першою в Налаштуваннях, «З поверненням!», тост,
-  DEBUG «ХМАРА», знімки `tests/cloud-shots.spec.js`; кіт — `cubepix-prototype/docs/cloud-save-kit/`.
+  DEBUG «ХМАРА» (з «ВХІД · МОВЧИТЬ»), знімки `tests/cloud-shots.spec.js`; кіт — `cubepix-prototype/docs/cloud-save-kit/`.
+- Гра: `:engine` `Cloud.kt` (`CloudCfg`, `CloudRules`), `:core` `game/cloud/` — `CloudSync` (вхід, тайм-аут `SIGN_MS`, мережа), `CloudMap`
+  (карта полів); Android `PgsCloud`, iOS `GameCenterCloud`; тести `CloudTest`, `CloudSyncTest` (`aSilentSignInEndsAsNotSignedIn…`), `CloudMapTest`.
