@@ -53,7 +53,7 @@ and the heartbeat, the menu signature and About us.
 
 ## Game icon: the Lewydo corner (every game, from 06.12.2026)
 
-Every Lewydo game carries the brand corner on its app icon — in the stores and on the phone. Numbers and files — `brand.json` → `icon`;
+**The law for every Lewydo game — the same everywhere:** every game carries the brand corner on its app icon — in the stores and on the phone; same numbers, same kit files, no per-game variations. Numbers and files — `brand.json` → `icon`;
 the full rule (Ukrainian, with a ready prompt for a game's `CLAUDE.md`) — `docs/ux/icon-corner.md`.
 
 - **Top-left, 27 % of the icon width** (276 of 1024), inner corner rounded (radius 0.092 of the width).
@@ -61,7 +61,7 @@ the full rule (Ukrainian, with a ready prompt for a game's `CLAUDE.md`) — `doc
 - **Outline — the glow green #6DF593**, the same width all round (1.2 % of the icon width): the corner and its outline are concentric.
 - **Inside — the original glow + heart** (brand_back + brand_front as in the Lockup), never redrawn, no plate; the glow is clipped to the corner.
 - **The game picture stays centred**; the corner may cover a little of it.
-- **Android adaptive icon:** the corner is clipped by the visible 72 dp circle (outline along the arc) — every mask shows the same lens, the heart (0.14 at 0.212 of the visible 72 dp) in its middle; re-centre the hero for round masks. Monochrome: outline + heart silhouette.
+- **Android adaptive icon (owner's choice A, 06.12.2026):** the corner runs to the very edge of every launcher mask; corner 0.318 / radius 0.092, the heart 0.125 at (0.20, 0.20) of the visible 72 dp — whole and centred on the circle and teardrop, a touch smaller and down-right on the squircle and rounded square (one adaptive file serves every mask, so this is accepted). Re-centre the hero for round masks. Monochrome: outline + heart silhouette.
 - **Files:** `kit/icon/lewydo-corner-square-1024.png` (overlay on the 1024 store icon) and `kit/icon/lewydo-corner-adaptive-1024.png`
   (overlay on the adaptive foreground, 108 dp canvas). Holiday icons get the corner too; favicons (16–48 px) don't.
 
