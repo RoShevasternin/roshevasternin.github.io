@@ -243,14 +243,14 @@
    "corner": 0.318,
    "innerRadius": 0.092,
    "heart": {
-    "height": 0.14,
+    "height": 0.125,
     "centre": [
-     0.212,
-     0.212
+     0.2,
+     0.2
     ]
    },
-   "clip": "the corner is clipped by the visible 72 dp circle, with the same #6DF593 outline along the arc",
-   "note": "Agreed by CubePix and Orbit Dash (06.12.2026). Sizes are of the visible 72 dp. Clipped by the circle, the corner shows the same lens on every launcher mask (circle, squircle, rounded square, teardrop) — the heart in its middle, no empty dark corner; on square masks the very corner shows the game picture. The heart is the largest that keeps about 1 dp to the 72 dp circle and to the outline. Re-centre the game hero for round masks.",
+   "edge": "the corner runs to the very edge of whatever mask the launcher uses (no clipping by a circle)",
+   "note": "Owner choice A (06.12.2026), the same in CubePix and Orbit Dash. Sizes are of the visible 72 dp. One adaptive file serves every launcher mask, so the heart sits where it is whole and centred on the circle and teardrop (about 1 dp to the 72 dp circle); on the squircle (Samsung) and rounded square (Xiaomi) the same heart reads a little smaller and slightly down-right of the middle — accepted. Re-centre the game hero for round masks.",
    "monochrome": "Themed icons (Android 13+) and tinted iOS 18: no picture under the corner — keep its outline and the heart silhouette (alpha from the layer brightness).",
    "maskable": "Web app maskable icon: the central 76 % of the 108 dp canvas (the 66 dp safe circle onto the browser 80 %)."
   },
