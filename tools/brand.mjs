@@ -65,6 +65,17 @@ export function brandJson({ SITE, YEAR, G, S, IDS, MAIL }) {
     pill: { height: 28, radius: 999, padding: { left: 3, right: 10 }, gap: 5, border: '1px #3DDC84 at 24%', fill: '#3DDC84 at 4%',
       arrow: { size: [5, 8], color: '#9DF5C2', opacity: 0.65 }, pressedScale: 0.96, tapArea: 48,
       place: 'the bottom of every game menu, centred, 34 from the bottom', tap: 'opens About us', beat: 'once, when the menu appears' },
+    icon: { what: 'The Lewydo corner on every game icon — the studio standard (owner, 06.12.2026)', corner: 'top-left', size: 0.27,
+      sizeNote: 'of the icon width: 276 of 1024', innerRadius: 0.092,
+      fill: { grid: { background: '#000D04', line: '#031809', lineWidth: '4.76% of a cell', cell: '0.29 of the glow box, centred on the heart' } },
+      outline: { color: '#6DF593', width: 0.012, note: 'the glow green of the heart; the same width all round, the corner and its rounding concentric' },
+      mark: 'the original brand_back + brand_front as in the Lockup (heart 140/208 of the glow box) — never redrawn, no plate inside; the glow is clipped to the corner',
+      heart: { height: 0.16, centre: [0.146, 0.146] }, shadow: 'soft, 45 %, a little down-right onto the art',
+      art: 'The game picture stays centred, as it was; the corner may cover a little of it.',
+      android: { canvas: '108 dp adaptive icon, the visible 72 dp', corner: 0.317, heart: { height: 0.137, centre: [0.232, 0.232] },
+        note: 'Sizes are of the visible 72 dp. The corner reaches the canvas corner; the heart stays inside the 66 dp safe circle on every mask (circle, squircle, rounded square, teardrop). Re-centre the game hero for round masks: a square composition looks off-centre in a circle.' },
+      files: { square: K + 'icon/lewydo-corner-square-1024.png', adaptive: K + 'icon/lewydo-corner-adaptive-1024.png' },
+      howTo: 'Overlay the square file on the 1024 store icon (App Store 1024 without alpha, Google Play 512); overlay the adaptive file on the foreground layer of the Android adaptive icon. Holiday icons get the corner too. Favicons (16–48 px) — without it.' },
     splash: { screen: 'BrandScreen', first: 'The first screen of every Lewydo game', size: [360, 800], lockupAt: [76, 239], seconds: 3.8,
       idea: 'Everything arrives first, top to bottom; then the heart beats as the finale, with the Lewydo sound.',
       timeline: [
@@ -144,7 +155,7 @@ export function zip(files) {                                  // files: [[name, 
 }
 export function kitFiles(jsonText) {
   const F = [['README.md', buf('brand/README.md')], ['brand.json', Buffer.from(jsonText)]];
-  for (const d of ['png', 'webp', 'atlas', 'sound', 'code/libgdx', 'code/web']) for (const f of list(`brand/kit/${d}`)) F.push([`${d}/${f}`, buf(`brand/kit/${d}/${f}`)]);
+  for (const d of ['png', 'webp', 'atlas', 'sound', 'icon', 'code/libgdx', 'code/web']) for (const f of list(`brand/kit/${d}`)) F.push([`${d}/${f}`, buf(`brand/kit/${d}/${f}`)]);
   F.push(['icon/icon-512.png', buf('assets/icon-512.png')], ['icon/icon-180.png', buf('assets/icon-180.png')], ['icon/favicon-64.png', buf('assets/favicon.png')]);
   return F.map(([n, b]) => ['lewydo-brand-kit/' + n, b]);
 }
