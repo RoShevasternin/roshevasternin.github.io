@@ -61,7 +61,7 @@ the full rule (Ukrainian, with a ready prompt for a game's `CLAUDE.md`) — `doc
 - **Outline — the glow green #6DF593**, the same width all round (1.2 % of the icon width): the corner and its outline are concentric.
 - **Inside — the original glow + heart** (brand_back + brand_front as in the Lockup), never redrawn, no plate; the glow is clipped to the corner.
 - **The game picture stays centred**; the corner may cover a little of it.
-- **Android adaptive icon:** the corner reaches the canvas corner, the heart stays inside the 66 dp safe circle; re-centre the hero for round masks.
+- **Android adaptive icon:** the corner is clipped by the visible 72 dp circle (outline along the arc) — every mask shows the same lens, the heart (0.14 at 0.212 of the visible 72 dp) in its middle; re-centre the hero for round masks. Monochrome: outline + heart silhouette.
 - **Files:** `kit/icon/lewydo-corner-square-1024.png` (overlay on the 1024 store icon) and `kit/icon/lewydo-corner-adaptive-1024.png`
   (overlay on the adaptive foreground, 108 dp canvas). Holiday icons get the corner too; favicons (16–48 px) don't.
 
