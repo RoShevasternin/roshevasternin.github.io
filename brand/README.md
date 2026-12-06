@@ -51,6 +51,20 @@ and the heartbeat, the menu signature and About us.
 - **Never the other way round.** Something new made only in the game is unknown to the prototype, and the two drift apart. Even a
   fix: first in the prototype, then in the game. (`brand.json` → `workflow`.)
 
+## Game icon: the Lewydo corner (every game, from 06.12.2026)
+
+Every Lewydo game carries the brand corner on its app icon — in the stores and on the phone. Numbers and files — `brand.json` → `icon`;
+the full rule (Ukrainian, with a ready prompt for a game's `CLAUDE.md`) — `docs/ux/icon-corner.md`.
+
+- **Top-left, 27 % of the icon width** (276 of 1024), inner corner rounded (radius 0.092 of the width).
+- **Background — the owner's grid:** #000D04 with thin #031809 lines, the heart in the middle of a cell.
+- **Outline — the glow green #6DF593**, the same width all round (1.2 % of the icon width): the corner and its outline are concentric.
+- **Inside — the original glow + heart** (brand_back + brand_front as in the Lockup), never redrawn, no plate; the glow is clipped to the corner.
+- **The game picture stays centred**; the corner may cover a little of it.
+- **Android adaptive icon:** the corner reaches the canvas corner, the heart stays inside the 66 dp safe circle; re-centre the hero for round masks.
+- **Files:** `kit/icon/lewydo-corner-square-1024.png` (overlay on the 1024 store icon) and `kit/icon/lewydo-corner-adaptive-1024.png`
+  (overlay on the adaptive foreground, 108 dp canvas). Holiday icons get the corner too; favicons (16–48 px) don't.
+
 ## Rules
 
 - Use the pictures and the code **as they are**. Never redraw, recolour, stretch, rotate or add effects to the mark.

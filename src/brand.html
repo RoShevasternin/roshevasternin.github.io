@@ -247,6 +247,12 @@ pre.src .k{color:#9DF5C2;} pre.src .n{color:#FFD54A;} pre.src .s{color:#FF8FC7;}
 
 /* developers */
 /* how we work: prototype first (owner 03.10.2026 — every Lewydo game reads it here) */
+.icon-row{display:grid;gap:16px;margin-top:26px;grid-template-columns:minmax(0,1fr);} @media (min-width:640px){.icon-row{grid-template-columns:repeat(3,minmax(0,1fr));}}
+.icon-row figure{margin:0;padding:18px;text-align:center;} .icon-row img{width:100%;max-width:220px;height:auto;display:block;margin:0 auto 12px;}
+.icon-row .ic-sq{border-radius:22.37%;} .icon-row .ic-round{border-radius:50%;} .icon-row .ic-kit{background:repeating-conic-gradient(#2a2d44 0 25%,#1d2033 0 50%) 0 0/24px 24px;}
+.icon-row figcaption{font-size:15px;color:var(--ink2);} .ic-dl{margin:10px 0 0;font-size:14px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;} .ic-dl a{color:var(--mint);}
+.icon-rules{list-style:none;display:grid;gap:12px;margin:18px 0 0;padding:0;grid-template-columns:minmax(0,1fr);} @media (min-width:900px){.icon-rules{grid-template-columns:repeat(2,minmax(0,1fr));}}
+.icon-rules li{padding:16px 18px;font-size:15px;line-height:1.5;}
 .flow{list-style:none;display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin-top:26px;} @media (min-width:900px){.flow{grid-template-columns:repeat(3,minmax(0,1fr));}}
 .flow p{min-width:0;overflow-wrap:anywhere;}
 .flow .panel{display:flex;gap:14px;align-items:flex-start;padding:22px;}
@@ -285,12 +291,12 @@ footer p{margin-top:8px;}
   <div class="wrap top-in">
     <a class="home" href="/" data-lang-link data-ta="aria-label:b.home">{{sig}}<b data-t="b.badge"></b></a>
     <nav class="nav" data-ta="aria-label:b.nav.label">
-      <a href="#recognise" data-t="b.nav.recognise"></a><a href="#rules" data-t="b.nav.rules"></a><a href="#colours" data-t="b.nav.colours"></a><a href="#games" data-t="b.nav.games"></a>
+      <a href="#recognise" data-t="b.nav.recognise"></a><a href="#rules" data-t="b.nav.rules"></a><a href="#colours" data-t="b.nav.colours"></a><a href="#games" data-t="b.nav.games"></a><a href="#icon" data-t="b.nav.icon"></a>
       <a href="#heartbeat" data-t="b.nav.heartbeat"></a><a href="#downloads" data-t="b.nav.downloads"></a><a href="#dev" data-t="b.nav.dev"></a>
     </nav>
     <div class="more"><button class="more-btn" id="moreBtn" type="button" aria-expanded="false" aria-controls="moreMenu" data-ta="aria-label:nav.label">{{ico:more}}</button>
       <div class="more-menu" id="moreMenu" hidden>
-        <a class="more-sec" href="#recognise" data-t="b.nav.recognise"></a><a class="more-sec" href="#rules" data-t="b.nav.rules"></a><a class="more-sec" href="#colours" data-t="b.nav.colours"></a><a class="more-sec" href="#games" data-t="b.nav.games"></a>
+        <a class="more-sec" href="#recognise" data-t="b.nav.recognise"></a><a class="more-sec" href="#rules" data-t="b.nav.rules"></a><a class="more-sec" href="#colours" data-t="b.nav.colours"></a><a class="more-sec" href="#games" data-t="b.nav.games"></a><a class="more-sec" href="#icon" data-t="b.nav.icon"></a>
         <a class="more-sec" href="#heartbeat" data-t="b.nav.heartbeat"></a><a class="more-sec" href="#downloads" data-t="b.nav.downloads"></a><a class="more-sec" href="#dev" data-t="b.nav.dev"></a><hr class="more-sec">
         <a href="/press/" data-lang-link>{{ico:press}}<span data-t="foot.press"></span></a>
       </div>
@@ -459,6 +465,23 @@ footer p{margin-top:8px;}
     </div>
   </section>
 
+  <section id="icon">
+    <div class="wrap">
+      <p class="eyebrow" data-t="b.icon.eyebrow"></p>
+      <h2 class="h2" data-t="b.icon.title"></h2>
+      <p class="sub" data-t="b.icon.lead"></p>
+      <div class="icon-row">
+        <figure class="panel"><img src="/brand/kit/icon/example-cubepix.webp" width="480" height="480" alt="CubePix" class="ic-sq" loading="lazy"><figcaption data-t="b.icon.sq"></figcaption></figure>
+        <figure class="panel"><img src="/brand/kit/icon/example-cubepix-android.webp" width="480" height="480" alt="CubePix · Android" class="ic-round" loading="lazy"><figcaption data-t="b.icon.round"></figcaption></figure>
+        <figure class="panel"><img src="/brand/kit/icon/corner-preview.webp" width="480" height="480" alt="Lewydo" class="ic-sq ic-kit" loading="lazy"><figcaption data-t="b.icon.kit"></figcaption>
+          <p class="ic-dl"><a href="/brand/kit/icon/lewydo-corner-square-1024.png" download>⬇ square · 1024</a> <a href="/brand/kit/icon/lewydo-corner-adaptive-1024.png" download>⬇ adaptive · 1024</a></p></figure>
+      </div>
+      <ul class="icon-rules">
+        <li class="panel" data-t="b.icon.1"></li><li class="panel" data-t="b.icon.2"></li><li class="panel" data-t="b.icon.3"></li><li class="panel" data-t="b.icon.4"></li><li class="panel" data-t="b.icon.5"></li>
+      </ul>
+    </div>
+  </section>
+
   <section id="heartbeat">
     <div class="wrap">
       <p class="eyebrow" data-t="b.hb.eyebrow"></p>
@@ -537,6 +560,7 @@ Take the pictures, the LibGDX atlas and the code from the kit as they are — ne
 The sound: kit/sound/lewydo-heartbeat.wav — the one file for the game, its web prototype and its site; copy it as is, byte for byte (check its sha256 in brand.json), never convert it to .ogg or .mp3; once, with the splash, at full volume when the game's sounds are at their usual level.
 About us: the text, then «Thank you for playing!» as its own last line — centred, one line in every language (smaller, never wrapped).
 Loader: on the screen right after the splash (never on the splash itself; only there — not in About us), at the bottom — «Powered by LibGDX» / «Developed by Lewydo™» / «Version» + the app's own version name, read at run time (never typed in): Inter Medium 10, line height 12, white 25 %, centred, a 360×36 block 28 above the bottom (+ safe area); English in every language.
+Game icon: the Lewydo corner, top-left — 27 % of the icon width, the owner's grid (#000D04, lines #031809), outline #6DF593 of even width, the original glow + heart inside (never redrawn); the game picture stays centred. Overlay kit/icon/lewydo-corner-square-1024.png on the store icon and kit/icon/lewydo-corner-adaptive-1024.png on the Android adaptive foreground; re-centre the hero for round masks (numbers — brand.json → icon).
 How we work: prototype first — everything new is made and tested in the game's web prototype, then ported to the game. Never add anything new directly in the game: the prototype would not know it.</pre>
         <button class="btn btn-line btn-sm" type="button" id="promptCopy" style="margin-top:12px" data-t="b.copy"></button>
       </div>
