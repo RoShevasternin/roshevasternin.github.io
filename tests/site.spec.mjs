@@ -1767,3 +1767,44 @@ test('«time since»: every language at 320 px — whole words, inside its card,
   expect(w.errs).toEqual([]); expect([...w.ext]).toEqual([]);
   await ctx.close();
 });
+
+// 06.12.2026 — the secret story (owner: «таємну історію… побачать тільки обрані… 5 разів натискаю на іконку бренду в історії… розсипається на кубики…
+// бамс збирається пасхальна… ця ж історія, просто доповнена пунктами»): no secret entry in the page until five taps on the Lewydo heart of «Lewydo is
+// born»; then the cubes, the secret title, every entry unfolded plus the secret one (06.12.2026, the Lewydo corner on the game icons), opened; five
+// more taps — the usual story, folded, the heart still shown; four taps — nothing; «less motion» — the same swap at once
+test('the story: the secret story — five taps on the Lewydo heart swap in the hidden entries and back; four do nothing; reduced motion', async ({ browser, request }) => {
+  test.setTimeout(120_000);
+  for (const f of ['./assets/story/icon-corner.webp', './assets/story/secret-heart.webp']) expect((await request.get(f)).status(), f).toBe(200);
+  const html = await (await request.get('./')).text();
+  for (const s of ['icon-corner', 'Наше серце', 'Our heart on every game icon']) expect(html.includes(s), s).toBe(false);   // not readable in the page
+  for (const [lang, width, rm] of [['uk', 390, false], ['en', 1440, false], ['uk', 1440, true]]) {
+    const ctx = await browser.newContext({ viewport: { width, height: 844 }, reducedMotion: rm ? 'reduce' : 'no-preference' });
+    const page = await ctx.newPage(), w = watch(page), tag = `${lang} ${width}${rm ? ' rm' : ''}`, got = [];
+    page.on('request', (r) => { if (/\/assets\/story\/(icon-corner|secret-heart)\./.test(r.url())) got.push(new URL(r.url()).pathname); });
+    await page.goto(`./?lang=${lang}`);
+    await expect(page.locator('html')).toHaveAttribute('data-words', lang);
+    await page.locator('#tlOne').click();
+    const brand = page.locator('#tl .tl-i.brand'); await expect(brand).toBeVisible(); await brand.scrollIntoViewIfNeeded();
+    const tap = async (n) => { for (let i = 0; i < n; i++) { const p = await brand.evaluate((b) => { const c = getComputedStyle(b, '::before'), r = b.getBoundingClientRect();
+      return [r.left + parseFloat(c.left) + (parseFloat(c.marginLeft) || 0) + parseFloat(c.width) / 2, r.top + parseFloat(c.top) + parseFloat(c.height) / 2]; });
+      await page.mouse.click(p[0], p[1]); await page.waitForTimeout(150); } };
+    const title = { uk: ['Наш шлях дотепер', 'Наш шлях — для своїх'], en: ['Our story so far', 'Our story — for insiders'] }[lang];
+    await tap(4); await page.waitForTimeout(1200);
+    await expect(page.locator('#icon-corner'), tag).toHaveCount(0); await expect(page.locator('#story .h2')).toHaveText(title[0]);
+    await page.waitForTimeout(1000);   // a new series
+    expect(got, tag).toEqual([]);   // before the five taps nothing of the secret story is fetched
+    await tap(5);
+    const sec = page.locator('#icon-corner');
+    await expect(sec, tag).toHaveCount(1, { timeout: 6000 }); await expect(page.locator('#story .h2')).toHaveText(title[1]);
+    await expect(page.locator('.egg-cv')).toHaveCount(0, { timeout: 6000 });   // the cubes are gone
+    await expect(sec).toHaveClass(/\bopen\b/, { timeout: 6000 }); await expect(sec.locator('.tl-when')).toContainText('6 · 12 · 2026');
+    expect(await page.locator('#tl .tl-i[hidden]').count(), tag).toBe(0); await expect(page.locator('#tlMore')).toBeHidden();
+    expect(await sec.evaluate((e) => e.nextElementSibling), tag).toBe(null);   // the newest — last
+    await brand.scrollIntoViewIfNeeded(); await page.waitForTimeout(400);
+    await tap(5);
+    await expect(page.locator('#icon-corner'), tag).toHaveCount(0, { timeout: 6000 }); await expect(page.locator('#story .h2')).toHaveText(title[0]);
+    await expect(page.locator('.egg-cv')).toHaveCount(0, { timeout: 6000 }); await expect(brand).toBeVisible(); await expect(page.locator('#tlMore')).toBeVisible();
+    expect(w.errs, tag).toEqual([]); expect([...w.ext], tag).toEqual([]);
+    await ctx.close();
+  }
+});
