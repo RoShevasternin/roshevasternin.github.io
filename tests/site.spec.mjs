@@ -783,7 +783,7 @@ test('the contacts’ address: hello@lewydo.com with «Copy», and «Write to us
 
 test('the story: the first streamer to play our game live (22.10.2026) — our own clip, loaded only when needed; the thank-you; his links', async ({ page, request }) => {
   const w = watch(page), media = [];
-  page.on('request', (r) => { if (/\/assets\/story\/(?!(?:twitch|versus|ios|twitch-review|film|million)\.svg)/.test(r.url())) media.push(new URL(r.url()).pathname); });   // twitch.svg, versus.svg — the dots of the 03.11 and 10.11 entries (1 KB vectors, like the other dots), not media
+  page.on('request', (r) => { if (/\/assets\/story\/(?!(?:twitch|ios|apple-mark|million)\.svg)/.test(r.url())) media.push(new URL(r.url()).pathname); });   // the small vector marks of the dots and dates (apple-mark — 07.12); twitch.svg — the dots of the 03.11 and 10.11 entries (1 KB vectors, like the other dots), not media
   await page.goto('./?lang=uk');
   const li = page.locator('#first-live');
   await expect(li.locator('h3')).toHaveText('Orbit Dash у прямому ефірі TikTok');
@@ -855,13 +855,14 @@ test('the story: first time on Twitch (03.11.2026) — the emblem on the line, t
   }
 });
 
-// 10.11.2026 — Orbit Dash is out on the App Store: the studio's first game on iPhone (13 days after #app-store, 28.10). Our own emblem (a silver
-// phone with the game's orbit and a gold «first» star; no Apple logo, no store name) is the dot and the thumbnail — on the line, centred, at 390
-// and at 1440 (the wide layout needs its own rule: the online dot sat 4.5 px off there); the card glows silver, the date carries an iOS badge;
-// the App Store (bare, no ct/pt) and the browser game; it stands before #first-online (the same day, earlier); RTL; 320 px; no third party
-test('the story: our first game on iPhone (10.11.2026) — the emblem on the line, the iOS badge, the App Store and the browser game; RTL; 320 px', async ({ browser, request }) => {
+// 10.11.2026 — Orbit Dash is out on the App Store: the studio's first game on iPhone (13 days after #app-store, 28.10). 07.12.2026 (owner):
+// Apple's white apple — the mark of the site's App Store badge — on our dark dot is the dot and the thumbnail, on the line, centred, at 390 and at
+// 1440 (the wide layout needs its own rule: the online dot sat 4.5 px off there), and the white apple by the date (was an iOS pill); the card glows
+// silver; the App Store (bare, no ct/pt) and the browser game; it stands before #first-online (the same day, earlier); RTL; 320 px; no third party
+test('the story: our first game on iPhone (10.11.2026) — the apple on the line and by the date, the App Store and the browser game; RTL; 320 px', async ({ browser, request }) => {
   const svg = await request.get('./assets/story/ios.svg'); expect(svg.status()).toBe(200);
-  const src = await svg.text(); expect(src).toContain('viewBox="0 0 32 32"'); expect(src).toContain('#FFD36B'); expect(src).not.toMatch(/https?:\/\/(?!www\.w3\.org)/);
+  const src = await svg.text(); expect(src).toContain('viewBox="0 0 32 32"'); expect(src).toContain('#FFFFFF'); expect(src).not.toMatch(/https?:\/\/(?!www\.w3\.org)/);
+  const mark = await request.get('./assets/story/apple-mark.svg'); expect(mark.status()).toBe(200); expect(await mark.text()).not.toMatch(/https?:\/\/(?!www\.w3\.org)/);
   for (const [lang, width, title] of [['uk', 390, 'Наша перша гра на iPhone'], ['en', 1440, 'Our first game on iPhone'], ['uk', 1440, 'Наша перша гра на iPhone'], ['ar', 390, 'أول لعبة لنا على iPhone'], ['he', 1440, 'המשחק הראשון שלנו ל-iPhone'], ['ta', 320, 'iPhone-இல் எங்கள் முதல் கேம்'], ['uk', 320, 'Наша перша гра на iPhone']]) {
     const ctx = await browser.newContext({ viewport: { width, height: 844 } });
     const page = await ctx.newPage(), w = watch(page), tag = `${lang} ${width}`;
@@ -872,7 +873,7 @@ test('the story: our first game on iPhone (10.11.2026) — the emblem on the lin
     expect(await li.evaluate((e) => e.nextElementSibling?.id), tag).toBe('first-online');                // the same day, earlier
     await expect(li.locator('h3')).toHaveText(title);
     await expect(li.locator('.tl-when')).toHaveText('10 · 11 · 2026');
-    expect(await li.locator('.tl-when').evaluate((e) => getComputedStyle(e, '::after').content), tag).toBe('"iOS"');
+    expect(await li.locator('.tl-when').evaluate((e) => getComputedStyle(e, '::after').backgroundImage), tag).toContain('/assets/story/apple-mark.svg');
     const d = await li.locator('.tl-pad > p').innerText();
     for (const k of ['Orbit Dash', 'App Store', 'iPhone', 'iPad', '82', '13']) expect(d, tag).toContain(k);
     expect(d, tag).not.toMatch(/VERSUS|3\.0/);                                                           // online on iPhone comes with an update — no promises, no dates
@@ -910,8 +911,7 @@ test('the story: our first game on iPhone (10.11.2026) — the emblem on the lin
 // signal) is the dot and the thumbnail; the card glows cyan, the date carries an ONLINE badge; Google Play and the browser game, marked and in the page's language;
 // nothing on Apple (no iPhone version yet); the nick stays Latin (isolated in RTL); nothing scrolls sideways; no third party
 test('the story: Orbit Dash goes online (10.11.2026) — the milestone emblem, the glowing card, Google Play and the browser game; RTL; 320 px', async ({ browser, request }) => {
-  const svg = await request.get('./assets/story/versus.svg'); expect(svg.status()).toBe(200);
-  const src = await svg.text(); expect(src).toContain('#00E5FF'); expect(src).toContain('#FF4FD8'); expect(src).not.toMatch(/https?:\/\/(?!www\.w3\.org)/);
+  // 07.12.2026 (owner: «поприбирай іконки пунктів — тут звичайні пункти»): the usual green dot, no thumbnail
   for (const [lang, width, title] of [['uk', 390, 'Orbit Dash виходить в онлайн'], ['en', 1440, 'Orbit Dash goes online'], ['ar', 390, 'Orbit Dash يدخل عالم الأونلاين'], ['ta', 320, 'Orbit Dash இப்போது ஆன்லைனில்'], ['uk', 320, 'Orbit Dash виходить в онлайн']]) {
     const ctx = await browser.newContext({ viewport: { width, height: 844 } });
     const page = await ctx.newPage(), w = watch(page), tag = `${lang} ${width}`;
@@ -931,12 +931,11 @@ test('the story: Orbit Dash goes online (10.11.2026) — the milestone emblem, t
     expect(await links.nth(0).getAttribute('href'), tag).toMatch(/^https:\/\/play\.google\.com\/store\/apps\/details\?id=com\.lewydo\.orbitdash.*utm_source%3Dlewydo/);
     expect(await links.nth(1).getAttribute('href'), tag).toMatch(new RegExp(`/play/\\?utm_source=lewydo&utm_medium=studio_site.*lang=${lang}`));
     expect((await links.nth(1).textContent()).trim(), tag).toBe((await page.locator('#orbitdash .ctas .btn-cyan').textContent()).trim());   // «Play in browser» — the same words as the world's button
-    // the emblem is the dot (32 px, centred like the others) and the thumbnail; the card has the only glowing edge on the line
-    expect(await li.evaluate((e) => getComputedStyle(e, '::before').backgroundImage), tag).toContain('/assets/story/versus.svg');
-    const th = li.locator('.tl-thumb'); await expect(th).toHaveAttribute('src', '/assets/story/versus.svg');
-    await expect.poll(() => th.evaluate((e) => e.complete && e.naturalWidth > 0), tag).toBe(true);
+    // the usual dot (23 px, centred like the others), no thumbnail; the card has the only glowing edge on the line
+    expect(await li.evaluate((e) => getComputedStyle(e, '::before').backgroundImage), tag).toBe('none');
+    await expect(li.locator('.tl-thumb'), tag).toHaveCount(0);
     const dot = await li.evaluate((e) => { const c = getComputedStyle(e, '::before'); return { w: parseFloat(c.width), h: parseFloat(c.height), top: parseFloat(c.top) }; });
-    expect(dot.w, tag).toBe(32); expect(Math.abs(dot.top + dot.h / 2 - 37.5), tag).toBeLessThanOrEqual(.5);
+    expect(dot.w, tag).toBe(23); expect(Math.abs(dot.top + dot.h / 2 - 37.5), tag).toBeLessThanOrEqual(.5);
     // …and on the line itself, across it (10.11.2026, owner: at ≥ 900 px the online dot sat 4.5 px off — the wide layout had no rule for it)
     const off = await li.evaluate((e) => { const c = getComputedStyle(e, '::before'), tl = e.closest('.tl'), l = getComputedStyle(tl, '::before');
       const dx = e.getBoundingClientRect().left + parseFloat(c.left) + parseFloat(c.marginLeft) + parseFloat(c.width) / 2;
@@ -961,8 +960,7 @@ test('the story: Orbit Dash goes online (10.11.2026) — the milestone emblem, t
 // (nothing from x.com before a tap); the thank-you carries the founder's sign; the paper plane never sits on the card; 320 px
 test('the story: our first video from a creator (17.11.2026) — the film emblem on the line, his two trailers in a sideways reel (YouTube on a tap), the X links; RTL; 320 px', async ({ browser, request }) => {
   test.setTimeout(180_000);
-  const svg = await request.get('./assets/story/film.svg'); expect(svg.status()).toBe(200);
-  const src = await svg.text(); expect(src).toContain('viewBox="0 0 32 32"'); expect(src).toContain('#00E5FF'); expect(src).toContain('#FF4FD8'); expect(src).not.toMatch(/https?:\/\/(?!www\.w3\.org)/);
+  // 07.12.2026 (owner: «поприбирай іконки пунктів — тут звичайні пункти»): the usual green dot, no thumbnail
   for (const f of ['fb-orbitdash', 'fb-cubepix']) { const r = await request.get(`./assets/story/${f}.webp`); expect(r.status()).toBe(200); expect((await r.body()).length).toBeLessThan(80 * 1024); }
   const TITLE = { uk: 'Перше відео про нашу гру від автора', en: 'Our first video from a creator' };
   for (const [lang, width] of [['uk', 390], ['en', 1440], ['uk', 1440], ['ar', 390], ['he', 1440], ['ta', 320], ['uk', 320]]) {
@@ -1007,12 +1005,11 @@ test('the story: our first video from a creator (17.11.2026) — the film emblem
     await expect(pills.nth(1)).toHaveAttribute('aria-current', 'true'); await expect(pills.nth(0)).toHaveAttribute('aria-current', 'false');
     await pills.nth(0).click(); await expect.poll(() => inside(0), tag).toBe(true);
     expect([...w.ext], tag).toEqual([]);                                                                // nothing from YouTube yet
-    // the emblem is the dot (32 px, centred like the others) and the thumbnail
-    expect(await li.evaluate((e) => getComputedStyle(e, '::before').backgroundImage), tag).toContain('/assets/story/film.svg');
-    const th = li.locator('.tl-thumb'); await expect(th).toHaveAttribute('src', '/assets/story/film.svg');
-    await expect.poll(() => th.evaluate((e) => e.complete && e.naturalWidth > 0), tag).toBe(true);
+    // the usual dot (23 px, centred like the others), no thumbnail
+    expect(await li.evaluate((e) => getComputedStyle(e, '::before').backgroundImage), tag).toBe('none');
+    await expect(li.locator('.tl-thumb'), tag).toHaveCount(0);
     const dot = await li.evaluate((e) => { const c = getComputedStyle(e, '::before'); return { w: parseFloat(c.width), h: parseFloat(c.height), top: parseFloat(c.top) }; });
-    expect(dot.w, tag).toBe(32); expect(Math.abs(dot.top + dot.h / 2 - 37.5), tag).toBeLessThanOrEqual(.5);
+    expect(dot.w, tag).toBe(23); expect(Math.abs(dot.top + dot.h / 2 - 37.5), tag).toBeLessThanOrEqual(.5);
     const off = await li.evaluate((e) => { const c = getComputedStyle(e, '::before'), tl = e.closest('.tl'), l = getComputedStyle(tl, '::before');
       const r = e.getBoundingClientRect(), lr = tl.getBoundingClientRect();
       const dx = (c.left !== 'auto' ? r.left + parseFloat(c.left) : r.right - parseFloat(c.right) - parseFloat(c.width)) + parseFloat(c.marginLeft) + parseFloat(c.width) / 2;
@@ -1774,13 +1771,13 @@ test('«time since»: every language at 320 px — whole words, inside its card,
 // more taps — the usual story, folded, the heart still shown; four taps — nothing; «less motion» — the same swap at once
 test('the story: the secret story — five taps on the Lewydo heart swap in the hidden entries and back; four do nothing; reduced motion', async ({ browser, request }) => {
   test.setTimeout(120_000);
-  for (const f of ['./assets/story/icon-corner.webp', './assets/story/secret-heart.webp']) expect((await request.get(f)).status(), f).toBe(200);
+  for (const f of ['./assets/story/icon-corner.webp']) expect((await request.get(f)).status(), f).toBe(200);
   const html = await (await request.get('./')).text();
   for (const s of ['icon-corner', 'Наше серце', 'Our heart on every game icon']) expect(html.includes(s), s).toBe(false);   // not readable in the page
   for (const [lang, width, rm] of [['uk', 390, false], ['en', 1440, false], ['uk', 1440, true]]) {
     const ctx = await browser.newContext({ viewport: { width, height: 844 }, reducedMotion: rm ? 'reduce' : 'no-preference' });
     const page = await ctx.newPage(), w = watch(page), tag = `${lang} ${width}${rm ? ' rm' : ''}`, got = [];
-    page.on('request', (r) => { if (/\/assets\/story\/(icon-corner|secret-heart)\./.test(r.url())) got.push(new URL(r.url()).pathname); });
+    page.on('request', (r) => { if (/\/assets\/story\/icon-corner\./.test(r.url())) got.push(new URL(r.url()).pathname); });
     await page.goto(`./?lang=${lang}`);
     await expect(page.locator('html')).toHaveAttribute('data-words', lang);
     await page.locator('#tlOne').click();
