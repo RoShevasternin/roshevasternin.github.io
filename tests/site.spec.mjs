@@ -276,12 +276,12 @@ test('a CubePix update: its card in the CubePix world while it lasts — picture
   const e = (JSON.parse(disk('src/cubepix.json')).events || {}).update;
   test.skip(!e, 'no CubePix update in src/cubepix.json');
   const w = watch(page);
-  await page.clock.setFixedTime(new Date('2026-11-25T12:00:00'));
+  await page.clock.setFixedTime(new Date(`${e.from}T12:00:00`));                                    // inside its window (4.0.0: 10.12.2026 → 10.01.2027)
   await page.goto('./?lang=uk');
   const card = page.locator('.cp-up[data-cp-ev="update"]');
   await expect(card).toBeVisible();
   await expect(card.locator('b')).toContainText(`CubePix ${e.ver}`);
-  await expect(card.locator('b')).toContainText('Десять велетенських полотен');
+  await expect(card.locator('b')).toContainText(JSON.parse(disk('src/cubepix.json')).S.uk.ev_update);   // the CubePix site's own title (its upd.title)
   await expect(card.locator('img')).toHaveAttribute('src', '/assets/games/cubepix-update.webp');
   await expect(card.locator('a').first()).toHaveAttribute('href', `${CP}/?${MARK}&lang=uk#update`);
   await expect(card.locator(`a[href="https://www.youtube.com/watch?v=${e.youtube}"]`)).toHaveCount(1);

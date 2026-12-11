@@ -2271,17 +2271,17 @@
   }
  },
  "events": {
-  "halloween": {
-   "from": "2026-09-28",
-   "to": "2026-11-30",
-   "on": false
+  "christmas": {
+   "from": "2026-12-01",
+   "to": "2027-02-20",
+   "on": true
   },
   "update": {
-   "from": "2026-11-22",
-   "to": "2026-12-21",
+   "from": "2026-12-10",
+   "to": "2027-01-10",
    "kind": "update",
-   "ver": "3.0.0",
-   "youtube": "nZWJiWG6Yfw"
+   "ver": "4.0.0",
+   "youtube": "EdZumJ-p5xY"
   }
  },
  "S": {
@@ -2320,11 +2320,10 @@
     "one": "Guyyaa {n} hafe",
     "other": "Guyyaa {n} hafe"
    },
-   "ev_halloween": "Halloween muuziyeemii keessatti!",
-   "evText_halloween": "Hanga Sadaasa 30tti darbiin Halloween banaadha: fakkiiwwan sodaachisoo 8, adurree gurraattii fi koofiyaa falfaltuu irraa kaasee hanga mana hafuuraa fi lafee guddaa Kuniyoshiitti. Muuziyeemiin guutuun ayyaanaaf miidhagfata, Waalsiin Halloween waraqaa sagalee gara walitti makama, darbii xumuruunis Pix akka Ibsaa Buqqeetti uffachiisa.",
-   "ev_update": "Kanvaasii guguddoo kudhan",
-   "evText_update": "Suuraawwan beekamoo kuubii kumaatamaan hojjetaman amma sadarkaa muuziyeemii hunda irratti warraaqamaniiru: Irises kan Van Gogh, bubbee Hokusai gaara Fuji jala, hamsa Dürer dargaggeessaa fi kanneen biroo, tokkoon tokkoon isaanii kuubii 5,000 hanga 20,000 ta'u. Tartiiba barbaaddanitti kutaa kutaadhaan halluu itti dhoksaa, suuraan guutuun yeroo-dabarsuu (time-lapse) keessatti deebi'ee wal-ta'uu ilaalaa.",
-   "evDress_halloween": "Taphni guutuun Halloween'f of miidhagsa: ibsi hunduu buqqee, simbirroo halkanii fi hidhaa hanqaaquu of isaa qaba; falfaltoonni cinaa menu irratti dhugaatii bilcheessanii ifa aduu fuldura balali'u; baala gannaa immoo suuta suutaan kufa."
+   "ev_christmas": "Kirismaasii muuziyeemii keessatti!",
+   "evText_christmas": "Hanga Guraandhala 20 qorri ismiriinii hunda irratti bu'a, sadarkaan Kiristimaasii immoo suuraalee gannaa 22 fi kanvaasii guguddoo 6 qaba, mana qorii irraa hanga “Magpie” kan Monet. Reekordiin gannaa jaha shelfii muuziqaa irratti ni taphata.\n\n🎁 HAARAA: KUUBII KENNAA\nKuubii kennaa sadii si eeggataa jiru: tokko sa'aatii 4 hunda, tokko guyyaa guyyaan fi qabeenya hin argamne torban torbaan, maallaqa, furtuu, kuubii sakkattaa, reekordii fi uffata haaraa Pix tiif: Falfalaa, Astiroonaatii, Saamicha galaanaa, Zanbaabaa fi Santa. Guddinni kee duumessa keessatti kuufama.",
+   "ev_update": "Haaromsa guddaa Muddee!",
+   "evText_update": "• Kuubii kennaa sadii: sa'aatii 4 hunda, guyyaa guyyaan fi qabeenya hin argamne torban torbaan — beeksisa ilaaluun dursa bani\n• Sadarkaa Kiristimaasii: suuraalee gannaa 22 fi kanvaasii guguddoo 6, hanga Guraandhala 20\n• Uffata haaraa Pix tiif: Falfalaa, Astiroonaatii, Saamicha galaanaa, Zanbaabaa fi Santa\n• Reekordiin haaraan suuqii keessatti, fi Shuffle; ganni muuziyeemii guutuu keessa\n• Guddinni kee duumessa keessa jira — bilbila haaraa irrattis si wajjin turti"
   },
   "af": {
    "tagline": "ONTHUL DIE PRENT KUBUS VIR KUBUS",
@@ -2361,11 +2360,10 @@
     "one": "Nog {n} dag",
     "other": "Nog {n} dae"
    },
-   "ev_halloween": "Halloween in die museum!",
-   "evText_halloween": "Tot 30 November vier die hele museum fees: hekse brou toordranke in borrelende ketels, vlermuise en spoke vlieg by die maan verby, en herfsblare dwarrel oor elke skerm. Die Halloween-vlak bevat 8 grillerige prente, van 'n swart kat en 'n heksehoed tot 'n spookhuis en Kuniyoshi se reuse-skelet. Vyf Halloween-plate speel op die musiekrak, en as jy die vlak voltooi, trek Pix aan soos 'n pampoenlantern.",
-   "ev_update": "Tien reuse doeke",
-   "evText_update": "Bekende skilderye van duisende kubusse hang nou op elke vloer van die museum: Van Gogh se Irisse, Hokusai se storm onder Fuji-berg, Dürer se jong haas en meer, elk van ongeveer 5 000 tot 20 000 kubusse. Verf hulle deel vir deel, in enige volgorde, en kyk hoe die hele skildery weer in 'n tydsverloop saamkom.",
-   "evDress_halloween": "Die hele speletjie trek aan vir Halloween: elke skerm kry sy eie pampoene, vlermuise en spinnerakke, hekse brou towerdrankies by die kieslys en vlieg oor die maan, en herfsblare dwarrel af."
+   "ev_christmas": "Kersfees in die museum!",
+   "evText_christmas": "Tot 20 Februarie sneeu dit op elke skerm, en die Kersfeesverdieping bevat 22 winterprentjies en 6 reuse-doeke, van ’n besneeude hut tot Monet se “Die ekster”. Ses winterplate speel op die musiekrak.\n\n🎁 NUUT: GESKENKKUBUSSE\nDrie geskenkkubusse wag vir jou: een elke 4 uur, een elke dag en ’n skaars skat elke week, met munte, sleutels, kubusskins, plate en kostuums vir Pix: Towenaar, Ruimtevaarder, Seerower, Bytjie en Kersvader. Jou vordering word in die wolk gestoor.",
+   "ev_update": "Die groot Desember-opdatering!",
+   "evText_update": "• Drie geskenkkubusse: elke 4 uur, elke dag en 'n seldsame skat elke week — maak hulle vroeër oop met 'n advertensie\n• Die Kersfees-verdieping: 22 winterprente en 6 reuse-doeke, tot 20 Februarie\n• Nuwe kostuums vir Pix: Towenaar, Ruimtevaarder, Seerower, Bytjie en Kersvader\n• Nuwe plate in die winkel, en Skommel; winter deur die hele museum\n• Jou vordering in die wolk — dit bly by jou op 'n nuwe foon"
   },
   "az": {
    "tagline": "ŞƏKLİ KUB-KUB AÇ",
@@ -2402,11 +2400,10 @@
     "one": "{n} gün qalıb",
     "other": "{n} gün qalıb"
    },
-   "ev_halloween": "Muzeydə Hellouin!",
-   "evText_halloween": "30 noyabradək bütün muzey bayram edir: cadugərlər qaynayan qazanlarda iksir hazırlayır, yarasalar və kabuslar ayın yanından uçub keçir, payız yarpaqları isə hər ekranda fırlanır. Hellouin mərtəbəsində 8 qorxulu şəkil var: qara pişik və cadugər papağından tutmuş kabuslu evə və Kuniyoşinin nəhəng skeletinə qədər. Musiqi rəfində beş Hellouin plastinkası səslənir, mərtəbəni bitirdikdə isə Pix balqabaq fənərinə çevrilir.",
-   "ev_update": "On nəhəng kətan",
-   "evText_update": "Minlərlə kubdan ibarət məşhur rəsmlər indi muzeyin hər mərtəbəsindədir: Van Qoqun Süsənləri, Hokusainin Füci dağı altındakı fırtına, Dürerin gənc dovşanı və daha çoxu, hər biri təxminən 5000–20 000 kub. Onları istənilən ardıcıllıqla hissə-hissə boya və bütün rəsmin taymlapsda yenidən necə birləşdiyinə bax.",
-   "evDress_halloween": "Bütün oyun Hellouin üçün bəzənir: hər ekranın öz balqabaqları, yarasaları və hörümçək toru var, cadugərlər menyunun yanında iksir bişirib ayın qarşısından uçur, payız yarpaqları isə yavaş-yavaş tökülür."
+   "ev_christmas": "Muzeydə Milad!",
+   "evText_christmas": "Fevralın 20-dək hər ekranda qar yağır, Milad mərtəbəsində isə 22 qış şəkli və 6 nəhəng kətan var, qarlı daxmadan Monenin “Sağsağan” əsərinədək. Musiqi rəfində altı qış plastinkası səslənir.\n\n🎁 YENİ: HƏDİYYƏ KUBLARI\nSəni üç hədiyyə kubu gözləyir: biri hər 4 saatdan bir, biri hər gün, nadir xəzinə isə hər həftə, içində sikkələr, açarlar, kub skinləri, plastinkalar və Pix üçün kostyumlar: Sehrbaz, Astronavt, Pirat, Arıcıq və Şaxta baba. İrəliləyişin buludda saxlanılır.",
+   "ev_update": "Böyük dekabr yeniləməsi!",
+   "evText_update": "• Üç hədiyyə kubu: hər 4 saatdan bir, hər gün və hər həftə nadir xəzinə — reklam izləyib daha tez aç\n• Milad mərtəbəsi: 22 qış rəsmi və 6 nəhəng kanvas, fevralın 20-dək\n• Pix üçün yeni kostyumlar: Sehrbaz, Astronavt, Pirat, Arıcıq və Şaxta baba\n• Mağazada yeni vinil lövhələr və Qarışıq; bütün muzeyi qış bürüyüb\n• Buludda irəliləyişin — yeni telefonda da səninlə qalır"
   },
   "id": {
    "tagline": "UNGKAP GAMBAR KUBUS DEMI KUBUS",
@@ -2439,11 +2436,10 @@
    "evLeft": {
     "other": "{n} hari lagi"
    },
-   "ev_halloween": "Halloween di museum!",
-   "evText_halloween": "Hingga 30 November, seluruh museum ikut merayakan: para penyihir meracik ramuan di kuali yang mendidih, kelelawar dan hantu terbang melewati bulan, dan daun musim gugur berguguran di setiap layar. Lantai Halloween menyimpan 8 gambar seram, dari kucing hitam dan topi penyihir hingga rumah berhantu dan kerangka raksasa karya Kuniyoshi. Lima piringan hitam Halloween berputar di rak musik, dan setelah lantai diselesaikan, Pix berdandan sebagai lentera labu.",
-   "ev_update": "Sepuluh kanvas raksasa",
-   "evText_update": "Lukisan terkenal yang tersusun dari ribuan kubus kini menghiasi setiap lantai museum: Irises karya Van Gogh, badai di bawah Gunung Fuji karya Hokusai, kelinci muda karya Dürer, dan masih banyak lagi, masing-masing sekitar 5.000 hingga 20.000 kubus. Warnai bagian demi bagian, dalam urutan apa pun, dan saksikan seluruh lukisan menyatu lagi dalam time-lapse.",
-   "evDress_halloween": "Seluruh game berdandan untuk Halloween: setiap layar punya labu, kelelawar, dan sarang laba-labanya sendiri, para penyihir meramu ramuan di dekat menu lalu terbang melintasi bulan, dan dedaunan musim gugur berguguran perlahan."
+   "ev_christmas": "Natal di museum!",
+   "evText_christmas": "Hingga 20 Februari, salju turun di setiap layar, dan lantai Natal menyimpan 22 gambar musim dingin serta 6 kanvas raksasa, dari pondok bersalju sampai “Burung magpie” karya Monet. Enam piringan hitam musim dingin diputar di rak musik.\n\n🎁 BARU: KUBUS HADIAH\nTiga kubus hadiah menantimu: satu setiap 4 jam, satu setiap hari, dan harta langka setiap minggu, berisi koin, kunci, skin kubus, piringan hitam, dan kostum untuk Pix: Penyihir, Astronaut, Bajak laut, Lebah mungil, dan Sinterklas. Progresmu disimpan di cloud.",
+   "ev_update": "Pembaruan besar Desember!",
+   "evText_update": "• Tiga kubus hadiah: setiap 4 jam, setiap hari, dan harta langka setiap minggu — buka lebih awal dengan iklan\n• Lantai Natal: 22 lukisan musim dingin dan 6 kanvas raksasa, sampai 20 Februari\n• Kostum baru untuk Pix: Penyihir, Astronaut, Bajak laut, Lebah mungil, dan Sinterklas\n• Piringan hitam baru di toko, dan Acak; musim dingin di seluruh museum\n• Progresmu di cloud — tetap ada di ponsel baru"
   },
   "ms": {
    "tagline": "DEDAHKAN GAMBAR KIUB DEMI KIUB",
@@ -2476,11 +2472,10 @@
    "evLeft": {
     "other": "tinggal {n} hari"
    },
-   "ev_halloween": "Halloween di muzium!",
-   "evText_halloween": "Sehingga 30 November, seluruh muzium meraikannya: ahli sihir menyediakan ramuan dalam kuali yang menggelegak, kelawar dan hantu terbang melintasi bulan, dan daun musim luruh berguguran di setiap skrin. Tingkat Halloween menyimpan 8 gambar seram, daripada kucing hitam dan topi ahli sihir hingga rumah berhantu dan rangka gergasi Kuniyoshi. Lima rekod Halloween dimainkan di rak muzik, dan apabila tingkat itu siap, Pix berpakaian sebagai tanglung labu.",
-   "ev_update": "Sepuluh kanvas gergasi",
-   "evText_update": "Lukisan terkenal yang dibuat daripada ribuan kiub kini tergantung di setiap tingkat muzium: Irises Van Gogh, ribut di bawah Gunung Fuji karya Hokusai, arnab muda Dürer dan banyak lagi, setiap satu sekitar 5,000 hingga 20,000 kiub. Warnakan bahagian demi bahagian, dalam apa-apa susunan, dan tonton seluruh lukisan bercantum semula dalam time-lapse.",
-   "evDress_halloween": "Seluruh permainan berhias untuk Halloween: setiap skrin ada labu, kelawar dan sarang labah-labahnya sendiri, ahli sihir mengacau ramuan di tepi menu dan terbang melintasi bulan, dan daun musim luruh gugur perlahan-lahan."
+   "ev_christmas": "Krismas di muzium!",
+   "evText_christmas": "Sehingga 20 Februari, salji turun pada setiap skrin, dan tingkat Krismas menempatkan 22 gambar musim sejuk serta 6 kanvas gergasi, dari pondok bersalji hingga “Burung murai” karya Monet. Enam piring hitam musim sejuk dimainkan di rak muzik.\n\n🎁 BARU: KIUB HADIAH\nTiga kiub hadiah menanti anda: satu setiap 4 jam, satu setiap hari dan harta karun jarang setiap minggu, dengan syiling, kunci, skin kiub, piring hitam dan kostum untuk Pix: Ahli sihir, Angkasawan, Lanun, Lebah comel dan Santa. Kemajuan anda disimpan dalam awan.",
+   "ev_update": "Kemas kini besar Disember!",
+   "evText_update": "• Tiga kiub hadiah: setiap 4 jam, setiap hari dan harta karun jarang setiap minggu — buka lebih awal dengan iklan\n• Tingkat Krismas: 22 lukisan musim sejuk dan 6 kanvas gergasi, hingga 20 Februari\n• Kostum baharu untuk Pix: Ahli sihir, Angkasawan, Lanun, Lebah comel dan Santa\n• Piring hitam baharu di kedai, dan Rawak; musim sejuk di seluruh muzium\n• Kemajuan anda dalam awan — kekal bersama anda di telefon baharu"
   },
   "bs": {
    "tagline": "OTKRIJ SLIKU KOCKU PO KOCKU",
@@ -2521,11 +2516,10 @@
     "few": "Još {n} dana",
     "other": "Još {n} dana"
    },
-   "ev_halloween": "Noć vještica u muzeju!",
-   "evText_halloween": "Do 30. novembra otvoren je sprat Noć vještica: 8 jezivih slika, od crne mačke i vještičjeg šešira do uklete kuće i golemog kostura Kuniyoshija. Cijeli muzej se oblači za praznik, Valcer bundeva pridružuje se pločama, a kad dovršiš sprat, Pix se preodijeva u svjetiljku od bundeve.",
-   "ev_update": "Deset ogromnih platna",
-   "evText_update": "Poznate slike od hiljada kocki sada vise na svakom spratu muzeja: Van Goghovi Irisi, Hokusaijeva oluja ispod planine Fuji, Dürerov mladi zec i još mnogo toga, svaka od otprilike 5.000 do 20.000 kocki. Boji ih dio po dio, bilo kojim redom, i gledaj kako se cijela slika opet sastavlja u time-lapseu.",
-   "evDress_halloween": "Cijela igra se oblači za Noć vještica: na svakom ekranu su vlastite bundeve, šišmiši i paučina, pored menija vještice kuhaju napitke i lete ispred mjeseca, a odozgo se spušta jesenje lišće."
+   "ev_christmas": "Božić u muzeju!",
+   "evText_christmas": "Do 20. februara snijeg pada na svakom ekranu, a Božićni sprat čuva 22 zimske slike i 6 ogromnih platna, od zasnježene kolibe do Monetove «Svrake». Šest zimskih ploča svira na polici s muzikom.\n\n🎁 NOVO: POKLON-KOCKE\nČekaju te tri poklon-kocke: jedna svaka 4 sata, jedna svaki dan i rijetko blago svake sedmice, s novčićima, ključevima, skinovima za kocke, pločama i novim kostimima za Pix: Čarobnjak, Astronaut, Gusar, Pčelica i Djed Božićnjak. Tvoj napredak je spremljen u oblaku.",
+   "ev_update": "Veliko decembarsko ažuriranje!",
+   "evText_update": "• Tri poklon-kocke: svaka 4 sata, svaki dan i rijetko blago svake sedmice — uz reklamu ih otvori ranije\n• Božićni sprat: 22 zimske slike i 6 ogromnih platna, do 20. februara\n• Novi kostimi za Pix: Čarobnjak, Astronaut, Gusar, Pčelica i Djed Božićnjak\n• Nove ploče u prodavnici i Nasumično; zima u cijelom muzeju\n• Tvoj napredak u oblaku — ostaje s tobom i na novom telefonu"
   },
   "ca": {
    "tagline": "DESCOBREIX LA IMATGE CUB A CUB",
@@ -2566,11 +2560,10 @@
     "many": "Queden {n} dies",
     "other": "Queden {n} dies"
    },
-   "ev_halloween": "Halloween al museu!",
-   "evText_halloween": "Fins al 30 de novembre tot el museu fa festa: les bruixes preparen pocions en calderes que bullen, els ratpenats i els fantasmes volen davant de la lluna i les fulles de tardor giravolten per cada pantalla. La planta d'Halloween guarda 8 quadres esfereïdors, del gat negre i el barret de bruixa a la casa encantada i l'esquelet gegant de Kuniyoshi. Cinc discos d'Halloween sonen al prestatge de música i, en acabar la planta, Pix es disfressa de carabassa d'Halloween.",
-   "ev_update": "Deu llenços gegants",
-   "evText_update": "Quadres famosos fets de milers de cubs pengen ara a cada planta del museu: els Lliris de Van Gogh, la tempesta sota el mont Fuji d'Hokusai, la llebre jove de Dürer i més, d'entre uns 5.000 i 20.000 cubs cadascun. Pinta'ls part per part, en l'ordre que vulguis, i mira com tot el quadre es torna a formar en un timelapse.",
-   "evDress_halloween": "Tot el joc es vesteix per a Halloween: cada pantalla té les seves pròpies carabasses, ratpenats i teranyines, les bruixes preparen pocions al costat del menú i volen davant la lluna, i les fulles de tardor cauen suaument."
+   "ev_christmas": "Nadal al museu!",
+   "evText_christmas": "Fins al 20 de febrer neva a totes les pantalles, i la planta de Nadal reuneix 22 quadres d’hivern i 6 llenços gegants, des d’una cabana nevada fins a «La garsa» de Monet. Sis discos d’hivern sonen al prestatge de música.\n\n🎁 NOVETAT: CUBS DE REGAL\nEt esperen tres cubs de regal: un cada 4 hores, un cada dia i un tresor rar cada setmana, amb monedes, claus, skins de cubs, discos i disfresses per a Pix: Mag, Astronauta, Pirata, Abelleta i Pare Noel. El teu progrés es desa al núvol.",
+   "ev_update": "La gran actualització de desembre!",
+   "evText_update": "• Tres cubs de regal: cada 4 hores, cada dia i un tresor estrany cada setmana — obre'ls abans amb un anunci\n• El pis de Nadal: 22 quadres d'hivern i 6 llenços gegants, fins al 20 de febrer\n• Nous vestits per al Pix: Mag, Astronauta, Pirata, Abelleta i Pare Noel\n• Discos nous a la botiga i Aleatori; hivern a tot el museu\n• El teu progrés al núvol — et segueix en un telèfon nou"
   },
   "cs": {
    "tagline": "ODHAL OBRAZ KOSTKU PO KOSTCE",
@@ -2615,11 +2608,10 @@
     "many": "ještě {n} dne",
     "other": "ještě {n} dní"
    },
-   "ev_halloween": "Halloween v muzeu!",
-   "evText_halloween": "Do 30. listopadu slaví celé muzeum: čarodějnice vaří lektvary v bublajících kotlících, netopýři a duchové přelétají kolem měsíce a podzimní listí poletuje po každé obrazovce. Halloweenské patro ukrývá 8 strašidelných obrázků, od černé kočky a čarodějnického klobouku po strašidelný dům a obří kostru od Kunijošiho. Na hudební poličce hraje pět halloweenských desek a po dokončení patra se Pix převlékne za dýňovou lucernu.",
-   "ev_update": "Deset obřích pláten",
-   "evText_update": "Slavné obrazy z tisíců kostek teď visí v každém patře muzea: Van Goghovy Kosatce, Hokusaiova bouře pod Fudži, Dürerův mladý zajíc a další, každý z asi 5 000 až 20 000 kostek. Vybarvuj je část po části, v libovolném pořadí, a sleduj, jak se celý obraz znovu skládá v časosběru.",
-   "evDress_halloween": "Celá hra se převléká na Halloween: každá obrazovka má vlastní dýně, netopýry a pavučiny, u menu čarodějnice vaří lektvary a létají přes měsíc a shora poletuje podzimní listí."
+   "ev_christmas": "Vánoce v muzeu!",
+   "evText_christmas": "Do 20. února sněží na každé obrazovce a vánoční patro ukrývá 22 zimních obrázků a 6 obřích pláten, od zasněžené chaloupky po Monetovu „Straku“. Na hudební polici hraje šest zimních desek.\n\n🎁 NOVINKA: DÁRKOVÉ KOSTKY\nČekají na tebe tři dárkové kostky: jedna každé 4 hodiny, jedna každý den a vzácný poklad každý týden, s mincemi, klíči, skiny kostek, deskami a kostýmy pro Pixe: Čaroděj, Astronaut, Pirát, Včelička a Santa. Tvůj postup se ukládá do cloudu.",
+   "ev_update": "Velká prosincová aktualizace!",
+   "evText_update": "• Tři dárkové kostky: každé 4 hodiny, každý den a vzácný poklad každý týden — otevři je dřív za reklamu\n• Vánoční patro: 22 zimních obrazů a 6 obřích pláten, do 20. února\n• Nové kostýmy pro Pixe: Čaroděj, Astronaut, Pirát, Včelička a Santa\n• Nové desky v obchodě a Náhodně; zima v celém muzeu\n• Tvůj postup v cloudu — zůstane s tebou i na novém telefonu"
   },
   "da": {
    "tagline": "AFSLØR BILLEDET KUBE FOR KUBE",
@@ -2656,11 +2648,10 @@
     "one": "{n} dag tilbage",
     "other": "{n} dage tilbage"
    },
-   "ev_halloween": "Halloween på museet!",
-   "evText_halloween": "Til og med den 30. november fejrer hele museet det: hekse brygger eliksirer i boblende kedler, flagermus og spøgelser flyver forbi månen, og efterårsblade hvirvler over alle skærme. Halloween-etagen rummer 8 uhyggelige billeder, fra en sort kat og en heksehat til et spøgelseshus og Kuniyoshis kæmpestore skelet. Fem Halloween-plader spilles på musikhylden, og når du fuldfører etagen, klæder Pix sig ud som en græskarlygte.",
-   "ev_update": "Ti kæmpelærreder",
-   "evText_update": "Kendte malerier af tusindvis af kuber hænger nu på alle museets etager: Van Goghs Iris, Hokusais storm under Fuji, Dürers unge hare og flere, hver på cirka 5.000 til 20.000 kuber. Mal dem del for del, i vilkårlig rækkefølge, og se hele maleriet samle sig igen i en timelapse.",
-   "evDress_halloween": "Hele spillet klæder sig ud til Halloween: hver skærm får sine egne græskar, flagermus og spindelvæv, hekse brygger eliksirer ved menuen og flyver hen over månen, og efterårsblade daler ned."
+   "ev_christmas": "Jul på museet!",
+   "evText_christmas": "Til og med 20. februar falder der sne på hver skærm, og juleetagen rummer 22 vinterbilleder og 6 kæmpelærreder, fra en snedækket hytte til Monets “Skaden”. Seks vinterplader spiller på musikhylden.\n\n🎁 NYT: GAVEKUBER\nTre gavekuber venter på dig: én hver 4. time, én hver dag og en sjælden skat hver uge, med mønter, nøgler, kubeskins, plader og kostumer til Pix: Troldmand, Astronaut, Pirat, Lille bi og Julemanden. Dine fremskridt gemmes i skyen.",
+   "ev_update": "Den store decemberopdatering!",
+   "evText_update": "• Tre gaveterninger: hver 4. time, hver dag og en sjælden skat hver uge — åbn dem tidligere med en reklame\n• Juleetagen: 22 vinterbilleder og 6 kæmpelærreder, til 20. februar\n• Nye kostumer til Pix: Troldmand, Astronaut, Pirat, Lille bi og Julemanden\n• Nye plader i butikken og Bland; vinter i hele museet\n• Dine fremskridt i skyen — de følger med til en ny telefon"
   },
   "de": {
    "tagline": "DECK DAS BILD MIT WÜRFELN AUF",
@@ -2697,11 +2688,10 @@
     "one": "noch {n} Tag",
     "other": "noch {n} Tage"
    },
-   "ev_halloween": "Halloween im Museum!",
-   "evText_halloween": "Bis zum 30. November feiert das ganze Museum: Hexen brauen Tränke in blubbernden Kesseln, Fledermäuse und Gespenster fliegen am Mond vorbei, und Herbstlaub weht über jeden Bildschirm. Die Halloween-Etage versammelt 8 schaurige Bilder, von der Schwarzen Katze und dem Hexenhut bis zum Spukhaus und Kuniyoshis riesigem Skelett. Fünf Halloween-Schallplatten spielen im Musikregal, und wer die Etage abschließt, verkleidet Pix als Kürbislaterne.",
-   "ev_update": "Zehn Riesenleinwände",
-   "evText_update": "Berühmte Gemälde aus Tausenden Würfeln hängen jetzt auf jeder Etage des Museums: Van Goghs Iris, Hokusais Gewitter unter dem Fuji, Dürers junger Feldhase und mehr, jeweils etwa 5.000 bis 20.000 Würfel. Male sie Teil für Teil, in beliebiger Reihenfolge, und sieh zu, wie sich das ganze Gemälde im Zeitraffer wieder zusammensetzt.",
-   "evDress_halloween": "Das ganze Spiel verkleidet sich für Halloween: Auf jedem Bildschirm gibt es eigene Kürbisse, Fledermäuse und Spinnweben, Hexen brauen neben dem Menü Zaubertränke und fliegen über den Mond, und Herbstlaub rieselt herab."
+   "ev_christmas": "Weihnachten im Museum!",
+   "evText_christmas": "Bis zum 20. Februar fällt auf jedem Bildschirm Schnee, und die Weihnachts-Etage zeigt 22 Winterbilder und 6 Riesenleinwände, von der verschneiten Hütte bis zu Monets „Die Elster“. Sechs winterliche Platten spielen im Musikregal.\n\n🎁 NEU: GESCHENKWÜRFEL\nDrei Geschenkwürfel warten auf dich: einer alle 4 Stunden, einer jeden Tag und ein seltener Schatz jede Woche, mit Münzen, Schlüsseln, Würfel-Skins, Platten und Kostümen für Pix: Zauberer, Astronaut, Pirat, Bienchen und Weihnachtsmann. Dein Fortschritt wird in der Cloud gespeichert.",
+   "ev_update": "Das große Dezember-Update!",
+   "evText_update": "• Drei Geschenkwürfel: alle 4 Stunden, jeden Tag und ein seltener Schatz jede Woche – mit einer Werbung früher öffnen\n• Das Weihnachtsstockwerk: 22 Winterbilder und 6 Riesenleinwände, bis zum 20. Februar\n• Neue Kostüme für Pix: Zauberer, Astronaut, Pirat, Bienchen und Weihnachtsmann\n• Neue Platten im Shop und Zufall; Winter im ganzen Museum\n• Dein Fortschritt in der Cloud – er bleibt auch auf einem neuen Handy bei dir"
   },
   "et": {
    "tagline": "MAALI PILT KUUBIK KUUBIKU HAAVAL",
@@ -2738,11 +2728,10 @@
     "one": "veel {n} päev",
     "other": "veel {n} päeva"
    },
-   "ev_halloween": "Halloween muuseumis!",
-   "evText_halloween": "Kuni 30. novembrini pidutseb kogu muuseum: nõiad keedavad jooke podisevais katlais, nahkhiired ja kummitused lendavad kuust mööda ning sügislehed keerlevad igal ekraanil. Halloweeni korrusel ootab 8 õudset pilti, mustast kassist ja nõiamütsist kummitusmajani ja Kuniyoshi hiigelsuure luukereni. Muusikariiulil mängib viis Halloweeni plaati ning korruse lõpetades riietub Pix kõrvitsalaternaks.",
-   "ev_update": "Kümme hiiglaslikku lõuendit",
-   "evText_update": "Tuhandetest kuubikutest tehtud kuulsad maalid ripuvad nüüd muuseumi igal korrusel: van Goghi Iirised, Hokusai torm Fuji all, Düreri noor jänes ja veel, igaüks umbes 5000–20 000 kuubikut. Värvi neid osade kaupa, mis tahes järjekorras, ja vaata, kuidas kogu maal taas ajalaotuses kokku saab.",
-   "evDress_halloween": "Kogu mäng riietub Halloweeniks: igal ekraanil on omad kõrvitsad, nahkhiired ja ämblikuvõrgud, menüü juures keedavad nõiad jooke ja lendavad üle kuu ning ülalt sajab sügislehti."
+   "ev_christmas": "Jõulud muuseumis!",
+   "evText_christmas": "Kuni 20. veebruarini sajab igal ekraanil lund ning jõulukorrusel on 22 talvepilti ja 6 hiigelpilti, lumisest onnist Monet’ „Harakani”. Muusikariiulil mängib kuus talveplaati.\n\n🎁 UUS: KINKEKUUBIKUD\nSind ootab kolm kinkekuubikut: üks iga 4 tunni järel, üks iga päev ja haruldane aare igal nädalal, koos müntide, võtmete, kuubikute skinide, plaatide ja kostüümidega Pixile: Võlur, Astronaut, Piraat, Mesilane ja Jõuluvana. Sinu edasijõudmine salvestatakse pilve.",
+   "ev_update": "Suur detsembrivärskendus!",
+   "evText_update": "• Kolm kinkekuupi: iga 4 tunni järel, iga päev ja harv aare iga nädal — ava need varem reklaami eest\n• Jõulukorrus: 22 talvepilti ja 6 hiigellõuendit, kuni 20. veebruarini\n• Uued kostüümid Pixile: Võlur, Astronaut, Piraat, Mesilane ja Jõuluvana\n• Uued plaadid poes ja Juhuslik; talv kogu muuseumis\n• Sinu edenemine pilves — see jääb sinuga ka uues telefonis"
   },
   "en": {
    "tagline": "REVEAL THE PICTURE CUBE BY CUBE",
@@ -2779,11 +2768,10 @@
     "one": "{n} day left",
     "other": "{n} days left"
    },
-   "ev_halloween": "Halloween at the museum!",
-   "evText_halloween": "Until November 30, the whole museum celebrates: witches brew potions in bubbling cauldrons, bats and ghosts fly past the moon, and autumn leaves drift across every screen. The Halloween floor holds 8 spooky pictures, from a black cat and a witch’s hat to a haunted house and Kuniyoshi’s giant skeleton. Five Halloween records play on the music shelf, and finishing the floor dresses Pix as a jack-o’-lantern.",
-   "ev_update": "Ten giant canvases",
-   "evText_update": "Famous paintings made of thousands of cubes now hang on every floor of the museum: Van Gogh's Irises, Hokusai's storm under Mount Fuji, Dürer's young hare and more, from about 5,000 to 20,000 cubes each. Paint them part by part, in any order, and watch the whole painting come together again in a time-lapse.",
-   "evDress_halloween": "The whole game dresses up for Halloween: every screen gets its own pumpkins, bats and cobwebs, witches brew potions by the menu and fly across the moon, and autumn leaves drift down."
+   "ev_christmas": "Christmas at the museum!",
+   "evText_christmas": "Until February 20, snow falls on every screen, and the Christmas floor holds 22 winter pictures and 6 giant canvases, from a snowy cottage to Monet’s “The Magpie”. Six winter records play on the music shelf.\n\n🎁 NEW: GIFT CUBES\nThree gift cubes wait for you: one every 4 hours, one every day and a rare treasure every week, with coins, keys, cube skins, records and new costumes for Pix: Wizard, Astronaut, Pirate, Bee and Santa. Your progress is saved in the cloud.",
+   "ev_update": "The big December update!",
+   "evText_update": "• Three gift cubes: every 4 hours, every day and a rare treasure every week — open them early for an ad\n• The Christmas floor: 22 winter pictures and 6 giant canvases, until February 20\n• New costumes for Pix: Wizard, Astronaut, Pirate, Bee and Santa\n• New records in the shop, and Shuffle; winter all over the museum\n• Your progress in the cloud — it stays with you on a new phone"
   },
   "es": {
    "tagline": "DESCUBRE LA IMAGEN CUBO A CUBO",
@@ -2821,11 +2809,10 @@
     "many": "quedan {n} días",
     "other": "quedan {n} días"
    },
-   "ev_halloween": "Halloween en el museo!",
-   "evText_halloween": "Hasta el 30 de noviembre, todo el museo está de fiesta: las brujas preparan pociones en calderos burbujeantes, murciélagos y fantasmas cruzan volando ante la luna y las hojas de otoño se arremolinan en cada pantalla. La planta de Halloween reúne 8 cuadros de miedo, desde un gato negro y un sombrero de bruja hasta una casa encantada y el esqueleto gigante de Kuniyoshi. Cinco discos de Halloween suenan en la estantería de música y, al terminar la planta, Pix se disfraza de calabaza de Halloween.",
-   "ev_update": "Diez lienzos gigantes",
-   "evText_update": "Famosos cuadros hechos de miles de cubos cuelgan ahora en cada planta del museo: los Lirios de Van Gogh, la tormenta bajo el monte Fuji de Hokusai, la liebre joven de Durero y más, de unos 5000 a 20 000 cubos cada uno. Píntalos parte por parte, en el orden que quieras, y mira cómo todo el cuadro se vuelve a formar en un timelapse.",
-   "evDress_halloween": "Todo el juego se disfraza para Halloween: cada pantalla tiene sus propias calabazas, murciélagos y telarañas, las brujas preparan pociones junto al menú y vuelan frente a la luna, y las hojas de otoño caen flotando."
+   "ev_christmas": "Navidad en el museo!",
+   "evText_christmas": "Hasta el 20 de febrero cae nieve en todas las pantallas, y la planta de Navidad reúne 22 cuadros de invierno y 6 lienzos gigantes, desde una cabaña nevada hasta «La urraca» de Monet. Seis discos de invierno suenan en la estantería de música.\n\n🎁 NOVEDAD: CUBOS DE REGALO\nTe esperan tres cubos de regalo: uno cada 4 horas, uno cada día y un tesoro raro cada semana, con monedas, llaves, skins de cubos, discos y disfraces para Pix: Mago, Astronauta, Pirata, Abejita y Papá Noel. Tu progreso se guarda en la nube.",
+   "ev_update": "¡La gran actualización de diciembre!",
+   "evText_update": "• Tres cubos de regalo: cada 4 horas, cada día y un tesoro raro cada semana; ábrelos antes con un anuncio\n• El piso de Navidad: 22 cuadros de invierno y 6 lienzos gigantes, hasta el 20 de febrero\n• Nuevos disfraces para Pix: Mago, Astronauta, Pirata, Abejita y Papá Noel\n• Nuevos discos en la tienda y Aleatorio; invierno en todo el museo\n• Tu progreso en la nube: te acompaña en un móvil nuevo"
   },
   "eu": {
    "tagline": "AGERRARAZI IRUDIA KUBOZ KUBO",
@@ -2862,11 +2849,10 @@
     "one": "{n} egun geratzen da",
     "other": "{n} egun geratzen dira"
    },
-   "ev_halloween": "Halloween museoan!",
-   "evText_halloween": "Azaroaren 30era arte museo osoa jaian dago: sorginek edabeak prestatzen dituzte galdara irakiten, saguzarrek eta mamuek ilargitik hurbil hegan egiten dute, eta udazkeneko hostoak pantaila guztietan dantzan dabiltza. Halloween solairuak 8 irudi beldurgarri ditu, katu beltzetik eta sorgin-kapelatik etxe sorgindura eta Kuniyoshiren eskeleto erraldoira arte. Musika-apalean bost Halloween disko jotzen dute, eta solairua amaitzean Pix kalabaza-linterna bihurtzen da.",
-   "ev_update": "Hamar errretaula erraldoi",
-   "evText_update": "Mila kuboz osatutako margolan ospetsuak museoko solairu guztietan zintzilik daude orain: Van Gogh-en Iris-ak, Hokusairen ekaitza Fuji mendiaren azpian, Dürerren erbi gaztea eta gehiago, bakoitza 5.000-20.000 kuboren ingurukoa. Margotu zatiz zati, nahi duzun ordenan, eta ikusi nola osatzen den margolan osoa berriro denbora-saltoan.",
-   "evDress_halloween": "Jolas osoa Halloweenerako janzten da: pantaila bakoitzak bere kalabazak, saguzarrak eta armiarma-sareak ditu, sorginek edabeak prestatzen dituzte menuaren ondoan eta ilargiaren aurretik hegan egiten dute, eta udazkeneko hostoak poliki erortzen dira."
+   "ev_christmas": "Gabonak museoan!",
+   "evText_christmas": "Otsailaren 20ra arte elurra egiten du pantaila guztietan, eta Gabonetako solairuak neguko 22 irudi eta 6 oihal erraldoi ditu, elurrez estalitako txabolatik Monet-en «Mika» margolanera. Neguko sei diskok jotzen dute musika apalean.\n\n🎁 BERRIA: OPARU-KUBOAK\nHiru oparu-kubo zain dituzu: bat 4 orduro, bat egunero eta altxor bitxi bat astero, txanponekin, giltzekin, kuboen skinekin, diskoekin eta Pixentzako jantziekin: Aztia, Astronauta, Pirata, Erletxoa eta Santa Klaus. Zure aurrerapena hodeian gordetzen da.",
+   "ev_update": "Abenduko eguneratze handia!",
+   "evText_update": "• Hiru oparu-kubo: 4 orduro, egunero eta altxor arraro bat astero — ireki lehenago iragarki batekin\n• Gabonetako solairua: 22 neguko margo eta 6 oihal erraldoi, otsailaren 20ra arte\n• Pix-en jantzi berriak: Aztia, Astronauta, Pirata, Erletxoa eta Santa Klaus\n• Disko berriak dendan eta Ausaz; negua museo osoan\n• Hodeian duzun aurrerapena — telefono berri batean ere zurekin geratuko da"
   },
   "fil": {
    "tagline": "ILITAW ANG OBRA, CUBE KADA CUBE",
@@ -2903,11 +2889,10 @@
     "one": "{n} araw pa",
     "other": "{n} araw pa"
    },
-   "ev_halloween": "Halloween sa museo!",
-   "evText_halloween": "Hanggang Nobyembre 30, nagdiriwang ang buong museo: nagtitimpla ng gayuma ang mga bruha sa bumubulang kaldero, lumilipad sa tabi ng buwan ang mga paniki at multo, at nagliliparan ang mga dahon ng taglagas sa bawat screen. May 8 nakakatakot na larawan ang palapag ng Halloween, mula sa itim na pusa at sumbrero ng bruha hanggang sa bahay na pinagmumultuhan at higanteng kalansay ni Kuniyoshi. Limang Halloween record ang tumutugtog sa music shelf, at kapag natapos ang palapag, magbibihis si Pix bilang jack-o’-lantern.",
-   "ev_update": "Sampung higanteng canvas",
-   "evText_update": "Ang mga sikat na painting na gawa sa libu-libong cube ay nakasabit na ngayon sa bawat palapag ng museo: ang Irises ni Van Gogh, ang bagyo sa ilalim ng Bundok Fuji ni Hokusai, ang batang liyebre ni Dürer at marami pa, mga 5,000 hanggang 20,000 cube bawat isa. Kulayan ang mga ito isa-isang bahagi, sa kahit anong pagkakasunod-sunod, at panoorin ang buong painting na muling mabuo sa time-lapse.",
-   "evDress_halloween": "Ang buong laro ay nagbibihis para sa Halloween: bawat screen ay may sariling kalabasa, paniki at sapot ng gagamba; ang mga bruha ay nagluluto ng gayuma sa tabi ng menu at lumilipad sa harap ng buwan, at dahan-dahang nalalaglag ang mga dahon ng taglagas."
+   "ev_christmas": "Pasko sa museo!",
+   "evText_christmas": "Hanggang Pebrero 20, umuulan ng niyebe sa bawat screen, at ang palapag ng Pasko ay may 22 larawang pang-taglamig at 6 na higanteng canvas, mula sa kubong may niyebe hanggang sa “Ang Magpie” ni Monet. Anim na rekord pang-taglamig ang tumutugtog sa istante ng musika.\n\n🎁 BAGO: MGA KUBONG REGALO\nNaghihintay sa iyo ang tatlong kubong regalo: isa kada 4 na oras, isa kada araw at isang bihirang yaman kada linggo, na may mga barya, susi, skin ng kubo, rekord at kasuotan para kay Pix: Salamangkero, Astronaut, Pirata, Munting bubuyog at Santa. Naka-save sa cloud ang progreso mo.",
+   "ev_update": "Ang malaking update ng Disyembre!",
+   "evText_update": "• Tatlong kubong regalo: bawat 4 oras, araw-araw at isang bihirang kayamanan kada linggo — buksan nang mas maaga gamit ang ad\n• Ang palapag ng Pasko: 22 larawang pang-taglamig at 6 higanteng canvas, hanggang Pebrero 20\n• Mga bagong costume para kay Pix: Salamangkero, Astronaut, Pirata, Munting bubuyog at Santa\n• Mga bagong record sa shop, at Halu-halo; taglamig sa buong museo\n• Ang progreso mo sa cloud — mananatili ito sa bago mong telepono"
   },
   "fr": {
    "tagline": "RÉVÈLE L'IMAGE CUBE PAR CUBE",
@@ -2945,11 +2930,10 @@
     "many": "encore {n} jours",
     "other": "encore {n} jours"
    },
-   "ev_halloween": "Halloween au musée !",
-   "evText_halloween": "Jusqu’au 30 novembre, tout le musée est en fête : des sorcières préparent des potions dans des chaudrons qui bouillonnent, chauves-souris et fantômes passent devant la lune, et des feuilles d’automne tourbillonnent sur chaque écran. L’étage Halloween réunit 8 tableaux à faire frissonner, du chat noir et du chapeau de sorcière à la maison hantée et au squelette géant de Kuniyoshi. Cinq disques d’Halloween tournent sur l’étagère musicale, et terminer l’étage déguise Pix en citrouille d’Halloween.",
-   "ev_update": "Dix toiles géantes",
-   "evText_update": "De célèbres tableaux faits de milliers de cubes sont désormais accrochés à chaque étage du musée : les Iris de Van Gogh, l'orage sous le mont Fuji d'Hokusai, le jeune lièvre de Dürer et bien d'autres, de 5 000 à 20 000 cubes environ chacun. Peins-les partie par partie, dans l'ordre que tu veux, et regarde le tableau entier se recomposer en accéléré.",
-   "evDress_halloween": "Tout le jeu se déguise pour Halloween : chaque écran a ses propres citrouilles, chauves-souris et toiles d’araignée, des sorcières préparent des potions près du menu et traversent la lune en volant, et des feuilles d’automne tombent en tourbillonnant."
+   "ev_christmas": "Noël au musée !",
+   "evText_christmas": "Jusqu’au 20 février, la neige tombe sur chaque écran, et l’étage de Noël réunit 22 tableaux d’hiver et 6 toiles géantes, de la chaumière enneigée à « La Pie » de Monet. Six disques d’hiver jouent sur l’étagère musicale.\n\n🎁 NOUVEAU : CUBES-CADEAUX\nTrois cubes-cadeaux t’attendent : un toutes les 4 heures, un chaque jour et un trésor rare chaque semaine, avec des pièces, des clés, des skins de cubes, des disques et des costumes pour Pix: Magicien, Astronaute, Pirate, Petite abeille et Père Noël. Ta progression est sauvegardée dans le cloud.",
+   "ev_update": "La grande mise à jour de décembre !",
+   "evText_update": "• Trois cubes-cadeaux : toutes les 4 heures, chaque jour et un trésor rare chaque semaine – ouvre-les plus tôt avec une pub\n• L'étage de Noël : 22 tableaux d'hiver et 6 toiles géantes, jusqu'au 20 février\n• Nouveaux costumes pour Pix : Magicien, Astronaute, Pirate, Petite abeille et Père Noël\n• Nouveaux disques à la boutique, et Aléatoire ; l'hiver dans tout le musée\n• Ta progression dans le cloud – elle te suit sur un nouveau téléphone"
   },
   "gl": {
    "tagline": "DESCOBRE A IMAXE CUBO A CUBO",
@@ -2986,11 +2970,10 @@
     "one": "queda {n} día",
     "other": "quedan {n} días"
    },
-   "ev_halloween": "Halloween no museo!",
-   "evText_halloween": "Ata o 30 de novembro todo o museo está de festa: as bruxas preparan poucións en caldeiros que borbullan, os morcegos e os pantasmas voan diante da lúa e as follas de outono remuíñan en cada pantalla. A planta de Halloween garda 8 cadros arrepiantes, desde o gato negro e o chapeu de bruxa ata a casa encantada e o esqueleto xigante de Kuniyoshi. Cinco discos de Halloween soan no andel da música e, ao rematar a planta, Pix disfrázase de cabaza de Halloween.",
-   "ev_update": "Dez lenzos xigantes",
-   "evText_update": "Cadros famosos feitos de miles de cubos penduran agora en cada planta do museo: os Lirios de Van Gogh, a tormenta baixo o monte Fuji de Hokusai, a lebre nova de Dürer e máis, de entre uns 5.000 e 20.000 cubos cada un. Píntaos parte por parte, na orde que queiras, e mira como todo o cadro se volve formar nun timelapse.",
-   "evDress_halloween": "Todo o xogo se viste para Halloween: cada pantalla ten as súas propias cabazas, morcegos e teas de araña, as meigas preparan pocións xunto ao menú e voan diante da lúa, e as follas de outono caen flotando."
+   "ev_christmas": "Nadal no museo!",
+   "evText_christmas": "Ata o 20 de febreiro neva en todas as pantallas, e a planta de Nadal reúne 22 cadros de inverno e 6 lenzos xigantes, desde unha cabana nevada ata «A pega» de Monet. Seis discos de inverno soan no andel da música.\n\n🎁 NOVIDADE: CUBOS DE AGASALLO\nTres cubos de agasallo agárdante: un cada 4 horas, un cada día e un tesouro raro cada semana, con moedas, chaves, skins de cubos, discos e disfraces para Pix: Mago, Astronauta, Pirata, Abelliña e Papá Noel. O teu progreso gárdase na nube.",
+   "ev_update": "A gran actualización de decembro!",
+   "evText_update": "• Tres cubos de agasallo: cada 4 horas, cada día e un tesouro raro cada semana — ábreos antes cun anuncio\n• O andar do Nadal: 22 cadros de inverno e 6 lenzos xigantes, ata o 20 de febreiro\n• Novos traxes para Pix: Mago, Astronauta, Pirata, Abelliña e Papá Noel\n• Novos discos na tenda e Aleatorio; inverno en todo o museo\n• O teu progreso na nube — vai contigo nun teléfono novo"
   },
   "ha": {
    "tagline": "BAYYANA HOTO KUBI BAYAN KUBI",
@@ -3027,11 +3010,10 @@
     "one": "Saura kwana {n}",
     "other": "Saura kwanaki {n}"
    },
-   "ev_halloween": "Halloween a gidan tarihi!",
-   "evText_halloween": "Har zuwa 30 ga Nuwamba, benen Halloween a buɗe yake: hotuna 8 masu ban tsoro, daga baƙar kyanwa da hular mayya zuwa gida mai fatalwa da babban kwarangwal na Kuniyoshi. Gidan tarihi gaba ɗaya yana ado don bikin, Rawar Kabewa ta shiga cikin rikodin, kuma kammala benen yana sa Pix ya yi ado a matsayin fitilar kabewa.",
-   "ev_update": "Manyan zane-zane guda goma",
-   "evText_update": "Shahararrun zane-zane da aka yi da dubban kubi yanzu suna rataye a kowane bene na gidan tarihi: Irises na Van Gogh, guguwar Hokusai a ƙarƙashin Dutsen Fuji, ƙaramin zomon Dürer da ƙari, kowanne yana da kusan kubi 5,000 zuwa 20,000. Ka yi musu launi sashe-sashe, a kowane tsari, ka kuma kalli dukan zanen yana sake haɗuwa a bidiyon time-lapse.",
-   "evDress_halloween": "Dukan wasan yana ado don Halloween: kowane allo yana da kabewa, jemagu da yanar gizo-gizo nasa, mayu suna dafa magani kusa da menu suna tashi a gaban wata, ganyen kaka kuma suna sauka a hankali."
+   "ev_christmas": "Kirsimeti a gidan tarihi!",
+   "evText_christmas": "Har zuwa 20 ga Fabrairu, ƙanƙara na sauka a kowane allo, kuma benen Kirsimeti yana ɗauke da zane-zane 22 na hunturu da manyan zane guda 6, daga gidan ƙanƙara zuwa “Magpie” na Monet. Faifai shida na hunturu suna kunnawa a kan shiryayyen kiɗa.\n\n🎁 SABO: KUBI NA KYAUTA\nKubi uku na kyauta suna jiranka: ɗaya kowane awa 4, ɗaya kowace rana da taska mai wuyar samu kowane mako, tare da tsabar kuɗi, makullai, kamannin kubi, faifai da sabbin tufafi na Pix: Mai Sihiri, Ɗan Sama Jannati, Ɗan Fashin Teku, Kudan zuma da Santa. An adana ci gaban wasanka a gajimare.",
+   "ev_update": "Babban sabuntawar Disamba!",
+   "evText_update": "• Kubi uku na kyauta: kowane awa 4, kowace rana da kuma taska mai wuyar samu kowane mako — buɗe su da wuri ta hanyar talla\n• Benen Kirsimeti: zane-zane 22 na hunturu da manyan zane guda 6, har zuwa 20 ga Fabrairu\n• Sabbin tufafi na Pix: Mai Sihiri, Ɗan Sama Jannati, Ɗan Fashin Teku, Kudan zuma da Santa\n• Sabbin faifai a shago, da Shuffle; hunturu a duk gidan tarihi\n• Ci gaban wasanka yana cikin gajimare — yana tare da kai a sabuwar waya"
   },
   "hr": {
    "tagline": "OTKRIJ SLIKU KOCKICU PO KOCKICU",
@@ -3072,11 +3054,10 @@
     "few": "još {n} dana",
     "other": "još {n} dana"
    },
-   "ev_halloween": "Noć vještica u muzeju!",
-   "evText_halloween": "Do 30. studenoga slavi cijeli muzej: vještice kuhaju napitke u kotlovima koji vrcaju mjehurićima, šišmiši i duhovi lete pokraj mjeseca, a jesenje lišće vijori se na svakom zaslonu. Kat Noć vještica krije 8 jezivih slika, od crne mačke i vještičjeg šešira do uklete kuće i golemog kostura Kuniyoshija. Na glazbenoj polici svira pet ploča za Noć vještica, a kad dovršiš kat, Pix se preodijeva u svjetiljku od bundeve.",
-   "ev_update": "Deset golemih platna",
-   "evText_update": "Poznate slike od tisuća kocki sada vise na svakom katu muzeja: Van Goghovi Irisi, Hokusaijeva oluja ispod Fujija, Dürerov mladi zec i još mnogo toga, svaka od otprilike 5.000 do 20.000 kocki. Oboji ih dio po dio, kojim god redom, i gledaj kako se cijela slika ponovno slaže u time-lapseu.",
-   "evDress_halloween": "Cijela se igra odijeva za Noć vještica: na svakom zaslonu su vlastite bundeve, šišmiši i paučina, uz izbornik vještice kuhaju napitke i lete preko mjeseca, a odozgo se spušta jesensko lišće."
+   "ev_christmas": "Božić u muzeju!",
+   "evText_christmas": "Do 20. veljače snijeg pada na svakom zaslonu, a božićni kat krije 22 zimske slike i 6 divovskih platna, od zasnježene kolibe do Monetove „Svrake”. Šest zimskih ploča svira na glazbenoj polici.\n\n🎁 NOVO: POKLON-KOCKE\nČekaju te tri poklon-kocke: jedna svaka 4 sata, jedna svaki dan i rijetko blago svaki tjedan, s novčićima, ključevima, skinovima kocki, pločama i kostimima za Pixa: Čarobnjak, Astronaut, Gusar, Pčelica i Djed Božićnjak. Tvoj napredak sprema se u oblaku.",
+   "ev_update": "Veliko prosinačko ažuriranje!",
+   "evText_update": "• Tri poklon-kocke: svaka 4 sata, svaki dan i rijetko blago svaki tjedan — otvori ih ranije uz oglas\n• Božićni kat: 22 zimske slike i 6 ogromnih platna, do 20. veljače\n• Novi kostimi za Pixa: Čarobnjak, Astronaut, Gusar, Pčelica i Djed Božićnjak\n• Nove ploče u trgovini i Nasumično; zima u cijelom muzeju\n• Tvoj napredak u oblaku — ostaje s tobom i na novom telefonu"
   },
   "ig": {
    "tagline": "KPUGHEE IHE OSISE CUBE NA CUBE",
@@ -3109,11 +3090,10 @@
    "evLeft": {
     "other": "Ụbọchị {n} fọdụrụ"
    },
-   "ev_halloween": "Halloween n'ụlọ ngosi!",
-   "evText_halloween": "Ruo Nọvemba 30, okpukpu Halloween meghere: ihe osise 8 na-atụ egwu, site na nwamba ojii na okpu amoosu ruo n'ụlọ mmụọ na ọkpụkpụ ukwu Kuniyoshi. Ụlọ ngosi dum na-eyi uwe maka ememe, Waltz Ugu na-abanye n'ime ndekọ, imecha okpukpu na-eme ka Pix yie dị ka Jack-o'-Lantern.",
-   "ev_update": "Nnukwu canvas iri",
-   "evText_update": "Foto ndị a ma ama e ji ọtụtụ puku cube mee na-ekiri ugbu a n'ogo ọ bụla nke ụlọ ngosi nka: Irises Van Gogh, oké ifufe Hokusai n'okpuru Ugwu Fuji, obere ewi Dürer na ndị ọzọ, nke ọ bụla nwere ihe dị ka cube 5,000 ruo 20,000. Were agba ha akụkụ n'akụkụ, n'usoro ọ bụla, ma lee ka foto niile na-ejikọta ọzọ na time-lapse.",
-   "evDress_halloween": "Egwuregwu a niile na-eyi ihe maka Halloween: ihuenyo ọ bụla nwere ugu, ụsụ na ntanetị ududo nke ya; ndị amoosu na-esi ọgwụ n'akụkụ menu ma na-efe n'ihu ọnwa; akwụkwọ osisi nke mgbụsị akwụkwọ na-ada nwayọọ nwayọọ."
+   "ev_christmas": "Ekeresimesi n'ụlọ ngosi!",
+   "evText_christmas": "Ruo February 20, snow na-ezo n'ihuenyo niile, ogo Krismas nwekwara foto oyi 22 na nnukwu canvas 6, site na obere ụlọ snow ruo “Magpie” nke Monet. Ndekọ egwu oyi isii na-egwu n'elu mbadamba egwu.\n\n🎁 ỌHỤRỤ: CUBE ONYINYE\nCube onyinye atọ na-eche gị: otu kwa awa 4, otu kwa ụbọchị na akụ dị ụkọ kwa izu, nwere mkpụrụ ego, igodo, skin cube, ndekọ egwu na uwe ọhụrụ maka Pix: Onye amoosu, Onye ọgba mbara igwe, Onye ohi osimiri, Aṅụ na Santa. A chekwara ọganihu gị n'igwe ojii.",
+   "ev_update": "Nnukwu mmelite Disemba!",
+   "evText_update": "• Cube onyinye atọ: kwa awa 4, kwa ụbọchị na akụ dị ụkọ kwa izu — meghee ha ngwa ngwa site na mgbasa ozi\n• Ogo Krismas: foto oyi 22 na nnukwu canvas 6, ruo February 20\n• Uwe ọhụrụ maka Pix: Onye amoosu, Onye ọgba mbara igwe, Onye ohi osimiri, Aṅụ na Santa\n• Ndekọ egwu ọhụrụ n'ụlọ ahịa, na Shuffle; oyi n'ụlọ ngosi nka niile\n• Ọganihu gị dị n'igwe ojii — ọ na-anọnyere gị na ekwentị ọhụrụ"
   },
   "zu": {
    "tagline": "VEZA ISITHOMBE NGAMAKHYUBHU",
@@ -3150,11 +3130,10 @@
     "one": "Kusele usuku olu-{n}",
     "other": "Kusele izinsuku ezingu-{n}"
    },
-   "ev_halloween": "I-Halloween emnyuziyamu!",
-   "evText_halloween": "Kuze kube yizi-30 kuNovemba yonke imnyuziyamu iyabungaza: abathakathi bapheka imithi emabhodweni abilayo, amalulwane nezipoki ziphapha eduze nenyanga, namaqabunga ekwindla ayahlakazeka kuyo yonke isikrini. Isitezi se-Halloween sinemidwebo eyisi-8 esabekayo, kusukela ekatini elimnyama nasesigqokweni somthakathi kuya endlini enezipoki nasethanjeni elikhulu likaKuniyoshi. Amarekhodi amahlanu e-Halloween adlala eshalofini lomculo, futhi uma uqeda isitezi, uPix uguquka abe yisibani sethanga.",
-   "ev_update": "Amakhanvasi amakhulu ayishumi",
-   "evText_update": "Imidwebo edumile eyenziwe ngamakhyubhu ayizinkulungwane manje ilengiswe esitezi ngasinye somnyuziyamu: Ama-Irises kaVan Gogh, isiphepho sikaHokusai ngaphansi kweNtaba iFuji, unogwaja osemncane kaDürer nokunye, ngayinye inamakhyubhu angaba ngu-5,000 kuya ku-20,000. Yidwebe ingxenye ngengxenye, nganoma yiluphi uhlelo, ubuke umdwebo wonke uphinde uhlangane ku-time-lapse.",
-   "evDress_halloween": "Umdlalo wonke uyagqoka i-Halloween: isikrini ngasinye sinamathanga aso, amalulwane nezintambo zesicabucabu, abathakathi bapheka iziphuzo eduze kwemenyu bese bendiza phambi kwenyanga, namaqabunga okwindla awa kancane."
+   "ev_christmas": "UKhisimusi emnyuziyamu!",
+   "evText_christmas": "Kuze kube yi-20 kukaFebhuwari kunetha iqhwa ezikrinini zonke, futhi iflora likaKhisimusi linezithombe zasebusika ezingu-22 namakhanvasi amakhulu angu-6, kusuka endlini yeqhwa kuya ku-“Igwababa” likaMonet. Amarekhodi ayisithupha asebusika adlala eshalofini lomculo.\n\n🎁 OKUSHA: AMAKHYUBHU EZIPHO\nAmakhyubhu ezipho amathathu akulindele: elilodwa njalo emahoreni angu-4, elilodwa nsuku zonke nengcebo engavamile ngesonto ngalinye, anezinhlamvu zemali, amakhiye, izikhumba zamakhyubhu, amarekhodi nezingubo zikaPix: Umthakathi, Usonkanyezi, Umphangi wolwandle, Inyoshana noSanta. Intuthuko yakho igcinwa efwini.",
+   "ev_update": "Isibuyekezo esikhulu sikaDisemba!",
+   "evText_update": "• Amakhyubhu ezipho amathathu: emahoreni angu-4, nsuku zonke nengcebo eyivelakancane njalo ngesonto — ayivule ngesikhangiso\n• Isitezi sikaKhisimusi: izithombe zasebusika ezingu-22 nemidwebo emikhulu emi-6, kuze kube ngu-20 Febhuwari\n• Izimpahla ezintsha zikaPix: Umthakathi, Usonkanyezi, Umphangi wolwandle, Inyoshana noSanta\n• Amarekhodi amasha esitolo, ne-Hlanganisa; ubusika kuyo yonke imnyuziyamu\n• Inqubekela phambili yakho efwini — ihlala nawe efonini entsha"
   },
   "is": {
    "tagline": "AFHJÚPAÐU MYND KUBB FYRIR KUBB",
@@ -3191,11 +3170,10 @@
     "one": "{n} dagur eftir",
     "other": "{n} dagar eftir"
    },
-   "ev_halloween": "Hrekkjavaka í safninu!",
-   "evText_halloween": "Til 30. nóvember fagnar allt safnið: nornir brugga seyði í bullandi pottum, leðurblökur og draugar fljúga framhjá tunglinu og haustlauf svífa yfir hvern skjá. Hrekkjavökuhæðin geymir 8 hryllilegar myndir, frá svörtum ketti og nornahatti að draugahúsi og risavaxinni beinagrind Kuniyoshis. Fimm hrekkjavökuplötur hljóma á tónlistarhillunni og þegar þú klárar hæðina klæðist Pix graskerslukt.",
-   "ev_update": "Tíu risastórir strigar",
-   "evText_update": "Fræg málverk úr þúsundum kubba hanga nú á hverri hæð safnsins: Íris Van Goghs, stormur Hokusais undir Fuji, ungi héri Dürers og fleira, hvert úr um það bil 5.000 til 20.000 kubbum. Litaðu þau hluta fyrir hluta, í hvaða röð sem er, og sjáðu allt málverkið raðast aftur saman í hraðmynd.",
-   "evDress_halloween": "Allur leikurinn klæðir sig upp fyrir Hrekkjavöku: hver skjár fær sín eigin grasker, leðurblökur og köngulóarvefi, nornir brugga seiði við valmyndina og fljúga yfir tunglið, og haustlauf svífa niður."
+   "ev_christmas": "Jól á safninu!",
+   "evText_christmas": "Til 20. febrúar snjóar á hverjum skjá og jólahæðin geymir 22 vetrarmyndir og 6 risastóra striga, allt frá snæviþöktum kofa til „Skjórans“ eftir Monet. Sex vetrarplötur hljóma í tónlistarhillunni.\n\n🎁 NÝTT: GJAFATENINGAR\nÞrír gjafateningar bíða þín: einn á 4 klukkustunda fresti, einn á hverjum degi og sjaldgæfur fjársjóður í hverri viku, með myntum, lyklum, teningaskinnum, plötum og búningum fyrir Pix: Galdramaður, Geimfari, Sjóræningi, Býfluga litla og Jólasveinn. Framvinda þín vistast í skýinu.",
+   "ev_update": "Stóra desemberuppfærslan!",
+   "evText_update": "• Þrír gjafateningar: á 4 tíma fresti, daglega og sjaldgæfur fjársjóður í hverri viku — opnaðu þá fyrr með auglýsingu\n• Jólahæðin: 22 vetrarmyndir og 6 risastriga, til 20. febrúar\n• Nýir búningar fyrir Pix: Galdramaður, Geimfari, Sjóræningi, Býfluga litla og Jólasveinn\n• Nýjar plötur í búðinni og Stokka; vetur um allt safnið\n• Framvinda þín í skýinu — hún fylgir þér í nýjan síma"
   },
   "it": {
    "tagline": "SCOPRI IL QUADRO CUBO PER CUBO",
@@ -3233,11 +3211,10 @@
     "many": "ancora {n} giorni",
     "other": "ancora {n} giorni"
    },
-   "ev_halloween": "Halloween al museo!",
-   "evText_halloween": "Fino al 30 novembre tutto il museo è in festa: le streghe preparano pozioni in calderoni che gorgogliano, pipistrelli e fantasmi volano davanti alla luna e le foglie d’autunno danzano su ogni schermata. Il piano di Halloween raccoglie 8 dipinti da brivido, dal gatto nero e dal cappello da strega alla casa stregata e al gigantesco scheletro di Kuniyoshi. Cinque dischi di Halloween suonano sullo scaffale della musica e, completando il piano, Pix si trasforma in una zucca di Halloween.",
-   "ev_update": "Dieci tele giganti",
-   "evText_update": "Celebri dipinti fatti di migliaia di cubi ora sono appesi a ogni piano del museo: gli Iris di Van Gogh, la tempesta sotto il monte Fuji di Hokusai, la giovane lepre di Dürer e altri, da circa 5.000 a 20.000 cubi ciascuno. Dipingili parte dopo parte, in qualsiasi ordine, e guarda l'intero dipinto ricomporsi in un time-lapse.",
-   "evDress_halloween": "L’intero gioco si veste a festa per Halloween: ogni schermata ha le sue zucche, i suoi pipistrelli e le sue ragnatele, le streghe preparano pozioni accanto al menu e volano davanti alla luna, e le foglie d’autunno cadono leggere."
+   "ev_christmas": "Natale al museo!",
+   "evText_christmas": "Fino al 20 febbraio nevica su ogni schermo, e il piano di Natale riunisce 22 immagini invernali e 6 tele giganti, da una casetta innevata a «La gazza» di Monet. Sei dischi invernali suonano sullo scaffale della musica.\n\n🎁 NOVITÀ: CUBI REGALO\nTre cubi regalo ti aspettano: uno ogni 4 ore, uno ogni giorno e un raro tesoro ogni settimana, con monete, chiavi, skin dei cubi, dischi e costumi per Pix: Mago, Astronauta, Pirata, Apetta e Babbo Natale. I tuoi progressi sono salvati nel cloud.",
+   "ev_update": "Il grande aggiornamento di dicembre!",
+   "evText_update": "• Tre cubi regalo: ogni 4 ore, ogni giorno e un raro tesoro ogni settimana — aprili prima con un annuncio\n• Il piano di Natale: 22 quadri invernali e 6 tele giganti, fino al 20 febbraio\n• Nuovi costumi per Pix: Mago, Astronauta, Pirata, Apetta e Babbo Natale\n• Nuovi dischi nel negozio e Casuale; inverno in tutto il museo\n• I tuoi progressi nel cloud — restano con te su un telefono nuovo"
   },
   "sw": {
    "tagline": "FUNUA PICHA TABAKA KWA TABAKA",
@@ -3274,11 +3251,10 @@
     "one": "Siku {n} imebaki",
     "other": "Siku {n} zimebaki"
    },
-   "ev_halloween": "Halloween kwenye makumbusho!",
-   "evText_halloween": "Hadi Novemba 30, makumbusho yote yanasherehekea: wachawi huchemsha dawa kwenye vyungu vinavyobubujika, popo na mizimu huruka karibu na mwezi, na majani ya vuli huzunguka kwenye kila skrini. Ghorofa ya Halloween ina picha 8 za kutisha, kuanzia paka mweusi na kofia ya mchawi hadi nyumba ya mizimu na kiunzi kikubwa cha Kuniyoshi. Rekodi tano za Halloween zinapigwa kwenye rafu ya muziki, na ukikamilisha ghorofa, Pix anavaa kama taa ya boga.",
-   "ev_update": "Turubai kubwa kumi",
-   "evText_update": "Michoro maarufu iliyotengenezwa kwa maelfu ya mchemraba sasa inaning'inia kwenye kila ghorofa ya jumba la makumbusho: Irises za Van Gogh, dhoruba ya Hokusai chini ya Mlima Fuji, sungura mchanga wa Dürer na zaidi, kila moja ikiwa na takriban mchemraba 5,000 hadi 20,000. Zipake sehemu kwa sehemu, kwa mpangilio wowote, na uone mchoro mzima ukijiunganisha tena kwa time-lapse.",
-   "evDress_halloween": "Mchezo mzima unavaa mavazi ya Halloween: kila skrini ina maboga, popo na utando wa buibui wake, wachawi hutengeneza dawa karibu na menyu na kuruka mbele ya mwezi, na majani ya vuli hudondoka taratibu."
+   "ev_christmas": "Krismasi makumbushoni!",
+   "evText_christmas": "Hadi Februari 20 theluji inanyesha kwenye kila skrini, na ghorofa ya Krismasi ina picha 22 za majira ya baridi na turubai kubwa 6, kuanzia kibanda cha theluji hadi “Kangaja” ya Monet. Santuri sita za majira ya baridi zinachezwa kwenye rafu ya muziki.\n\n🎁 MPYA: KYUBU ZA ZAWADI\nKyubu tatu za zawadi zinakusubiri: moja kila saa 4, moja kila siku na hazina adimu kila wiki, zenye sarafu, funguo, mwonekano wa kyubu, santuri na mavazi ya Pix: Mchawi, Mwanaanga, Haramia, Kinyuki na Santa. Maendeleo yako yanahifadhiwa kwenye wingu.",
+   "ev_update": "Sasisho kubwa la Desemba!",
+   "evText_update": "• Kyubu tatu za zawadi: kila saa 4, kila siku na hazina adimu kila wiki — zifungue mapema kwa tangazo\n• Ghorofa ya Krismasi: picha 22 za majira ya baridi na turubai 6 kubwa, hadi Februari 20\n• Mavazi mapya ya Pix: Mchawi, Mwanaanga, Haramia, Kinyuki na Santa\n• Rekodi mpya dukani na Changanya; majira ya baridi kote jumba la makumbusho\n• Maendeleo yako kwenye wingu — yanabaki nawe kwenye simu mpya"
   },
   "lv": {
    "tagline": "ATKLĀJ ATTĒLU KUBIŅU PA KUBIŅAM",
@@ -3319,11 +3295,10 @@
     "one": "vēl {n} diena",
     "other": "vēl {n} dienas"
    },
-   "ev_halloween": "Helovīns muzejā!",
-   "evText_halloween": "Līdz 30. novembrim svin viss muzejs: raganas vāra dziru burbuļojošos katlos, sikspārņi un spoki lido garām mēnesim, bet rudens lapas virpuļo katrā ekrānā. Helovīna stāvā mājo 8 baisi attēli – no melnā kaķa un raganas cepures līdz spoku mājai un Kunijoši milzu skeletam. Mūzikas plauktā skan pieci Helovīna ieraksti, bet, pabeidzot stāvu, Pix pārģērbjas par ķirbja laternu.",
-   "ev_update": "Desmit milzu audekli",
-   "evText_update": "Slavenas gleznas no tūkstošiem kubiņu tagad karājas katrā muzeja stāvā: van Goga Īrisi, Hokusai vētra zem Fudzi, Dīrera jaunais zaķis un citas, katra no apmēram 5000 līdz 20 000 kubiņiem. Krāso tās pa daļām, jebkurā secībā, un skaties, kā visa glezna atkal saliekas paātrinātā video.",
-   "evDress_halloween": "Visa spēle tērpjas Helovīnam: katrā ekrānā ir savi ķirbji, sikspārņi un zirnekļtīkli, pie izvēlnes raganas vāra dzērienus un lido gar mēnesi, un no augšas virpuļo rudens lapas."
+   "ev_christmas": "Ziemassvētki muzejā!",
+   "evText_christmas": "Līdz 20. februārim sniegs krīt katrā ekrānā, un Ziemassvētku stāvā ir 22 ziemas attēli un 6 milzu audekli, no apsnigušas mājiņas līdz Monē gleznai „Žagata”. Mūzikas plauktā skan seši ziemas ieraksti.\n\n🎁 JAUNUMS: DĀVANU KUBIKI\nTevi gaida trīs dāvanu kubiki: viens ik pēc 4 stundām, viens katru dienu un rets dārgums katru nedēļu, ar monētām, atslēgām, kubiku skiniem, ierakstiem un tērpiem Pix: Burvis, Astronauts, Pirāts, Bitīte un Ziemassvētku vecītis. Tavs progress tiek saglabāts mākonī.",
+   "ev_update": "Lielais decembra atjauninājums!",
+   "evText_update": "• Trīs dāvanu kubiki: ik pēc 4 stundām, katru dienu un rets dārgums katru nedēļu — atver tos ātrāk par reklāmu\n• Ziemassvētku stāvs: 22 ziemas gleznas un 6 milzu audekli, līdz 20. februārim\n• Jauni tērpi Pixam: Burvis, Astronauts, Pirāts, Bitīte un Ziemassvētku vecītis\n• Jaunas plates veikalā un Jauktā secībā; ziema visā muzejā\n• Tavs progress mākonī — tas paliek ar tevi arī jaunā telefonā"
   },
   "lt": {
    "tagline": "ATIDENK PAVEIKSLĄ PO KUBELĮ",
@@ -3368,11 +3343,10 @@
     "many": "dar {n} dienos",
     "other": "dar {n} dienų"
    },
-   "ev_halloween": "Helovinas muziejuje!",
-   "evText_halloween": "Iki lapkričio 30 d. švenčia visas muziejus: raganos verda gėrimus burbuliuojančiuose katiluose, šikšnosparniai ir vaiduokliai skraido pro mėnulį, o rudens lapai sukasi kiekviename ekrane. Helovino aukšte laukia 8 baisingi paveikslai – nuo juodojo katino ir raganos skrybėlės iki namo su vaiduokliais ir milžiniško Kunijoši skeleto. Muzikos lentynoje groja penkios Helovino plokštelės, o užbaigus aukštą Pix persirengia moliūgo žibintu.",
-   "ev_update": "Dešimt milžiniškų paveikslų",
-   "evText_update": "Garsūs paveikslai iš tūkstančių kubelių dabar kabo kiekviename muziejaus aukšte: van Gogo „Vilkdalgiai“, Hokusai audra po Fudži kalnu, Diurerio jaunas kiškis ir kiti, kiekvienas iš maždaug 5 000–20 000 kubelių. Spalvink juos dalis po dalies, bet kokia tvarka, ir žiūrėk, kaip visas paveikslas vėl susideda greitintame vaizdo įraše.",
-   "evDress_halloween": "Visas žaidimas pasipuošia Helovinui: kiekviename ekrane – savi moliūgai, šikšnosparniai ir voratinkliai, prie meniu raganos verda nuovirus ir skraido pro mėnulį, o iš viršaus sklando rudens lapai."
+   "ev_christmas": "Kalėdos muziejuje!",
+   "evText_christmas": "Iki vasario 20 d. kiekviename ekrane sninga, o kalėdinis aukštas slepia 22 žiemos paveikslus ir 6 milžiniškas drobes, nuo apsnigto namelio iki Monė „Šarkos“. Muzikos lentynoje groja šešios žiemos plokštelės.\n\n🎁 NAUJIENA: DOVANŲ KUBELIAI\nTavęs laukia trys dovanų kubeliai: vienas kas 4 valandas, vienas kasdien ir retas lobis kiekvieną savaitę, su monetomis, raktais, kubelių skinais, plokštelėmis ir kostiumais Pix: Burtininkas, Astronautas, Piratas, Bitutė ir Kalėdų Senelis. Tavo pažanga saugoma debesyje.",
+   "ev_update": "Didysis gruodžio atnaujinimas!",
+   "evText_update": "• Trys dovanų kubeliai: kas 4 valandas, kasdien ir retas lobis kas savaitę — atidaryk anksčiau už reklamą\n• Kalėdų aukštas: 22 žiemos paveikslai ir 6 milžiniški paveikslai, iki vasario 20 d.\n• Nauji Pix kostiumai: Burtininkas, Astronautas, Piratas, Bitutė ir Kalėdų Senelis\n• Naujos plokštelės parduotuvėje ir Atsitiktinai; žiema visame muziejuje\n• Tavo pažanga debesyje — ji lieka su tavimi ir naujame telefone"
   },
   "hu": {
    "tagline": "KOCKÁNKÉNT TÁRD FEL A KÉPET",
@@ -3409,11 +3383,10 @@
     "one": "még {n} nap",
     "other": "még {n} nap"
    },
-   "ev_halloween": "Halloween a múzeumban!",
-   "evText_halloween": "November 30-ig az egész múzeum ünnepel: boszorkányok főzik bájitalaikat bugyborékoló üstökben, denevérek és szellemek repülnek el a hold előtt, az őszi falevelek pedig minden képernyőn kavarognak. A Halloween-emeleten 8 hátborzongató kép vár, a fekete macskától és a boszorkánykalaptól a kísértetházig és Kunijosi hatalmas csontvázáig. A zenepolcon öt halloweeni lemez szól, az emelet befejezésével pedig Pix töklámpásnak öltözik.",
-   "ev_update": "Tíz óriásvászon",
-   "evText_update": "Több ezer kockából álló híres festmények lógnak mostantól a múzeum minden emeletén: Van Gogh Íriszei, Hokuszai vihara a Fuji alatt, Dürer fiatal nyula és még sok más, egyenként nagyjából 5000–20 000 kockából. Színezd ki őket részenként, tetszőleges sorrendben, és nézd, ahogy az egész festmény gyorsított felvételen újra összeáll.",
-   "evDress_halloween": "A teljes játék Halloweenre öltözik: minden képernyőn saját tökök, denevérek és pókhálók vannak, a boszorkányok a menü mellett főzik a bájitalaikat, és átrepülnek a holdon, az őszi levelek pedig lassan hullanak."
+   "ev_christmas": "Karácsony a múzeumban!",
+   "evText_christmas": "Február 20-ig minden képernyőn hull a hó, a karácsonyi emelet pedig 22 téli képet és 6 óriási vásznat rejt, a behavazott kunyhótól Monet „A szarka” című festményéig. A zenepolcon hat téli lemez szól.\n\n🎁 ÚJDONSÁG: AJÁNDÉKKOCKÁK\nHárom ajándékkocka vár rád: egy minden 4 órában, egy minden nap, és egy ritka kincs minden héten, érmékkel, kulcsokkal, kockaskinekkel, lemezekkel és jelmezekkel Pixnek: Varázsló, Űrhajós, Kalóz, Méhecske és Mikulás. A haladásod a felhőben tárolódik.",
+   "ev_update": "A nagy decemberi frissítés!",
+   "evText_update": "• Három ajándékkocka: 4 óránként, naponta és hetente egy ritka kincs — nyisd ki korábban egy reklámért\n• A karácsonyi emelet: 22 téli kép és 6 óriásvászon, február 20-ig\n• Új jelmezek Pixnek: Varázsló, Űrhajós, Kalóz, Méhecske és Mikulás\n• Új lemezek a boltban és Véletlenszerű; tél az egész múzeumban\n• A haladásod a felhőben — új telefonon is megmarad"
   },
   "nl": {
    "tagline": "ONTHUL HET PLAATJE MET BLOKJES",
@@ -3450,11 +3423,10 @@
     "one": "nog {n} dag",
     "other": "nog {n} dagen"
    },
-   "ev_halloween": "Halloween in het museum!",
-   "evText_halloween": "Tot 30 november viert het hele museum feest: heksen brouwen toverdrankjes in borrelende ketels, vleermuizen en spoken vliegen langs de maan en herfstbladeren dwarrelen over elk scherm. De Halloween-verdieping telt 8 griezelige plaatjes, van een zwarte kat en een heksenhoed tot een spookhuis en het gigantische skelet van Kuniyoshi. Vijf Halloween-platen draaien op de muziekplank, en als je de verdieping afrondt, verkleedt Pix zich als pompoenlantaarn.",
-   "ev_update": "Tien reuzendoeken",
-   "evText_update": "Beroemde schilderijen van duizenden kubussen hangen nu op elke verdieping van het museum: de Irissen van Van Gogh, Hokusai's storm onder de Fuji, Dürers jonge haas en meer, elk van ongeveer 5.000 tot 20.000 kubussen. Schilder ze deel voor deel, in elke volgorde, en zie het hele schilderij weer samenkomen in een time-lapse.",
-   "evDress_halloween": "Het hele spel verkleedt zich voor Halloween: elk scherm krijgt zijn eigen pompoenen, vleermuizen en spinnenwebben, heksen brouwen drankjes naast het menu en vliegen langs de maan, en herfstbladeren dwarrelen naar beneden."
+   "ev_christmas": "Kerst in het museum!",
+   "evText_christmas": "Tot 20 februari sneeuwt het op elk scherm, en de kerstverdieping telt 22 winterse afbeeldingen en 6 gigantische doeken, van een besneeuwd huisje tot Monets “De ekster”. Zes winterplaten spelen in het muziekrek.\n\n🎁 NIEUW: CADEAUKUBUSSEN\nDrie cadeaukubussen wachten op je: een elke 4 uur, een elke dag en elke week een zeldzame schat, met munten, sleutels, kubusskins, platen en kostuums voor Pix: Tovenaar, Astronaut, Piraat, Bijtje en Kerstman. Je voortgang wordt in de cloud bewaard.",
+   "ev_update": "De grote decemberupdate!",
+   "evText_update": "• Drie cadeaukubussen: elke 4 uur, elke dag en elke week een zeldzame schat — open ze eerder met een advertentie\n• De kerstverdieping: 22 winterschilderijen en 6 reuzendoeken, tot 20 februari\n• Nieuwe kostuums voor Pix: Tovenaar, Astronaut, Piraat, Bijtje en Kerstman\n• Nieuwe platen in de winkel en Shuffle; winter in het hele museum\n• Je voortgang in de cloud — die blijft bij je op een nieuwe telefoon"
   },
   "nb": {
    "tagline": "AVDEKK BILDET KUBE FOR KUBE",
@@ -3491,11 +3463,10 @@
     "one": "{n} dag igjen",
     "other": "{n} dager igjen"
    },
-   "ev_halloween": "Halloween på museet!",
-   "evText_halloween": "Til og med 30. november feirer hele museet: hekser brygger eliksirer i boblende kjeler, flaggermus og spøkelser flyr forbi månen, og høstblader virvler over alle skjermer. Halloween-etasjen rommer 8 uhyggelige bilder, fra en svart katt og en heksehatt til et hjemsøkt hus og Kuniyoshis kjempestore skjelett. Fem Halloween-plater spilles på musikkhyllen, og når du fullfører etasjen, kler Pix seg ut som en gresskarlykt.",
-   "ev_update": "Ti kjempelerreter",
-   "evText_update": "Kjente malerier av tusenvis av kuber henger nå i hver etasje i museet: Van Goghs Iris, Hokusais storm under Fuji, Dürers unge hare og flere, hver på omtrent 5 000 til 20 000 kuber. Mal dem del for del, i hvilken som helst rekkefølge, og se hele maleriet settes sammen igjen i en timelapse.",
-   "evDress_halloween": "Hele spillet kler seg ut til Halloween: hver skjerm får sine egne gresskar, flaggermus og spindelvev, hekser brygger trylledrikker ved menyen og flyr over månen, og høstløv svever ned."
+   "ev_christmas": "Jul på museet!",
+   "evText_christmas": "Til 20. februar faller det snø på hver skjerm, og juleetasjen rommer 22 vinterbilder og 6 kjempelerreter, fra en snødekt hytte til Monets «Skjæra». Seks vinterplater spilles i musikkhyllen.\n\n🎁 NYTT: GAVEKUBER\nTre gavekuber venter på deg: én hver 4. time, én hver dag og en sjelden skatt hver uke, med mynter, nøkler, kubeskins, plater og kostymer til Pix: Trollmann, Astronaut, Pirat, Lille bie og Julenissen. Fremgangen din lagres i skyen.",
+   "ev_update": "Den store desemberoppdateringen!",
+   "evText_update": "• Tre gaveterninger: hver 4. time, hver dag og en sjelden skatt hver uke — åpne dem tidligere med en reklame\n• Juleetasjen: 22 vinterbilder og 6 kjempelerret, til 20. februar\n• Nye kostymer til Pix: Trollmann, Astronaut, Pirat, Lille bie og Julenissen\n• Nye plater i butikken og Tilfeldig; vinter i hele museet\n• Fremgangen din i skyen — den følger med til en ny telefon"
   },
   "uz": {
    "tagline": "RASMNI KUBMA-KUB OCH",
@@ -3532,11 +3503,10 @@
     "one": "{n} kun qoldi",
     "other": "{n} kun qoldi"
    },
-   "ev_halloween": "Muzeyda Xellouin!",
-   "evText_halloween": "30-noyabrgacha Xellouin qavati ochiq: qora mushuk va jodugar shlyapasidan tortib arvohlar uyi va Kuniyosining ulkan skeletigacha 8 ta qoʻrqinchli rasm. Butun muzey bayramga bezanadi, Xellouin valsi yozuvlarga qoʻshiladi, qavatni tugatish esa Pixni qovoq-chiroqqa aylantiradi.",
-   "ev_update": "Oʻnta ulkan kanvas",
-   "evText_update": "Minglab kubdan yasalgan mashhur rasmlar endi muzeyning har bir qavatida osilib turibdi: Van Gogning «Irislar»i, Xokusayning Fudzi togʻi ostidagi boʻroni, Dyurerning yosh quyoni va boshqalar, har biri taxminan 5 000–20 000 kubdan iborat. Ularni istalgan tartibda qism-qism boʻya va butun rasm taymlapsda qayta qanday yigʻilishini tomosha qil.",
-   "evDress_halloween": "Butun oʻyin Xellouinga bezanadi: har bir ekranda oʻz qovoqlari, koʻrshapalaklari va oʻrgimchak toʻrlari bor, jodugarlar menyu yonida iksir qaynatib, oy oldidan uchib oʻtadi, kuz barglari esa sekin toʻkiladi."
+   "ev_christmas": "Muzeyda Rojdestvo!",
+   "evText_christmas": "20-fevralgacha har bir ekranda qor yogʻadi, Rojdestvo qavatida esa 22 ta qishki rasm va 6 ta ulkan kanvas bor — qorli kulbadan Monening «Zagʻizgʻon» asarigacha. Musiqa javonida oltita qishki plastinka chalinadi.\n\n🎁 YANGI: SOVGʻA KUBLARI\nSeni uchta sovgʻa kubi kutmoqda: har 4 soatda bittadan, har kuni bittadan va har hafta noyob xazina — tangalar, kalitlar, kub terilari, plastinkalar va Pix uchun yangi kostyumlar bilan: Sehrgar, Astronavt, Qaroqchi, Asalari va Santa. Yutuqlaring bulutda saqlanadi.",
+   "ev_update": "Katta dekabr yangilanishi!",
+   "evText_update": "• Uchta sovgʻa kubi: har 4 soatda, har kuni va har hafta noyob xazina — reklama evaziga erta ochish mumkin\n• Rojdestvo qavati: 22 ta qishki rasm va 6 ta ulkan kanvas, 20-fevralgacha\n• Pix uchun yangi kostyumlar: Sehrgar, Astronavt, Qaroqchi, Asalari va Santa\n• Doʻkonda yangi plastinkalar va Aralashtirish; butun muzey qishda\n• Yutuqlaring bulutda — yangi telefonda ham saqlanadi"
   },
   "pl": {
    "tagline": "ODKRYJ OBRAZ KOSTKA PO KOSTCE",
@@ -3581,11 +3551,10 @@
     "many": "jeszcze {n} dni",
     "other": "jeszcze {n} dnia"
    },
-   "ev_halloween": "Halloween w muzeum!",
-   "evText_halloween": "Do 30 listopada całe muzeum świętuje: czarownice warzą eliksiry w bulgoczących kotłach, nietoperze i duchy przelatują obok księżyca, a jesienne liście wirują na każdym ekranie. Na piętrze Halloween czeka 8 upiornych obrazów, od czarnego kota i kapelusza czarownicy po nawiedzony dom i ogromny szkielet Kuniyoshiego. Pięć halloweenowych płyt gra na muzycznej półce, a po ukończeniu piętra Pix przebiera się za dyniową latarnię.",
-   "ev_update": "Dziesięć wielkich płócien",
-   "evText_update": "Słynne obrazy z tysięcy kostek wiszą teraz na każdym piętrze muzeum: Irysy van Gogha, burza pod górą Fuji Hokusaia, młody zając Dürera i inne, po około 5000–20 000 kostek każdy. Maluj je część po części, w dowolnej kolejności, i patrz, jak cały obraz składa się na nowo w przyspieszonym filmie.",
-   "evDress_halloween": "Cała gra przebiera się na Halloween: na każdym ekranie są własne dynie, nietoperze i pajęczyny, czarownice warzą eliksiry przy menu i latają na tle księżyca, a jesienne liście wirują w powietrzu."
+   "ev_christmas": "Boże Narodzenie w muzeum!",
+   "evText_christmas": "Do 20 lutego na każdym ekranie pada śnieg, a świąteczne piętro skrywa 22 zimowe obrazy i 6 gigantycznych płócien, od zaśnieżonej chatki po „Srokę” Moneta. Sześć zimowych płyt gra na półce z muzyką.\n\n🎁 NOWOŚĆ: KOSTKI Z PREZENTAMI\nCzekają na ciebie trzy kostki z prezentami: jedna co 4 godziny, jedna codziennie i rzadki skarb co tydzień, a w nich monety, klucze, skórki kostek, płyty i kostiumy dla Pixa: Czarodziej, Astronauta, Pirat, Pszczółka i Mikołaj. Twój postęp jest zapisywany w chmurze.",
+   "ev_update": "Wielka grudniowa aktualizacja!",
+   "evText_update": "• Trzy prezentowe kostki: co 4 godziny, codziennie i rzadki skarb co tydzień — otwórz je wcześniej za reklamę\n• Piętro Bożego Narodzenia: 22 zimowe obrazy i 6 wielkich płócien, do 20 lutego\n• Nowe stroje dla Pixa: Czarodziej, Astronauta, Pirat, Pszczółka i Mikołaj\n• Nowe płyty w sklepie i Losowo; zima w całym muzeum\n• Twój postęp w chmurze — zostanie z tobą na nowym telefonie"
   },
   "pt": {
    "tagline": "REVELE A IMAGEM CUBO A CUBO",
@@ -3623,11 +3592,10 @@
     "many": "faltam {n} dias",
     "other": "faltam {n} dias"
    },
-   "ev_halloween": "Halloween no museu!",
-   "evText_halloween": "Até 30 de novembro, o museu inteiro está em festa: bruxas preparam poções em caldeirões borbulhantes, morcegos e fantasmas voam diante da lua e folhas de outono rodopiam em todas as telas. O andar de Halloween reúne 8 quadros assustadores, do gato preto e do chapéu de bruxa à casa assombrada e ao esqueleto gigante de Kuniyoshi. Cinco discos de Halloween tocam na estante de música e, ao terminar o andar, Pix vira uma abóbora de Halloween.",
-   "ev_update": "Dez telas gigantes",
-   "evText_update": "Quadros famosos feitos de milhares de cubos agora ficam em cada andar do museu: os Lírios de Van Gogh, a tempestade sob o monte Fuji de Hokusai, a lebre jovem de Dürer e mais, com cerca de 5.000 a 20.000 cubos cada. Pinte-os parte por parte, em qualquer ordem, e veja o quadro inteiro se formar de novo em um time-lapse.",
-   "evDress_halloween": "O jogo inteiro se veste para o Halloween: cada tela ganha suas próprias abóboras, morcegos e teias de aranha, as bruxas preparam poções ao lado do menu e voam diante da lua, e folhas de outono caem flutuando."
+   "ev_christmas": "Natal no museu!",
+   "evText_christmas": "Até 20 de fevereiro, neva em todas as telas, e o andar de Natal reúne 22 quadros de inverno e 6 telas gigantes, de uma casinha com neve até “A Pega”, de Monet. Seis discos de inverno tocam na estante de música.\n\n🎁 NOVIDADE: CUBOS DE PRESENTE\nTrês cubos de presente esperam por você: um a cada 4 horas, um por dia e um tesouro raro por semana, com moedas, chaves, skins de cubos, discos e fantasias para o Pix: Mago, Astronauta, Pirata, Abelhinha e Papai Noel. Seu progresso fica salvo na nuvem.",
+   "ev_update": "A grande atualização de dezembro!",
+   "evText_update": "• Três cubos de presente: a cada 4 horas, todo dia e um tesouro raro toda semana — abra antes com um anúncio\n• O andar do Natal: 22 quadros de inverno e 6 telas gigantes, até 20 de fevereiro\n• Novas fantasias para o Pix: Mago, Astronauta, Pirata, Abelhinha e Papai Noel\n• Novos discos na loja e Aleatório; inverno em todo o museu\n• Seu progresso na nuvem — ele fica com você em um celular novo"
   },
   "ro": {
    "tagline": "DEZVĂLUIE TABLOUL CUB CU CUB",
@@ -3668,11 +3636,10 @@
     "few": "încă {n} zile",
     "other": "încă {n} de zile"
    },
-   "ev_halloween": "Halloween la muzeu!",
-   "evText_halloween": "Până pe 30 noiembrie, tot muzeul sărbătorește: vrăjitoarele pregătesc poțiuni în căldări clocotite, liliecii și fantomele zboară pe lângă lună, iar frunzele de toamnă se rotesc pe fiecare ecran. Etajul Halloween adună 8 imagini înfricoșătoare, de la pisica neagră și pălăria de vrăjitoare până la casa bântuită și scheletul uriaș al lui Kuniyoshi. Cinci discuri de Halloween cântă pe raftul de muzică, iar când termini etajul, Pix se costumează în felinar de dovleac.",
-   "ev_update": "Zece pânze uriașe",
-   "evText_update": "Tablouri celebre făcute din mii de cuburi atârnă acum la fiecare etaj al muzeului: Irișii lui Van Gogh, furtuna de sub Fuji a lui Hokusai, iepurele tânăr al lui Dürer și altele, fiecare din aproximativ 5.000–20.000 de cuburi. Colorează-le parte cu parte, în orice ordine, și privește cum întregul tablou se reface într-un time-lapse.",
-   "evDress_halloween": "Tot jocul se îmbracă de Halloween: fiecare ecran are dovlecii, liliecii și pânzele de păianjen ale lui, vrăjitoarele fierb poțiuni lângă meniu și zboară peste lună, iar frunzele de toamnă cad în vârtejuri."
+   "ev_christmas": "Crăciun la muzeu!",
+   "evText_christmas": "Până pe 20 februarie ninge pe fiecare ecran, iar etajul de Crăciun are 22 de imagini de iarnă și 6 pânze uriașe, de la căsuța înzăpezită până la „Cotofana” lui Monet. Șase discuri de iarnă cântă pe raftul de muzică.\n\n🎁 NOU: CUBURI-CADOU\nTrei cuburi-cadou te așteaptă: unul la fiecare 4 ore, unul în fiecare zi și o comoară rară în fiecare săptămână, cu monede, chei, skinuri de cuburi, discuri și costume pentru Pix: Vrăjitor, Astronaut, Pirat, Albinuță și Moș Crăciun. Progresul tău este salvat în cloud.",
+   "ev_update": "Marea actualizare de decembrie!",
+   "evText_update": "• Trei cuburi-cadou: la fiecare 4 ore, în fiecare zi și o comoară rară în fiecare săptămână — deschide-le mai devreme cu o reclamă\n• Etajul Crăciunului: 22 de tablouri de iarnă și 6 pânze uriașe, până pe 20 februarie\n• Costume noi pentru Pix: Vrăjitor, Astronaut, Pirat, Albinuță și Moș Crăciun\n• Discuri noi în magazin și Aleatoriu; iarnă în tot muzeul\n• Progresul tău în nor — rămâne cu tine pe un telefon nou"
   },
   "sq": {
    "tagline": "ZBULO FIGURËN KUB PAS KUBI",
@@ -3709,11 +3676,10 @@
     "one": "Mbetet {n} ditë",
     "other": "Mbeten {n} ditë"
    },
-   "ev_halloween": "Halloween në muze!",
-   "evText_halloween": "Deri më 30 nëntor feston i gjithë muzeu: shtrigat përgatisin pijet magjike në kazanë që valojnë, lakuriqët e natës dhe fantazmat fluturojnë pranë hënës, ndërsa gjethet e vjeshtës vallëzojnë në çdo ekran. Kati i Halloween-it ruan 8 piktura të frikshme, nga macja e zezë dhe kapela e shtrigës te shtëpia me fantazma dhe skeleti gjigant i Kuniyoshit. Në raftin e muzikës luajnë pesë pllaka Halloween dhe kur e përfundon katin, Pix vishet si kungull fenerik.",
-   "ev_update": "Dhjetë telajo gjigante",
-   "evText_update": "Pikturat e famshme të bëra nga mijëra kube tani varen në çdo kat të muzeut: Irizet e Van Gogh-ut, stuhia e Hokusait nën malin Fuji, lepuri i ri i Dürerit dhe të tjera, secila me rreth 5.000 deri në 20.000 kube. Ngjyrosi pjesë-pjesë, sipas çdo radhe, dhe shiko si e gjithë piktura ribashkohet në një time-lapse.",
-   "evDress_halloween": "I gjithë loja vishet për Halloween-in: çdo ekran ka kungujt, lakuriqët e natës dhe rrjetat e merimangës të veta, shtrigat gatuajnë pije magjike pranë menysë dhe fluturojnë para hënës, ndërsa gjethet e vjeshtës bien pa zhurmë."
+   "ev_christmas": "Krishtlindje në muze!",
+   "evText_christmas": "Deri më 20 shkurt bie borë në çdo ekran, dhe kati i Krishtlindjes ka 22 imazhe dimri dhe 6 telajo gjigante, nga kasollja me dëborë te «Laraska» e Monesë. Gjashtë disqe dimri luajnë në raftin e muzikës.\n\n🎁 E RE: KUBE DHURATASH\nTri kube dhuratash të presin: një çdo 4 orë, një çdo ditë dhe një thesar i rrallë çdo javë, me monedha, çelësa, skina kubesh, disqe dhe kostume për Pix: Magjistar, Astronaut, Pirat, Bletëz dhe Babadimri. Përparimi yt ruhet në re.",
+   "ev_update": "Përditësimi i madh i dhjetorit!",
+   "evText_update": "• Tri kube dhuratash: çdo 4 orë, çdo ditë dhe një thesar i rrallë çdo javë — hapi më herët me një reklamë\n• Kati i Krishtlindjes: 22 piktura dimri dhe 6 telajo gjigante, deri më 20 shkurt\n• Kostume të reja për Pix: Magjistar, Astronaut, Pirat, Bletëz dhe Babadimri\n• Disqe të reja në dyqan dhe Rastësisht; dimër në të gjithë muzeun\n• Përparimi yt në re — mbetet me ty në një telefon të ri"
   },
   "sk": {
    "tagline": "ODKRY OBRAZ KOCKU PO KOCKE",
@@ -3758,11 +3724,10 @@
     "many": "ešte {n} dňa",
     "other": "ešte {n} dní"
    },
-   "ev_halloween": "Halloween v múzeu!",
-   "evText_halloween": "Do 30. novembra oslavuje celé múzeum: čarodejnice varia elixíry v bublajúcich kotlíkoch, netopiere a duchovia preletujú okolo mesiaca a jesenné lístie poletuje po každej obrazovke. Halloweensko poschodie ukrýva 8 strašidelných obrazov, od čiernej mačky a klobúka čarodejnice po strašidelný dom a obrovskú kostru od Kunijošiho. Na hudobnej poličke hrá päť halloweenskych platní a po dokončení poschodia sa Pix prezlečie za tekvicový lampión.",
-   "ev_update": "Desať obrích plátien",
-   "evText_update": "Slávne obrazy z tisícov kociek teraz visia na každom poschodí múzea: Van Goghove Kosatce, Hokusaiova búrka pod Fudži, Dürerov mladý zajac a ďalšie, každý z približne 5 000 až 20 000 kociek. Vyfarbuj ich časť po časti, v ľubovoľnom poradí, a sleduj, ako sa celý obraz znova skladá v časozbere.",
-   "evDress_halloween": "Celá hra sa preoblieka na Halloween: každá obrazovka má vlastné tekvice, netopiere a pavučiny, pri menu čarodejnice varia elixíry a lietajú popred mesiac a zhora padá jesenné lístie."
+   "ev_christmas": "Vianoce v múzeu!",
+   "evText_christmas": "Do 20. februára sneží na každej obrazovke a vianočné poschodie ukrýva 22 zimných obrázkov a 6 obrovských plátien, od zasneženej chalúpky po Monetovu „Straku“. Na hudobnej polici hrá šesť zimných platní.\n\n🎁 NOVINKA: DARČEKOVÉ KOCKY\nČakajú na teba tri darčekové kocky: jedna každé 4 hodiny, jedna každý deň a vzácny poklad každý týždeň, s mincami, kľúčmi, skinmi kociek, platňami a kostýmami pre Pixa: Čarodejník, Astronaut, Pirát, Včielka a Santa. Tvoj postup sa ukladá do cloudu.",
+   "ev_update": "Veľká decembrová aktualizácia!",
+   "evText_update": "• Tri darčekové kocky: každé 4 hodiny, každý deň a vzácny poklad každý týždeň — otvor ich skôr za reklamu\n• Vianočné poschodie: 22 zimných obrazov a 6 obrích plátien, do 20. februára\n• Nové kostýmy pre Pixa: Čarodejník, Astronaut, Pirát, Včielka a Santa\n• Nové platne v obchode a Náhodne; zima v celom múzeu\n• Tvoj postup v cloude — zostane s tebou aj na novom telefóne"
   },
   "sl": {
    "tagline": "RAZKRIJ SLIKO KOCKO ZA KOCKO",
@@ -3807,11 +3772,10 @@
     "few": "še {n} dni",
     "other": "še {n} dni"
    },
-   "ev_halloween": "Noč čarovnic v muzeju!",
-   "evText_halloween": "Do 30. novembra praznuje ves muzej: čarovnice kuhajo napoje v brbotajočih kotlih, netopirji in duhovi letijo mimo lune, jesensko listje pa se vrtinči čez vsak zaslon. Nadstropje noči čarovnic skriva 8 srhljivih slik, od črne mačke in čarovniškega klobuka do hiše strahov in orjaškega okostnjaka izpod Kuniyoshijeve roke. Na glasbeni polici igra pet plošč za noč čarovnic, ko dokončaš nadstropje, pa se Pix našemi v bučno svetilko.",
-   "ev_update": "Deset velikanskih platen",
-   "evText_update": "Slavne slike iz tisočih kock zdaj visijo v vsakem nadstropju muzeja: Van Goghove Irisi, Hokusaijeva nevihta pod Fudžijem, Dürerjev mladi zajec in več, vsaka iz približno 5.000 do 20.000 kock. Pobarvaj jih del za delom, v poljubnem vrstnem redu, in glej, kako se vsa slika znova sestavi v časovnem zamiku.",
-   "evDress_halloween": "Cela igra se našemi za noč čarovnic: na vsakem zaslonu so lastne buče, netopirji in pajčevina, ob meniju čarovnice kuhajo napoje in letijo čez luno, od zgoraj pa se spuščajo jesenski listi."
+   "ev_christmas": "Božič v muzeju!",
+   "evText_christmas": "Do 20. februarja sneži na vsakem zaslonu, božično nadstropje pa skriva 22 zimskih slik in 6 orjaških platen, od zasnežene kočke do Monetove »Srake«. Na glasbeni polici igra šest zimskih plošč.\n\n🎁 NOVO: DARILNE KOCKE\nČakajo te tri darilne kocke: ena vsake 4 ure, ena vsak dan in redek zaklad vsak teden, s kovanci, ključi, skini kock, ploščami in kostumi za Pixa: Čarovnik, Astronavt, Pirat, Čebelica in Božiček. Tvoj napredek se shranjuje v oblaku.",
+   "ev_update": "Velika decembrska posodobitev!",
+   "evText_update": "• Tri darilne kocke: vsake 4 ure, vsak dan in redek zaklad vsak teden — odpri jih prej z oglasom\n• Božično nadstropje: 22 zimskih slik in 6 velikanskih platen, do 20. februarja\n• Novi kostumi za Pixa: Čarovnik, Astronavt, Pirat, Čebelica in Božiček\n• Nove plošče v trgovini in Naključno; zima po vsem muzeju\n• Tvoj napredek v oblaku — ostane s tabo tudi na novem telefonu"
   },
   "so": {
    "tagline": "MUUJI SAWIRKA KUUB-KUUB",
@@ -3848,11 +3812,10 @@
     "one": "{n} maalin ayaa dhiman",
     "other": "{n} maalmood ayaa dhiman"
    },
-   "ev_halloween": "Halloween wuxuu yimid matxafka!",
-   "evText_halloween": "Ilaa 30-ka Noofambar, dabaqa Halloween waa furan yahay: 8 sawir oo cabsi leh, laga bilaabo bisad madow iyo koofiyadda saaxiradda ilaa guri jinni lagu sheego iyo lafagurka weyn ee Kuniyoshi. Matxafka oo dhan wuu is-qurxiyaa dabaaldegga, Walsiga bocorka ayaa lagu darayaa rekodhada, dhammaystirka dabaqaana wuxuu Pix ka dhigaa bocor-nal.",
-   "ev_update": "Toban cambaas oo waaweyn",
-   "evText_update": "Sawirro caan ah oo laga sameeyay kumanaan kuub ayaa hadda ka laadlaadsan dabaq kasta oo madxafka ah: Irises ee Van Gogh, duufaantii Hokusai ee hoosta buuraha Fuji, bakaylihii yaraa ee Dürer iyo kuwo kale, mid kastaana wuxuu leeyahay ilaa 5,000 ilaa 20,000 kuub. U midabee qayb-qayb, hab kasta, kuna daawo sawirka oo dhan oo mar kale isku imanaya muuqaal time-lapse ah.",
-   "evDress_halloween": "Ciyaarta oo dhan waxay u labbistaa Halloween: shaashad kastaa waxay leedahay bocorradeeda, fiidmeerradeeda iyo shabagga caarada, saaxiraduna waxay cabitaan ku kariyaan agagaarka menu-ga oo ay hortiisa dayaxa ka duulaan, caleemaha dayrtuna si tartiib ah ayay u dhacaan."
+   "ev_christmas": "Kirismaska matxafka!",
+   "evText_christmas": "Ilaa 20-ka Febraayo, baraf ayaa ka da'a shaashad kasta, dabaqa Kirismaskuna wuxuu hayaa 22 sawir oo jiilaal ah iyo 6 cambaas oo waaweyn, laga bilaabo guri baraf ku dabooshay ilaa Monet “Magpie”. Lix rikoodh oo jiilaal ah ayaa ka ciyaara khaanadda muusikada.\n\n🎁 CUSUB: KUUBKA HADIYADAHA\nSaddex kuub oo hadiyad ah ayaa kuu sugaya: mid 4 saacadood kasta, mid maalin kasta iyo khasnad dhif ah toddobaad kasta, oo ay ku jiraan lacag, furayaal, dhogorta kuubka, rikoodho iyo dhar cusub oo Pix ah: Sixirle, Hawlgalaha Dayax, Budhcad-badeed, Shinni iyo Santa. Horumarkaaga waxa lagu keydiyay daruurta.",
+   "ev_update": "Cusboonaysiinta weyn ee Diseembar!",
+   "evText_update": "• Saddex kuub oo hadiyad ah: 4 saacadood kasta, maalin kasta iyo khasnad dhif ah toddobaad kasta — hore ugu fur xayeysiis\n• Dabaqa Kirismaska: 22 sawir oo jiilaal ah iyo 6 cambaas oo waaweyn, ilaa 20-ka Febraayo\n• Dhar cusub oo Pix ah: Sixirle, Hawlgalaha Dayax, Budhcad-badeed, Shinni iyo Santa\n• Rikoodho cusub oo dukaanka ah, iyo Shuffle; jiilaal madxafka oo dhan\n• Horumarkaaga waxa uu ku jiraa daruurta — wuxuu kula joogaa taleefan cusub"
   },
   "fi": {
    "tagline": "PALJASTA KUVA KUUTIO KERRALLAAN",
@@ -3889,11 +3852,10 @@
     "one": "vielä {n} päivä",
     "other": "vielä {n} päivää"
    },
-   "ev_halloween": "Halloween museossa!",
-   "evText_halloween": "Marraskuun 30. päivään asti koko museo juhlii: noidat keittävät juomia kuplivissa padoissa, lepakot ja aaveet lentävät kuun ohi, ja syksyn lehdet leijailevat jokaisella näytöllä. Halloween-kerroksessa on 8 karmivaa kuvaa mustasta kissasta ja noidan hatusta kummitustaloon ja Kuniyoshin jättimäiseen luurankoon. Musiikkihyllyllä soi viisi Halloween-levyä, ja kun saat kerroksen valmiiksi, Pix pukeutuu kurpitsalyhdyksi.",
-   "ev_update": "Kymmenen jättikangasta",
-   "evText_update": "Tuhansista kuutioista tehdyt kuuluisat maalaukset roikkuvat nyt museon jokaisessa kerroksessa: van Goghin Iirikset, Hokusain myrsky Fuji-vuoren alla, Dürerin nuori jänis ja muita, kukin noin 5 000–20 000 kuutiota. Maalaa ne osa kerrallaan, missä järjestyksessä haluat, ja katso, kuinka koko maalaus kootaan uudelleen aikaviiveenä.",
-   "evDress_halloween": "Koko peli pukeutuu halloweeniksi: jokaisella ruudulla on omat kurpitsansa, lepakkonsa ja hämähäkinverkkonsa, noidat keittävät taikajuomia valikon vieressä ja lentävät kuun poikki, ja syksyn lehdet leijailevat alas."
+   "ev_christmas": "Joulu museossa!",
+   "evText_christmas": "20. helmikuuta asti lunta sataa jokaisella ruudulla, ja joulukerroksessa on 22 talvikuvaa ja 6 jättiläiskangasta, lumisesta mökistä Monet’n ”Harakkaan”. Musiikkihyllyllä soi kuusi talvilevyä.\n\n🎁 UUTTA: LAHJAKUUTIOT\nKolme lahjakuutiota odottaa sinua: yksi 4 tunnin välein, yksi joka päivä ja harvinainen aarre joka viikko, mukana kolikoita, avaimia, kuutioskinejä, levyjä ja asuja Pixille: Velho, Astronautti, Merirosvo, Pikku mehiläinen ja Joulupukki. Edistymisesi tallentuu pilveen.",
+   "ev_update": "Suuri joulukuun päivitys!",
+   "evText_update": "• Kolme lahjakuutiota: 4 tunnin välein, joka päivä ja harvinainen aarre joka viikko — avaa ne aiemmin mainoksella\n• Joulukerros: 22 talvitaulua ja 6 jättikangasta, 20. helmikuuta asti\n• Uusia asuja Pixille: Velho, Astronautti, Merirosvo, Pikku mehiläinen ja Joulupukki\n• Uusia levyjä kaupassa ja Sekoita; talvi koko museossa\n• Edistymisesi pilvessä — se säilyy uudessakin puhelimessa"
   },
   "sv": {
    "tagline": "AVSLÖJA BILDEN KUB FÖR KUB",
@@ -3930,11 +3892,10 @@
     "one": "{n} dag kvar",
     "other": "{n} dagar kvar"
    },
-   "ev_halloween": "Halloween på museet!",
-   "evText_halloween": "Till och med den 30 november firar hela museet: häxor brygger trolldrycker i sjudande kittlar, fladdermöss och spöken flyger förbi månen, och höstlöv virvlar över varje skärm. Halloween-våningen rymmer 8 kusliga bilder, från en svart katt och en häxhatt till ett spökhus och Kuniyoshis jättelika skelett. Fem Halloween-skivor spelas på musikhyllan, och när du klarar våningen klär sig Pix som en pumpalykta.",
-   "ev_update": "Tio jättedukar",
-   "evText_update": "Berömda målningar av tusentals kuber hänger nu på varje våning i museet: Van Goghs Irisar, Hokusais storm under Fuji, Dürers unga hare och fler, var och en på ungefär 5 000 till 20 000 kuber. Måla dem del för del, i valfri ordning, och se hela målningen sättas ihop igen i en timelapse.",
-   "evDress_halloween": "Hela spelet klär ut sig till Halloween: varje skärm får sina egna pumpor, fladdermöss och spindelväv, häxor brygger trolldrycker vid menyn och flyger över månen, och höstlöv singlar ner."
+   "ev_christmas": "Jul på museet!",
+   "evText_christmas": "Till och med 20 februari faller snö på varje skärm, och julvåningen rymmer 22 vinterbilder och 6 jättestora dukar, från en snötäckt stuga till Monets ”Skatan”. Sex vinterskivor spelas på musikhyllan.\n\n🎁 NYTT: PRESENTKUBER\nTre presentkuber väntar på dig: en var 4:e timme, en varje dag och en sällsynt skatt varje vecka, med mynt, nycklar, kubskins, skivor och kostymer till Pix: Trollkarl, Astronaut, Pirat, Lilla biet och Tomten. Dina framsteg sparas i molnet.",
+   "ev_update": "Den stora decemberuppdateringen!",
+   "evText_update": "• Tre presentkuber: var 4:e timme, varje dag och en sällsynt skatt varje vecka — öppna dem tidigare med en annons\n• Julvåningen: 22 vintertavlor och 6 jättedukar, till 20 februari\n• Nya kostymer till Pix: Trollkarl, Astronaut, Pirat, Lilla biet och Tomten\n• Nya skivor i butiken och Blanda; vinter i hela museet\n• Dina framsteg i molnet — de följer med till en ny telefon"
   },
   "vi": {
    "tagline": "HÉ LỘ BỨC TRANH TỪNG KHỐI MỘT",
@@ -3967,11 +3928,10 @@
    "evLeft": {
     "other": "còn {n} ngày"
    },
-   "ev_halloween": "Halloween ở bảo tàng!",
-   "evText_halloween": "Đến hết ngày 30 tháng 11, cả bảo tàng cùng đón lễ: phù thủy nấu thuốc trong những chiếc vạc sôi sùng sục, dơi và bóng ma bay ngang qua mặt trăng, lá thu rơi khắp mọi màn hình. Tầng Halloween có 8 bức tranh rùng rợn, từ chú mèo đen và chiếc mũ phù thủy đến ngôi nhà ma ám và bộ xương khổng lồ của Kuniyoshi. Năm đĩa nhạc Halloween vang lên trên kệ nhạc, và khi hoàn thành tầng này, Pix sẽ hóa trang thành đèn lồng bí ngô.",
-   "ev_update": "Mười tấm tranh khổng lồ",
-   "evText_update": "Những bức tranh nổi tiếng ghép từ hàng nghìn khối lập phương nay treo ở mọi tầng của bảo tàng: Hoa diên vĩ của Van Gogh, cơn bão dưới núi Phú Sĩ của Hokusai, chú thỏ non của Dürer và nhiều hơn nữa, mỗi tranh khoảng 5.000 đến 20.000 khối. Tô từng phần, theo thứ tự bất kỳ, rồi xem cả bức tranh ghép lại trong video tua nhanh.",
-   "evDress_halloween": "Cả trò chơi hóa trang đón Halloween: mỗi màn hình có bí ngô, dơi và mạng nhện riêng, các phù thủy nấu thuốc bên cạnh menu rồi bay ngang vầng trăng, còn lá thu thì nhẹ nhàng rơi xuống."
+   "ev_christmas": "Giáng sinh ở bảo tàng!",
+   "evText_christmas": "Đến 20 tháng 2, tuyết rơi trên mọi màn hình, và tầng Giáng sinh có 22 bức tranh mùa đông cùng 6 khung tranh khổng lồ, từ ngôi nhà gỗ phủ tuyết đến “Chim ác là” của Monet. Sáu đĩa nhạc mùa đông vang lên trên kệ nhạc.\n\n🎁 MỚI: KHỐI QUÀ\nBa khối quà đang chờ bạn: một khối mỗi 4 giờ, một khối mỗi ngày và một kho báu hiếm mỗi tuần, có xu, chìa khóa, skin khối, đĩa nhạc và trang phục cho Pix: Phù thủy, Phi hành gia, Cướp biển, Ong nhỏ và Ông già Noel. Tiến trình của bạn được lưu trên đám mây.",
+   "ev_update": "Bản cập nhật lớn tháng 12!",
+   "evText_update": "• Ba khối quà: mỗi 4 giờ, mỗi ngày và một báu vật hiếm mỗi tuần — xem quảng cáo để mở sớm hơn\n• Tầng Giáng sinh: 22 bức tranh mùa đông và 6 tranh khổng lồ, đến 20 tháng 2\n• Trang phục mới cho Pix: Phù thủy, Phi hành gia, Cướp biển, Ong nhỏ và Ông già Noel\n• Đĩa nhạc mới trong cửa hàng và Ngẫu nhiên; mùa đông khắp bảo tàng\n• Tiến trình của bạn trên đám mây — theo bạn sang điện thoại mới"
   },
   "tr": {
    "tagline": "RESMİ KÜP KÜP ORTAYA ÇIKAR",
@@ -4008,11 +3968,10 @@
     "one": "{n} gün kaldı",
     "other": "{n} gün kaldı"
    },
-   "ev_halloween": "Müzede Cadılar Bayramı!",
-   "evText_halloween": "30 Kasım’a kadar bütün müze kutlama yapıyor: cadılar kaynayan kazanlarda iksir karıştırıyor, yarasalar ve hayaletler ayın önünden uçuyor, sonbahar yaprakları her ekranda savruluyor. Cadılar Bayramı katında 8 ürkütücü resim var: kara kediden ve cadı şapkasından perili eve ve Kuniyoshi’nin dev iskeletine kadar. Müzik rafında beş Cadılar Bayramı plağı çalıyor ve katı bitirince Pix balkabağı fenerine dönüşüyor.",
-   "ev_update": "On dev tuval",
-   "evText_update": "Binlerce küpten oluşan ünlü tablolar artık müzenin her katında asılı: Van Gogh'un Süsenleri, Hokusai'nin Fuji Dağı altındaki fırtınası, Dürer'in genç tavşanı ve daha fazlası; her biri yaklaşık 5.000 ile 20.000 küp arasında. Onları parça parça, istediğin sırayla boya ve bütün tablonun hızlandırılmış videoda yeniden bir araya geldiğini izle.",
-   "evDress_halloween": "Oyunun tamamı Cadılar Bayramı için süsleniyor: her ekranın kendi balkabakları, yarasaları ve örümcek ağları var, cadılar menünün yanında iksir kaynatıp ayın önünden uçuyor, sonbahar yaprakları da usulca dökülüyor."
+   "ev_christmas": "Müzede Noel!",
+   "evText_christmas": "20 Şubat’a kadar her ekrana kar yağıyor, Noel katında 22 kış resmi ve 6 dev tuval var, karlı kulübeden Monet’nin “Saksağan”ına kadar. Müzik rafında altı kış plağı çalıyor.\n\n🎁 YENİ: HEDİYE KÜPLERİ\nSeni üç hediye küpü bekliyor: biri her 4 saatte, biri her gün, nadir bir hazine de her hafta, içinde madeni paralar, anahtarlar, küp görünümleri, plaklar ve Pix için kostümler: Büyücü, Astronot, Korsan, Arıcık ve Noel Baba. İlerlemen bulutta saklanır.",
+   "ev_update": "Büyük Aralık güncellemesi!",
+   "evText_update": "• Üç hediye küpü: her 4 saatte, her gün ve her hafta nadir bir hazine — reklam izleyerek daha erken aç\n• Noel katı: 22 kış tablosu ve 6 dev tuval, 20 Şubat'a kadar\n• Pix için yeni kostümler: Büyücü, Astronot, Korsan, Arıcık ve Noel Baba\n• Mağazada yeni plaklar ve Karışık çal; müzenin her yerinde kış\n• Buluttaki ilerlemen — yeni telefonda da seninle kalır"
   },
   "tk": {
    "tagline": "SURATY KUBMA-KUB AÇ",
@@ -4049,11 +4008,10 @@
     "one": "{n} gün galdy",
     "other": "{n} gün galdy"
    },
-   "ev_halloween": "Muzeýde Hellowin!",
-   "evText_halloween": "30-njy noýabra çenli Hellowin gaty açyk: gara pişikden we jadygöý şlýapasyndan arwahly öýe we Kuniýoşiniň ägirt uly skeletine çenli 8 gorkunç surat. Muzeýiň hemmesi baýram üçin bezelýär, Hellowin walsy ýazgylara goşulýar, gaty tamamlamak bolsa Pix-i kädi çyrasyna öwürýär.",
-   "ev_update": "On ägirt uly kanwa",
-   "evText_update": "Müňlerçe kubdan ýasalan meşhur suratlar indi muzeýiň her gatynda asylgy dur: Wan Gogyň «Irisleri», Hokusaýyň Fuji dagynyň aşagyndaky tupany, Dýureriň ýaş towşany we başgalar, hersi takmynan 5 000–20 000 kub. Olary islendik tertipde bölek-bölek reňklediň we tutuş suratyň täzeden time-lapse görnüşinde ýygnanyşyny synlaň.",
-   "evDress_halloween": "Bütin oýun Hellowin üçin bezelýär: her ekranyň öz kädileri, ýarganatlary we möjek tory bar, jadygöýler menýunyň ýanynda dermanlar gaýnadyp, aýyň öňünden uçup geçýär, güýz ýapraklary bolsa ýuwaşja dökülýär."
+   "ev_christmas": "Muzeýde Roždestwo!",
+   "evText_christmas": "20-nji fewrala çenli her ekranda gar ýagýar, Roždestwo gatynda bolsa 22 gyşky surat we 6 ägirt uly kanwa bar, garly kümmeden Moneniň «Saksagan» eserine çenli. Altysy gyşky plastinka aýdym-saz tekjesinde çalýar.\n\n🎁 TÄZE: SOWGAT KUBLARY\nÜç sowgat kuby sizi garaşýar: biri her 4 sagatdan, biri her gün we seýrek hazyna her hepde, teňňeler, açarlar, kub örtükleri, plastinkalar we Pix üçin täze eşikler bilen: Jadygöý, Kosmonawt, Derýa garakçysy, Arysy we Santa. Ösüşiňiz bulutda saklanýar.",
+   "ev_update": "Dekabryň uly täzelenmesi!",
+   "evText_update": "• Üç sowgat kuby: her 4 sagatdan, her gün we her hepde seýrek hazyna — reklama bilen ir açyň\n• Roždestwo gaty: 22 gyşky surat we 6 ägirt uly kanwa, 20-nji fewrala çenli\n• Pix üçin täze eşikler: Jadygöý, Kosmonawt, Derýa garakçysy, Arysy we Santa\n• Dükanda täze plastinkalar we Garyş; muzeýiň hemme ýerinde gyş\n• Ösüşiňiz bulutda — täze telefonda hem saklanýar"
   },
   "yo": {
    "tagline": "ṢÍ ÀWÒRÁN PAYÁ KÚBÙ LẸ́YÌN KÚBÙ",
@@ -4086,11 +4044,10 @@
    "evLeft": {
     "other": "Ọjọ́ {n} ló kù"
    },
-   "ev_halloween": "Halloween ní ilé ọnà!",
-   "evText_halloween": "Títí di Oṣù Kọkànlá 30, àjà Halloween wà ní ṣíṣí: àwọn àwòrán ẹ̀rù 8, láti Ológbò Dúdú àti fìlà àjẹ́ dé ilé tí ẹ̀mí ń gbé àti egungun ńlá Kuniyoshi. Gbogbo ilé ọnà ń wọṣọ fún àjọ̀dún, Wáltì Elégédé darapọ̀ mọ́ àwọn àkọsílẹ̀, píparí àjà sì ń mú Pix wọṣọ bí Àtùpà Elégédé.",
-   "ev_update": "Àwọn kànfásì ńlá mẹ́wàá",
-   "evText_update": "Àwọn àwòrán olókìkí tí a fi ẹgbẹẹgbẹ̀rún kúbù ṣe ti wà lórí ògiri gbogbo àjà ilé ìṣọ́ ohun ìṣẹ̀m̀báyé báyìí: Irises Van Gogh, ìjì Hokusai lábẹ́ Òkè Fuji, ehoro ọ̀dọ́ Dürer àti àwọn mìíràn, ọ̀kọ̀ọ̀kan sì ní nǹkan bí kúbù 5,000 sí 20,000. Fi àwọ̀ kùn wọ́n apá lẹ́yìn apá, ní ìlànà èyíkéyìí, kí o sì wo gbogbo àwòrán náà tí ó tún ń parapọ̀ ní time-lapse.",
-   "evDress_halloween": "Gbogbo eré náà ń múra fún Halloween: ojú-ìwé kọ̀ọ̀kan ní elégédé, àdán àti òwú aláǹtakùn tirẹ̀, àwọn àjẹ́ ń se oògùn lẹ́gbẹ̀ẹ́ àtòjọ àṣàyàn wọ́n sì ń fò kọjá òṣùpá, ewé àkókò ìwọ́wé sì ń já bọ̀ díẹ̀díẹ̀."
+   "ev_christmas": "Kérésìmesì ní ilé ọnà!",
+   "evText_christmas": "Títí di ọjọ́ 20 oṣù Kejì, yìnyín ń rọ̀ lórí gbogbo ojú-ìwé, àjà Kérésìmesì sì ní àwòrán òtútù 22 àti kànfásì ńlá 6, láti ilé yìnyín dé “Magpie” ti Monet. Àwọn àwo orin òtútù mẹ́fà ń dún lórí pẹpẹ orin.\n\n🎁 TUNTUN: KÚBÙ Ẹ̀BÙN\nKúbù ẹ̀bùn mẹ́ta ń dúró de ọ: ọ̀kan ní wákàtí mẹ́rin-mẹ́rin, ọ̀kan lójoojúmọ́ àti ìṣúra tó ṣọ̀wọ́n lọ́sọ̀ọ̀sẹ̀, pẹ̀lú owó, kọ́kọ́rọ́, àwọ̀ kúbù, àwo orin àti aṣọ tuntun fún Pix: Oṣó, Awakọ̀ òfuurufú, Ajalèlókun, Oyin àti Santa. A fi ìtẹ̀síwájú rẹ pamọ́ sínú awọsanma.",
+   "ev_update": "Ìmúdàgbà ńlá ti oṣù Kejìlá!",
+   "evText_update": "• Kúbù ẹ̀bùn mẹ́ta: ní wákàtí mẹ́rin-mẹ́rin, lójoojúmọ́ àti ìṣúra tó ṣọ̀wọ́n lọ́sọ̀ọ̀sẹ̀ — ṣí wọn ṣáájú pẹ̀lú ìpolówó\n• Àjà Kérésìmesì: àwòrán òtútù 22 àti kànfásì ńlá 6, títí di ọjọ́ 20 oṣù Kejì\n• Aṣọ tuntun fún Pix: Oṣó, Awakọ̀ òfuurufú, Ajalèlókun, Oyin àti Santa\n• Àwọn àwo orin tuntun nínú ṣọ́ọ̀bù, àti Shuffle; òtútù jákèjádò ilé ìṣọ́\n• Ìtẹ̀síwájú rẹ wà nínú awọsanma — ó wà pẹ̀lú rẹ lórí fóònù tuntun"
   },
   "el": {
    "tagline": "ΑΠΟΚΑΛΥΨΕ ΤΗΝ ΕΙΚΟΝΑ ΚΥΒΟ-ΚΥΒΟ",
@@ -4127,11 +4084,10 @@
     "one": "απομένει {n} μέρα",
     "other": "απομένουν {n} μέρες"
    },
-   "ev_halloween": "Halloween στο μουσείο!",
-   "evText_halloween": "Μέχρι τις 30 Νοεμβρίου γιορτάζει ολόκληρο το μουσείο: οι μάγισσες φτιάχνουν φίλτρα σε καζάνια που κοχλάζουν, νυχτερίδες και φαντάσματα πετούν μπροστά από το φεγγάρι, και τα φθινοπωρινά φύλλα στροβιλίζονται σε κάθε οθόνη. Ο όροφος Halloween κρύβει 8 τρομακτικές εικόνες, από μια μαύρη γάτα και ένα καπέλο μάγισσας μέχρι ένα στοιχειωμένο σπίτι και τον γιγάντιο σκελετό του Κουνιγιόσι. Πέντε δίσκοι Halloween παίζουν στο ράφι της μουσικής, και όταν ολοκληρώσεις τον όροφο, ο Pix ντύνεται κολοκύθα-φανάρι.",
-   "ev_update": "Δέκα γιγάντιοι καμβάδες",
-   "evText_update": "Διάσημοι πίνακες από χιλιάδες κύβους κρέμονται πλέον σε κάθε όροφο του μουσείου: οι Ίριδες του Βαν Γκογκ, η καταιγίδα κάτω από το Φούτζι του Χοκουσάι, ο νεαρός λαγός του Ντύρερ και άλλα, από περίπου 5.000 έως 20.000 κύβους το καθένα. Χρωμάτισέ τα κομμάτι κομμάτι, με όποια σειρά θέλεις, και δες ολόκληρο τον πίνακα να ξαναφτιάχνεται σε time-lapse.",
-   "evDress_halloween": "Ολόκληρο το παιχνίδι ντύνεται για το Halloween: κάθε οθόνη έχει τις δικές της κολοκύθες, νυχτερίδες και ιστούς αράχνης, οι μάγισσες φτιάχνουν φίλτρα δίπλα στο μενού και πετούν μπροστά από το φεγγάρι, και τα φθινοπωρινά φύλλα πέφτουν απαλά."
+   "ev_christmas": "Χριστούγεννα στο μουσείο!",
+   "evText_christmas": "Έως τις 20 Φεβρουαρίου χιονίζει σε κάθε οθόνη και ο χριστουγεννιάτικος όροφος φιλοξενεί 22 χειμερινές εικόνες και 6 γιγάντιους καμβάδες, από το χιονισμένο εξοχικό ως «Η καρακάξα» του Μονέ. Έξι χειμερινοί δίσκοι παίζουν στο ράφι της μουσικής.\n\n🎁 ΝΕΟ: ΚΥΒΟΙ-ΔΩΡΑ\nΤρεις κύβοι-δώρα σε περιμένουν: ένας κάθε 4 ώρες, ένας κάθε μέρα και ένας σπάνιος θησαυρός κάθε εβδομάδα, με νομίσματα, κλειδιά, skins κύβων, δίσκους και κοστούμια για τον Pix: Μάγος, Αστροναύτης, Πειρατής, Μελισσούλα και Άγιος Βασίλης. Η πρόοδός σου αποθηκεύεται στο cloud.",
+   "ev_update": "Η μεγάλη ενημέρωση του Δεκεμβρίου!",
+   "evText_update": "• Τρεις κύβοι-δώρα: κάθε 4 ώρες, κάθε μέρα και ένας σπάνιος θησαυρός κάθε εβδομάδα — άνοιξέ τους νωρίτερα με μια διαφήμιση\n• Ο όροφος των Χριστουγέννων: 22 χειμωνιάτικοι πίνακες και 6 γιγάντιοι καμβάδες, έως τις 20 Φεβρουαρίου\n• Νέες στολές για τον Pix: Μάγος, Αστροναύτης, Πειρατής, Μελισσούλα και Άγιος Βασίλης\n• Νέοι δίσκοι στο κατάστημα και Τυχαία σειρά· χειμώνας σε όλο το μουσείο\n• Η πρόοδός σου στο σύννεφο — μένει μαζί σου και σε νέο τηλέφωνο"
   },
   "be": {
    "tagline": "РАСКРЫЙ КАРЦІНУ КУБІКАМІ",
@@ -4176,11 +4132,10 @@
     "many": "яшчэ {n} дзён",
     "other": "яшчэ {n} дня"
    },
-   "ev_halloween": "Хэлоўін у музеі!",
-   "evText_halloween": "Да 30 лістапада святкуе ўвесь музей: ведзьмы вараць зелле ў бурлівых катлах, лятучыя мышы і прывіды ляцяць міма месяца, а восеньскае лісце кружыцца на кожным экране. На паверсе Хэлоўін чакаюць 8 жахлівых карцін, ад чорнага ката і капелюша ведзьмы да дома з прывідамі і велізарнага шкілета Куніёсі. На музычнай паліцы гучаць пяць хэлоўінскіх кружэлак, а калі завершыш паверх, Pix ператвараецца ў гарбузовы ліхтар.",
-   "ev_update": "Дзесяць велізарных палотнаў",
-   "evText_update": "Знакамітыя карціны з тысяч кубікаў цяпер вісяць на кожным паверсе музея: «Ірысы» Ван Гога, навальніца пад Фудзі Хокусая, малады заяц Дзюрэра і іншыя, прыкладна ад 5 000 да 20 000 кубікаў у кожнай. Размалёўвай іх часткамі, у любым парадку, і глядзі, як уся карціна зноў складаецца ў таймлапсе.",
-   "evDress_halloween": "Уся гульня апранаецца на Хэлоўін: на кожным экране — свае гарбузы, кажаны і павуціна, каля меню ведзьмы вараць зелле і лётаюць на фоне месяца, а зверху кружляе восеньскае лісце."
+   "ev_christmas": "Каляды ў музеі!",
+   "evText_christmas": "Да 20 лютага на кожным экране ідзе снег, а калядны паверх хавае 22 зімовыя карціны і 6 гіганцкіх палотнаў, ад занесенай снегам хаты да «Сарокі» Мане. На музычнай паліцы іграюць шэсць зімовых пласцінак.\n\n🎁 НОВАЕ: КУБІКІ-ПАДАРУНКІ\nЦябе чакаюць тры кубікі-падарункі: адзін кожныя 4 гадзіны, адзін кожны дзень і рэдкі скарб кожны тыдзень, з манетамі, ключамі, скінамі кубікаў, пласцінкамі і строямі для Pix: Чараўнік, Астранаўт, Пірат, Пчолка і Санта-Клаўс. Твой прагрэс захоўваецца ў воблаку.",
+   "ev_update": "Вялікае снежаньскае абнаўленне!",
+   "evText_update": "• Тры кубікі-падарункі: кожныя 4 гадзіны, штодня і рэдкі скарб кожны тыдзень — адкрый іх раней за рэкламу\n• Калядны паверх: 22 зімовыя карціны і 6 вялікіх палотнаў, да 20 лютага\n• Новыя касцюмы для Pix: Чараўнік, Астранаўт, Пірат, Пчолка і Санта-Клаўс\n• Новыя пласцінкі ў краме і Выпадкова; зіма ва ўсім музеі\n• Твой прагрэс у воблаку — застанецца з табой і на новым тэлефоне"
   },
   "bg": {
    "tagline": "РАЗКРИЙ КАРТИНА КУБЧЕ ПО КУБЧЕ",
@@ -4217,11 +4172,10 @@
     "one": "още {n} ден",
     "other": "още {n} дни"
    },
-   "ev_halloween": "Хелоуин в музея!",
-   "evText_halloween": "До 30 ноември целият музей празнува: вещици варят отвари в кипящи котли, прилепи и призраци прелитат край луната, а есенни листа се носят по всеки екран. Етажът Хелоуин крие 8 зловещи картини – от черната котка и шапката на вещица до къщата с духове и гигантския скелет на Кунийоши. На музикалния рафт звучат пет хелоуински плочи, а когато завършиш етажа, Pix се превръща в тиква-фенер.",
-   "ev_update": "Десет гигантски платна",
-   "evText_update": "Известни картини от хиляди кубчета вече красят всеки етаж на музея: «Ириси» на Ван Гог, бурята под Фуджи на Хокусай, младият заек на Дюрер и още, всяка от около 5000 до 20 000 кубчета. Оцветявай ги част по част, в какъвто ред искаш, и гледай как цялата картина се сглобява отново в таймлапс.",
-   "evDress_halloween": "Цялата игра се облича за Хелоуин: на всеки екран има свои тикви, прилепи и паяжини, край менюто вещици варят отвари и летят на фона на луната, а отгоре се носят есенни листа."
+   "ev_christmas": "Коледа в музея!",
+   "evText_christmas": "До 20 февруари вали сняг на всеки екран, а коледният етаж крие 22 зимни картини и 6 гигантски платна, от заснежената къщичка до „Сврака“ на Моне. Шест зимни плочи звучат на музикалния рафт.\n\n🎁 НОВО: КУБЧЕТА-ПОДАРЪЦИ\nТри кубчета-подаръци те очакват: по едно на всеки 4 часа, всеки ден и рядко съкровище всяка седмица, с монети, ключове, скинове за кубчета, плочи и костюми за Pix: Вълшебник, Астронавт, Пират, Пчеличка и Дядо Коледа. Напредъкът ти се запазва в облака.",
+   "ev_update": "Голямата декемврийска актуализация!",
+   "evText_update": "• Три кубчета-подаръци: на всеки 4 часа, всеки ден и рядко съкровище всяка седмица — отвори ги по-рано срещу реклама\n• Коледният етаж: 22 зимни картини и 6 гигантски платна, до 20 февруари\n• Нови костюми за Pix: Вълшебник, Астронавт, Пират, Пчеличка и Дядо Коледа\n• Нови плочи в магазина и Разбъркано; зима в целия музей\n• Твоят напредък в облака — остава с теб и на нов телефон"
   },
   "ky": {
    "tagline": "СҮРӨТТҮ КУБ-КУБ МЕНЕН АЧ",
@@ -4258,11 +4212,10 @@
     "one": "{n} күн калды",
     "other": "{n} күн калды"
    },
-   "ev_halloween": "Музейде Хэллоуин!",
-   "evText_halloween": "30-ноябрга чейин бүт музей майрамдайт: сыйкырчылар кайнап жаткан казандарда дары даярдайт, жарганаттар менен арбактар айдын жанынан учуп өтөт, күзгү жалбырактар ар бир экранда жаайт. Хэллоуин кабатында 8 коркунучтуу сүрөт бар: кара мышык менен жез кемпирдин калпагынан баштап арбактуу үйгө жана Куниёсинин алп скелетине чейин. Музыка текчесинде беш Хэллоуин пластинкасы ойнойт, ал эми кабатты бүтүрсөңүз, Pix ашкабак чырагына айланат.",
-   "ev_update": "Он чоң канва",
-   "evText_update": "Миңдеген кубиктен жасалган белгилүү сүрөттөр эми музейдин ар бир кабатында илинип турат: Ван Гогдун «Ирисалары», Хокусайдын Фудзинин астындагы бороону, Дюрердин жаш коёну жана башкалар, ар бири болжол менен 5 000–20 000 куб. Аларды каалаган тартипте бөлүм-бөлүм боёңуз жана бүтүндөй сүрөт таймлапста кайра кантип чогулганын көрүңүз.",
-   "evDress_halloween": "Бүт оюн Хэллоуинге кийинет: ар бир экранда өз ашкабактары, жарганаттары жана жөргөмүш торлору бар, меню жанында сыйкырчылар дары кайнатып, айдын алдынан учуп өтөт, күзгү жалбырактар болсо акырын төгүлөт."
+   "ev_christmas": "Музейде Рождество!",
+   "evText_christmas": "20-февралга чейин ар бир экранга кар жаайт, ал эми Рождество кабатында 22 кышкы сүрөт жана 6 алп полотно бар: карлуу кепеден Монену «Сагызган» картинасына чейин. Музыка текчесинде алты кышкы пластинка ойнойт.\n\n🎁 ЖАҢЫ: БЕЛЕК КУБДАР\nСизди үч белек куб күтөт: бири ар 4 саат сайын, бири күн сайын, ал сейрек казына ар апта сайын, ичинде тыйындар, ачкычтар, куб скиндери, пластинкалар жана Pix үчүн кийимдер: Сыйкырчы, Космонавт, Каракчы, Бал аарычак жана Санта. Прогрессиңиз булутта сакталат.",
+   "ev_update": "Чоң декабрь жаңыртуусу!",
+   "evText_update": "• Үч белек куб: ар 4 саат сайын, күн сайын жана ар жумада сейрек казына — жарнама көрүп эртерээк ач\n• Рождество кабаты: 22 кышкы сүрөт жана 6 чоң полотно, 20-февралга чейин\n• Pix үчүн жаңы костюмдар: Сыйкырчы, Космонавт, Каракчы, Бал аарычак жана Санта\n• Дүкөндө жаңы пластинкалар жана Аралаш; музейдин баары кышка айланды\n• Булуттагы прогрессиң — жаңы телефондо да сен менен калат"
   },
   "kk": {
    "tagline": "СУРЕТТІ ТЕКШЕЛЕП АШ",
@@ -4299,11 +4252,10 @@
     "one": "{n} күн қалды",
     "other": "{n} күн қалды"
    },
-   "ev_halloween": "Музейде Хэллоуин!",
-   "evText_halloween": "30 қарашаға дейін бүкіл мұражай мереке жасайды: мыстандар қайнап жатқан қазандарда у-шу қайнатады, жарқанаттар мен елестер айдың жанынан ұшып өтеді, ал күзгі жапырақтар әр экранда төгіледі. Хэллоуин қабатында 8 қорқынышты сурет бар: қара мысық пен мыстанның қалпағынан бастап елесті үй мен Куниёсидің алып қаңқасына дейін. Музыка сөресінде бес Хэллоуин пластинкасы ойнайды, ал қабатты аяқтағанда Pix асқабақ шамына айналады.",
-   "ev_update": "Он алып кенеп",
-   "evText_update": "Мыңдаған текшеден жасалған атақты суреттер енді мұражайдың әр қабатында ілулі тұр: Ван Гогтың «Ирислері», Хокусайдың Фудзи астындағы дауылы, Дюрердің жас қояны және тағы басқалар, әрқайсысы шамамен 5 000–20 000 текше. Оларды кез келген ретпен бөлім-бөлім бояңыз да, бүкіл сурет таймлапсте қайта қалай жиналатынын көріңіз.",
-   "evDress_halloween": "Бүкіл ойын Хэллоуинге киінеді: әр экранда өз асқабақтары, жарқанаттары мен өрмекші торлары бар, мәзір жанында сиқыршылар сусын қайнатып, ай алдынан ұшып өтеді, ал күзгі жапырақтар баяу төгіледі."
+   "ev_christmas": "Музейде Рождество!",
+   "evText_christmas": "20 ақпанға дейін әр экранға қар жауады, ал Рождество қабатында 22 қысқы сурет пен 6 алып кенеп бар: қарлы саятшылықтан бастап Моненің «Сауысқан» картинасына дейін. Музыка сөресінде алты қысқы күйтабақ ойнайды.\n\n🎁 ЖАҢА: СЫЙЛЫҚ КУБТАР\nСізді үш сыйлық куб күтеді: бірі әр 4 сағат сайын, бірі күн сайын, ал сирек қазына апта сайын, ішінде тиындар, кілттер, куб скиндері, күйтабақтар және Pix үшін киімдер: Сиқыршы, Ғарышкер, Қарақшы, Ара балақай және Аяз ата. Прогресіңіз бұлтта сақталады.",
+   "ev_update": "Үлкен желтоқсан жаңартуы!",
+   "evText_update": "• Үш сыйлық куб: әр 4 сағат сайын, күн сайын және апта сайын сирек қазына — жарнама үшін ертерек аш\n• Рождество қабаты: 22 қысқы сурет пен 6 алып кенеп, 20 ақпанға дейін\n• Pix үшін жаңа костюмдер: Сиқыршы, Ғарышкер, Қарақшы, Ара балақай және Аяз ата\n• Дүкенде жаңа пластинкалар және Кездейсоқ; бүкіл мұражайда қыс\n• Бұлттағы прогресің — жаңа телефонда да сенімен қалады"
   },
   "mk": {
    "tagline": "ОТКРИЈ ЈА СЛИКАТА КОЦКА ПО КОЦКА",
@@ -4340,11 +4292,10 @@
     "one": "Уште {n} ден",
     "other": "Уште {n} дена"
    },
-   "ev_halloween": "Ноќ на вештерките во музејот!",
-   "evText_halloween": "До 30 ноември слави целиот музеј: вештерките варат напивки во вриени казани, лилјаците и духовите летаат покрај месечината, а есенското лисје се вее на секој екран. Катот Ноќ на вештерките крие 8 страшни слики, од црната мачка и шапката на вештерка до куќата на духови и огромниот скелет на Кунијоши. На музичката полица свират пет плочи за Ноќта на вештерките, а кога ќе го завршиш катот, Pix се претвора во тиква-фенер.",
-   "ev_update": "Десет џиновски платна",
-   "evText_update": "Познати слики од илјадници коцки сега висат на секој кат од музејот: Ирисите на Ван Гог, бурата под Фуџи на Хокусаи, младиот зајак на Дирер и уште многу, секоја од околу 5.000 до 20.000 коцки. Бојадисувај ги дел по дел, по кој било редослед, и гледај како цела слика повторно се склопува во тајмлапс.",
-   "evDress_halloween": "Целата игра се облекува за Ноќта на вештерките: на секој екран има свои тикви, лилјаци и пајажини, покрај менито вештерки варат напитоци и летаат пред месечината, а одозгора паѓа есенско лисје."
+   "ev_christmas": "Божиќ во музејот!",
+   "evText_christmas": "До 20 февруари снег паѓа на секој екран, а божиќниот кат крие 22 зимски слики и 6 џиновски платна, од снежната колиба до „Сврака“ на Моне. Шест зимски плочи свират на музичката полица.\n\n🎁 НОВО: КОЦКИ-ПОДАРОЦИ\nТе чекаат три коцки-подароци: една на секои 4 часа, една секој ден и ретко богатство секоја недела, со монети, клучеви, скинови за коцки, плочи и костуми за Pix: Волшебник, Астронаут, Пират, Пчеличка и Дедо Мраз. Твојот напредок се чува во облакот.",
+   "ev_update": "Големото декемвриско ажурирање!",
+   "evText_update": "• Три коцки-подароци: на секои 4 часа, секој ден и ретко богатство секоја недела — отвори ги порано со реклама\n• Божиќниот кат: 22 зимски слики и 6 гигантски платна, до 20 февруари\n• Нови костуми за Pix: Волшебник, Астронаут, Пират, Пчеличка и Дедо Мраз\n• Нови плочи во продавницата и Случајно; зима во целиот музеј\n• Твојот напредок во облакот — останува со тебе и на нов телефон"
   },
   "mn": {
    "tagline": "ЗУРГИЙГ КУБ КУБААР НЭЭ",
@@ -4381,11 +4332,10 @@
     "one": "{n} өдөр үлдлээ",
     "other": "{n} өдөр үлдлээ"
    },
-   "ev_halloween": "Музейд Хэллоуин боллоо!",
-   "evText_halloween": "11-р сарын 30 хүртэл музей бүхэлдээ баярлаж байна: шулмууд хөөсөрч буй тогоонд ид шидийн ундаа исгэж, сарьсан багваахай, сүнснүүд сарны хажуугаар нисэж, намрын навчис дэлгэц бүрээр бүжиглэнэ. Хэллоуины давхарт хар муур, шуламын малгайгаас эхлээд сүнстэй байшин, Кунийошийн аварга араг яс хүртэл 8 аймшигт зураг хүлээж байна. Хөгжмийн тавиур дээр Хэллоуины таван пянз эгшиглэж, давхрыг дуусгахад Pix хулуун дэнлүү болон хувирна.",
-   "ev_update": "Арван аварга зотон",
-   "evText_update": "Мянга мянган кубээр хийсэн алдартай зургууд одоо музейн давхар бүрт өлгөөтэй байна: Ван Гогийн «Ирис», Хокусайн Фүжи ууландах шуурга, Дюрерийн залуу туулай болон бусад, тус бүр нь ойролцоогоор 5 000–20 000 кубтэй. Тэдгээрийг дурын дарааллаар хэсэг хэсгээр будаж, бүх зураг time-lapse бичлэгээр дахин угсрагдахыг хараарай.",
-   "evDress_halloween": "Бүх тоглоом Хэллоуинд зориулан хувцаслана: дэлгэц бүрт өөрийн гэсэн хулуу, сарьсан багваахай, аалзны тор бий, цэсний дэргэд шулмууд эм чанаж саран дээгүүр нисэж, намрын навчис аяархан унана."
+   "ev_christmas": "Музейд Мэндэлсний баяр!",
+   "evText_christmas": "2-р сарын 20 хүртэл дэлгэц бүр дээр цас орно, Мэндэлсний давхарт өвлийн 22 зураг, 6 аварга зотон байна: цастай овооноос Монегийн «Шаазгай» хүртэл. Хөгжмийн тавиур дээр өвлийн зургаан пянз эгшиглэнэ.\n\n🎁 ШИНЭ: БЭЛЭГ КУБУУД\nГурван бэлэг куб чамайг хүлээж байна: нэг нь 4 цаг тутам, нэг нь өдөр бүр, ховор эрдэнэ нь долоо хоног бүр, дотор нь зоос, түлхүүр, кубын скин, пянз, Pix-ийн хувцас байна: Шидтэн, Сансрын нисгэгч, Далайн дээрэмчин, Зөгийхөн ба Өвлийн өвөө. Таны ахиц үүлэнд хадгалагдана.",
+   "ev_update": "12-р сарын том шинэчлэл!",
+   "evText_update": "• Гурван бэлэг куб: 4 цаг тутамд, өдөр бүр, долоо хоног бүр ховор эрдэнэ — сурталчилгаа үзээд эрт нээ\n• Мэндэлсний баярын давхар: өвлийн 22 зураг, асар том 6 зураг, 2-р сарын 20 хүртэл\n• Pix-ийн шинэ хувцас: Шидтэн, Сансрын нисгэгч, Далайн дээрэмчин, Зөгийхөн ба Өвлийн өвөө\n• Дэлгүүрт шинэ пянзнууд ба Санамсаргүй; музей бүхэлдээ өвөл болжээ\n• Үүл дэх ахиц чинь — шинэ утсан дээр ч чамтай хамт үлдэнэ"
   },
   "sr": {
    "tagline": "ОТКРИЈ СЛИКУ КОЦКУ ПО КОЦКУ",
@@ -4426,11 +4376,10 @@
     "few": "Још {n} дана",
     "other": "Још {n} дана"
    },
-   "ev_halloween": "Ноћ вештица у музеју!",
-   "evText_halloween": "До 30. новембра слави цео музеј: вештице кувају напитке у кључалим казанима, слепи мишеви и духови лете поред месеца, а јесење лишће се вихори на сваком екрану. На спрату Ноћ вештица чека 8 језивих слика, од црне мачке и вештичјег шешира до уклете куће и огромног костура Кунијошија. На музичкој полици свира пет плоча за Ноћ вештица, а када завршиш спрат, Pix се претвара у бундеву-фењер.",
-   "ev_update": "Десет огромних платана",
-   "evText_update": "Познате слике од хиљада коцки сада висе на сваком спрату музеја: Ван Гогови Ириси, Хокусајева олуја испод Фујија, Диреров млади зец и још много тога, свака од отприлике 5.000 до 20.000 коцки. Бој их део по део, било којим редом, и гледај како се цела слика поново склапа у тајм-лапсу.",
-   "evDress_halloween": "Цела игра се облачи за Ноћ вештица: на сваком екрану су своје бундеве, слепи мишеви и паучина, поред менија вештице кувају напитке и лете испред месеца, а одозго се спушта јесење лишће."
+   "ev_christmas": "Божић у музеју!",
+   "evText_christmas": "До 20. фебруара снег пада на сваком екрану, а божићни спрат крије 22 зимске слике и 6 џиновских платна, од залеђене колибе до Монеове „Сврака”. Шест зимских плоча свира на музичкој полици.\n\n🎁 НОВО: ПОКЛОН-КОЦКЕ\nЧекају вас три поклон-коцке: једна на сваких 4 сата, једна сваког дана и ретко благо сваке недеље, са новчићима, кључевима, скинама коцки, плочама и костимима за Pix: Чаробњак, Астронаут, Гусар, Пчелица и Деда Мраз. Ваш напредак се чува у облаку.",
+   "ev_update": "Велико децембарско ажурирање!",
+   "evText_update": "• Три поклон-коцке: свака 4 сата, сваки дан и ретко благо сваке недеље — отвори их раније уз оглас\n• Божићни спрат: 22 зимске слике и 6 огромних платна, до 20. фебруара\n• Нови костими за Pix: Чаробњак, Астронаут, Гусар, Пчелица и Деда Мраз\n• Нове плоче у продавници и Насумично; зима у целом музеју\n• Твој напредак у облаку — остаје с тобом и на новом телефону"
   },
   "tg": {
    "tagline": "РАСМРО КУБИК БА КУБИК КУШО",
@@ -4467,11 +4416,10 @@
     "one": "боз {n} рӯз",
     "other": "боз {n} рӯз"
    },
-   "ev_halloween": "Ҳеллоуин дар музей!",
-   "evText_halloween": "То 30 ноябр ошёнаи Ҳеллоуин кушода аст: 8 расми даҳшатнок, аз гурбаи сиёҳ ва кулоҳи ҷодугар то хонаи арвоҳ ва скелети азими Кунийоши. Тамоми музей барои ид оро меёбад, Валси каду ба сабтҳо ҳамроҳ мешавад ва тамом кардани ошёна Pix-ро ба чароғи каду табдил медиҳад.",
-   "ev_update": "Даҳ матои азими наққошӣ",
-   "evText_update": "Расмҳои машҳур, ки аз ҳазорон кубик сохта шудаанд, акнун дар ҳар ошёнаи осорхона овезонанд: «Савсанҳо»-и Ван Гог, тӯфони Хокусай дар зери кӯҳи Фуҷӣ, харгӯши ҷавони Дюрер ва дигарон, ҳар кадом тақрибан аз 5 000 то 20 000 кубик. Онҳоро ба тартиби дилхоҳ бахшбахш ранг кунед ва бинед, ки тамоми расм дар таймлапс бори дигар ҷамъ мешавад.",
-   "evDress_halloween": "Тамоми бозӣ ба Ҳеллоуин ороиш меёбад: ҳар экран кадуи худ, кӯршапаракҳо ва тори анкабут дорад, ҷодугарон дар назди меню шарбат мепазанд ва аз пеши моҳ парвоз мекунанд, баргҳои тирамоҳӣ бошанд оҳиста мерезанд."
+   "ev_christmas": "Крисмас дар осорхона!",
+   "evText_christmas": "То 20 феврал дар ҳар экран барф меборад, ва ошёнаи Солинав 22 расми зимистона ва 6 матои азим дорад, аз кулбаи барфпӯш то «Акка»-и Моне. Шаш пластинкаи зимистона дар рафи мусиқӣ садо медиҳад.\n\n🎁 НАВ: КУБИКҲОИ ТӮҲФА\nСе кубики тӯҳфа интизори шумост: яке ҳар 4 соат, яке ҳар рӯз ва хазинаи нодир ҳар ҳафта, бо танга, калид, пӯсти кубик, пластинка ва либосҳои нав барои Pix: Ҷодугар, Кайҳоннавард, Роҳзан, Занбӯр ва Санта. Пешрафти шумо дар абр захира мешавад.",
+   "ev_update": "Навсозии бузурги декабр!",
+   "evText_update": "• Се кубики тӯҳфа: ҳар 4 соат, ҳар рӯз ва ҳар ҳафта хазинаи нодир — онҳоро бо реклама барвақтар кушоед\n• Ошёнаи Солинав: 22 расми зимистона ва 6 матои азим, то 20 феврал\n• Либосҳои нав барои Pix: Ҷодугар, Кайҳоннавард, Роҳзан, Занбӯр ва Санта\n• Пластинкаҳои нав дар мағоза ва «Омехта»; зимистон дар тамоми осорхона\n• Пешрафти шумо дар абр — дар телефони нав низ мемонад"
   },
   "uk": {
    "tagline": "РОЗКРИЙ КАРТИНУ КУБИКАМИ",
@@ -4516,11 +4464,10 @@
     "many": "ще {n} днів",
     "other": "ще {n} дня"
    },
-   "ev_halloween": "Хелловін у музеї!",
-   "evText_halloween": "До 30 листопада весь музей святкує: відьми варять зілля в киплячих казанах, кажани й привиди летять повз місяць, а осіннє листя кружляє на кожному екрані. На поверсі Хелловін зібрано 8 моторошних картин: від чорного кота й капелюха відьми до будинку із привидами та велетенського скелета Кунійосі. На музичній полиці грають п’ять хелловінських платівок, а завершений поверх перевдягає Pix у гарбуз-ліхтар.",
-   "ev_update": "Десять велетенських полотен",
-   "evText_update": "На кожному поверсі музею тепер висять відомі картини з тисяч кубиків: «Іриси» Ван Гога, гроза під Фудзі Хокусая, заєць Дюрера та інші — від приблизно 5 000 до 20 000 кубиків кожна. Малюй їх розділами, у будь-якому порядку, а наприкінці вся картина складеться ще раз у таймлапсі.",
-   "evDress_halloween": "Уся гра вбирається на Хелловін: на кожному екрані — свої гарбузи, кажани й павутина, біля меню відьми варять зілля й літають на тлі місяця, а згори кружляє осіннє листя."
+   "ev_christmas": "Різдво в музеї!",
+   "evText_christmas": "До 20 лютого на кожному екрані падає сніг, а на поверсі «Різдво» — 22 зимові картини й 6 велетенських полотен, від засніженої хатинки до «Сороки» Моне. На полиці з платівками — шість зимових мелодій.\n\n🎁 НОВЕ: КУБИКИ-ПОДАРУНКИ\nНа тебе чекають три кубики-подарунки: кожні 4 години, щодня й рідкісний скарб щотижня — монети, ключі, скіни кубиків, платівки й нові костюми для Pix: Чарівник, Астронавт, Пірат, Бджілка й Санта. Прогрес зберігається в хмарі.",
+   "ev_update": "Велике грудневе оновлення!",
+   "evText_update": "• Три кубики-подарунки: кожні 4 години, щодня й рідкісний скарб щотижня — за рекламу можна відкрити раніше\n• Поверх «Різдво»: 22 зимові картини й 6 велетенських полотен — до 20 лютого\n• Нові костюми для Pix: Чарівник, Астронавт, Пірат, Бджілка й Санта\n• Нові платівки в магазині й «Випадково»; зима в усьому музеї\n• Прогрес у хмарі — збережеться й на новому телефоні"
   },
   "ka": {
    "tagline": "გამოაჩინე სურათი კუბ-კუბად",
@@ -4557,11 +4504,10 @@
     "one": "დარჩა {n} დღე",
     "other": "დარჩა {n} დღე"
    },
-   "ev_halloween": "ჰელოუინი მუზეუმში!",
-   "evText_halloween": "30 ნოემბრამდე მთელი მუზეუმი ზეიმობს: ჯადოქრები დუღილით სავსე ქვაბებში წამალს ხარშავენ, ღამურები და მოჩვენებები მთვარის გვერდით დაფრინავენ, შემოდგომის ფოთლები კი ყველა ეკრანზე ტრიალებს. ჰელოუინის სართულზე 8 საშიში სურათია, შავი კატიდან და ჯადოქრის ქუდიდან მოჩვენებებიან სახლამდე და კუნიიოშის უზარმაზარ ჩონჩხამდე. მუსიკის თაროზე ჰელოუინის ხუთი ფირფიტა უკრავს, სართულის დასრულებისას კი Pix გოგრის ფარნად გადაიქცევა.",
-   "ev_update": "ათი უზარმაზარი ტილო",
-   "evText_update": "ათასობით კუბისგან შექმნილი ცნობილი ნახატები ახლა მუზეუმის ყველა სართულზე კიდია: ვან გოგის „ზამბახები“, ჰოკუსაის ქარიშხალი ფუჯის ქვეშ, დიურერის ახალგაზრდა კურდღელი და სხვა, თითოეული დაახლოებით 5 000–20 000 კუბისგან. შეღებე ისინი ნაწილ-ნაწილ, ნებისმიერი თანმიმდევრობით, და უყურე, როგორ იკრიბება მთელი ნახატი ისევ ტაიმლაფსში.",
-   "evDress_halloween": "მთელი თამაში ჰელოუინისთვის რთვება: ყველა ეკრანს თავისი გოგრები, ღამურები და ობობას ქსელები აქვს, მენიუს გვერდით ჯადოქრები წამლებს ხარშავენ და მთვარის წინ დაფრინავენ, შემოდგომის ფოთლები კი ნელა ცვივა."
+   "ev_christmas": "შობა მუზეუმში!",
+   "evText_christmas": "20 თებერვლამდე ყველა ეკრანზე თოვს, ხოლო შობის სართულზე ზამთრის 22 სურათი და 6 გიგანტური ტილოა, თოვლიანი ქოხიდან მონეს «კაჭკაჭამდე». მუსიკის თაროზე ზამთრის ექვსი ფირფიტა უკრავს.\n\n🎁 ახალი: საჩუქრის კუბები\nსამი საჩუქრის კუბი გელოდება: ერთი ყოველ 4 საათში, ერთი ყოველდღე და იშვიათი განძი ყოველ კვირას, მონეტებით, გასაღებებით, კუბის სკინებით, ფირფიტებით და Pix-ის კოსტიუმებით: ჯადოქარი, ასტრონავტი, მეკობრე, ფუტკრუნა და შობა ბაბუა. შენი პროგრესი ინახება ღრუბელში.",
+   "ev_update": "დეკემბრის დიდი განახლება!",
+   "evText_update": "• სამი საჩუქრის კუბი: ყოველ 4 საათში, ყოველდღე და იშვიათი განძი ყოველ კვირას — რეკლამით უფრო ადრე გახსენი\n• საშობაო სართული: 22 ზამთრის ნახატი და 6 გიგანტური ტილო, 20 თებერვლამდე\n• ახალი კოსტიუმები Pix-ისთვის: ჯადოქარი, ასტრონავტი, მეკობრე, ფუტკრუნა და შობა ბაბუა\n• ახალი ფირფიტები მაღაზიაში და არეულად; ზამთარი მთელ მუზეუმში\n• პროგრესი ღრუბელში — ახალ ტელეფონზეც შენთან დარჩება"
   },
   "hy": {
    "tagline": "ՆԿԱՐԸ՝ ԽՈՐԱՆԱՐԴ ԱՌ ԽՈՐԱՆԱՐԴ",
@@ -4598,11 +4544,10 @@
     "one": "{n} օր է մնացել",
     "other": "{n} օր է մնացել"
    },
-   "ev_halloween": "Հելոուին թանգարանում!",
-   "evText_halloween": "Մինչև նոյեմբերի 30-ը ամբողջ թանգարանը տոնում է՝ կախարդները եռացող կաթսաներում դեղ են եփում, չղջիկներն ու ուրվականները թռչում են լուսնի կողքով, իսկ աշնանային տերևները պտտվում են յուրաքանչյուր էկրանին։ Հելոուինի հարկում 8 սարսափազդու նկար կա՝ սև կատվից ու կախարդի գլխարկից մինչև ուրվականների տունն ու Կունիյոշիի հսկա կմախքը։ Երաժշտական դարակում հնչում է Հելոուինի հինգ ձայնապնակ, իսկ հարկն ավարտելիս Pix-ը վերածվում է դդմի լապտերի։",
-   "ev_update": "Տասը հսկա կտավ",
-   "evText_update": "Հազարավոր խորանարդներից կազմված հայտնի նկարները հիմա կախված են թանգարանի յուրաքանչյուր հարկում՝ Վան Գոգի «Իրիսները», Հոկուսայի փոթորիկը Ֆուջիի տակ, Դյուրերի երիտասարդ նապաստակը և ավելին, յուրաքանչյուրը մոտ 5 000–20 000 խորանարդից։ Գունավորիր դրանք մաս առ մաս՝ ցանկացած հերթականությամբ, և դիտիր, թե ինչպես է ամբողջ նկարը նորից հավաքվում թայմլափսով։",
-   "evDress_halloween": "Ամբողջ խաղը հագնվում է Հելոուինի համար. յուրաքանչյուր էկրանին իր դդումներն են, չղջիկները և սարդոստայնները, մենյուի մոտ վհուկները դեղ են եփում և թռչում լուսնի առջևով, իսկ աշնանային տերևները կամաց-կամաց թափվում են."
+   "ev_christmas": "Սուրբ Ծնունդ թանգարանում!",
+   "evText_christmas": "Փետրվարի 20-ը ներառյալ՝ ամեն էկրանին ձյուն է գալիս, իսկ Սուրբ Ծննդյան հարկում ձմեռային 22 նկար և 6 հսկայական կտավ կա՝ ձյունածածկ խրճիթից մինչև Մոնեի «Կաչաղակ»-ը։ Երաժշտության դարակում ձմեռային վեց ձայնապնակ է հնչում։\n\n🎁 ՆՈՐՈՒԹՅՈՒՆ. ՆՎԵՐ-ԽՈՐԱՆԱՐԴՆԵՐ\nԵրեք նվեր-խորանարդ սպասում է քեզ՝ մեկը ամեն 4 ժամը մեկ, մեկը ամեն օր և հազվագյուտ գանձ ամեն շաբաթ՝ մետաղադրամներով, բանալիներով, խորանարդների սքինով, ձայնապնակներով և Pix-ի համար հագուստով: Կախարդ, Տիեզերագնաց, Ծովահեն, Մեղվիկ և Ձմեռ պապ։ Քո առաջընթացը պահվում է ամպում։",
+   "ev_update": "Դեկտեմբերի մեծ թարմացումը!",
+   "evText_update": "• Երեք նվեր-խորանարդ՝ ամեն 4 ժամը մեկ, ամեն օր և հազվագյուտ գանձ ամեն շաբաթ — բացիր ավելի շուտ գովազդի դիմաց\n• Ծննդյան հարկը՝ 22 ձմեռային նկար և 6 հսկա կտավ, մինչև փետրվարի 20-ը\n• Pix-ի նոր տարազներ՝ Կախարդ, Տիեզերագնաց, Ծովահեն, Մեղվիկ և Ձմեռ պապ\n• Նոր ձայնասկավառակներ խանութում և Պատահական՝ ձմեռ ամբողջ թանգարանում\n• Առաջընթացը ամպում — նոր հեռախոսում էլ քեզ հետ կմնա"
   },
   "he": {
    "tagline": "חשפו את התמונה קובייה אחר קובייה",
@@ -4643,11 +4588,10 @@
     "two": "נותרו יומיים",
     "other": "נותרו {n} ימים"
    },
-   "ev_halloween": "הלואין במוזיאון!",
-   "evText_halloween": "עד 30 בנובמבר כל המוזיאון חוגג: מכשפות מבשלות שיקויים בקדרות רותחות, עטלפים ורוחות רפאים עפים על פני הירח, ועלי סתיו מתערבלים בכל מסך. בקומת הלואין מחכים 8 תמונות מצמררות, מחתול שחור וכובע מכשפה ועד בית רדוף רוחות והשלד הענק של קוניושי. על מדף המוזיקה מתנגנים חמישה תקליטי הלואין, ובסיום הקומה Pix מתחפש לפנס דלעת.",
-   "ev_update": "עשרה בדים ענקיים",
-   "evText_update": "ציורים מפורסמים שעשויים אלפי קוביות תלויים עכשיו בכל קומה במוזיאון: האירוסים של ואן גוך, הסערה מתחת להר פוג'י של הוקוסאי, הארנבון הצעיר של דירר ועוד, כל אחד מכ-5,000 עד 20,000 קוביות. צבעו אותם חלק אחר חלק, בכל סדר שתרצו, וצפו בציור כולו מתחבר מחדש בסרטון תזמון מואץ.",
-   "evDress_halloween": "כל המשחק מתחפש להלואין: בכל מסך יש דלעות, עטלפים וקורי עכביש משלו, מכשפות מבשלות שיקויים ליד התפריט וטסות מול הירח, ועלי סתיו יורדים בעדינות."
+   "ev_christmas": "חג המולד במוזיאון!",
+   "evText_christmas": "עד 20 בפברואר יורד שלג בכל מסך, ובקומת חג המולד יש 22 תמונות חורף ו-6 קנבסים ענקיים, מהצריף המושלג ועד «העורבני» של מונה. שישה תקליטי חורף מתנגנים על מדף המוזיקה.\n\n🎁 חדש: קוביות מתנה\nשלוש קוביות מתנה מחכות לך: אחת כל 4 שעות, אחת בכל יום ואוצר נדיר בכל שבוע, עם מטבעות, מפתחות, סקינים לקוביות, תקליטים ותחפושות בשביל Pix: קוסם, אסטרונאוט, פיראט, דבורה קטנה וסנטה. ההתקדמות שלך נשמרת בענן.",
+   "ev_update": "העדכון הגדול של דצמבר!",
+   "evText_update": "• שלוש קוביות מתנה: כל 4 שעות, כל יום ואוצר נדיר כל שבוע — אפשר לפתוח מוקדם יותר תמורת פרסומת\n• קומת חג המולד: 22 תמונות חורף ו-6 קנבסים ענקיים, עד 20 בפברואר\n• תחפושות חדשות ל-Pix: קוסם, אסטרונאוט, פיראט, דבורה קטנה וסנטה\n• תקליטים חדשים בחנות ואקראי; חורף בכל המוזיאון\n• ההתקדמות שלך בענן — נשארת איתך גם בטלפון חדש"
   },
   "ur": {
    "tagline": "کیوب بہ کیوب تصویر ظاہر کرو",
@@ -4684,11 +4628,10 @@
     "one": "{n} دن باقی",
     "other": "{n} دن باقی"
    },
-   "ev_halloween": "میوزیم میں ہیلووین!",
-   "evText_halloween": "30 نومبر تک پورا میوزیم جشن منا رہا ہے: چڑیلیں کھولتے کڑھاؤ میں جادوئی شربت بنا رہی ہیں، چمگادڑیں اور بھوت چاند کے پاس سے اڑ رہے ہیں، اور خزاں کے پتے ہر اسکرین پر بکھر رہے ہیں۔ ہیلووین منزل میں 8 ڈراؤنی تصویریں ہیں: کالی بلی اور چڑیل کی ٹوپی سے لے کر آسیب زدہ گھر اور کونییوشی کے دیوقامت ڈھانچے تک۔ میوزک شیلف پر ہیلووین کے پانچ ریکارڈ بجتے ہیں، اور منزل مکمل کرنے پر Pix جیک او لینٹرن بن جاتا ہے۔",
-   "ev_update": "دس دیو ہیکل کینوس",
-   "evText_update": "ہزاروں کیوب سے بنی مشہور پینٹنگز اب میوزیم کی ہر منزل پر لگی ہیں: وین گوف کے آئرس، ہوکوسائی کا کوہِ فوجی کے نیچے طوفان، ڈیورر کا نوجوان خرگوش اور بہت کچھ، ہر ایک میں تقریباً 5,000 سے 20,000 کیوب۔ انہیں کسی بھی ترتیب سے حصہ حصہ رنگیں اور پوری پینٹنگ کو ٹائم لیپس میں دوبارہ جڑتے دیکھیں۔",
-   "evDress_halloween": "پورا کھیل ہیلووین کے لیے سج جاتا ہے: ہر اسکرین کے اپنے کدو، چمگادڑیں اور مکڑی کے جالے ہیں، جادوگرنیاں مینو کے پاس جوشاندے پکاتی اور چاند کے سامنے سے اڑتی ہیں، اور خزاں کے پتے آہستہ آہستہ گرتے ہیں۔"
+   "ev_christmas": "میوزیم میں کرسمس!",
+   "evText_christmas": "20 فروری تک ہر اسکرین پر برف گرتی ہے، اور کرسمس منزل پر سردیوں کی 22 تصویریں اور 6 بڑے کینوس ہیں، برف سے ڈھکی جھونپڑی سے لے کر مونے کی «کاگ» تک۔ موسیقی کی شیلف پر سردیوں کے چھ ریکارڈ بجتے ہیں۔\n\n🎁 نیا: تحفے کے کیوب\nتین تحفے کے کیوب آپ کے منتظر ہیں: ایک ہر 4 گھنٹے بعد، ایک ہر روز اور ایک نایاب خزانہ ہر ہفتے، جن میں سکے، چابیاں، کیوب اسکن، ریکارڈ اور Pix کے لیے لباس ہیں: جادوگر، خلاباز، بحری قزاق، ننھی مکھی اور سانتا۔ آپ کی پیش رفت کلاؤڈ میں محفوظ ہوتی ہے۔",
+   "ev_update": "دسمبر کا بڑا اپ ڈیٹ!",
+   "evText_update": "• تین تحفے کے کیوب: ہر 4 گھنٹے بعد، ہر دن اور ہر ہفتے ایک نایاب خزانہ — اشتہار دیکھ کر جلدی کھولو\n• کرسمس کی منزل: 22 سردیوں کی تصویریں اور 6 دیو ہیکل کینوس، 20 فروری تک\n• Pix کے نئے لباس: جادوگر، خلاباز، بحری قزاق، ننھی مکھی اور سانتا\n• دکان میں نئے ریکارڈ اور ملا جلا؛ پورے میوزیم میں سردی\n• کلاؤڈ میں پیش رفت — نئے فون پر بھی تمہارے ساتھ رہے گی"
   },
   "ar": {
    "tagline": "اكشف اللوحة مكعبًا بعد مكعب",
@@ -4741,11 +4684,10 @@
     "many": "بقي {n} يومًا",
     "other": "بقي {n} يوم"
    },
-   "ev_halloween": "هالوين في المتحف!",
-   "evText_halloween": "حتى 30 نوفمبر يحتفل المتحف بأكمله: ساحرات يحضّرن الجرعات في أوعية تغلي وتفور، وخفافيش وأشباح تحلّق قرب القمر، وأوراق الخريف تتطاير على كل شاشة. يضم طابق هالوين 8 لوحات مخيفة، من القطة السوداء وقبعة الساحرة إلى البيت المسكون وهيكل كونييوشي العظمي العملاق. وتُعزف على رفّ الموسيقى خمس أسطوانات هالوين، وعند إكمال الطابق يتنكّر Pix في هيئة فانوس يقطين.",
-   "ev_update": "عشر لوحات عملاقة",
-   "evText_update": "تزيّن اليوم لوحات شهيرة مصنوعة من آلاف المكعّبات كل طابق في المتحف: زنابق فان غوخ، وعاصفة هوكوساي تحت جبل فوجي، وأرنب دورر الصغير وغيرها، ويضم كل منها نحو 5000 إلى 20000 مكعّب. لوّنها جزءًا بعد جزء وبأي ترتيب تريد، وشاهد اللوحة كاملة تتجمّع من جديد في فيديو متسارع.",
-   "evDress_halloween": "تتزيّن اللعبة كلها بأجواء هالوين: لكل شاشة يقطينها وخفافيشها وخيوط عناكبها، وتخلط الساحرات الجرعات قرب القائمة وتحلّق أمام القمر، وتتساقط أوراق الخريف برفق."
+   "ev_christmas": "عيد الميلاد في المتحف!",
+   "evText_christmas": "حتى 20 فبراير يتساقط الثلج على كل شاشة، ويضم طابق الميلاد 22 لوحة شتوية و6 لوحات عملاقة، من الكوخ المثلج حتى «العقعق» لمونيه. وتدور ستة أسطوانات شتوية على رف الموسيقى.\n\n🎁 جديد: مكعبات الهدايا\nثلاثة مكعبات هدايا تنتظرك: واحد كل 4 ساعات، وواحد كل يوم، وكنز نادر كل أسبوع، فيها عملات ومفاتيح وأشكال للمكعبات وأسطوانات وأزياء لـ Pix: ساحر ورائد فضاء وقرصان ونحلة صغيرة وبابا نويل. يُحفظ تقدّمك في السحابة.",
+   "ev_update": "التحديث الكبير لشهر ديسمبر!",
+   "evText_update": "• ثلاثة مكعبات هدايا: كل 4 ساعات وكل يوم وكنز نادر كل أسبوع — افتحها أبكر بمشاهدة إعلان\n• طابق الميلاد: 22 لوحة شتوية و6 لوحات عملاقة، حتى 20 فبراير\n• أزياء جديدة لـ Pix: ساحر ورائد فضاء وقرصان ونحلة صغيرة وبابا نويل\n• أسطوانات جديدة في المتجر وعشوائي؛ الشتاء في المتحف كله\n• تقدّمك في السحابة — يبقى معك على هاتف جديد"
   },
   "ps": {
    "tagline": "انځور مکعب په مکعب څرګند کړه",
@@ -4782,11 +4724,10 @@
     "one": "{n} ورځ پاتې ده",
     "other": "{n} ورځې پاتې دي"
    },
-   "ev_halloween": "په موزیم کې هالووین!",
-   "evText_halloween": "تر نومبر 30 پورې د هالووین پوړ پرانیستی دی: 8 ویرونکي انځورونه، له توري پیشو او د کوډګرې خولۍ څخه د ځورېدلي کور او د کونیوشي تر لوی هډوکي‌ډنګر پورې. ټول موزیم د جشن لپاره ځان سينګاروي، د هالووین والس په ریکارډونو کې ورګډېږي، او د پوړ بشپړول Pix د کدو لالټین ته اړوي.",
-   "ev_update": "لس لوی کینوسونه",
-   "evText_update": "مشهورې انځورونه چې له زرګونو مکعبونو جوړ شوي، اوس د موزیم په هر پوړ کې ځړول شوي دي: د وان ګوګ ایرېسونه، د هوکوسای طوفان د فوجي غره لاندې، د دورر ځوان خرګوش او نور، هر یو شاوخوا ۵٬۰۰۰ تر ۲۰٬۰۰۰ مکعبونه. دا په هر ترتیب برخه برخه رنګ کړئ او وګورئ چې ټوله انځور په ټایم‌لپس کې بیا یو ځای کیږي.",
-   "evDress_halloween": "ټوله لوبه د هالووین لپاره سینګارېږي: هر سکرین خپل کدو، خفاشان او د عنکبوت تارونه لري، جادوګرې د مینو ترڅنګ شربتونه پخوي او د سپوږمۍ مخې ته الوځي، او د مني پاڼې ورو ورو ورېږي."
+   "ev_christmas": "په موزیم کې کریسمس!",
+   "evText_christmas": "تر 20 فبرورۍ پورې په هر سکرین کې واوره اوري، او د کرسمس پوړ 22 ژمني انځورونه او 6 لوی کینوسونه لري، له واورین کوټۍ څخه د مونې «زاغي» پورې. شپږ ژمني ریکارډونه د موسیقۍ په المارۍ کې غږیږي.\n\n🎁 نوی: ډالۍ مکعبونه\nدرې ډالۍ مکعبونه ستا انتظار باسي: هر 4 ساعته یو، هره ورځ یو او هره اونۍ یو نادر خزانه، له سکو، کیلیو، د مکعب پوستکو، ریکارډونو او د Pix لپاره له نویو جامو سره: جادوګر، فضانورد، سمندري ډاکو، مچۍ او سانتا. ستا پرمختګ په کلاوډ کې ساتل کیږي.",
+   "ev_update": "د دسمبر لوی تازه کول!",
+   "evText_update": "• درې ډالۍ مکعبونه: هر 4 ساعته، هره ورځ او هره اونۍ یو نادر خزانه — د اعلان په بدل کې یې مخکې خلاص کړه\n• د کرسمس پوړ: 22 ژمني انځورونه او 6 لوی کینوسونه، تر 20 فبرورۍ پورې\n• د Pix لپاره نوي جامې: جادوګر، فضانورد، سمندري ډاکو، مچۍ او سانتا\n• په هټۍ کې نوې ریکارډونه او ګډوډول؛ په ټول موزیم کې ژمی\n• ستا پرمختګ په کلاوډ کې دی — په نوي ټیلیفون کې هم درسره پاتې کیږي"
   },
   "fa": {
    "tagline": "تصویر را مکعب به مکعب آشکار کن",
@@ -4823,11 +4764,10 @@
     "one": "{n} روز مانده",
     "other": "{n} روز مانده"
    },
-   "ev_halloween": "هالووین در موزه!",
-   "evText_halloween": "تا ۳۰ نوامبر تمام موزه جشن گرفته است: جادوگران در دیگ‌های جوشان معجون می‌پزند، خفاش‌ها و ارواح از کنار ماه می‌گذرند و برگ‌های پاییزی روی هر صفحه می‌چرخند. در طبقهٔ هالووین ۸ تصویر ترسناک هست، از گربه سیاه و کلاه جادوگر تا خانه جن‌زده و اسکلت غول‌پیکر کونیوشی. روی قفسهٔ موسیقی پنج صفحهٔ هالووین پخش می‌شود و با تمام کردن طبقه، Pix به فانوس کدو تبدیل می‌شود.",
-   "ev_update": "ده بوم غول‌پیکر",
-   "evText_update": "نقاشی‌های مشهوری که از هزاران مکعب ساخته شده‌اند، حالا در همهٔ طبقه‌های موزه آویخته‌اند: زنبق‌های ون گوگ، طوفان هوکوسای زیر کوه فوجی، خرگوش جوان دورر و بیشتر، هر کدام با حدود ۵٬۰۰۰ تا ۲۰٬۰۰۰ مکعب. آن‌ها را بخش‌به‌بخش و به هر ترتیبی رنگ کن و ببین کل نقاشی در یک تایم‌لپس دوباره کنار هم قرار می‌گیرد.",
-   "evDress_halloween": "کل بازی برای هالووین لباس می‌پوشد: هر صفحه کدوها، خفاش‌ها و تارهای عنکبوت خودش را دارد، جادوگرها کنار منو معجون می‌پزند و جلوی ماه پرواز می‌کنند، و برگ‌های پاییزی آرام فرود می‌آیند."
+   "ev_christmas": "کریسمس در موزه!",
+   "evText_christmas": "تا ۲۰ فوریه روی هر صفحه برف می‌بارد و طبقهٔ کریسمس ۲۲ تصویر زمستانی و ۶ بوم غول‌پیکر دارد، از کلبهٔ برفی تا «زاغی» اثر مونه. شش صفحه‌گرام زمستانی روی قفسهٔ موسیقی پخش می‌شود.\n\n🎁 جدید: مکعب‌های هدیه\nسه مکعب هدیه منتظر توست: یکی هر ۴ ساعت، یکی هر روز و یک گنج کمیاب هر هفته، با سکه، کلید، پوستهٔ مکعب، صفحه‌گرام و لباس برای Pix: جادوگر، فضانورد، دزد دریایی، زنبور کوچولو و بابانوئل. پیشرفت تو در ابر ذخیره می‌شود.",
+   "ev_update": "به‌روزرسانی بزرگ دسامبر!",
+   "evText_update": "• سه مکعب هدیه: هر ۴ ساعت، هر روز و یک گنج کمیاب هر هفته — با دیدن تبلیغ زودتر بازشان کن\n• طبقهٔ کریسمس: 22 تابلوی زمستانی و 6 بوم غول‌پیکر، تا 20 فوریه\n• لباس‌های جدید برای Pix: جادوگر، فضانورد، دزد دریایی، زنبور کوچولو و بابانوئل\n• صفحه‌های جدید در فروشگاه و تصادفی؛ زمستان در سراسر موزه\n• پیشرفتت در ابر — روی گوشی جدید هم با تو می‌ماند"
   },
   "am": {
    "tagline": "ሥዕሉን ኪዩብ በኪዩብ ግለጥ",
@@ -4864,11 +4804,10 @@
     "one": "{n} ቀን ቀርቷል",
     "other": "{n} ቀናት ቀርተዋል"
    },
-   "ev_halloween": "ሃሎዊን በሙዚየሙ!",
-   "evText_halloween": "እስከ ኖቬምበር 30 ድረስ መላው ሙዚየም ያከብራል፦ ጠንቋዮች በሚንተከተክ ድስት ውስጥ መድኃኒት ይጠምቃሉ፣ የሌሊት ወፎችና መናፍስት ከጨረቃ አጠገብ ይበራሉ፣ የመከር ወራት ቅጠሎችም በእያንዳንዱ ማያ ገጽ ላይ ይሽከረከራሉ። የሃሎዊን ፎቅ ከጥቁር ድመትና ከጠንቋይ ኮፍያ እስከ መናፍስት ያሉበት ቤትና የኩኒዮሺ ግዙፍ አጽም ድረስ 8 አስፈሪ ሥዕሎችን ይዟል። በሙዚቃ መደርደሪያው ላይ አምስት የሃሎዊን ዲስኮች ይጫወታሉ፣ ፎቁን ሲጨርሱ ደግሞ Pix የዱባ መብራት ይሆናል።",
-   "ev_update": "አሥር ግዙፍ ሸራዎች",
-   "evText_update": "ከሺዎች ኪዩቦች የተሠሩ ዝነኛ ሥዕሎች አሁን በሙዚየሙ በእያንዳንዱ ፎቅ ላይ ተሰቅለዋል፦ የቫን ጎግ አይሪሶች፣ የሆኩሳይ በፉጂ ተራራ ሥር ያለው ማዕበል፣ የዱሬር ወጣት ጥንቸል እና ሌሎችም፤ እያንዳንዳቸው ወደ 5,000 እስከ 20,000 ኪዩቦች። በፈለጉት ቅደም ተከተል ክፍል በክፍል ቀቡ፣ ሙሉው ሥዕል በጊዜ መዘግየት ቪዲዮ እንደገና ሲሰበሰብ ይመልከቱ።",
-   "evDress_halloween": "መላው ጨዋታ ለሃሎዊን ይለብሳል፦ እያንዳንዱ ማያ ገጽ የራሱ ዱባዎች፣ የሌሊት ወፎችና የሸረሪት ድሮች አሉት፤ ጠንቋዮች ከምናሌው አጠገብ መድኃኒት ይጠምቃሉ፤ በጨረቃ ፊት ይበራሉ፤ የመከር ቅጠሎችም ቀስ ብለው ይወርዳሉ።"
+   "ev_christmas": "በሙዚየሙ ገና!",
+   "evText_christmas": "እስከ የካቲት 20 ድረስ በእያንዳንዱ ማያ ላይ በረዶ ይወርዳል፣ የገና ወለሉም 22 የክረምት ሥዕሎችና 6 ግዙፍ ሸራዎች አሉት፣ ከበረዶ ከተሸፈነ ጎጆ እስከ የሞኔ “አርጓጓ ወፍ” ድረስ። በሙዚቃ መደርደሪያው ላይ ስድስት የክረምት ሸክላዎች ይጫወታሉ።\n\n🎁 አዲስ፦ የስጦታ ኩቦች\nሦስት የስጦታ ኩቦች ይጠብቁዎታል፦ አንዱ በየ4 ሰዓቱ፣ አንዱ በየቀኑ እና ብርቅ ሀብት በየሳምንቱ፣ ሳንቲሞች፣ ቁልፎች፣ የኩብ ቆዳዎች፣ ሸክላዎች እና ለPix ልብሶች ይዘዋል: ጠንቋይ፣ ጠፈርተኛ፣ የባሕር ወንበዴ፣ ትንሿ ንብ እና ሳንታ። እድገትዎ በደመና ውስጥ ይቀመጣል።",
+   "ev_update": "ትልቁ የታኅሣሥ ዝመና!",
+   "evText_update": "• ሦስት የስጦታ ኩቦች፦ በየ4 ሰዓቱ፣ በየቀኑ እና በየሳምንቱ አንድ ብርቅ ሀብት — በማስታወቂያ ቀደም ብለው ይክፈቱ\n• የገና ፎቅ፦ 22 የክረምት ሥዕሎችና 6 ግዙፍ ሸራዎች፣ እስከ የካቲት 20\n• ለPix አዳዲስ ልብሶች፦ ጠንቋይ፣ ጠፈርተኛ፣ የባሕር ወንበዴ፣ ትንሿ ንብ እና ሳንታ\n• በሱቅ ውስጥ አዳዲስ ሸክላዎችና በዘፈቀደ፤ በመላው ሙዚየም ክረምት\n• በደመና ውስጥ ሂደት — በአዲስ ስልክም ከእርስዎ ጋር ይቆያል"
   },
   "ne": {
    "tagline": "क्युब-क्युब गर्दै चित्र खोल",
@@ -4905,11 +4844,10 @@
     "one": "{n} दिन बाँकी",
     "other": "{n} दिन बाँकी"
    },
-   "ev_halloween": "संग्रहालयमा ह्यालोविन!",
-   "evText_halloween": "नोभेम्बर ३० सम्म सिङ्गो संग्रहालयमा उत्सव छ: बोक्सीहरूले उम्लिरहेको कराहीमा जादुई झोल बनाउँछन्, चमेरा र भूतहरू चन्द्रमाको छेउबाट उड्छन्, र शरद ऋतुका पातहरू हरेक स्क्रिनमा घुमिरहन्छन्। ह्यालोविन तलामा कालो बिरालो र बोक्सीको टोपीदेखि भुतहा घर र कुनियोशीको विशाल कंकालसम्म ८ वटा डरलाग्दा चित्र छन्। म्युजिक सेल्फमा पाँचवटा ह्यालोविन रेकर्ड बज्छन्, र तला पूरा गर्दा Pix ज्याक-ओ-ल्यान्टर्न बन्छ।",
-   "ev_update": "दस विशाल क्यानभास",
-   "evText_update": "हजारौं क्युबले बनेका चर्चित चित्रहरू अब संग्रहालयको हरेक तलामा झुण्डिएका छन्: भ्यान गगको आइरिस, होकुसाईको फुजी पर्वतमुनिको आँधी, डुररको जवान खरायो र अरू धेरै, हरेकमा करिब ५,००० देखि २०,००० क्युब। कुनै पनि क्रममा भाग-भाग गरेर रङ भर्नुहोस् र पूरै चित्र टाइम-ल्याप्समा फेरि जोडिएको हेर्नुहोस्।",
-   "evDress_halloween": "पूरै खेल ह्यालोविनका लागि सजिन्छ: हरेक स्क्रिनमा आफ्नै फर्सी, चमेरा र माकुराको जाला छन्, मेनुको छेउमा बोक्सीहरूले काढा बनाउँछन् र चन्द्रमाअगाडि उड्छन्, अनि शरद् ऋतुका पातहरू बिस्तारै झर्छन्।"
+   "ev_christmas": "संग्रहालयमा क्रिसमस!",
+   "evText_christmas": "फेब्रुअरी 20 सम्म हरेक स्क्रिनमा हिउँ पर्छ, र क्रिसमस तलामा जाडोका 22 चित्र र 6 विशाल क्यानभास छन्, हिउँले ढाकिएको कुटीदेखि मोनेको «मगपाई» सम्म। संगीतको दराजमा जाडोका छ वटा रेकर्ड बज्छन्।\n\n🎁 नयाँ: उपहार क्यूब\nतीन उपहार क्यूब तपाईंलाई पर्खिरहेका छन्: एउटा हरेक 4 घण्टामा, एउटा हरेक दिन र एउटा दुर्लभ खजाना हरेक हप्ता, जसमा सिक्का, साँचो, क्यूब स्किन, रेकर्ड र Pix का लागि पोसाक छन्: जादुगर, अन्तरिक्ष यात्री, समुद्री डाँकु, सानो मौरी र सान्ता। तपाईंको प्रगति क्लाउडमा सुरक्षित हुन्छ।",
+   "ev_update": "डिसेम्बरको ठूलो अपडेट!",
+   "evText_update": "• तीन उपहार क्यूब: हरेक 4 घण्टामा, हरेक दिन र हरेक हप्ता एउटा दुर्लभ खजाना — विज्ञापन हेरेर चाँडै खोल\n• क्रिसमसको तल्ला: 22 वटा जाडोका चित्र र 6 वटा विशाल क्यानभास, फेब्रुअरी 20 सम्म\n• Pix का लागि नयाँ पोशाक: जादुगर, अन्तरिक्ष यात्री, समुद्री डाँकु, सानो मौरी र सान्ता\n• पसलमा नयाँ रेकर्ड र मिसाएर बजाऊ; सम्पूर्ण संग्रहालयमा जाडो\n• क्लाउडमा प्रगति — नयाँ फोनमा पनि तिम्रै साथमा रहन्छ"
   },
   "mr": {
    "tagline": "क्यूब-क्यूबने चित्र उलगड",
@@ -4946,11 +4884,10 @@
     "one": "{n} दिवस बाकी",
     "other": "{n} दिवस बाकी"
    },
-   "ev_halloween": "संग्रहालयात हॅलोवीन!",
-   "evText_halloween": "३० नोव्हेंबरपर्यंत संपूर्ण संग्रहालय सण साजरा करत आहे: चेटकिणी उकळत्या कढईत जादूची औषधे बनवतात, वटवाघळे आणि भुते चंद्राजवळून उडतात, आणि शरद ऋतूतील पाने प्रत्येक स्क्रीनवर फिरत राहतात. हॅलोवीन मजल्यावर काळी मांजर आणि चेटकिणीची टोपी ते झपाटलेले घर आणि कुनियोशीचा अवाढव्य सांगाडा अशी ८ भीतीदायक चित्रे आहेत. म्युझिक शेल्फवर पाच हॅलोवीन रेकॉर्ड्स वाजतात आणि मजला पूर्ण केल्यावर Pix जॅक-ओ-लँटर्न बनतो.",
-   "ev_update": "दहा महाकाय कॅनव्हास",
-   "evText_update": "हजारो क्यूबपासून बनलेली प्रसिद्ध चित्रे आता संग्रहालयाच्या प्रत्येक मजल्यावर लावलेली आहेत: व्हॅन गॉगची आयरिस, होकुसाईचे फुजी पर्वताखालील वादळ, ड्युररचा तरुण ससा आणि बरेच काही, प्रत्येकी सुमारे 5,000 ते 20,000 क्यूब. त्यांना कोणत्याही क्रमाने भाग भाग करून रंगवा आणि संपूर्ण चित्र टाइम-लॅप्समध्ये पुन्हा जुळताना पहा.",
-   "evDress_halloween": "संपूर्ण खेळ हॅलोवीनसाठी सजतो: प्रत्येक स्क्रीनवर स्वतःचे भोपळे, वटवाघळे आणि कोळीष्टके आहेत, मेनूजवळ चेटकिणी काढा बनवतात आणि चंद्रासमोरून उडतात, आणि शरद ऋतूची पाने हळूच खाली येतात."
+   "ev_christmas": "संग्रहालयात ख्रिसमस!",
+   "evText_christmas": "20 फेब्रुवारीपर्यंत प्रत्येक स्क्रीनवर बर्फ पडतो, आणि ख्रिसमस मजल्यावर हिवाळ्यातील 22 चित्रे आणि 6 अवाढव्य कॅनव्हास आहेत, बर्फाच्छादित झोपडीपासून मोनेच्या «मॅगपाय»पर्यंत. संगीताच्या कपाटात हिवाळ्यातील सहा रेकॉर्ड वाजतात.\n\n🎁 नवीन: भेट-क्यूब\nतीन भेट-क्यूब तुमची वाट पाहत आहेत: एक दर 4 तासांनी, एक रोज आणि एक दुर्मिळ खजिना दर आठवड्याला, ज्यांत नाणी, चाव्या, क्यूब स्किन, रेकॉर्ड आणि Pix साठी पोशाख आहेत: जादूगार, अंतराळवीर, समुद्री चाचा, छोटी मधमाशी आणि सांता. तुमची प्रगती क्लाउडमध्ये सेव्ह होते.",
+   "ev_update": "डिसेंबरचे मोठे अपडेट!",
+   "evText_update": "• तीन भेट-क्यूब: दर 4 तासांनी, रोज आणि दर आठवड्याला एक दुर्मिळ खजिना — जाहिरात पाहून लवकर उघड\n• ख्रिसमसचा मजला: 22 हिवाळी चित्रे आणि 6 महाकाय कॅनव्हास, 20 फेब्रुवारीपर्यंत\n• Pix साठी नवे पोशाख: जादूगार, अंतराळवीर, समुद्री चाचा, छोटी मधमाशी आणि सांता\n• दुकानात नवे रेकॉर्ड आणि मिसळून वाजवा; संपूर्ण संग्रहालयात हिवाळा\n• क्लाउडमधील प्रगती — नव्या फोनवरही तुझ्यासोबत राहील"
   },
   "hi": {
    "tagline": "क्यूब-दर-क्यूब तस्वीर खोलो",
@@ -4987,11 +4924,10 @@
     "one": "{n} दिन बाकी",
     "other": "{n} दिन बाकी"
    },
-   "ev_halloween": "म्यूज़ियम में हैलोवीन!",
-   "evText_halloween": "30 नवंबर तक पूरा म्यूज़ियम जश्न मना रहा है: चुड़ैलें खौलते कड़ाहों में जादुई घोल बना रही हैं, चमगादड़ और भूत चाँद के पास से उड़ रहे हैं, और पतझड़ के पत्ते हर स्क्रीन पर बिखर रहे हैं। हैलोवीन मंज़िल में 8 डरावनी तस्वीरें हैं: काली बिल्ली और चुड़ैल की टोपी से लेकर भुतहा घर और कुनियोशी के विशाल कंकाल तक। म्यूज़िक शेल्फ़ पर पाँच हैलोवीन रिकॉर्ड बजते हैं, और मंज़िल पूरी करने पर Pix जैक-ओ-लैंटर्न बन जाता है।",
-   "ev_update": "दस विशाल कैनवास",
-   "evText_update": "हज़ारों क्यूब से बनी मशहूर पेंटिंग्स अब म्यूज़ियम की हर मंज़िल पर लगी हैं: वान गॉग के आइरिस, होकुसाई का फ़ूजी पर्वत के नीचे तूफ़ान, ड्यूरर का नन्हा खरगोश और भी बहुत कुछ, हर एक में लगभग 5,000 से 20,000 क्यूब। उन्हें किसी भी क्रम में हिस्सा-हिस्सा रंगें और पूरी पेंटिंग को टाइम-लैप्स में फिर से बनते देखें।",
-   "evDress_halloween": "पूरा खेल हैलोवीन के लिए सज जाता है: हर स्क्रीन पर अपने कद्दू, चमगादड़ और मकड़ी के जाले हैं, मेन्यू के पास चुड़ैलें काढ़ा बनाती हैं और चाँद के सामने से उड़ती हैं, और पतझड़ के पत्ते धीरे-धीरे गिरते हैं।"
+   "ev_christmas": "म्यूज़ियम में क्रिसमस!",
+   "evText_christmas": "20 फ़रवरी तक हर स्क्रीन पर बर्फ़ गिरती है, और क्रिसमस मंज़िल पर 22 सर्दियों की तस्वीरें और 6 विशाल कैनवास हैं, बर्फ़ीली झोपड़ी से लेकर मोने की «मैगपाई» तक। संगीत की अलमारी में सर्दियों के छह रिकॉर्ड बजते हैं।\n\n🎁 नया: तोहफ़ा-क्यूब\nतीन तोहफ़ा-क्यूब आपका इंतज़ार कर रहे हैं: एक हर 4 घंटे में, एक हर दिन और एक दुर्लभ ख़ज़ाना हर हफ़्ते, जिनमें सिक्के, चाबियाँ, क्यूब स्किन, रिकॉर्ड और Pix के लिए पोशाकें हैं: जादूगर, अंतरिक्ष यात्री, समुद्री डाकू, नन्ही मधुमक्खी और सांता। आपकी प्रगति क्लाउड में सेव होती है।",
+   "ev_update": "दिसंबर का बड़ा अपडेट!",
+   "evText_update": "• तीन तोहफ़ा-क्यूब: हर 4 घंटे, हर दिन और हर हफ़्ते एक दुर्लभ ख़ज़ाना — विज्ञापन देखकर जल्दी खोलो\n• क्रिसमस की मंज़िल: 22 सर्दी की तस्वीरें और 6 विशाल कैनवास, 20 फ़रवरी तक\n• Pix के नए कॉस्ट्यूम: जादूगर, अंतरिक्ष यात्री, समुद्री डाकू, नन्ही मधुमक्खी और सांता\n• दुकान में नए रिकॉर्ड और मिलाकर चलाएँ; पूरे म्यूज़ियम में सर्दी\n• क्लाउड में प्रगति — नए फ़ोन पर भी तुम्हारे साथ रहेगी"
   },
   "as": {
    "tagline": "কিউবে কিউবে ছবিখন প্ৰকাশ কৰা",
@@ -5028,11 +4964,10 @@
     "one": "আৰু {n} দিন বাকী",
     "other": "আৰু {n} দিন বাকী"
    },
-   "ev_halloween": "সংগ্ৰহালয়ত হেল'ৱিন!",
-   "evText_halloween": "30 নৱেম্বৰলৈকে হেল'ৱিন মহলা খোলা: ক'লা মেকুৰী আৰু ডাইনীৰ টুপীৰ পৰা ভূতৰ ঘৰ আৰু কুনিয়োছিৰ বিশাল কংকাললৈকে 8খন ভয়ংকৰ ছবি। গোটেই সংগ্ৰহালয় উৎসৱৰ বাবে সাজে, ৰেকৰ্ডবোৰত এটা হেল'ৱিন ৱাল্টজ যোগ হয়, আৰু মহলা শেষ কৰিলে Pix জেক-অ'-লেণ্টাৰ্ন হৈ সাজে।",
-   "ev_update": "দহখন বিশাল কেনভাছ",
-   "evText_update": "হাজাৰ হাজাৰ কিউবেৰে সজোৱা বিখ্যাত চিত্ৰসমূহ এতিয়া সংগ্ৰহালয়ৰ প্ৰতিটো মহলাত আছে: ভান গঘৰ আইৰিছ, হোকুছাইৰ ফুজি পৰ্বতৰ তলৰ ধুমুহা, ডুৰাৰৰ সৰু শহা আৰু আৰু বহুতো, প্ৰতিখন প্ৰায় ৫,০০০ৰ পৰা ২০,০০০ কিউব। যিকোনো ক্ৰমত অংশ অংশ কৰি ৰং কৰক, আৰু সমগ্ৰ চিত্ৰখন টাইম-লেপছত পুনৰ গঢ়ি উঠা চাওক।",
-   "evDress_halloween": "গোটেই খেলটো হেল'ৱিনৰ বাবে সাজি-কাজি উঠে: প্ৰতিখন পৰ্দাৰ নিজা ৰঙালাও, বাদুলী আৰু মাকৰিজাল আছে, মেনুৰ কাষত ডাইনীবোৰে পানীয় তৈয়াৰ কৰে আৰু জোনৰ সন্মুখেৰে উৰি যায়, আৰু শৰতৰ পাতবোৰ লাহে লাহে সৰি পৰে।"
+   "ev_christmas": "সংগ্ৰহালয়ত বৰদিন!",
+   "evText_christmas": "20 ফেব্ৰুৱাৰীলৈকে প্ৰতিখন স্ক্ৰীনত বৰফ পৰে, আৰু ক্ৰিছমাছ মহলাত 22খন শীতৰ ছবি আৰু 6খন বিশাল কেনভাছ আছে, বৰফেৰে ঢকা কুঁৰাঘৰৰ পৰা মনেৰ “মেগপাই” লৈকে। সংগীতৰ থাকত ছখন শীতৰ ৰেকৰ্ড বাজে।\n\n🎁 নতুন: উপহাৰ কিউব\nতিনিটা উপহাৰ কিউবে আপোনাৰ বাবে অপেক্ষা কৰি আছে: প্ৰতি 4 ঘণ্টাত এটা, প্ৰতিদিনে এটা আৰু প্ৰতি সপ্তাহত এটা দুৰ্লভ ভাণ্ডাৰ, মুদ্ৰা, চাবি, কিউব স্কিন, ৰেকৰ্ড আৰু Pix ৰ বাবে নতুন সাজৰ সৈতে: যাদুকৰ, মহাকাশচাৰী, জলদস্যু, মৌমাখি আৰু ছান্টা। আপোনাৰ প্ৰগতি ক্লাউডত সংৰক্ষিত হয়।",
+   "ev_update": "ডিচেম্বৰৰ ডাঙৰ আপডেট!",
+   "evText_update": "• তিনিটা উপহাৰ কিউব: প্ৰতি 4 ঘণ্টাত, প্ৰতিদিনে আৰু প্ৰতি সপ্তাহত এটা দুৰ্লভ ভাণ্ডাৰ — বিজ্ঞাপনৰ বিনিময়ত আগতে খোলক\n• ক্ৰিছমাছ মহলা: 22খন শীতৰ ছবি আৰু 6খন বিশাল কেনভাছ, 20 ফেব্ৰুৱাৰীলৈকে\n• Pix ৰ বাবে নতুন সাজ: যাদুকৰ, মহাকাশচাৰী, জলদস্যু, মৌমাখি আৰু ছান্টা\n• দোকানত নতুন ৰেকৰ্ড, আৰু শ্বাফল; গোটেই সংগ্ৰহালয়ত শীত\n• আপোনাৰ প্ৰগতি ক্লাউডত — নতুন ফোনতো থাকিব"
   },
   "bn": {
    "tagline": "কিউবে কিউবে ছবি ফুটিয়ে তোলো",
@@ -5069,11 +5004,10 @@
     "one": "আর {n} দিন বাকি",
     "other": "আর {n} দিন বাকি"
    },
-   "ev_halloween": "জাদুঘরে হ্যালোইন!",
-   "evText_halloween": "৩০ নভেম্বর পর্যন্ত পুরো জাদুঘর উৎসবে মেতেছে: ডাইনিরা টগবগ করে ফুটতে থাকা কড়াইয়ে জাদুর পানীয় বানাচ্ছে, বাদুড় আর ভূত চাঁদের পাশ দিয়ে উড়ে যাচ্ছে, আর শরতের পাতা প্রতিটি স্ক্রিনে ভেসে বেড়াচ্ছে। হ্যালোইন তলায় আছে কালো বিড়াল আর ডাইনির টুপি থেকে ভূতুড়ে বাড়ি এবং কুনিয়োশির বিশাল কঙ্কাল পর্যন্ত ৮টি গা-ছমছমে ছবি। মিউজিক শেল্ফে বাজছে পাঁচটি হ্যালোইন রেকর্ড, আর তলাটি শেষ করলে Pix সেজে ওঠে জ্যাক-ও-ল্যান্টার্ন।",
-   "ev_update": "দশটি বিশাল ক্যানভাস",
-   "evText_update": "হাজার হাজার কিউবে গড়া বিখ্যাত ছবি এখন জাদুঘরের প্রতিটি তলায় ঝুলছে: ভ্যান গগের আইরিস, হোকুসাইয়ের ফুজি পর্বতের নিচের ঝড়, ডুরারের কচি খরগোশ এবং আরও অনেক, প্রতিটিতে প্রায় ৫,০০০ থেকে ২০,০০০ কিউব। যেকোনো ক্রমে অংশে অংশে রং করুন, আর পুরো ছবিটি টাইম-ল্যাপসে আবার জোড়া লাগতে দেখুন।",
-   "evDress_halloween": "পুরো খেলাটি হ্যালোইনের সাজে সেজে ওঠে: প্রতিটি পর্দায় নিজস্ব কুমড়ো, বাদুড় আর মাকড়সার জাল, মেনুর পাশে ডাইনিরা জাদু-পানীয় বানায় আর চাঁদের সামনে দিয়ে উড়ে যায়, আর শরতের পাতা ঝরে পড়ে।"
+   "ev_christmas": "জাদুঘরে বড়দিন!",
+   "evText_christmas": "20 ফেব্রুয়ারি পর্যন্ত প্রতিটি স্ক্রিনে তুষার ঝরছে, আর বড়দিনের তলায় আছে শীতের 22টি ছবি ও 6টি বিশাল ক্যানভাস, তুষারে ঢাকা কুটির থেকে মোনের «ম্যাগপাই» পর্যন্ত। সংগীতের তাকে শীতের ছয়টি গানের রেকর্ড বাজে।\n\n🎁 নতুন: উপহার-কিউব\nতিনটি উপহার-কিউব আপনার অপেক্ষায়: একটি প্রতি 4 ঘণ্টায়, একটি প্রতিদিন আর একটি বিরল ধন প্রতি সপ্তাহে, যাতে আছে মুদ্রা, চাবি, কিউব স্কিন, গানের রেকর্ড আর Pix-এর পোশাক: জাদুকর, মহাকাশচারী, জলদস্যু, ছোট্ট মৌমাছি আর সান্তা। আপনার অগ্রগতি ক্লাউডে সংরক্ষিত থাকে।",
+   "ev_update": "ডিসেম্বরের বড় আপডেট!",
+   "evText_update": "• তিনটি উপহার-কিউব: প্রতি 4 ঘণ্টায়, প্রতিদিন আর প্রতি সপ্তাহে একটি দুর্লভ ধন — বিজ্ঞাপন দেখে আগেই খোলো\n• বড়দিনের তলা: 22টি শীতের ছবি আর 6টি বিশাল ক্যানভাস, 20 ফেব্রুয়ারি পর্যন্ত\n• Pix-এর নতুন পোশাক: জাদুকর, মহাকাশচারী, জলদস্যু, ছোট্ট মৌমাছি আর সান্তা\n• দোকানে নতুন রেকর্ড আর এলোমেলো; পুরো জাদুঘরে শীত\n• ক্লাউডে অগ্রগতি — নতুন ফোনেও তোমার সঙ্গে থাকবে"
   },
   "pa": {
    "tagline": "ਕਿਊਬ-ਦਰ-ਕਿਊਬ ਤਸਵੀਰ ਉਭਾਰੋ",
@@ -5110,11 +5044,10 @@
     "one": "{n} ਦਿਨ ਬਾਕੀ",
     "other": "{n} ਦਿਨ ਬਾਕੀ"
    },
-   "ev_halloween": "ਅਜਾਇਬਘਰ ਵਿੱਚ ਹੈਲੋਵੀਨ!",
-   "evText_halloween": "30 ਨਵੰਬਰ ਤੱਕ ਸਾਰਾ ਮਿਊਜ਼ੀਅਮ ਜਸ਼ਨ ਮਨਾ ਰਿਹਾ ਹੈ: ਡੈਣਾਂ ਉਬਲਦੇ ਕੜਾਹਿਆਂ ਵਿੱਚ ਜਾਦੂਈ ਕਾੜ੍ਹਾ ਬਣਾਉਂਦੀਆਂ ਹਨ, ਚਮਗਿੱਦੜ ਅਤੇ ਭੂਤ ਚੰਨ ਕੋਲੋਂ ਉੱਡਦੇ ਹਨ, ਅਤੇ ਪੱਤਝੜ ਦੇ ਪੱਤੇ ਹਰ ਸਕ੍ਰੀਨ ’ਤੇ ਘੁੰਮਦੇ ਹਨ। ਹੈਲੋਵੀਨ ਮੰਜ਼ਿਲ ਵਿੱਚ ਕਾਲੀ ਬਿੱਲੀ ਅਤੇ ਡੈਣ ਦੀ ਟੋਪੀ ਤੋਂ ਲੈ ਕੇ ਭੂਤੀਆ ਘਰ ਅਤੇ ਕੁਨੀਯੋਸ਼ੀ ਦੇ ਵਿਸ਼ਾਲ ਪਿੰਜਰ ਤੱਕ 8 ਡਰਾਉਣੀਆਂ ਤਸਵੀਰਾਂ ਹਨ। ਮਿਊਜ਼ਿਕ ਸ਼ੈਲਫ਼ ’ਤੇ ਹੈਲੋਵੀਨ ਦੇ ਪੰਜ ਰਿਕਾਰਡ ਵੱਜਦੇ ਹਨ, ਅਤੇ ਮੰਜ਼ਿਲ ਪੂਰੀ ਕਰਨ ’ਤੇ Pix ਜੈਕ-ਓ-ਲੈਂਟਰਨ ਬਣ ਜਾਂਦਾ ਹੈ।",
-   "ev_update": "ਦਸ ਵਿਸ਼ਾਲ ਕੈਨਵਸ",
-   "evText_update": "ਹਜ਼ਾਰਾਂ ਕਿਊਬਾਂ ਤੋਂ ਬਣੀਆਂ ਮਸ਼ਹੂਰ ਪੇਂਟਿੰਗਾਂ ਹੁਣ ਅਜਾਇਬ ਘਰ ਦੀ ਹਰ ਮੰਜ਼ਿਲ 'ਤੇ ਲੱਗੀਆਂ ਹਨ: ਵਾਨ ਗੌਗ ਦੇ ਆਇਰਿਸ, ਹੋਕੁਸਾਈ ਦਾ ਫ਼ੂਜੀ ਪਹਾੜ ਹੇਠਲਾ ਤੂਫ਼ਾਨ, ਡਿਊਰਰ ਦਾ ਜਵਾਨ ਖ਼ਰਗੋਸ਼ ਅਤੇ ਹੋਰ ਬਹੁਤ ਕੁਝ, ਹਰ ਇੱਕ ਵਿੱਚ ਲਗਭਗ 5,000 ਤੋਂ 20,000 ਕਿਊਬ। ਕਿਸੇ ਵੀ ਕ੍ਰਮ ਵਿੱਚ ਹਿੱਸਾ-ਹਿੱਸਾ ਰੰਗ ਭਰੋ ਅਤੇ ਪੂਰੀ ਪੇਂਟਿੰਗ ਨੂੰ ਟਾਈਮ-ਲੈਪਸ ਵਿੱਚ ਦੁਬਾਰਾ ਜੁੜਦੇ ਵੇਖੋ।",
-   "evDress_halloween": "ਸਾਰੀ ਖੇਡ ਹੈਲੋਵੀਨ ਲਈ ਸੱਜ ਜਾਂਦੀ ਹੈ: ਹਰ ਸਕ੍ਰੀਨ ਦੇ ਆਪਣੇ ਕੱਦੂ, ਚਮਗਿੱਦੜ ਅਤੇ ਮੱਕੜੀ ਦੇ ਜਾਲੇ ਹਨ, ਮੀਨੂ ਕੋਲ ਡੈਣਾਂ ਕਾੜ੍ਹਾ ਬਣਾਉਂਦੀਆਂ ਹਨ ਅਤੇ ਚੰਨ ਦੇ ਸਾਹਮਣਿਓਂ ਉੱਡਦੀਆਂ ਹਨ, ਅਤੇ ਪਤਝੜ ਦੇ ਪੱਤੇ ਹੌਲੀ-ਹੌਲੀ ਡਿੱਗਦੇ ਹਨ।"
+   "ev_christmas": "ਅਜਾਇਬਘਰ ਵਿੱਚ ਕ੍ਰਿਸਮਸ!",
+   "evText_christmas": "20 ਫ਼ਰਵਰੀ ਤੱਕ ਹਰ ਸਕ੍ਰੀਨ ਉੱਤੇ ਬਰਫ਼ ਪੈਂਦੀ ਹੈ, ਅਤੇ ਕ੍ਰਿਸਮਸ ਮੰਜ਼ਿਲ ਉੱਤੇ ਸਰਦੀਆਂ ਦੀਆਂ 22 ਤਸਵੀਰਾਂ ਅਤੇ 6 ਵਿਸ਼ਾਲ ਕੈਨਵਸ ਹਨ, ਬਰਫ਼ ਨਾਲ ਢਕੀ ਝੌਂਪੜੀ ਤੋਂ ਲੈ ਕੇ ਮੋਨੇ ਦੀ «ਮੈਗਪਾਈ» ਤੱਕ। ਸੰਗੀਤ ਦੀ ਸ਼ੈਲਫ਼ ਉੱਤੇ ਸਰਦੀਆਂ ਦੇ ਛੇ ਰਿਕਾਰਡ ਵੱਜਦੇ ਹਨ।\n\n🎁 ਨਵਾਂ: ਤੋਹਫ਼ਾ-ਕਿਊਬ\nਤਿੰਨ ਤੋਹਫ਼ਾ-ਕਿਊਬ ਤੁਹਾਡਾ ਇੰਤਜ਼ਾਰ ਕਰ ਰਹੇ ਹਨ: ਇੱਕ ਹਰ 4 ਘੰਟੇ ਬਾਅਦ, ਇੱਕ ਹਰ ਰੋਜ਼ ਅਤੇ ਇੱਕ ਦੁਰਲੱਭ ਖ਼ਜ਼ਾਨਾ ਹਰ ਹਫ਼ਤੇ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਸਿੱਕੇ, ਚਾਬੀਆਂ, ਕਿਊਬ ਸਕਿਨ, ਰਿਕਾਰਡ ਅਤੇ Pix ਲਈ ਪੋਸ਼ਾਕਾਂ ਹਨ: ਜਾਦੂਗਰ, ਪੁਲਾੜ ਯਾਤਰੀ, ਸਮੁੰਦਰੀ ਡਾਕੂ, ਨਿੱਕੀ ਮਧੂਮੱਖੀ ਅਤੇ ਸਾਂਤਾ। ਤੁਹਾਡੀ ਪ੍ਰਗਤੀ ਕਲਾਊਡ ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਹੁੰਦੀ ਹੈ।",
+   "ev_update": "ਦਸੰਬਰ ਦਾ ਵੱਡਾ ਅੱਪਡੇਟ!",
+   "evText_update": "• ਤਿੰਨ ਤੋਹਫ਼ਾ-ਕਿਊਬ: ਹਰ 4 ਘੰਟੇ, ਹਰ ਦਿਨ ਅਤੇ ਹਰ ਹਫ਼ਤੇ ਇੱਕ ਦੁਰਲੱਭ ਖ਼ਜ਼ਾਨਾ — ਇਸ਼ਤਿਹਾਰ ਦੇਖ ਕੇ ਪਹਿਲਾਂ ਖੋਲ੍ਹੋ\n• ਕ੍ਰਿਸਮਸ ਦੀ ਮੰਜ਼ਿਲ: 22 ਸਰਦੀਆਂ ਦੀਆਂ ਤਸਵੀਰਾਂ ਅਤੇ 6 ਵਿਸ਼ਾਲ ਕੈਨਵਸ, 20 ਫ਼ਰਵਰੀ ਤੱਕ\n• Pix ਲਈ ਨਵੇਂ ਪੋਸ਼ਾਕ: ਜਾਦੂਗਰ, ਪੁਲਾੜ ਯਾਤਰੀ, ਸਮੁੰਦਰੀ ਡਾਕੂ, ਨਿੱਕੀ ਮਧੂਮੱਖੀ ਅਤੇ ਸਾਂਤਾ\n• ਦੁਕਾਨ ਵਿੱਚ ਨਵੇਂ ਰਿਕਾਰਡ ਅਤੇ ਰਲਾ ਕੇ ਚਲਾਓ; ਪੂਰੇ ਅਜਾਇਬ ਘਰ ਵਿੱਚ ਸਰਦੀ\n• ਕਲਾਊਡ ਵਿੱਚ ਪ੍ਰਗਤੀ — ਨਵੇਂ ਫ਼ੋਨ 'ਤੇ ਵੀ ਤੁਹਾਡੇ ਨਾਲ ਰਹੇਗੀ"
   },
   "gu": {
    "tagline": "ક્યુબે ક્યુબે ચિત્ર ખોલ",
@@ -5151,11 +5084,10 @@
     "one": "{n} દિવસ બાકી",
     "other": "{n} દિવસ બાકી"
    },
-   "ev_halloween": "મ્યુઝિયમમાં હેલોવીન!",
-   "evText_halloween": "30 નવેમ્બર સુધી આખું મ્યુઝિયમ ઉજવણી કરે છે: ડાકણો ઉકળતી કઢાઈમાં જાદુઈ ઔષધ બનાવે છે, ચામાચીડિયાં અને ભૂત ચંદ્રની બાજુમાંથી ઊડે છે, અને પાનખરનાં પાન દરેક સ્ક્રીન પર ફરકે છે. હેલોવીન માળ પર કાળી બિલાડી અને ડાકણની ટોપીથી લઈને ભૂતિયું ઘર અને કુનિયોશીના વિશાળ હાડપિંજર સુધી 8 બિહામણાં ચિત્રો છે. મ્યુઝિક શેલ્ફ પર હેલોવીનના પાંચ રેકોર્ડ્સ વાગે છે, અને માળ પૂરો કરતાં Pix જેક-ઓ-લેન્ટર્ન બની જાય છે.",
-   "ev_update": "દસ વિશાળ કેનવાસ",
-   "evText_update": "હજારો ક્યુબથી બનેલાં પ્રખ્યાત ચિત્રો હવે મ્યુઝિયમના દરેક માળે લટકે છે: વાન ગોગના આઇરિસ, હોકુસાઈનું ફૂજી પર્વત નીચેનું તોફાન, ડ્યુરરનું નાનું સસલું અને બીજું ઘણું, દરેકમાં આશરે 5,000 થી 20,000 ક્યુબ. કોઈ પણ ક્રમમાં ભાગે ભાગે રંગ ભરો અને આખું ચિત્ર ટાઇમ-લેપ્સમાં ફરી ગોઠવાતું જુઓ.",
-   "evDress_halloween": "આખી રમત હેલોવીન માટે સજી જાય છે: દરેક સ્ક્રીનનાં પોતાનાં કોળાં, ચામાચીડિયાં અને કરોળિયાનાં જાળાં છે, મેનુ પાસે ડાકણો કાઢો બનાવે છે અને ચંદ્રની સામેથી ઊડે છે, અને પાનખરનાં પાન ધીમેથી ખરે છે."
+   "ev_christmas": "મ્યુઝિયમમાં ક્રિસમસ!",
+   "evText_christmas": "20 ફેબ્રુઆરી સુધી દરેક સ્ક્રીન પર બરફ પડે છે, અને ક્રિસમસ માળે શિયાળાના 22 ચિત્રો અને 6 વિશાળ કેનવાસ છે, બરફથી ઢંકાયેલી ઝૂંપડીથી લઈને મોનેના «મેગપાઇ» સુધી. સંગીતના છાજલા પર શિયાળાના છ રેકોર્ડ વાગે છે.\n\n🎁 નવું: ભેટ-ક્યુબ\nત્રણ ભેટ-ક્યુબ તમારી રાહ જુએ છે: એક દર 4 કલાકે, એક રોજ અને એક દુર્લભ ખજાનો દર અઠવાડિયે, જેમાં સિક્કા, ચાવીઓ, ક્યુબ સ્કિન, રેકોર્ડ અને Pix માટે પોશાક છે: જાદુગર, અવકાશયાત્રી, ચાંચિયો, નાની મધમાખી અને સાન્ટા. તમારી પ્રગતિ ક્લાઉડમાં સેવ થાય છે.",
+   "ev_update": "ડિસેમ્બરનું મોટું અપડેટ!",
+   "evText_update": "• ત્રણ ભેટ-ક્યુબ: દર 4 કલાકે, દરરોજ અને દર અઠવાડિયે એક દુર્લભ ખજાનો — જાહેરાત જોઈને વહેલા ખોલો\n• ક્રિસમસનો માળ: 22 શિયાળુ ચિત્રો અને 6 વિશાળ કેનવાસ, 20 ફેબ્રુઆરી સુધી\n• Pix માટે નવા પોશાક: જાદુગર, અવકાશયાત્રી, ચાંચિયો, નાની મધમાખી અને સાન્ટા\n• દુકાનમાં નવા રેકોર્ડ અને શફલ; આખા મ્યુઝિયમમાં શિયાળો\n• ક્લાઉડમાં પ્રગતિ — નવા ફોનમાં પણ તમારી સાથે રહેશે"
   },
   "or": {
    "tagline": "କ୍ୟୁବ୍ ପରେ କ୍ୟୁବ୍, ଛବି ଫୁଟାଅ",
@@ -5192,11 +5124,10 @@
     "one": "{n} ଦିନ ବାକି",
     "other": "{n} ଦିନ ବାକି"
    },
-   "ev_halloween": "ସଂଗ୍ରହାଳୟରେ ହାଲୋଇନ୍!",
-   "evText_halloween": "ନଭେମ୍ବର 30 ପର୍ଯ୍ୟନ୍ତ ହାଲୋଇନ୍ ମହଲା ଖୋଲା: କଳା ବିଲେଇ ଓ ଡାହାଣୀ ଟୋପିରୁ ଭୂତୁଡ଼ିଆ ଘର ଓ କୁନିୟୋଶିଙ୍କ ବିଶାଳ କଙ୍କାଳ ପର୍ଯ୍ୟନ୍ତ 8ଟି ଭୟାନକ ଛବି। ସମଗ୍ର ସଂଗ୍ରହାଳୟ ଉତ୍ସବ ପାଇଁ ସାଜେ, ରେକର୍ଡରେ ଏକ ହାଲୋଇନ୍ ୱାଲ୍ଟଜ୍ ଯୋଗ ହୁଏ, ଆଉ ମହଲା ସାରିଲେ Pix ଜ୍ୟାକ୍-ଓ'-ଲଣ୍ଟର୍ନ୍ ହୋଇ ସଜେ।",
-   "ev_update": "ଦଶଟି ବିଶାଳ କ୍ୟାନଭାସ",
-   "evText_update": "ହଜାର ହଜାର କ୍ୟୁବ୍‌ରେ ତିଆରି ପ୍ରସିଦ୍ଧ ଚିତ୍ରଗୁଡ଼ିକ ବର୍ତ୍ତମାନ ସଂଗ୍ରହାଳୟର ପ୍ରତ୍ୟେକ ମହଲାରେ ଟଙ୍ଗା ହୋଇଛି: ଭାନ୍ ଗଗ୍‌ଙ୍କ ଆଇରିସ୍, ହୋକୁସାଇଙ୍କ ଫୁଜି ପର୍ବତ ତଳର ଝଡ଼, ଡ୍ୟୁରରଙ୍କ ଛୋଟ ଶଶା ଏବଂ ଆହୁରି ଅନେକ, ପ୍ରତ୍ୟେକରେ ପ୍ରାୟ ୫,୦୦୦ ରୁ ୨୦,୦୦୦ କ୍ୟୁବ୍। ଯେକୌଣସି କ୍ରମରେ ଅଂଶ ଅଂଶ କରି ରଙ୍ଗ ଦିଅନ୍ତୁ ଏବଂ ସମ୍ପୂର୍ଣ୍ଣ ଚିତ୍ର ଟାଇମ୍-ଲ୍ୟାପ୍ସରେ ପୁଣି ଯୋଡ଼ି ହେବା ଦେଖନ୍ତୁ।",
-   "evDress_halloween": "ପୂରା ଖେଳ ହାଲୋଇନ୍ ପାଇଁ ସଜେଇ ହୁଏ: ପ୍ରତ୍ୟେକ ସ୍କ୍ରିନର ନିଜର କଖାରୁ, ଚାମଚିକା ଓ ମକଡ଼ାଜାଲ ଅଛି, ମେନୁ ପାଖରେ ଡାଆଣୀମାନେ କାଢ଼ା ତିଆରି କରି ଜହ୍ନ ସାମନାରେ ଉଡ଼ନ୍ତି, ଆଉ ଶରତର ପତ୍ର ଧୀରେ ଧୀରେ ଝଡ଼ିପଡ଼େ।"
+   "ev_christmas": "ସଂଗ୍ରହାଳୟରେ ବଡ଼ଦିନ!",
+   "evText_christmas": "ଫେବୃଆରୀ 20 ପର୍ଯ୍ୟନ୍ତ ପ୍ରତ୍ୟେକ ସ୍କ୍ରିନ୍‌ରେ ବରଫ ପଡ଼ୁଥାଏ, ଆଉ କ୍ରିସମାସ୍ ମହଲାରେ 22ଟି ଶୀତକାଳୀନ ଚିତ୍ର ଏବଂ 6ଟି ବିଶାଳ କ୍ୟାନଭାସ୍ ଅଛି, ବରଫାବୃତ କୁଡ଼ିଆ ଠାରୁ ମୋନେଙ୍କ “ମାଗପାଏ” ପର୍ଯ୍ୟନ୍ତ। ସଙ୍ଗୀତ ତାକରେ ଛଅଟି ଶୀତକାଳୀନ ରେକର୍ଡ୍ ବାଜେ।\n\n🎁 ନୂଆ: ଉପହାର କ୍ୟୁବ୍\nତିନୋଟି ଉପହାର କ୍ୟୁବ୍ ଆପଣଙ୍କ ପାଇଁ ଅପେକ୍ଷା କରିଛି: ପ୍ରତି 4 ଘଣ୍ଟାରେ ଗୋଟିଏ, ପ୍ରତିଦିନ ଗୋଟିଏ ଏବଂ ପ୍ରତି ସପ୍ତାହରେ ଏକ ବିରଳ ଭଣ୍ଡାର, ମୁଦ୍ରା, ଚାବି, କ୍ୟୁବ୍ ସ୍କିନ୍, ରେକର୍ଡ୍ ଏବଂ Pix ପାଇଁ ନୂଆ ପୋଷାକ ସହିତ: ଯାଦୁଗର, ମହାକାଶଚାରୀ, ଜଳଦସ୍ୟୁ, ମହୁମାଛି ଏବଂ ସାଣ୍ଟା। ଆପଣଙ୍କ ପ୍ରଗତି କ୍ଲାଉଡ୍‌ରେ ସେଭ୍ ହୋଇଛି।",
+   "ev_update": "ଡିସେମ୍ବରର ବଡ଼ ଅପଡେଟ୍!",
+   "evText_update": "• ତିନୋଟି ଉପହାର କ୍ୟୁବ୍: ପ୍ରତି 4 ଘଣ୍ଟାରେ, ପ୍ରତିଦିନ ଏବଂ ପ୍ରତି ସପ୍ତାହରେ ଏକ ବିରଳ ଭଣ୍ଡାର — ବିଜ୍ଞାପନ ଦେଖି ଆଗୁଆ ଖୋଲନ୍ତୁ\n• କ୍ରିସମାସ୍ ମହଲା: 22ଟି ଶୀତକାଳୀନ ଚିତ୍ର ଏବଂ 6ଟି ବିଶାଳ କ୍ୟାନଭାସ୍, ଫେବୃଆରୀ 20 ପର୍ଯ୍ୟନ୍ତ\n• Pix ପାଇଁ ନୂଆ ପୋଷାକ: ଯାଦୁଗର, ମହାକାଶଚାରୀ, ଜଳଦସ୍ୟୁ, ମହୁମାଛି ଏବଂ ସାଣ୍ଟା\n• ଦୋକାନରେ ନୂଆ ରେକର୍ଡ୍, ଏବଂ ଶଫଲ୍; ସମଗ୍ର ସଂଗ୍ରହାଳୟରେ ଶୀତ\n• ଆପଣଙ୍କ ପ୍ରଗତି କ୍ଲାଉଡ୍‌ରେ — ନୂଆ ଫୋନ୍‌ରେ ମଧ୍ୟ ରହିବ"
   },
   "ta": {
    "tagline": "க்யூப் க்யூபாகப் படத்தை வெளிப்படுத்து",
@@ -5233,11 +5164,10 @@
     "one": "இன்னும் {n} நாள்",
     "other": "இன்னும் {n} நாட்கள்"
    },
-   "ev_halloween": "அருங்காட்சியகத்தில் ஹாலோவீன்!",
-   "evText_halloween": "நவம்பர் 30 வரை அருங்காட்சியகம் முழுவதும் கொண்டாட்டம்: சூனியக்காரிகள் கொதிக்கும் கொப்பரைகளில் மந்திர மருந்து காய்ச்சுகிறார்கள், வௌவால்களும் பேய்களும் நிலவைக் கடந்து பறக்கின்றன, இலையுதிர் காலத்து இலைகள் ஒவ்வொரு திரையிலும் சுழன்று விழுகின்றன. ஹாலோவீன் தளத்தில் கருப்புப் பூனை, சூனியக்காரியின் தொப்பி முதல் பேய் வீடு, குனியோஷியின் பிரம்மாண்ட எலும்புக்கூடு வரை 8 திகில் படங்கள் உள்ளன. இசை அலமாரியில் ஐந்து ஹாலோவீன் இசைத்தட்டுகள் ஒலிக்கின்றன, தளத்தை முடித்தால் Pix பூசணி விளக்காக மாறிவிடும்.",
-   "ev_update": "பத்து மாபெரும் கேன்வாஸ்கள்",
-   "evText_update": "ஆயிரக்கணக்கான க்யூப்களால் ஆன புகழ்பெற்ற ஓவியங்கள் இப்போது அருங்காட்சியகத்தின் ஒவ்வொரு தளத்திலும் தொங்குகின்றன: வான் கோவின் ஐரிஸ், ஹோகுசாயின் ஃபுஜி மலையடியில் புயல், டியூரரின் இளம் முயல் மற்றும் பல, ஒவ்வொன்றிலும் சுமார் 5,000 முதல் 20,000 க்யூப்கள். எந்த வரிசையிலும் பகுதி பகுதியாக வண்ணம் தீட்டுங்கள், முழு ஓவியமும் டைம்-லாப்ஸில் மீண்டும் இணைவதைப் பாருங்கள்.",
-   "evDress_halloween": "முழு விளையாட்டும் ஹாலோவீனுக்காக அலங்கரித்துக்கொள்கிறது: ஒவ்வொரு திரையிலும் அதற்கே உரிய பூசணிகள், வௌவால்கள், சிலந்தி வலைகள் உள்ளன; மெனுவுக்கு அருகில் சூனியக்காரிகள் கஷாயம் காய்ச்சி நிலவின் முன்னே பறக்கிறார்கள்; இலையுதிர் காலத்து இலைகள் மெதுவாக உதிர்கின்றன."
+   "ev_christmas": "அருங்காட்சியகத்தில் கிறிஸ்துமஸ்!",
+   "evText_christmas": "பிப்ரவரி 20 வரை ஒவ்வொரு திரையிலும் பனி பொழிகிறது. கிறிஸ்துமஸ் தளத்தில் 22 குளிர்காலப் படங்களும் 6 பெரிய கேன்வாஸ்களும் உள்ளன, பனி மூடிய குடிசை முதல் மோனேயின் “மேக்பை” வரை. இசை அலமாரியில் ஆறு குளிர்கால இசைத்தட்டுகள் ஒலிக்கின்றன.\n\n🎁 புதியது: பரிசு கியூப்கள்\nமூன்று பரிசு கியூப்கள் உங்களுக்காகக் காத்திருக்கின்றன: ஒன்று ஒவ்வொரு 4 மணி நேரத்திலும், ஒன்று தினமும், அரிய புதையல் வாரந்தோறும், அவற்றில் நாணயங்கள், சாவிகள், கியூப் ஸ்கின்கள், இசைத்தட்டுகள், Pix-க்கான உடைகள் உள்ளன: மந்திரவாதி, விண்வெளி வீரர், கடற்கொள்ளையன், குட்டித் தேனீ மற்றும் சாண்டா. உங்கள் முன்னேற்றம் கிளவுடில் சேமிக்கப்படும்.",
+   "ev_update": "டிசம்பரின் பெரிய புதுப்பிப்பு!",
+   "evText_update": "• மூன்று பரிசு கியூப்கள்: ஒவ்வொரு 4 மணி நேரத்திலும், ஒவ்வொரு நாளும், வாரந்தோறும் ஒரு அரிய பொக்கிஷம் — விளம்பரம் பார்த்து முன்பே திற\n• கிறிஸ்துமஸ் தளம்: 22 குளிர்கால ஓவியங்கள் மற்றும் 6 மாபெரும் கேன்வாஸ்கள், பிப்ரவரி 20 வரை\n• Pix-க்கு புதிய உடைகள்: மந்திரவாதி, விண்வெளி வீரர், கடற்கொள்ளையன், குட்டித் தேனீ மற்றும் சாண்டா\n• கடையில் புதிய இசைத்தட்டுகள் மற்றும் கலந்து இசை; அருங்காட்சியகம் முழுவதும் குளிர்காலம்\n• கிளவுடில் முன்னேற்றம் — புதிய போனிலும் உன்னுடன் இருக்கும்"
   },
   "te": {
    "tagline": "క్యూబ్ క్యూబ్‌గా చిత్రాన్ని బయటపెట్టు",
@@ -5274,11 +5204,10 @@
     "one": "{n} రోజు మిగిలింది",
     "other": "{n} రోజులు మిగిలాయి"
    },
-   "ev_halloween": "మ్యూజియంలో హాలోవీన్!",
-   "evText_halloween": "నవంబర్ 30 వరకు మ్యూజియం మొత్తం సంబరాల్లో ఉంది: మంత్రగత్తెలు మరుగుతున్న కుండల్లో మాయా మందులు తయారు చేస్తున్నారు, గబ్బిలాలు, దెయ్యాలు చందమామ పక్కగా ఎగురుతున్నాయి, శరదృతువు ఆకులు ప్రతి స్క్రీన్‌పై తిరుగుతున్నాయి. హాలోవీన్ అంతస్తులో నల్ల పిల్లి, మంత్రగత్తె టోపీ నుంచి దెయ్యాల ఇల్లు, కునియోషి గీసిన భారీ అస్థిపంజరం వరకు 8 భయపెట్టే చిత్రాలు ఉన్నాయి. మ్యూజిక్ షెల్ఫ్‌లో ఐదు హాలోవీన్ రికార్డులు వినిపిస్తాయి, అంతస్తును పూర్తి చేస్తే Pix గుమ్మడికాయ దీపంగా మారిపోతుంది.",
-   "ev_update": "పది భారీ కాన్వాస్‌లు",
-   "evText_update": "వేలాది క్యూబ్‌లతో చేసిన ప్రసిద్ధ చిత్రాలు ఇప్పుడు మ్యూజియం ప్రతి అంతస్తులో వేలాడుతున్నాయి: వాన్ గోగ్ ఐరిసెస్, హోకుసాయ్ ఫుజి పర్వతం కింద తుఫాను, డ్యూరర్ చిన్న కుందేలు ఇంకా మరెన్నో, ఒక్కొక్కటిలో సుమారు 5,000 నుంచి 20,000 క్యూబ్‌లు. ఏ క్రమంలోనైనా భాగం భాగంగా రంగులు వేయండి, మొత్తం చిత్రం టైమ్-లాప్స్‌లో మళ్లీ కలవడం చూడండి.",
-   "evDress_halloween": "ఆట మొత్తం హాలోవీన్ కోసం అలంకరించుకుంటుంది: ప్రతి స్క్రీన్‌కు తనదైన గుమ్మడికాయలు, గబ్బిలాలు, సాలెగూళ్లు ఉంటాయి; మెనూ దగ్గర మంత్రగత్తెలు కషాయం కాచి చంద్రుడి ముందు నుంచి ఎగురుతారు; శరదృతువు ఆకులు మెల్లగా రాలుతాయి."
+   "ev_christmas": "మ్యూజియంలో క్రిస్మస్!",
+   "evText_christmas": "ఫిబ్రవరి 20 వరకు ప్రతి స్క్రీన్‌పై మంచు కురుస్తుంది, క్రిస్మస్ అంతస్తులో 22 శీతాకాలపు చిత్రాలు, 6 భారీ కాన్వాస్‌లు ఉన్నాయి, మంచుతో కప్పబడిన కుటీరం నుంచి మోనే «మాగ్పై» వరకు. సంగీత అరలో శీతాకాలపు ఆరు రికార్డులు వినిపిస్తాయి.\n\n🎁 కొత్తది: బహుమతి క్యూబ్‌లు\nమూడు బహుమతి క్యూబ్‌లు మీ కోసం ఎదురుచూస్తున్నాయి: ఒకటి ప్రతి 4 గంటలకు, ఒకటి ప్రతిరోజూ, అరుదైన నిధి ప్రతి వారం, వాటిలో నాణేలు, తాళాలు, క్యూబ్ స్కిన్‌లు, రికార్డులు, Pix కోసం దుస్తులు ఉంటాయి: మాంత్రికుడు, వ్యోమగామి, సముద్రపు దొంగ, చిన్ని తేనెటీగ, శాంటా. మీ పురోగతి క్లౌడ్‌లో సేవ్ అవుతుంది.",
+   "ev_update": "డిసెంబర్ పెద్ద అప్‌డేట్!",
+   "evText_update": "• మూడు బహుమతి క్యూబ్‌లు: ప్రతి 4 గంటలకు, ప్రతిరోజూ, ప్రతి వారం ఒక అరుదైన నిధి — ప్రకటన చూసి ముందే తెరువు\n• క్రిస్మస్ అంతస్తు: 22 చలికాలపు చిత్రాలు, 6 భారీ కాన్వాస్‌లు, ఫిబ్రవరి 20 వరకు\n• Pix కోసం కొత్త దుస్తులు: మాంత్రికుడు, వ్యోమగామి, సముద్రపు దొంగ, చిన్ని తేనెటీగ, శాంటా\n• షాపులో కొత్త రికార్డులు, షఫుల్; మ్యూజియం అంతా చలికాలం\n• క్లౌడ్‌లో పురోగతి — కొత్త ఫోన్‌లోనూ నీతోనే ఉంటుంది"
   },
   "kn": {
    "tagline": "ಒಂದೊಂದೇ ಕ್ಯೂಬ್‌ನಿಂದ ಚಿತ್ರ ಮೂಡಿಸು",
@@ -5315,11 +5244,10 @@
     "one": "{n} ದಿನ ಬಾಕಿ",
     "other": "{n} ದಿನಗಳು ಬಾಕಿ"
    },
-   "ev_halloween": "ಮ್ಯೂಸಿಯಂನಲ್ಲಿ ಹ್ಯಾಲೋವೀನ್!",
-   "evText_halloween": "ನವೆಂಬರ್ 30ರವರೆಗೆ ಇಡೀ ಮ್ಯೂಸಿಯಂ ಸಂಭ್ರಮಿಸುತ್ತಿದೆ: ಮಾಟಗಾತಿಯರು ಕುದಿಯುವ ಕಡಾಯಿಗಳಲ್ಲಿ ಮಾಂತ್ರಿಕ ಕಷಾಯ ಕುದಿಸುತ್ತಾರೆ, ಬಾವಲಿಗಳು ಮತ್ತು ಭೂತಗಳು ಚಂದ್ರನ ಪಕ್ಕದಲ್ಲಿ ಹಾರುತ್ತವೆ, ಶರತ್ಕಾಲದ ಎಲೆಗಳು ಪ್ರತಿ ಪರದೆಯಲ್ಲೂ ಸುಳಿದಾಡುತ್ತವೆ. ಹ್ಯಾಲೋವೀನ್ ಮಹಡಿಯಲ್ಲಿ ಕಪ್ಪು ಬೆಕ್ಕು, ಮಾಟಗಾತಿಯ ಟೋಪಿಯಿಂದ ಭೂತದ ಮನೆ ಮತ್ತು ಕುನಿಯೋಶಿಯ ದೈತ್ಯ ಅಸ್ಥಿಪಂಜರದವರೆಗೆ 8 ಭಯಾನಕ ಚಿತ್ರಗಳಿವೆ. ಮ್ಯೂಸಿಕ್ ಶೆಲ್ಫ್‌ನಲ್ಲಿ ಐದು ಹ್ಯಾಲೋವೀನ್ ರೆಕಾರ್ಡ್‌ಗಳು ಮೊಳಗುತ್ತವೆ, ಮಹಡಿ ಮುಗಿಸಿದರೆ Pix ಕುಂಬಳಕಾಯಿ ದೀಪದ ವೇಷ ತೊಡುತ್ತದೆ.",
-   "ev_update": "ಹತ್ತು ದೈತ್ಯ ಕ್ಯಾನ್ವಾಸ್‌ಗಳು",
-   "evText_update": "ಸಾವಿರಾರು ಕ್ಯೂಬ್‌ಗಳಿಂದ ಮಾಡಿದ ಪ್ರಸಿದ್ಧ ವರ್ಣಚಿತ್ರಗಳು ಈಗ ಮ್ಯೂಸಿಯಂನ ಪ್ರತಿ ಮಹಡಿಯಲ್ಲೂ ಇವೆ: ವ್ಯಾನ್ ಗಾಗ್‌ನ ಐರಿಸ್, ಹೊಕುಸಾಯ್‌ನ ಫ್ಯೂಜಿ ಪರ್ವತದ ಕೆಳಗಿನ ಬಿರುಗಾಳಿ, ಡ್ಯೂರರ್‌ನ ಮರಿ ಮೊಲ ಮತ್ತು ಇನ್ನಷ್ಟು, ಪ್ರತಿಯೊಂದರಲ್ಲಿ ಸುಮಾರು 5,000 ರಿಂದ 20,000 ಕ್ಯೂಬ್‌ಗಳು. ಯಾವ ಕ್ರಮದಲ್ಲಿ ಬೇಕಾದರೂ ಭಾಗ ಭಾಗವಾಗಿ ಬಣ್ಣ ಹಚ್ಚಿ, ಇಡೀ ಚಿತ್ರ ಟೈಮ್-ಲ್ಯಾಪ್ಸ್‌ನಲ್ಲಿ ಮತ್ತೆ ಜೋಡಣೆಯಾಗುವುದನ್ನು ನೋಡಿ.",
-   "evDress_halloween": "ಇಡೀ ಆಟ ಹ್ಯಾಲೋವೀನ್‌ಗಾಗಿ ಅಲಂಕರಿಸಿಕೊಳ್ಳುತ್ತದೆ: ಪ್ರತಿ ಪರದೆಗೂ ತನ್ನದೇ ಕುಂಬಳಕಾಯಿಗಳು, ಬಾವಲಿಗಳು ಮತ್ತು ಜೇಡರ ಬಲೆಗಳಿವೆ; ಮೆನುವಿನ ಬಳಿ ಮಾಟಗಾತಿಯರು ಕಷಾಯ ಕುದಿಸಿ ಚಂದ್ರನ ಮುಂದೆ ಹಾರುತ್ತಾರೆ; ಶರತ್ಕಾಲದ ಎಲೆಗಳು ನಿಧಾನವಾಗಿ ಉದುರುತ್ತವೆ."
+   "ev_christmas": "ಮ್ಯೂಸಿಯಂನಲ್ಲಿ ಕ್ರಿಸ್‌ಮಸ್!",
+   "evText_christmas": "ಫೆಬ್ರವರಿ 20ರವರೆಗೆ ಪ್ರತಿ ಪರದೆಯ ಮೇಲೆ ಹಿಮ ಬೀಳುತ್ತದೆ, ಕ್ರಿಸ್‌ಮಸ್ ಮಹಡಿಯಲ್ಲಿ 22 ಚಳಿಗಾಲದ ಚಿತ್ರಗಳು ಮತ್ತು 6 ದೈತ್ಯ ಕ್ಯಾನ್ವಾಸ್‌ಗಳಿವೆ, ಹಿಮಾವೃತ ಗುಡಿಸಲಿನಿಂದ ಮೋನೆಯ «ಮ್ಯಾಗ್‌ಪೈ»ವರೆಗೆ. ಸಂಗೀತದ ಕಪಾಟಿನಲ್ಲಿ ಚಳಿಗಾಲದ ಆರು ರೆಕಾರ್ಡ್‌ಗಳು ಮೊಳಗುತ್ತವೆ.\n\n🎁 ಹೊಸದು: ಉಡುಗೊರೆ ಕ್ಯೂಬ್‌ಗಳು\nಮೂರು ಉಡುಗೊರೆ ಕ್ಯೂಬ್‌ಗಳು ನಿಮಗಾಗಿ ಕಾಯುತ್ತಿವೆ: ಒಂದು ಪ್ರತಿ 4 ಗಂಟೆಗೆ, ಒಂದು ಪ್ರತಿದಿನ, ಅಪರೂಪದ ನಿಧಿ ಪ್ರತಿ ವಾರ, ಅವುಗಳಲ್ಲಿ ನಾಣ್ಯಗಳು, ಕೀಲಿಗಳು, ಕ್ಯೂಬ್ ಸ್ಕಿನ್‌ಗಳು, ರೆಕಾರ್ಡ್‌ಗಳು ಮತ್ತು Pix ಗಾಗಿ ವೇಷಗಳಿವೆ: ಮಾಂತ್ರಿಕ, ಗಗನಯಾತ್ರಿ, ಕಡಲ್ಗಳ್ಳ, ಪುಟ್ಟ ಜೇನುನೊಣ ಮತ್ತು ಸಾಂತಾ. ನಿಮ್ಮ ಪ್ರಗತಿ ಕ್ಲೌಡ್‌ನಲ್ಲಿ ಉಳಿಯುತ್ತದೆ.",
+   "ev_update": "ಡಿಸೆಂಬರ್‌ನ ದೊಡ್ಡ ಅಪ್‌ಡೇಟ್!",
+   "evText_update": "• ಮೂರು ಉಡುಗೊರೆ ಕ್ಯೂಬ್‌ಗಳು: ಪ್ರತಿ 4 ಗಂಟೆಗೆ, ಪ್ರತಿದಿನ ಮತ್ತು ಪ್ರತಿ ವಾರ ಒಂದು ಅಪರೂಪದ ನಿಧಿ — ಜಾಹೀರಾತು ನೋಡಿ ಮೊದಲೇ ತೆರೆ\n• ಕ್ರಿಸ್‌ಮಸ್ ಮಹಡಿ: 22 ಚಳಿಗಾಲದ ಚಿತ್ರಗಳು ಮತ್ತು 6 ದೈತ್ಯ ಕ್ಯಾನ್ವಾಸ್‌ಗಳು, ಫೆಬ್ರವರಿ 20ರವರೆಗೆ\n• Pix ಗಾಗಿ ಹೊಸ ವೇಷಗಳು: ಮಾಂತ್ರಿಕ, ಗಗನಯಾತ್ರಿ, ಕಡಲ್ಗಳ್ಳ, ಪುಟ್ಟ ಜೇನುನೊಣ ಮತ್ತು ಸಾಂತಾ\n• ಅಂಗಡಿಯಲ್ಲಿ ಹೊಸ ರೆಕಾರ್ಡ್‌ಗಳು ಮತ್ತು ಷಫಲ್; ಇಡೀ ಮ್ಯೂಸಿಯಂನಲ್ಲಿ ಚಳಿಗಾಲ\n• ಕ್ಲೌಡ್‌ನಲ್ಲಿ ಪ್ರಗತಿ — ಹೊಸ ಫೋನ್‌ನಲ್ಲೂ ನಿಮ್ಮೊಂದಿಗೆ ಇರುತ್ತದೆ"
   },
   "ml": {
    "tagline": "ക്യൂബ് ക്യൂബായി ചിത്രം തെളിയിക്കൂ",
@@ -5356,11 +5284,10 @@
     "one": "{n} ദിവസം ബാക്കി",
     "other": "{n} ദിവസം ബാക്കി"
    },
-   "ev_halloween": "മ്യൂസിയത്തിൽ ഹാലോവീൻ!",
-   "evText_halloween": "നവംബർ 30 വരെ മ്യൂസിയം മുഴുവൻ ആഘോഷത്തിലാണ്: മന്ത്രവാദിനികൾ തിളയ്ക്കുന്ന കുട്ടകങ്ങളിൽ മാന്ത്രിക മരുന്ന് തയ്യാറാക്കുന്നു, വവ്വാലുകളും പ്രേതങ്ങളും ചന്ദ്രന്റെ അരികിലൂടെ പറക്കുന്നു, ശരത്കാല ഇലകൾ എല്ലാ സ്ക്രീനിലും ചുറ്റിക്കറങ്ങുന്നു. ഹാലോവീൻ നിലയിൽ കറുത്ത പൂച്ചയും മന്ത്രവാദിനിയുടെ തൊപ്പിയും മുതൽ പ്രേതഭവനവും കുനിയോഷിയുടെ ഭീമൻ അസ്ഥികൂടവും വരെ 8 പേടിപ്പെടുത്തുന്ന ചിത്രങ്ങളുണ്ട്. മ്യൂസിക് ഷെൽഫിൽ അഞ്ച് ഹാലോവീൻ റെക്കോർഡുകൾ കേൾക്കാം, നില പൂർത്തിയാക്കുമ്പോൾ Pix മത്തങ്ങാ വിളക്കായി വേഷം മാറുന്നു.",
-   "ev_update": "പത്ത് ഭീമൻ ക്യാൻവാസുകൾ",
-   "evText_update": "ആയിരക്കണക്കിന് ക്യൂബുകളാൽ നിർമ്മിച്ച പ്രശസ്ത ചിത്രങ്ങൾ ഇപ്പോൾ മ്യൂസിയത്തിലെ ഓരോ നിലയിലും തൂങ്ങിക്കിടക്കുന്നു: വാൻ ഗോഗിന്റെ ഐറിസുകൾ, ഹോകുസായിയുടെ ഫ്യൂജി പർവതത്തിനു താഴെയുള്ള കൊടുങ്കാറ്റ്, ഡ്യൂററുടെ ഇളം മുയൽ എന്നിവയും മറ്റും, ഓരോന്നിലും ഏകദേശം 5,000 മുതൽ 20,000 വരെ ക്യൂബുകൾ. ഏത് ക്രമത്തിലും ഭാഗം ഭാഗമായി നിറം നൽകൂ, മുഴുവൻ ചിത്രവും ടൈം-ലാപ്സിൽ വീണ്ടും ഒരുമിക്കുന്നത് കാണൂ.",
-   "evDress_halloween": "കളി മുഴുവൻ ഹാലോവീനിനായി അണിഞ്ഞൊരുങ്ങുന്നു: ഓരോ സ്ക്രീനിനും സ്വന്തം മത്തങ്ങകളും വവ്വാലുകളും മാറാലകളുമുണ്ട്; മെനുവിനരികെ മന്ത്രവാദിനികൾ കഷായം തയ്യാറാക്കി ചന്ദ്രന്റെ മുന്നിലൂടെ പറക്കുന്നു; ശരത്കാല ഇലകൾ പതുക്കെ കൊഴിയുന്നു."
+   "ev_christmas": "മ്യൂസിയത്തിൽ ക്രിസ്മസ്!",
+   "evText_christmas": "ഫെബ്രുവരി 20 വരെ ഓരോ സ്ക്രീനിലും മഞ്ഞ് പെയ്യുന്നു, ക്രിസ്മസ് നിലയിൽ 22 ശൈത്യകാല ചിത്രങ്ങളും 6 കൂറ്റൻ ക്യാൻവാസുകളുമുണ്ട്, മഞ്ഞുമൂടിയ കുടിൽ മുതൽ മോണെയുടെ «മാഗ്പൈ» വരെ. സംഗീത ഷെൽഫിൽ ശൈത്യകാലത്തെ ആറ് റെക്കോർഡുകൾ കേൾക്കാം.\n\n🎁 പുതിയത്: സമ്മാന ക്യൂബുകൾ\nമൂന്ന് സമ്മാന ക്യൂബുകൾ നിങ്ങളെ കാത്തിരിക്കുന്നു: ഒന്ന് ഓരോ 4 മണിക്കൂറിലും, ഒന്ന് ദിവസവും, അപൂർവ നിധി ആഴ്ചതോറും, അവയിൽ നാണയങ്ങൾ, താക്കോലുകൾ, ക്യൂബ് സ്കിനുകൾ, റെക്കോർഡുകൾ, Pix-നുള്ള വേഷങ്ങൾ എന്നിവയുണ്ട്: മാന്ത്രികൻ, ബഹിരാകാശയാത്രികൻ, കടൽക്കൊള്ളക്കാരൻ, കുഞ്ഞു തേനീച്ച, സാന്ത. നിങ്ങളുടെ പുരോഗതി ക്ലൗഡിൽ സേവ് ചെയ്യപ്പെടുന്നു.",
+   "ev_update": "ഡിസംബറിലെ വലിയ അപ്ഡേറ്റ്!",
+   "evText_update": "• മൂന്ന് സമ്മാന ക്യൂബുകൾ: ഓരോ 4 മണിക്കൂറിലും, ദിവസവും, ആഴ്ചതോറും ഒരു അപൂർവ നിധി — പരസ്യം കണ്ട് നേരത്തേ തുറക്കൂ\n• ക്രിസ്മസ് നില: 22 ശൈത്യകാല ചിത്രങ്ങളും 6 ഭീമൻ ക്യാൻവാസുകളും, ഫെബ്രുവരി 20 വരെ\n• Pix-ന് പുതിയ വേഷങ്ങൾ: മാന്ത്രികൻ, ബഹിരാകാശയാത്രികൻ, കടൽക്കൊള്ളക്കാരൻ, കുഞ്ഞു തേനീച്ച, സാന്ത\n• കടയിൽ പുതിയ റെക്കോർഡുകളും ഷഫിളും; മ്യൂസിയം മുഴുവൻ ശൈത്യകാലം\n• ക്ലൗഡിൽ പുരോഗതി — പുതിയ ഫോണിലും നിങ്ങളോടൊപ്പം ഉണ്ടാകും"
   },
   "si": {
    "tagline": "කියුබෙන් කියුබ පින්තූරය මතු කරන්න",
@@ -5397,11 +5324,10 @@
     "one": "තව දින {n}යි",
     "other": "තව දින {n}යි"
    },
-   "ev_halloween": "කෞතුකාගාරයේ හැලොවීන්!",
-   "evText_halloween": "නොවැම්බර් 30 දක්වා මුළු කෞතුකාගාරයම උත්සවයේ: මායාකාරියන් නටන කාජ්ජුවල මන්තර බෙහෙත් සාදයි, වවුලන් සහ භූතයන් සඳ අසලින් පියාසර කරයි, සරත් කාලයේ කොළ සෑම තිරයකම කැරකෙයි. හැලොවීන් මහලේ කළු පූසා සහ මායාකාරියගේ තොප්පියේ සිට හොල්මන් ගෙදර සහ කුනියොෂිගේ දැවැන්ත ඇටසැකිල්ල දක්වා බිය උපදවන සිතුවම් 8ක් ඇත. සංගීත රාක්කයේ හැලොවීන් තැටි පහක් වදියි, මහල අවසන් කළ විට Pix වට්ටක්කා පහනක් බවට පත් වෙයි.",
-   "ev_update": "යෝධ කැන්වස් දහයක්",
-   "evText_update": "කියුබ් දහස් ගණනකින් සාදන ලද ප්‍රසිද්ධ සිතුවම් දැන් කෞතුකාගාරයේ සෑම මහලකම එල්ලා ඇත: වැන් ගෝගේ අයිරිස්, හොකුසායිගේ ෆුජි කන්ද යට කුණාටුව, ඩියුරර්ගේ තරුණ හාවා සහ තවත් බොහෝ, එක් එක් එකක් කියුබ් 5,000 සිට 20,000 පමණ. ඕනෑම අනුපිළිවෙලකට කොටස් කොටස් වශයෙන් වර්ණ ගන්වා, මුළු සිතුවමම ටයිම්-ලැප්ස් වීඩියෝවෙන් නැවත එකතු වන හැටි බලන්න.",
-   "evDress_halloween": "මුළු ක්‍රීඩාවම හැලොවීන් සඳහා සැරසෙයි: සෑම තිරයකටම තමන්ගේම වට්ටක්කා, වවුලන් සහ මකුළු දැල් ඇත, මෙනුව ළඟ මායාකාරියන් ඖෂධ පදම් කර සඳ ඉදිරියෙන් පියාසර කරයි, සරත් කාලයේ කොළ සෙමෙන් වැටේ."
+   "ev_christmas": "කෞතුකාගාරයේ නත්තල!",
+   "evText_christmas": "පෙබරවාරි 20 දක්වා සෑම තිරයකම හිම වැටේ, නත්තල් මහලේ ශීත ඍතුවේ පින්තූර 22ක් සහ දැවැන්ත රෙදි කැන්වස් 6ක් ඇත, හිමෙන් වැසුණු පැල්පතේ සිට මොනේගේ «මැග්පයි» දක්වා. සංගීත රාක්කයේ ශීත ඍතුවේ සංගීත තැටි හයක් වාදනය වේ.\n\n🎁 අලුත්: තෑගි කියුබ්\nතෑගි කියුබ් තුනක් ඔබ බලා සිටී: එකක් පැය 4 කට වරක්, එකක් සෑම දිනකම, දුර්ලභ නිධානයක් සෑම සතියකම, ඒවායේ කාසි, යතුරු, කියුබ් ස්කින්, සංගීත තැටි සහ Pix සඳහා ඇඳුම් ඇත: මායාකාරයා, අභ්‍යවකාශගාමියා, මුහුදු කොල්ලකරු, පුංචි මීමැස්සා සහ සැන්ටා. ඔබේ ප්‍රගතිය වලාකුළේ සුරැකේ.",
+   "ev_update": "දෙසැම්බර් මහා යාවත්කාලීනය!",
+   "evText_update": "• තෑගි කියුබ් තුනක්: පැය 4 කට වරක්, දිනපතා සහ සතියකට වරක් දුර්ලභ නිධානයක් — දැන්වීමක් බලා කලින් අරින්න\n• නත්තල් මහල: ශීත චිත්‍ර 22ක් සහ යෝධ කැන්වස් 6ක්, පෙබරවාරි 20 දක්වා\n• Pix සඳහා නව ඇඳුම්: මායාකාරයා, අභ්‍යවකාශගාමියා, මුහුදු කොල්ලකරු, පුංචි මීමැස්සා සහ සැන්ටා\n• වෙළඳසැලේ නව වාර්තා සහ අහඹු ලෙස; කෞතුකාගාරය පුරා ශීතය\n• වලාකුළේ ප්‍රගතිය — නව දුරකථනයේත් ඔබ සමඟ රැඳේ"
   },
   "th": {
    "tagline": "เผยภาพทีละคิวบ์",
@@ -5434,11 +5360,10 @@
    "evLeft": {
     "other": "เหลืออีก {n} วัน"
    },
-   "ev_halloween": "ฮาโลวีนที่พิพิธภัณฑ์!",
-   "evText_halloween": "ถึงวันที่ 30 พฤศจิกายน พิพิธภัณฑ์ทั้งหลังร่วมเฉลิมฉลอง: แม่มดต้มน้ำยาวิเศษในหม้อที่เดือดปุด ๆ ค้างคาวและผีบินผ่านดวงจันทร์ และใบไม้ฤดูใบไม้ร่วงปลิวไปทั่วทุกหน้าจอ ชั้นฮาโลวีนมีภาพสยองขวัญ 8 ภาพ ตั้งแต่แมวดำและหมวกแม่มดไปจนถึงบ้านผีสิงและโครงกระดูกยักษ์ของคูนิโยชิ ชั้นวางเพลงมีแผ่นเสียงฮาโลวีนให้ฟังห้าแผ่น และเมื่อจบชั้นนี้ Pix จะแปลงร่างเป็นโคมฟักทอง",
-   "ev_update": "ผืนผ้าใบยักษ์ 10 ผืน",
-   "evText_update": "ภาพวาดชื่อดังที่ประกอบจากคิวบ์นับพันชิ้น ตอนนี้แขวนอยู่ทุกชั้นของพิพิธภัณฑ์ ทั้งดอกไอริสของแวนโก๊ะ พายุใต้ภูเขาไฟจิของโฮคุไซ กระต่ายป่าตัวน้อยของดูเรอร์ และอีกมากมาย ภาพละประมาณ 5,000 ถึง 20,000 คิวบ์ ระบายสีทีละส่วนตามลำดับที่ชอบ แล้วดูภาพทั้งภาพประกอบกลับมาอีกครั้งในไทม์แลปส์",
-   "evDress_halloween": "ทั้งเกมแต่งตัวรับฮาโลวีน: ทุกหน้าจอมีฟักทอง ค้างคาว และใยแมงมุมเป็นของตัวเอง แม่มดต้มน้ำยาอยู่ข้างเมนูแล้วบินผ่านดวงจันทร์ และใบไม้ร่วงโปรยปรายลงมา"
+   "ev_christmas": "คริสต์มาสที่พิพิธภัณฑ์!",
+   "evText_christmas": "ถึงวันที่ 20 กุมภาพันธ์ หิมะโปรยบนทุกหน้าจอ และชั้นคริสต์มาสมีภาพฤดูหนาว 22 ภาพกับผืนผ้าใบยักษ์ 6 ผืน ตั้งแต่กระท่อมหิมะไปจนถึง “นกกางเขน” ของโมเนต์ ชั้นดนตรีมีแผ่นเสียงฤดูหนาวหกแผ่นให้ฟัง\n\n🎁 ใหม่: คิวบ์ของขวัญ\nคิวบ์ของขวัญสามก้อนรอคุณอยู่: ก้อนหนึ่งทุก 4 ชั่วโมง ก้อนหนึ่งทุกวัน และสมบัติหายากทุกสัปดาห์ ภายในมีเหรียญ กุญแจ สกินคิวบ์ แผ่นเสียง และชุดสำหรับ Pix: พ่อมด นักบินอวกาศ โจรสลัด ผึ้งน้อย และซานตาคลอส ความคืบหน้าของคุณจะถูกบันทึกบนคลาวด์",
+   "ev_update": "อัปเดตใหญ่เดือนธันวาคม!",
+   "evText_update": "• คิวบ์ของขวัญสามก้อน: ทุก 4 ชั่วโมง ทุกวัน และสมบัติหายากทุกสัปดาห์ — ดูโฆษณาเพื่อเปิดเร็วขึ้น\n• ชั้นคริสต์มาส: ภาพฤดูหนาว 22 ภาพและผ้าใบยักษ์ 6 ผืน ถึง 20 กุมภาพันธ์\n• ชุดใหม่ของ Pix: พ่อมด นักบินอวกาศ โจรสลัด ผึ้งน้อย และซานตาคลอส\n• แผ่นเสียงใหม่ในร้านค้า และสุ่มเล่น ฤดูหนาวทั่วพิพิธภัณฑ์\n• ความคืบหน้าบนคลาวด์ — ยังอยู่กับคุณบนโทรศัพท์เครื่องใหม่"
   },
   "lo": {
    "tagline": "ເປີດເຜີຍຮູບ ເທື່ອລະລູກບາດ",
@@ -5471,11 +5396,10 @@
    "evLeft": {
     "other": "ເຫຼືອ {n} ມື້"
    },
-   "ev_halloween": "ຮາໂລວີນທີ່ຫໍພິພິທະພັນ!",
-   "evText_halloween": "ເຖິງວັນທີ 30 ພະຈິກ ພິພິທະພັນທັງຫຼັງສະຫຼອງບຸນ: ແມ່ມົດຕົ້ມຢາວິເສດໃນໝໍ້ທີ່ເດືອດປຸດໆ, ຄ້າງຄາວ ແລະ ຜີບິນຜ່ານດວງຈັນ, ແລະ ໃບໄມ້ລະດູໃບໄມ້ຫຼົ່ນປິວໄປທົ່ວທຸກໜ້າຈໍ. ຊັ້ນຮາໂລວີນມີຮູບໜ້າຢ້ານ 8 ຮູບ ຕັ້ງແຕ່ແມວດຳ ແລະ ໝວກແມ່ມົດ ຈົນເຖິງເຮືອນຜີສິງ ແລະ ໂຄງກະດູກຍັກຂອງຄຸນິໂຢຊິ. ຊັ້ນວາງເພງມີແຜ່ນສຽງຮາໂລວີນຫ້າແຜ່ນໃຫ້ຟັງ, ແລະ ເມື່ອຈົບຊັ້ນນີ້ Pix ຈະກາຍເປັນໂຄມໝາກອຶ.",
-   "ev_update": "ຜ້າໃບຍັກສິບຜືນ",
-   "evText_update": "ຮູບແຕ້ມຊື່ດັງທີ່ເຮັດຈາກລູກບາດເປັນພັນໆ ຕອນນີ້ແຂວນຢູ່ທຸກຊັ້ນຂອງພິພິທະພັນ: ດອກໄອຣິສຂອງ Van Gogh, ພາຍຸໃຕ້ພູຟູຈິຂອງ Hokusai, ກະຕ່າຍນ້ອຍຂອງ Dürer ແລະອື່ນໆ ແຕ່ລະຜືນມີລູກບາດປະມານ 5,000 ເຖິງ 20,000 ອັນ. ລະບາຍສີເທື່ອລະສ່ວນ ຕາມລຳດັບໃດກໍໄດ້ ແລ້ວເບິ່ງຮູບທັງໝົດປະກອບຄືນໃນວິດີໂອເລັ່ງເວລາ.",
-   "evDress_halloween": "ເກມທັງໝົດແຕ່ງຕົວຮັບຮາໂລວີນ: ແຕ່ລະໜ້າຈໍມີໝາກອຶ, ຄ້າງຄາວ ແລະ ໃຍແມງມຸມເປັນຂອງຕົນເອງ, ແມ່ມົດຕົ້ມຢາຢູ່ຂ້າງເມນູແລ້ວບິນຜ່ານດວງຈັນ, ແລະ ໃບໄມ້ລະດູໃບໄມ້ຫຼົ່ນຄ່ອຍໆຫຼົ່ນລົງມາ."
+   "ev_christmas": "ຄຣິດສະມາດທີ່ຫໍພິພິທະພັນ!",
+   "evText_christmas": "ຮອດວັນທີ 20 ກຸມພາ ຫິມະຕົກໃນທຸກໜ້າຈໍ ແລະຊັ້ນຄຣິດສະມາດມີຮູບລະດູໜາວ 22 ຮູບ ກັບຜ້າໃບຍັກ 6 ຜືນ ຕັ້ງແຕ່ກະຕູບຫິມະຈົນເຖິງ “ນົກກາງແກ” ຂອງໂມເນ. ແຜ່ນສຽງລະດູໜາວຫົກແຜ່ນດັງຢູ່ຊັ້ນດົນຕີ.\n\n🎁 ໃໝ່: ກ້ອນຄິວບ໌ຂອງຂວັນ\nກ້ອນຄິວບ໌ຂອງຂວັນສາມອັນລໍຖ້າເຈົ້າຢູ່: ອັນໜຶ່ງທຸກ 4 ຊົ່ວໂມງ ອັນໜຶ່ງທຸກວັນ ແລະສົມບັດຫາຍາກທຸກອາທິດ ມີຫຼຽນ ກະແຈ ສະກິນຄິວບ໌ ແຜ່ນສຽງ ແລະຊຸດສຳລັບ Pix: ພໍ່ມົດ, ນັກອາວະກາດ, ໂຈນສະລັດ, ເຜິ້ງນ້ອຍ ແລະຊານຕາ ຄວາມຄືບໜ້າຂອງເຈົ້າຖືກບັນທຶກໃນຄລາວ",
+   "ev_update": "ອັບເດດໃຫຍ່ເດືອນທັນວາ!",
+   "evText_update": "• ກ້ອນຄິວບ໌ຂອງຂວັນສາມອັນ: ທຸກ 4 ຊົ່ວໂມງ, ທຸກວັນ ແລະສົມບັດຫາຍາກທຸກອາທິດ — ເບິ່ງໂຄສະນາເພື່ອເປີດໄວຂຶ້ນ\n• ຊັ້ນຄຣິດສະມາດ: ຮູບລະດູໜາວ 22 ຮູບ ແລະຜ້າໃບຍັກ 6 ຜືນ, ຮອດວັນທີ 20 ກຸມພາ\n• ຊຸດໃໝ່ຂອງ Pix: ພໍ່ມົດ, ນັກອາວະກາດ, ໂຈນສະລັດ, ເຜິ້ງນ້ອຍ ແລະຊານຕາ\n• ແຜ່ນສຽງໃໝ່ໃນຮ້ານ ແລະສຸ່ມ; ລະດູໜາວທົ່ວພິພິທະພັນ\n• ຄວາມຄືບໜ້າໃນຄລາວ — ຢູ່ກັບເຈົ້າໃນໂທລະສັບເຄື່ອງໃໝ່"
   },
   "my": {
    "tagline": "ပုံကို ကုဗတစ်တုံးချင်း ဖော်ပါ",
@@ -5508,11 +5432,10 @@
    "evLeft": {
     "other": "{n} ရက် ကျန်တယ်"
    },
-   "ev_halloween": "ပြတိုက်မှာ ဟယ်လိုဝင်း!",
-   "evText_halloween": "နိုဝင်ဘာ ၃၀ ရက်အထိ ပြတိုက်တစ်ခုလုံး ပွဲတော်ကျင်းပနေသည်- စုန်းမများက ဆူပွက်နေသော အိုးကြီးထဲတွင် မှော်ဆေးဖျော်နေကြပြီး လင်းနို့များနှင့် သရဲများက လကို ဖြတ်ပျံသန်းကာ ဆောင်းဦးရွက်များက ဖန်သားပြင်တိုင်းတွင် လွင့်ပျံနေသည်။ ဟယ်လိုဝင်းထပ်တွင် ကြောင်မည်းနှင့် စုန်းမ ဦးထုပ်မှ သရဲခြောက်တဲ့ အိမ်နှင့် ကူနိယိုရှိ၏ ကြီးမားသော အရိုးစုအထိ ကြောက်စရာပန်းချီကား ၈ ကား ရှိသည်။ ဂီတစင်ပေါ်တွင် ဟယ်လိုဝင်းဓာတ်ပြား ငါးခု ပါရှိပြီး ထပ်ကို ပြီးအောင်လုပ်လျှင် Pix သည် ဖရုံသီးမီးအိမ်အဖြစ် ဝတ်စားမည်။",
-   "ev_update": "ဧရာမကင်းဗတ်စ် ဆယ်ချပ်",
-   "evText_update": "ကုဗထောင်ပေါင်းများစွာဖြင့် ပြုလုပ်ထားသော နာမည်ကြီးပန်းချီကားများ ယခု ပြတိုက်၏ အထပ်တိုင်းတွင် ချိတ်ထားသည်- ဗန်ဂိုး၏ အိုင်ရစ်ပန်းများ၊ ဟိုကူဆိုင်၏ ဖူဂျီတောင်အောက်က မုန်တိုင်း၊ ဒူးရာ၏ ယုန်ကလေး စသည်တို့ ဖြစ်ပြီး တစ်ချပ်လျှင် ကုဗ ၅,၀၀၀ မှ ၂၀,၀၀၀ ခန့်ရှိသည်။ ကြိုက်သည့် အစီအစဉ်ဖြင့် အပိုင်းလိုက် ရောင်ခြယ်ပြီး ပန်းချီကားတစ်ခုလုံး အချိန်ကျော်ဗီဒီယိုဖြင့် ပြန်ဆက်သွားသည်ကို ကြည့်ပါ။",
-   "evDress_halloween": "ဂိမ်းတစ်ခုလုံး ဟယ်လိုဝင်းအတွက် ဝတ်ဆင်ထားသည်- စခရင်တိုင်းတွင် ကိုယ်ပိုင် ဖရုံသီးများ၊ လင်းနို့များနှင့် ပင့်ကူအိမ်များရှိပြီး မီနူးနားတွင် စုန်းမများ ဆေးရည်ချက်ကာ လကို ဖြတ်ပျံသန်းကြပြီး ဆောင်းဦးရွက်များ ဖြည်းညင်းစွာ ကြွေကျသည်။"
+   "ev_christmas": "ပြတိုက်မှာ ခရစ္စမတ်!",
+   "evText_christmas": "ဖေဖော်ဝါရီ 20 အထိ မျက်နှာပြင်တိုင်းတွင် နှင်းကျပြီး ခရစ္စမတ်ထပ်တွင် ဆောင်းရာသီပုံ 22 ပုံနှင့် ကြီးမားသော ကင်းဗတ် 6 ချပ် ရှိသည်၊ နှင်းဖုံးတဲမှ မိုနေး၏ “ငှက်ကျား” အထိ။ ဂီတစင်ပေါ်တွင် ဆောင်းရာသီ ဓာတ်ပြား ခြောက်ချပ် တီးခတ်နေသည်။\n\n🎁 အသစ်: လက်ဆောင်ကုဗများ\nလက်ဆောင်ကုဗ သုံးခု သင့်ကို စောင့်နေသည်: တစ်ခု 4 နာရီတိုင်း၊ တစ်ခု နေ့တိုင်း၊ ရှားပါးရတနာ တစ်ခု အပတ်တိုင်း၊ အထဲတွင် ဒင်္ဂါးများ၊ သော့များ၊ ကုဗ ဆင်ကင်များ၊ ဓာတ်ပြားများနှင့် Pix အတွက် အဝတ်အစားများ ပါသည်: မှော်ဆရာ၊ အာကာသယာဉ်မှူး၊ ပင်လယ်ဓားပြ၊ ပျားကလေးနှင့် ဆန်တာ။ သင်၏ တိုးတက်မှုကို cloud တွင် သိမ်းဆည်းထားသည်။",
+   "ev_update": "ဒီဇင်ဘာ အဓိက အပ်ဒိတ်!",
+   "evText_update": "• လက်ဆောင်ကုဗ သုံးခု- ၄ နာရီတိုင်း၊ နေ့တိုင်းနှင့် အပတ်စဉ် ရှားပါးသိုက်မဏိ — ကြော်ငြာကြည့်ပြီး စောစောဖွင့်ပါ\n• ခရစ္စမတ်ထပ်- ဆောင်းရာသီပုံ 22 ပုံနဲ့ ဧရာမကင်းဗတ်စ် 6 ချပ်၊ ဖေဖော်ဝါရီ 20 အထိ\n• Pix အတွက် အဝတ်အစားသစ်များ- မှော်ဆရာ၊ အာကာသယာဉ်မှူး၊ ပင်လယ်ဓားပြ၊ ပျားကလေးနှင့် ဆန်တာ\n• ဆိုင်တွင် မှတ်တမ်းအသစ်များနှင့် ကျပန်း၊ ပြတိုက်တစ်ခုလုံး ဆောင်းရာသီ\n• Cloud ပေါ်တွင် တိုးတက်မှု — ဖုန်းအသစ်ပေါ်တွင်လည်း သင်နှင့်အတူ ရှိနေမည်"
   },
   "km": {
    "tagline": "បង្ហាញរូបភាពម្ដងមួយគូបៗ",
@@ -5545,11 +5468,10 @@
    "evLeft": {
     "other": "នៅសល់ {n} ថ្ងៃ"
    },
-   "ev_halloween": "ហាឡូវីននៅសារមន្ទីរ!",
-   "evText_halloween": "រហូតដល់ថ្ងៃទី ៣០ ខែវិច្ឆិកា សារមន្ទីរទាំងមូលកំពុងអបអរ៖ មេធ្មប់ដាំថ្នាំវេទមន្តក្នុងឆ្នាំងដែលពុះសន្សើម ប្រចៀវ និងខ្មោចហោះកាត់ព្រះច័ន្ទ ហើយស្លឹកឈើរដូវស្លឹកឈើជ្រុះរសាត់លើគ្រប់អេក្រង់។ ជាន់ហាឡូវីនមានរូបភាពរន្ធត់ ៨ ចាប់ពីឆ្មាខ្មៅ និងមួកមេធ្មប់ ដល់ផ្ទះខ្មោចលង និងគ្រោងឆ្អឹងយក្សរបស់គុនីយ៉ូស៊ី។ ថាសចម្រៀងហាឡូវីនប្រាំបន្លឺនៅលើធ្នើតន្ត្រី ហើយពេលបញ្ចប់ជាន់នេះ Pix នឹងប្ដូរទៅជាចង្កៀងល្ពៅ។",
-   "ev_update": "ផ្ទាំងបាវយក្សចំនួន ១០",
-   "evText_update": "គំនូរល្បីៗដែលធ្វើពីគូបរាប់ពាន់ ឥឡូវព្យួរនៅគ្រប់ជាន់ទាំងអស់នៃសារមន្ទីរ៖ ផ្កាអ៊ីរីសរបស់វ៉ាន់ហ្គោក ព្យុះក្រោមភ្នំហ្វូជីរបស់ហូកូសៃ ទន្សាយវ័យក្មេងរបស់ឌឺរើរ និងច្រើនទៀត ម្នាក់ៗមានគូបប្រហែល ៥០០០ ដល់ ២០០០០។ ដាក់ពណ៌ម្តងមួយផ្នែក តាមលំដាប់ណាក៏បាន ហើយមើលគំនូរទាំងមូលត្រូវបានផ្គុំឡើងវិញក្នុងវីដេអូលឿន។",
-   "evDress_halloween": "ហ្គេមទាំងមូលតុបតែងសម្រាប់ហាឡូវីន៖ អេក្រង់នីមួយៗមានល្ពៅ ប្រចៀវ និងសំណាញ់ពីងពាងផ្ទាល់ខ្លួន មេធ្មប់ចម្អិនថ្នាំក្បែរម៉ឺនុយ ហើយហោះកាត់មុខព្រះច័ន្ទ ចំណែកស្លឹកឈើស្ងួតរបស់រដូវស្លឹកឈើជ្រុះរសាត់ធ្លាក់ចុះយឺតៗ។"
+   "ev_christmas": "បុណ្យណូអែលនៅសារមន្ទីរ!",
+   "evText_christmas": "រហូតដល់ថ្ងៃទី 20 ខែកុម្ភៈ មានព្រិលធ្លាក់លើគ្រប់អេក្រង់ ហើយជាន់ណូអែលមានរូបភាពរដូវរងា 22 និងផ្ទាំងក្រណាត់យក្ស 6 ចាប់ពីខ្ទមព្រិលរហូតដល់ «ស្លាបអៀម» របស់ម៉ូណេ។ ថាសចម្រៀងរដូវរងាចំនួនប្រាំមួយលេងនៅលើធ្នើតន្ត្រី។\n\n🎁 ថ្មី: គូបអំណោយ\nគូបអំណោយបីដុំកំពុងរង់ចាំអ្នក: មួយរាល់ 4 ម៉ោង មួយរាល់ថ្ងៃ និងកំណប់កម្រមួយរាល់សប្តាហ៍ មានកាក់ កូនសោ ស្បែកគូប ថាសចម្រៀង និងសម្លៀកបំពាក់សម្រាប់ Pix: គ្រូមន្ត អវកាសយានិក ចោរសមុទ្រ ឃ្មុំតូច និងសាន់តា។ ដំណើរការរបស់អ្នកត្រូវបានរក្សាទុកក្នុង cloud។",
+   "ev_update": "ការអាប់ដេតធំខែធ្នូ!",
+   "evText_update": "• គូបអំណោយបីដុំ៖ រៀងរាល់ 4 ម៉ោង រាល់ថ្ងៃ និងកំណប់កម្រមួយរៀងរាល់សប្តាហ៍ — មើលពាណិជ្ជកម្មដើម្បីបើកលឿនជាងមុន\n• ជាន់ណូអែល៖ រូបរដូវរងា 22 និងផ្ទាំងបាវយក្ស 6 ដល់ថ្ងៃទី 20 កុម្ភៈ\n• សម្លៀកបំពាក់ថ្មីសម្រាប់ Pix៖ គ្រូមន្ត អវកាសយានិក ចោរសមុទ្រ ឃ្មុំតូច និងសាន់តា\n• ថាសថ្មីក្នុងហាង និងចៃដន្យ៖ រដូវរងាពេញសារមន្ទីរ\n• ដំណើរការលើពពក — នៅជាមួយអ្នកលើទូរសព្ទថ្មី"
   },
   "ko": {
    "tagline": "큐브 하나씩 그림을 드러내요",
@@ -5582,11 +5504,10 @@
    "evLeft": {
     "other": "{n}일 남음"
    },
-   "ev_halloween": "박물관의 핼러윈!",
-   "evText_halloween": "11월 30일까지 미술관 전체가 축제를 즐겨요. 마녀들은 보글보글 끓는 가마솥에서 물약을 끓이고, 박쥐와 유령은 달 옆을 날아가고, 가을 낙엽은 모든 화면에 흩날려요. 핼러윈 층에는 검은 고양이와 마녀 모자부터 유령의 집, 구니요시의 거대한 해골까지 오싹한 그림 8점이 기다립니다. 음악 선반에서는 핼러윈 레코드 다섯 장이 흘러나오고, 층을 완성하면 Pix가 잭오랜턴으로 변신해요.",
-   "ev_update": "거대 캔버스 10점",
-   "evText_update": "수천 개의 큐브로 만든 명화들이 이제 박물관 모든 층에 걸려 있어요. 반 고흐의 붓꽃, 호쿠사이의 후지산 아래 폭풍우, 뒤러의 어린 산토끼 등 작품마다 약 5,000~20,000개의 큐브로 이루어져 있죠. 원하는 순서대로 부분 부분 칠하고, 완성된 그림이 타임랩스로 다시 맞춰지는 모습을 지켜보세요.",
-   "evDress_halloween": "게임 전체가 핼러윈 옷으로 갈아입어요. 화면마다 저마다의 호박과 박쥐, 거미줄이 가득하고, 메뉴 옆에서는 마녀들이 물약을 끓이다 달을 가로질러 날아가며, 가을 낙엽이 살랑살랑 떨어져요."
+   "ev_christmas": "박물관의 크리스마스!",
+   "evText_christmas": "2월 20일까지 모든 화면에 눈이 내리고, 크리스마스 층에는 눈 덮인 오두막부터 모네의 「까치」까지 22점의 겨울 그림과 6개의 거대한 캔버스가 있습니다. 음악 선반에서는 겨울 레코드 6장이 흘러나옵니다.\n\n🎁 신규: 선물 큐브\n선물 큐브 세 개가 기다립니다. 4시간마다 하나, 매일 하나, 매주 희귀한 보물 하나가 열리며, 코인, 열쇠, 큐브 스킨, 레코드, 그리고 Pix의 의상이 들어 있습니다: 마법사, 우주비행사, 해적, 꿀벌, 산타. 진행 상황은 클라우드에 저장됩니다.",
+   "ev_update": "12월 대형 업데이트!",
+   "evText_update": "• 선물 큐브 세 개: 4시간마다, 매일, 그리고 매주 희귀한 보물 — 광고를 보면 더 일찍 열 수 있어요\n• 크리스마스 층: 겨울 그림 22점과 거대 캔버스 6개, 2월 20일까지\n• Pix의 새 의상: 마법사, 우주비행사, 해적, 꿀벌, 산타\n• 상점의 새 레코드와 무작위 재생, 박물관 전체가 겨울 풍경\n• 클라우드에 저장된 진행 상황 — 새 휴대폰에서도 그대로예요"
   },
   "ja": {
    "tagline": "キューブで絵を描き出そう",
@@ -5619,11 +5540,10 @@
    "evLeft": {
     "other": "あと{n}日"
    },
-   "ev_halloween": "美術館のハロウィン！",
-   "evText_halloween": "11月30日まで、美術館ぜんたいがお祝いムード。魔女が泡立つ大釜で魔法の薬を煮込み、コウモリやおばけが月の前を飛びかい、秋の落ち葉がどの画面にも舞います。ハロウィンのフロアには、黒猫や魔女の帽子から、おばけ屋敷、国芳の巨大な骸骨まで、ぞくぞくする絵が8枚。ミュージックシェルフではハロウィンのレコード5枚が流れ、フロアを完成させるとPixがジャック・オー・ランタンに変身します。",
-   "ev_update": "10枚の巨大キャンバス",
-   "evText_update": "何千ものキューブでできた名画が、美術館のすべてのフロアに並びました。ゴッホの「アイリス」、北斎の富士山の下の嵐、デューラーの若い野ウサギなど、1枚あたり約5,000〜20,000個のキューブです。好きな順番にパートごとに塗って、絵全体がタイムラプスでもう一度組み上がるのを見てみよう。",
-   "evDress_halloween": "ゲーム全体がハロウィンの装いに。画面ごとにかぼちゃやコウモリ、クモの巣が飾られ、メニューのそばでは魔女が魔法の薬を煮込み、月を横切って飛んでいき、秋の落ち葉がひらひらと舞い落ちます。"
+   "ev_christmas": "美術館でクリスマス！",
+   "evText_christmas": "2月20日まで、すべての画面に雪が降り、クリスマスの階には22枚の冬の絵と6枚の巨大キャンバスが並びます。雪の小屋からモネの「カササギ」まで。音楽の棚では6枚の冬のレコードが流れます。\n\n🎁 登場：プレゼントキューブ\nプレゼントキューブが3つ待っています。4時間ごとに1つ、毎日1つ、毎週レアな宝物が1つ。コイン、鍵、キューブのスキン、レコード、そしてPixの衣装が手に入ります：魔法使い、宇宙飛行士、海賊、ハチさん、サンタ。進行状況はクラウドに保存されます。",
+   "ev_update": "12月の大型アップデート！",
+   "evText_update": "• プレゼントキューブ3つ：4時間ごと、毎日、そして毎週のレアなお宝。広告を見ると早く開けられます\n• クリスマスの階：冬の絵22枚と巨大キャンバス6枚、2月20日まで\n• Pixの新コスチューム：魔法使い、宇宙飛行士、海賊、ハチさん、サンタ\n• ショップに新しいレコード、そしてシャッフル。美術館中が冬景色に\n• クラウドで進行状況を保存。新しいスマホでも引き継げます"
   },
   "zh-CN": {
    "tagline": "用方块一块块揭开画作",
@@ -5656,11 +5576,10 @@
    "evLeft": {
     "other": "还剩 {n} 天"
    },
-   "ev_halloween": "博物馆里的万圣节！",
-   "evText_halloween": "11 月 30 日前，整座博物馆都在庆祝：女巫在咕嘟冒泡的大锅里熬制魔药，蝙蝠和幽灵从月亮前飞过，秋叶飘落在每个画面上。万圣节楼层收藏了 8 幅诡异画作，从黑猫、女巫帽到鬼屋，再到歌川国芳笔下的巨大骷髅。音乐架上播放着五张万圣节唱片，完成这一层后，Pix 还会变身南瓜灯。",
-   "ev_update": "十幅巨幅画布",
-   "evText_update": "由数千个方块组成的名画，现在挂在博物馆的每一层：梵高的《鸢尾花》、北斋的富士山下暴风雨、丢勒的幼兔等，每幅约 5,000 到 20,000 个方块。按任意顺序一部分一部分地上色，再看整幅画以延时方式重新拼起来。",
-   "evDress_halloween": "整个游戏都换上万圣节装扮：每个画面都有专属的南瓜、蝙蝠和蜘蛛网，女巫在菜单旁熬煮魔药、飞过月亮，秋天的落叶也轻轻飘落。"
+   "ev_christmas": "博物馆里过圣诞！",
+   "evText_christmas": "到 2 月 20 日，每个屏幕都在飘雪，圣诞楼层陈列着 22 幅冬日画作和 6 幅巨幅画布，从雪中小屋到莫奈的《喜鹊》。音乐架上还有六张冬日唱片。\n\n🎁 新增：礼物方块\n三个礼物方块在等你：每 4 小时一个，每天一个，每周还有一份稀有宝藏，里面有金币、钥匙、方块皮肤、唱片和 Pix 的服装：魔法师、宇航员、海盗、小蜜蜂和圣诞老人。你的进度会保存在云端。",
+   "ev_update": "12 月大更新！",
+   "evText_update": "• 三个礼物方块：每 4 小时、每天，以及每周一次的稀有宝藏——看广告可提前打开\n• 圣诞楼层：22 幅冬日画作和 6 幅巨幅画布，到 2 月 20 日\n• Pix 的新服装：魔法师、宇航员、海盗、小蜜蜂和圣诞老人\n• 商店新增唱片，还有随机播放；整座博物馆都是冬日景象\n• 进度存在云端——换新手机也不会丢"
   },
   "zh-TW": {
    "tagline": "用方塊一塊塊揭開畫作",
@@ -5693,11 +5612,10 @@
    "evLeft": {
     "other": "剩 {n} 天"
    },
-   "ev_halloween": "博物館過萬聖節！",
-   "evText_halloween": "11 月 30 日前，整座博物館都在慶祝：女巫在咕嘟冒泡的大鍋裡熬煮魔藥，蝙蝠和幽靈從月亮前飛過，秋葉飄落在每個畫面上。萬聖節樓層收藏了 8 幅詭異畫作，從黑貓、女巫帽到鬼屋，再到歌川國芳筆下的巨大骷髏。音樂架上播放著五張萬聖節唱片，完成這一層後，Pix 還會變身南瓜燈。",
-   "ev_update": "十幅巨幅畫布",
-   "evText_update": "由數千個方塊組成的名畫，現在掛在博物館的每一層：梵谷的《鳶尾花》、北齋的富士山下暴風雨、杜勒的幼兔等，每幅約 5,000 到 20,000 個方塊。依任何順序一部分一部分地上色，再看整幅畫以縮時方式重新拼起來。",
-   "evDress_halloween": "整個遊戲都換上萬聖節裝扮：每個畫面都有專屬的南瓜、蝙蝠和蜘蛛網，女巫在選單旁熬煮魔藥、飛過月亮，秋天的落葉也輕輕飄落。"
+   "ev_christmas": "博物館裡過聖誕！",
+   "evText_christmas": "到 2 月 20 日，每個螢幕都在飄雪，聖誕樓層陳列著 22 幅冬日畫作和 6 幅巨幅畫布，從雪中小屋到莫內的《喜鵲》。音樂架上還有六張冬日唱片。\n\n🎁 新增：禮物方塊\n三個禮物方塊在等你：每 4 小時一個，每天一個，每週還有一份稀有寶藏，裡面有金幣、鑰匙、方塊外觀、唱片和 Pix 的服裝：魔法師、太空人、海盜、小蜜蜂和聖誕老人。你的進度會儲存在雲端。",
+   "ev_update": "12 月大更新！",
+   "evText_update": "• 三個禮物方塊：每 4 小時、每天，以及每週一次的稀有寶藏——看廣告可提前打開\n• 聖誕樓層：22 幅冬日畫作和 6 幅巨幅畫布，到 2 月 20 日\n• Pix 的新服裝：魔法師、太空人、海盜、小蜜蜂和聖誕老人\n• 商店新增唱片，還有隨機播放；整座博物館都是冬日景象\n• 進度存在雲端——換新手機也不會丟"
   }
  },
  "logo": "<div class=\"plogo\" role=\"img\" aria-label=\"CubePix\"><div class=\"pl-row\"><div class=\"pl-l\" style=\"--cols:4;--dl:0.00s\"><b></b><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.00s\"></i><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.00s\"></i><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.00s\"></i><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.05s\"></i><b></b><b></b><b></b><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.10s\"></i><b></b><b></b><b></b><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.15s\"></i><b></b><b></b><b></b><b></b><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.20s\"></i><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.20s\"></i><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.20s\"></i></div><div class=\"pl-l\" style=\"--cols:4;--dl:0.16s\"><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.07s\"></i><b></b><b></b><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.07s\"></i><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.12s\"></i><b></b><b></b><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.12s\"></i><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.17s\"></i><b></b><b></b><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.17s\"></i><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.22s\"></i><b></b><b></b><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.22s\"></i><b></b><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.27s\"></i><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.27s\"></i><b></b></div><div class=\"pl-l\" style=\"--cols:4;--dl:0.32s\"><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.14s\"></i><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.14s\"></i><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.14s\"></i><b></b><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.19s\"></i><b></b><b></b><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.19s\"></i><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.24s\"></i><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.24s\"></i><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.24s\"></i><b></b><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.29s\"></i><b></b><b></b><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.29s\"></i><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.34s\"></i><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.34s\"></i><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.34s\"></i><b></b></div><div class=\"pl-l\" style=\"--cols:4;--dl:0.48s\"><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.21s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.21s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.21s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.21s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.26s\"></i><b></b><b></b><b></b><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.31s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.31s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.31s\"></i><b></b><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.36s\"></i><b></b><b></b><b></b><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.41s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.41s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.41s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.41s\"></i></div></div><div class=\"pl-row\"><div class=\"pl-l\" style=\"--cols:4;--dl:0.64s\"><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.28s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.28s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.28s\"></i><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.33s\"></i><b></b><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.33s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.38s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.38s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.38s\"></i><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.43s\"></i><b></b><b></b><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.48s\"></i><b></b><b></b><b></b></div><div class=\"pl-l\" style=\"--cols:3;--dl:0.80s\"><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.35s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.35s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.35s\"></i><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.40s\"></i><b></b><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.45s\"></i><b></b><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.50s\"></i><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.55s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.55s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.55s\"></i></div><div class=\"pl-l\" style=\"--cols:5;--dl:0.96s\"><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.42s\"></i><b></b><b></b><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.42s\"></i><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.47s\"></i><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.47s\"></i><b></b><b></b><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.52s\"></i><b></b><b></b><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.57s\"></i><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.57s\"></i><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.62s\"></i><b></b><b></b><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.62s\"></i></div></div></div>"
