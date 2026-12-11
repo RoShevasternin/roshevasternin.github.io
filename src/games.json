@@ -20,8 +20,9 @@
   "play": "https://play.google.com/store/apps/details?id=com.lewydo.cubepix&referrer=utm_source%3Dlewydo%26utm_medium%3Dstudio_site",
     "appStore": "https://apps.apple.com/app/apple-store/id6831133655?pt=129589688&ct=studio_site&mt=8",
   "mark": "utm_source=lewydo&utm_medium=studio_site",
-  "version": "3.0.0",
-  "icon": "/assets/games/cubepix-icon.webp"
+  "version": "4.0.0",
+  "_icon": "The icon the stores show now (owner 11.12.2026: «на сайті студії теж іконки поновлюй»): 4.0.0's Christmas Pix-Santa with the Lewydo corner; after the holiday — back to cubepix-icon.webp (the history timeline keeps the original).",
+  "icon": "/assets/games/cubepix-icon-christmas.webp"
  },
  "orbitdash": {
   "site": "https://orbitdash.lewydo.com/",
