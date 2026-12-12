@@ -1796,6 +1796,8 @@ test('the story: the secret story — five taps on the Lewydo heart swap in the 
     await expect(sec, tag).toHaveCount(1, { timeout: 6000 }); await expect(page.locator('#story .h2')).toHaveText(title[1]);
     await expect(page.locator('.egg-cv')).toHaveCount(0, { timeout: 6000 });   // the cubes are gone
     await expect(sec).toHaveClass(/\bopen\b/, { timeout: 6000 }); await expect(sec.locator('.tl-when')).toContainText('11 · 12 · 2026');
+    await expect(sec.locator('.tl-thumb'), tag).toHaveCount(0);   // no picture by the date (owner 12.12: the heart belongs to the other entry)
+    await expect(sec.locator('.tl-links a'), tag).toHaveAttribute('href', 'https://youtube.com/shorts/3H5rbs2tCGY');
     expect(await page.locator('#tl .tl-i[hidden]').count(), tag).toBe(0); await expect(page.locator('#tlMore')).toBeHidden();
     expect(await sec.evaluate((e) => e.nextElementSibling), tag).toBe(null);   // the newest — last
     await brand.scrollIntoViewIfNeeded(); await page.waitForTimeout(400);

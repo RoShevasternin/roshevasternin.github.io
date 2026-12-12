@@ -336,7 +336,7 @@ lewydo, slogan, brand_line, Lewydo/Lockup → lockup.png, Lewydo/Signature → p
    (`atob` → UTF-8 → JSON), дописати в `entries` (`{id, thumb, photo, when, t, d, photoAlt, link, before?}`; `before` — id звичайного пункту, перед яким стати, без нього —
    у кінці), закодувати назад (UTF-8 → base64) і замінити рядок. Перший таємний пункт — **06.12.2026 «Наше серце — на іконках ігор»** (кутик Lewydo на іконках CubePix
    і Orbit Dash, правило в бренді — `/brand/#icon`; фото `assets/story/icon-corner.webp` (4:3, як усі фото історії — інакше розтягується) — обидві іконки з кутиком). Другий — **11.12.2026 «CubePix: шари й живі картини»** (власник 12.12: «в таємну історію для своїх… ШАРИ… і живі картини»; фото
-  `assets/story/layers-living.webp` — «Зимова кімната» трьома ярусами кубиків; лише тут: у грі цього ще немає). Тест — «the secret story».
+  `assets/story/layers-living.webp` — «Зимова кімната» трьома ярусами кубиків; без мініатюри — серце лише в пункту про іконки, власник 12.12; посилання — наш Shorts-мультик `3H5rbs2tCGY`, звідки ідея; лише тут: у грі цього ще немає). Тест — «the secret story».
    **07.12.2026 — менше емблем на лінії** (власник: «поприбирай іконки пунктів — тут звичайні пункти»; «а тут хай буде звичайний зелений пункт»): `#app-store`,
    `#first-online`, `#first-review`, `#first-video` — **звичайна зелена точка**; `#first-online` і `#first-video` — **без мініатюри**; файли `versus.svg`, `film.svg`,
    `twitch-review.svg` видалено (описи цих емблем вище — історія). Емблеми лишились у `#first-ios` (біле яблуко), `#first-twitch`, `#million`, `brand`, `pix`, `love`.
