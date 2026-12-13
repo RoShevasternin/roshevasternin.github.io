@@ -235,7 +235,9 @@ lewydo, slogan, brand_line, Lewydo/Lockup → lockup.png, Lewydo/Signature → p
      під кнопками — картка **Бліпа** в різдвяному костюмі (`assets/games/orbitdash-blip.webp` — арт гри з банера 6.0; `od.blipT/D`, думка `od.blip.hi`, тап — стрибок і наступна
      його фраза з гри `od.blip.1…5`, «менше руху» — без стрибка; `od.blipTap` — `blip.tap` сайту гри; посилання → сайт гри `#blip`). Іконка — різдвяна з кутиком Lewydo
      `orbitdash-icon-christmas.webp` (`games.json` → `icon`; після свята — назад `orbitdash-icon.webp`). На ПК телефон з живою грою тепер `position:sticky` поруч із довгим текстом.
-     Рівні стрілок (`npm run orbitdash`) — **ще знімок 5.0**: сайт гри / веб-гра ще не 6.0 (їх оновлює своя сесія); вийде веб 6.0 — перезняти знімок.
+     Рівні стрілок (`npm run orbitdash`) — **знімок сайту гри 6.0** (SITE 2ffbfe5, 13.12.2026): 27 рівнів, на стрілках — 19 MAIN (у 6.0 вкладки SPECIAL немає,
+     HYPNOTIC і ABRACADABRA — `col: "main"`); 5 різдвяних (`christmas`) і 3 хелловінські — лише в знімку, на сторінку не йдуть (правило «лише MAIN і SPECIAL»).
+     `assets/og.png` перемальовано (`npm run kit -- -g "link card"` — лише картка для чатів) з різдвяними іконками CubePix і Orbit Dash; після свята — перемалювати знову.
      Стереже тест «the Orbit Dash 6.0 update card…» і «Orbit Dash 6.0: ORBS, DAILY…».
      **YouTube одним рядком даних:** у `events.update4` замінити `"youtube": null` на `"youtube": "<id ролика, 11 знаків>"` → `npm run build` — у картці
      з'явиться «▶ Дивитися на YouTube» (`od.yt`, 82 мови вже є) → `https://www.youtube.com/watch?v=<id>` (лише посилання, плеєра на сторінці немає;
