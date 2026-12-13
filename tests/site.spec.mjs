@@ -171,8 +171,10 @@ test('both games show themselves right on the page: CubePix plays, Orbit Dash is
   // 27.11.2026 (owner: «прибрати кучу кнопок під екраном і прибрати про хеловін»): no level pills, no holiday card — the arrows walk
   // the game's MAIN and SPECIAL levels only (the snapshot still carries the holiday ones, the page never shows them)
   const LV = L.filter((l) => l.col === 'main' || l.col === 'special'), ids = LV.map((l) => l.id);
-  expect(L.filter((l) => l.col === 'special').map((l) => l.id)).toEqual(['hypnotic', 'abracadabra']);
-  expect(L.some((l) => l.col === 'halloween')).toBe(true);
+  // 6.0 (13.12.2026): no SPECIAL tab in the game any more — HYPNOTIC and ABRACADABRA are MAIN; the 19 MAIN levels walk, the Christmas and Halloween ones never do
+  expect(L.filter((l) => l.col === 'special')).toEqual([]);
+  expect(ids).toEqual(expect.arrayContaining(['hypnotic', 'abracadabra', 'sirocco', 'sonar', 'icebreaker'])); expect(ids).toHaveLength(19);
+  expect(L.some((l) => l.col === 'halloween')).toBe(true); expect(L.filter((l) => l.col === 'christmas').map((l) => l.id)).toContain('krampus');
   await page.locator('#orbitdash').scrollIntoViewIfNeeded();                                        // the game loads when you get to it
   await expect(page.locator('#orbitdash .od-pill, #odPills, #orbitdash .od-hol, #orbitdash [data-od-level]')).toHaveCount(0);
   await expect(page.locator('#orbitdash [data-t="od.levels"]')).not.toBeEmpty();                   // «this is the real game…» stays

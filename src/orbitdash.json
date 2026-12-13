@@ -1,5 +1,5 @@
 {
- "_about": "Рівні Orbit Dash — знімок із сайту гри (tools/orbitdash-snapshot.mjs), руками не правити. events: update6 та інші картки оновлень — наші, руками (знімок їх зберігає): from/to включно, kind \"update\", youtube — id ролика (null — без кнопки).",
+ "_about": "Рівні Orbit Dash — знімок із сайту гри (tools/orbitdash-snapshot.mjs), руками не правити. events: update5 та інші картки оновлень — наші, руками (знімок їх зберігає): from/to включно, kind \"update\", youtube — id ролика (null — без кнопки).",
  "levels": [
   {
    "id": "first-light",
@@ -142,6 +142,26 @@
    "col": "main"
   },
   {
+   "id": "nu-drop",
+   "name": "CHROMA",
+   "genre": "PHONK",
+   "dots": 4,
+   "bpm": 130,
+   "palette": {
+    "bg": "080206",
+    "ring": "34101E",
+    "player": "FFE6EE",
+    "gem": "FFD36E",
+    "spike": "FF2E63"
+   },
+   "sky": {
+    "speed": 0.5,
+    "fill": 0.35,
+    "twinkle": 0.3
+   },
+   "col": "main"
+  },
+  {
    "id": "freefall",
    "name": "FREEFALL",
    "genre": "LIQUID DNB",
@@ -242,20 +262,40 @@
    "col": "main"
   },
   {
-   "id": "nu-drop",
-   "name": "CHROMA",
-   "genre": "PHONK",
+   "id": "abracadabra",
+   "name": "ABRACADABRA",
+   "genre": "BRASS PHONK",
    "dots": 4,
-   "bpm": 130,
+   "bpm": 128,
    "palette": {
-    "bg": "080206",
-    "ring": "34101E",
-    "player": "FFE6EE",
-    "gem": "FFD36E",
-    "spike": "FF2E63"
+    "bg": "120626",
+    "ring": "3A2E5C",
+    "player": "FFE7A8",
+    "gem": "7DF9FF",
+    "spike": "FF3B8B"
    },
    "sky": {
-    "speed": 0.5,
+    "speed": 0.3,
+    "fill": 0.2,
+    "twinkle": 0.4
+   },
+   "col": "main"
+  },
+  {
+   "id": "hypnotic",
+   "name": "HYPNOTIC",
+   "genre": "HARDSTYLE",
+   "dots": 5,
+   "bpm": 160,
+   "palette": {
+    "bg": "0B0B10",
+    "ring": "3A3840",
+    "player": "FFFFFF",
+    "gem": "FFD36E",
+    "spike": "FF3355"
+   },
+   "sky": {
+    "speed": 0.6,
     "fill": 0.35,
     "twinkle": 0.3
    },
@@ -282,44 +322,164 @@
    "col": "main"
   },
   {
-   "id": "hypnotic",
-   "name": "HYPNOTIC",
-   "genre": "HARDSTYLE",
-   "dots": 5,
-   "bpm": 160,
+   "id": "sirocco",
+   "name": "SIROCCO",
+   "genre": "ARABIC MELODIC TECHNO",
+   "dots": 3,
+   "bpm": 122,
    "palette": {
-    "bg": "0B0B10",
-    "ring": "3A3840",
-    "player": "FFFFFF",
-    "gem": "FFD36E",
-    "spike": "FF3355"
+    "bg": "0B0820",
+    "ring": "4A3A78",
+    "player": "FFF1D6",
+    "gem": "FFD27A",
+    "spike": "FF4A5A"
    },
    "sky": {
-    "speed": 0.6,
+    "speed": 0.2,
+    "fill": 0.2,
+    "twinkle": 0.3
+   },
+   "col": "main"
+  },
+  {
+   "id": "sonar",
+   "name": "SONAR",
+   "genre": "DARK PHONK",
+   "dots": 4,
+   "bpm": 130,
+   "palette": {
+    "bg": "020A05",
+    "ring": "2F7A46",
+    "player": "F2FFF6",
+    "gem": "FFD27A",
+    "spike": "FF4B3A"
+   },
+   "sky": {
+    "speed": 0.05,
+    "fill": 0.06,
+    "twinkle": 0.2
+   },
+   "col": "main"
+  },
+  {
+   "id": "icebreaker",
+   "name": "ICEBREAKER",
+   "genre": "EPIC TRAP",
+   "dots": 5,
+   "bpm": 128,
+   "palette": {
+    "bg": "06121E",
+    "ring": "1C3448",
+    "player": "FFFFFF",
+    "gem": "8FF3FF",
+    "spike": "FF5A3C"
+   },
+   "sky": {
+    "speed": 0.4,
     "fill": 0.35,
     "twinkle": 0.3
    },
-   "col": "special"
+   "col": "main"
   },
   {
-   "id": "abracadabra",
-   "name": "ABRACADABRA",
-   "genre": "BRASS PHONK",
-   "dots": 4,
-   "bpm": 128,
+   "id": "snowglobe",
+   "name": "SNOWGLOBE",
+   "genre": "WINTER LO-FI",
+   "dots": 1,
+   "bpm": 86,
    "palette": {
-    "bg": "120626",
-    "ring": "3A2E5C",
-    "player": "FFE7A8",
-    "gem": "7DF9FF",
-    "spike": "FF3B8B"
+    "bg": "0B1426",
+    "ring": "2B4A6E",
+    "player": "FFD27A",
+    "gem": "9FE8FF",
+    "spike": "FF7A8C"
    },
    "sky": {
-    "speed": 0.3,
-    "fill": 0.2,
-    "twinkle": 0.4
+    "speed": 0.12,
+    "fill": 0.35,
+    "twinkle": 0.6
    },
-   "col": "special"
+   "col": "christmas"
+  },
+  {
+   "id": "blizzard",
+   "name": "BLIZZARD",
+   "genre": "STORM POP",
+   "dots": 2,
+   "bpm": 124,
+   "palette": {
+    "bg": "0A1322",
+    "ring": "2B4D72",
+    "player": "FFD27A",
+    "gem": "7FF0FF",
+    "spike": "FF4F6D"
+   },
+   "sky": {
+    "speed": 0.6,
+    "fill": 0.25,
+    "twinkle": 0.3
+   },
+   "col": "christmas"
+  },
+  {
+   "id": "shchedryk",
+   "name": "ЩЕДРИК",
+   "genre": "CHRISTMAS ORCHESTRAL 3/4",
+   "dots": 3,
+   "bpm": 160,
+   "palette": {
+    "bg": "0B1638",
+    "ring": "2F4A8F",
+    "player": "FFF3DC",
+    "gem": "EAF6FF",
+    "spike": "FF5A7A"
+   },
+   "sky": {
+    "speed": 0.35,
+    "fill": 0.5,
+    "twinkle": 0.6
+   },
+   "col": "christmas"
+  },
+  {
+   "id": "midnight-lights",
+   "name": "MIDNIGHT LIGHTS",
+   "genre": "CHRISTMAS POP",
+   "dots": 4,
+   "bpm": 120,
+   "palette": {
+    "bg": "070B1A",
+    "ring": "2E4A72",
+    "player": "FFF1C9",
+    "gem": "FFD36E",
+    "spike": "FF4D6D"
+   },
+   "sky": {
+    "speed": 0.4,
+    "fill": 0.35,
+    "twinkle": 0.5
+   },
+   "col": "christmas"
+  },
+  {
+   "id": "krampus",
+   "name": "KRAMPUS",
+   "genre": "DARK BRAZILIAN PHONK",
+   "dots": 5,
+   "bpm": 150,
+   "palette": {
+    "bg": "0B070E",
+    "ring": "D8C8AC",
+    "player": "FFB347",
+    "gem": "FFD49A",
+    "spike": "FF3B2E"
+   },
+   "sky": {
+    "speed": 0.9,
+    "fill": 0.55,
+    "twinkle": 0.25
+   },
+   "col": "christmas"
   },
   {
    "id": "blood-moon",
