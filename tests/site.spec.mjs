@@ -28,7 +28,7 @@ const REAL_OD = !!process.env.OD_SITE;
 const SITE_PORT = +(process.env.SITE_PORT || 5190), OD = `http://localhost:${+(process.env.OD_PORT || SITE_PORT + 1)}`;
 const OD_REAL = 'https://orbitdash.lewydo.com', CP = 'https://cubepix.lewydo.com', MARK = 'utm_source=lewydo&utm_medium=studio_site';
 const ROOT = new URL('../', import.meta.url), disk = (p) => readFileSync(new URL(p, ROOT), 'utf8');
-// Orbit Dash's cards (src/orbitdash.json → events): the update card (update5 — 5.0.0, 27.11.2026; update4 — 4.0.0 before it)
+// Orbit Dash's cards (src/orbitdash.json → events): the update card (update6 — 6.0.0, the Christmas update, 13.12.2026; update5 — 5.0.0, update4 — 4.0.0 before it)
 const ODEVENTS = JSON.parse(disk('src/orbitdash.json')).events || {};
 // CubePix's holiday window (src/cubepix.json → events; on: false — the owner switched it off, 22.11.2026: «хеловін … прибрати»)
 const CPEVENTS = JSON.parse(disk('src/cubepix.json')).events || {}, CP_HW_ON = !!CPEVENTS.halloween && CPEVENTS.halloween.on !== false;
@@ -342,38 +342,41 @@ test('no Halloween theme at all: no festive page, no pill, no decor, no Orbit Da
 });
 
 // owner 22.11.2026 («зробить про нове оновлення і теж лотті на сайт»; 27.11.2026 — 5.0.0, «тепер так будемо про оновлення розказувати»): the Orbit
-// Dash update card (now 5.0.0) in its world while its window is on (src/orbitdash.json → events.update5, kind "update"): the game's art with its Lottie over it (lottie-web from this site, fetched only when
+// Dash update card (now 6.0.0, the Christmas update) in its world while its window is on (src/orbitdash.json → events.update6, kind "update"): the game's art with its Lottie over it (lottie-web from this site, fetched only when
 // the card comes near, playing only on screen), the visitor's words, → the game's site with our mark; less motion — the picture, no player;
 // a phone and right to left — nothing scrolls sideways; the day after the window — gone by itself; YouTube only if the data names a video
-test('the Orbit Dash 5.0 update card: its window, the visitor’s words, a lazy self-hosted Lottie, the picture with less motion, phone and RTL', async ({ browser }) => {
-  const U = ODEVENTS.update5;
-  test.skip(!U, 'no update5 window');
+test('the Orbit Dash 6.0 update card: its window, the visitor’s words, a lazy self-hosted Lottie, the picture with less motion, phone and RTL', async ({ browser }) => {
+  const U = ODEVENTS.update6;
+  test.skip(!U, 'no update6 window');
+  expect(ODEVENTS.update5, 'the old 5.0 card is gone (owner 27.11.2026: the old event goes when the new one comes)').toBeUndefined();
+  for (const f of ['orbitdash-update5.webp', 'orbitdash-update5-1280.webp', 'orbitdash-update5.json']) expect(existsSync(new URL('assets/games/' + f, ROOT)), f).toBe(false);
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
   const page = await ctx.newPage(), w = watch(page), lottie = [];
-  page.on('request', (r) => { if (/lottie|orbitdash-update5\.json/.test(r.url())) lottie.push(r.url()); });
+  page.on('request', (r) => { if (/lottie|orbitdash-update6\.json/.test(r.url())) lottie.push(r.url()); });
   await page.clock.setFixedTime(new Date(U.from + 'T12:00:00'));
   await page.goto('./?lang=uk');
-  const card = page.locator('.od-ev[data-ev="update5"]');
+  const card = page.locator('.od-ev[data-ev="update6"]');
   await expect(card).toBeAttached(); await expect(card).not.toHaveAttribute('hidden', /.*/);
   expect(lottie, 'nothing is fetched before the card comes near').toEqual([]);
   await card.scrollIntoViewIfNeeded();
   await expect(card).toBeVisible();
-  await expect(card.locator('b')).toHaveText('Orbit Dash 5.0: HYPNOTIC і ABRACADABRA');
-  await expect(card).toContainText('портали');
+  await expect(card.locator('b')).toHaveText('Orbit Dash 6.0: РІЗДВО');
+  await expect(card).toContainText('KRAMPUS'); await expect(card).toContainText('ICEBREAKER, SIROCCO, SONAR'); await expect(card).toContainText('ЩОДНЯ');
   await expect(card.locator('.od-up-go a').first()).toHaveAttribute('href', `${OD}/?${MARK}&lang=uk`);
   await expect(card.locator('.od-up-go a').first()).toContainText('Сайт гри');
   await expect(card.locator('.od-up-go a')).toHaveCount(U.youtube ? 2 : 1);
   if (U.youtube) await expect(card.locator('.od-up-go a').nth(1)).toHaveAttribute('href', `https://www.youtube.com/watch?v=${U.youtube}`);
+  if (U.youtube) await expect(card.locator('.od-up-yt img')).toHaveAttribute('src', '/assets/games/orbitdash-update6-yt.webp');   // the cover is our copy — a link, no player
   await expect(card.locator('.od-up-lot svg')).toHaveCount(1, { timeout: 10000 });                    // the animation is on
   await expect(card.locator('.od-up-lot')).toHaveAttribute('data-ready', '1');
   expect(lottie.every((u) => new URL(u).hostname === 'localhost'), lottie.join(' ')).toBe(true);       // this site's own copies
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
   const box = await card.boundingBox(); expect(box.x).toBeGreaterThanOrEqual(0); expect(box.x + box.width).toBeLessThanOrEqual(390);
-  await expect(page.locator('#orbitdash .od-ver')).toHaveText('5.0');
+  await expect(page.locator('#orbitdash .od-ver')).toHaveText('6.0');
   // owner 22.11.2026: no od.new paragraph repeating the card — the update card comes first, above the trail chips (the HALLOWEEN card is gone, 27.11.2026)
   await expect(page.locator('#orbitdash [data-t="od.new"]')).toHaveCount(0);
-  await expect(page.locator('#orbitdash .od-trails li')).toHaveCount(22);
-  const order = await page.evaluate(() => ['.od-ev[data-ev="update5"]', '.od-tr'].map((q) => document.querySelector('#orbitdash ' + q)?.getBoundingClientRect().top ?? -1));
+  await expect(page.locator('#orbitdash .od-trails li')).toHaveCount(28);   // 27 trails of the game + GARLAND, the season's gift
+  const order = await page.evaluate(() => ['.od-ev[data-ev="update6"]', '.od-tr'].map((q) => document.querySelector('#orbitdash ' + q)?.getBoundingClientRect().top ?? -1));
   expect(order[0] >= 0 && order[0] < order[1], order.join(' ')).toBe(true);
   for (const L of ['ar', 'he']) {                                                                    // right to left
     await page.goto(`./?lang=${L}`); await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
@@ -391,16 +394,95 @@ test('the Orbit Dash 5.0 update card: its window, the visitor’s words, a lazy 
   // less motion: the picture, and the player is never fetched
   const rm = await browser.newContext({ viewport: { width: 1280, height: 900 }, reducedMotion: 'reduce' });
   const p2 = await rm.newPage(), w2 = watch(p2), got = [];
-  p2.on('request', (r) => { if (/lottie|orbitdash-update5\.json/.test(r.url())) got.push(r.url()); });
+  p2.on('request', (r) => { if (/lottie|orbitdash-update6\.json/.test(r.url())) got.push(r.url()); });
   await p2.clock.setFixedTime(new Date(U.from + 'T12:00:00'));
   await p2.goto('./?lang=en');
-  const c2 = p2.locator('.od-ev[data-ev="update5"]'); await c2.scrollIntoViewIfNeeded();
+  const c2 = p2.locator('.od-ev[data-ev="update6"]'); await c2.scrollIntoViewIfNeeded();
   await expect(c2.locator('.od-up-fig img')).toBeVisible();
   await expect.poll(() => c2.locator('.od-up-fig img').evaluate((i) => i.complete && i.naturalWidth)).toBeGreaterThan(0);
   await p2.waitForTimeout(800);
   expect(got).toEqual([]); expect(await c2.locator('.od-up-lot svg').count()).toBe(0);
   expect(w2.errs).toEqual([]);
   await rm.close();
+});
+
+// [WINTER] owner 13.12.2026 («зроби в зимово-різдвяній тематиці»): the main page dresses for winter inside src/games.json → winter (the games' own
+// Christmas, to 20.02.2027) — snow behind the page, a string of lights over the first screen, a drift on its floor and the pill «Christmas in our
+// games · until Feb 20» → the games; the visitor's own date, both days inclusive, gone by itself the day after; ?winter=0 | 1 to check; never on
+// ?og (the brand picture) or /brand/; the Lewydo sign untouched; nothing takes a tap; less motion — all still; no sideways scroll, RTL too
+test('the winter season: in its window only, snow and lights behind the words, the pill to the games, still with less motion', async ({ browser }) => {
+  const W = JSON.parse(disk('src/games.json')).winter;
+  expect(W && W.from <= '2026-12-13' && W.to).toBe('2027-02-20');
+  const ctx = await browser.newContext({ viewport: { width: 360, height: 740 } });
+  const page = await ctx.newPage(), w = watch(page), html = page.locator('html');
+  await page.clock.setFixedTime(new Date(W.from + 'T09:00:00'));
+  await page.goto('./?lang=uk');
+  await expect(html).toHaveClass(/\bwinter\b/);
+  await expect(page.locator('.wn-snow i')).toHaveCount(3);
+  await expect(page.locator('#top .wn-lights')).toHaveCount(1);
+  for (const q of ['.wn-snow', '.wn-lights', '.wn-drift']) {
+    await expect(page.locator(q)).toHaveAttribute('aria-hidden', 'true');
+    expect(await page.locator(q).evaluate((e) => getComputedStyle(e).pointerEvents), q).toBe('none'); }
+  const pill = page.locator('#top .xm-pill');
+  await expect(pill).toBeVisible();
+  await expect(pill).toHaveText('Різдво в наших іграх · до 20 лют.');
+  await expect(pill).toHaveAttribute('href', '#worlds');
+  expect(await page.locator('.lw-lockup .wn, .lw-lockup + .wn').count()).toBe(0);                    // nothing on the sign
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(360);
+  for (const L of ['ar', 'he']) { await page.goto(`./?lang=${L}`); await expect(html).toHaveClass(/\bwinter\b/);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth), L).toBeLessThanOrEqual(360); }
+  await page.clock.setFixedTime(new Date(W.to + 'T23:30:00'));                                       // the last evening — still on
+  await page.goto('./?lang=en'); await expect(html).toHaveClass(/\bwinter\b/);
+  await expect(pill).toHaveText('Christmas in our games · until Feb 20');
+  const after = new Date(W.to + 'T12:00:00'); after.setDate(after.getDate() + 1);
+  await page.clock.setFixedTime(after);                                                               // the day after — gone by itself
+  await page.reload(); await expect(html).not.toHaveClass(/\bwinter\b/);
+  await expect(pill).toBeHidden(); expect(await page.locator('.wn-snow, .wn-lights').count()).toBe(0);
+  await page.goto('./?lang=en&winter=1'); await expect(html).toHaveClass(/\bwinter\b/);              // the switch, to check out of season
+  await page.clock.setFixedTime(new Date('2026-12-24T12:00:00'));
+  for (const q of ['winter=0', 'og']) { await page.goto('./?lang=en&' + q); await expect(html, q).not.toHaveClass(/\bwinter\b/); }
+  await page.goto('./brand/?lang=en'); await expect(html).not.toHaveClass(/\bwinter\b/);             // the brand page is the standard
+  expect(w.errs).toEqual([]);
+  expect([...w.ext]).toEqual([]);
+  await ctx.close();
+  // less motion: the snow stands, the lights stay lit
+  const rm = await browser.newContext({ viewport: { width: 1280, height: 900 }, reducedMotion: 'reduce' });
+  const p2 = await rm.newPage();
+  await p2.clock.setFixedTime(new Date('2026-12-24T12:00:00'));
+  await p2.goto('./?lang=en');
+  for (const q of ['.wn-snow i.c', '.wn-lights .glow.a']) expect(await p2.locator(q).evaluate((e) => getComputedStyle(e).animationName), q).toBe('none');
+  await rm.close();
+});
+
+// Orbit Dash 6.0 in its world (owner 13.12.2026: «онови секцію про гру… можеш додати Бліпа… може ORBS додай»): ORBS, the DAILY month and the
+// menu records in the game's own words, 27 trails + the season's GARLAND, the Christmas icon, and Blip in his costume — a tap: he hops and
+// says his next line from the game; every language fits a phone
+test('Orbit Dash 6.0: ORBS, DAILY, records, the gift, the Christmas icon and Blip, who answers a tap', async ({ browser }) => {
+  const ctx = await browser.newContext({ viewport: { width: 320, height: 700 } });
+  const page = await ctx.newPage(), w = watch(page);
+  await page.goto('./?lang=uk');
+  const od = page.locator('#orbitdash');
+  await expect(od.locator('.chap-lead')).toContainText('27 рівнів'); await expect(od.locator('.chap-lead')).toContainText('27 хвостів');
+  await expect(od.locator('.od-f b')).toHaveText(['БЕЗКОШТОВНІ ORBS', 'ЩОДНЯ ТЕПЕР — МІСЯЦЬ', 'МУЗИКА МЕНЮ']);
+  await expect(od.locator('.od-cal i')).toHaveCount(31);
+  await expect(od.locator('.od-trails li').last()).toHaveText('GARLAND');
+  await expect(od.locator('.od-trails li[lang="uk"]')).toHaveText('ЛАСТІВКА');
+  await expect(od.locator('.od-gift')).toContainText('NOEL + GARLAND + MERRY');
+  await expect(page.locator('.jump img').nth(1)).toHaveAttribute('src', '/assets/games/orbitdash-icon-christmas.webp');
+  const blip = od.locator('#blipBtn'), say = od.locator('#blipSay');
+  await expect(blip).toHaveAttribute('aria-label', 'Торкнись Бліпа');
+  await expect(od.locator('.blip-tx b')).toHaveText('ЗНАЙОМСЯ: БЛІП, ТВІЙ ГІД');
+  await expect(od.locator('.blip-tx a')).toHaveAttribute('href', `${OD}/?${MARK}&lang=uk#blip`);
+  await blip.scrollIntoViewIfNeeded(); await expect(say).toHaveText('Пс-с… торкнись мене!');
+  await blip.click(); await expect(say).toHaveText('Блі!');
+  await blip.click(); await expect(say).not.toHaveText('Блі!');
+  await page.goto('./?lang=en'); await blip.scrollIntoViewIfNeeded(); await blip.click(); await expect(say).toHaveText('Bli!');
+  for (const L of ['de', 'ta', 'ar', 'my', 'fil']) { await page.goto(`./?lang=${L}`);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth), L).toBeLessThanOrEqual(320);
+    const box = await od.locator('.od-feat').boundingBox(); expect(box.x + box.width, L).toBeLessThanOrEqual(320); }
+  expect(w.errs).toEqual([]);
+  expect([...w.ext]).toEqual([]);
+  await ctx.close();
 });
 
 test('the pages around it: 404, robots, sitemap, app-ads.txt for AdMob', async ({ page, request }) => {

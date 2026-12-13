@@ -217,6 +217,9 @@ for (const [ev, e] of Object.entries(ODEV)) {
   for (const k of ['od.ev_' + ev, 'od.evText_' + ev, ...(e.kind === 'update' ? ['game.site', 'od.yt'] : ['od.evLeft'])])
     if (!(k in SS.en)) problems.push(`en: the Orbit Dash ${e.kind === 'update' ? 'update' : 'holiday'} «${ev}» needs the words «${k}» (src/i18n/*.json → site)`);
 }
+// [WINTER] the season's window (src/games.json → winter): two real days, from ≤ to — or no season at all
+if (G.winter) { const ok = (v) => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v || ''), d = m && new Date(Date.UTC(+m[1], m[2] - 1, +m[3])); return !!d && d.getUTCDate() === +m[3]; };
+  if (!ok(G.winter.from) || !ok(G.winter.to) || G.winter.from > G.winter.to) problems.push(`src/games.json → winter: «${G.winter.from}…${G.winter.to}» is not a window of two days`); }
 // every link to a game carries its mark (docs/process/install-source.md) and the page's language: each game is its own origin
 // (orbitdash.lewydo.com, cubepix.lewydo.com), so the visitor's choice here (localStorage lewydo:lang) is not theirs to read — the link says it.
 // Written here as English (the page before its script runs); src/lang.js sets the visitor's language on every [data-lang-link="od|cp"].
@@ -229,7 +232,11 @@ const odUpdate = (ev, e) => { const pic = `assets/games/orbitdash-${ev}`, has = 
     (has(pic + '.json') ? `<span class="od-up-lot" data-lottie="/${pic}.json" aria-hidden="true"></span>` : '') +
     `</figure><span class="od-ev-tx"><b data-t="od.ev_${ev}"></b><span data-t="od.evText_${ev}"></span><span class="od-up-go">` +
     `<a href="${odLink(G.orbitdash.site)}" data-lang-link="od"><span data-t="game.site"></span> →</a>` +
-    (e.youtube ? `<a href="https://www.youtube.com/watch?v=${e.youtube}" rel="noopener"><span aria-hidden="true">▶</span> <span data-t="od.yt"></span></a>` : '') +
+    (e.youtube ? (has(pic + '-yt.webp')
+      // 6.0 (owner 13.12.2026): the YouTube link carries the video's own cover (this site's copy, assets/games/orbitdash-<event>-yt.webp, 320 × 180) —
+      // still only a link: no player, nothing from YouTube is fetched on this page
+      ? `<a class="od-up-yt" href="https://www.youtube.com/watch?v=${e.youtube}" rel="noopener"><span class="od-up-yt-pic"><img src="/${pic}-yt.webp" alt="" width="320" height="180" loading="lazy" decoding="async"><i aria-hidden="true"></i></span><span data-t="od.yt"></span> →</a>`
+      : `<a href="https://www.youtube.com/watch?v=${e.youtube}" rel="noopener"><span aria-hidden="true">▶</span> <span data-t="od.yt"></span></a>`) : '') +
     `</span></span></div>`; };
 const odEvents = Object.entries(ODEV).map(([ev, e]) => { if (e.kind === 'update') return odUpdate(ev, e); const pic = `assets/games/orbitdash-${ev}.webp`;
   return `<a class="od-ev" href="${odLink(G.orbitdash.demo)}" data-lang-link="od" data-ev="${ev}" hidden>` +
@@ -285,7 +292,12 @@ const fill = (html) => {
     .replace(/\{\{sig\}\}/g, sig).replace(/\{\{go\}\}/g, go).replace(/\{\{gpIcon\}\}/g, gpIcon).replace(/\{\{asIcon\}\}/g, asIcon).replace(/\{\{gpIn\}\}/g, gpIn).replace(/\{\{asIn\}\}/g, asIn).replace(/\{\{ico:(\w+)\}\}/g, (m, n) => ico(n))
     .replace(/\{\{jar\}\}/g, JAR).replace(/\{\{patreon\}\}/g, PATREON).replace(/\{\{usdt\}\}/g, USDT).replace(/\{\{usdtQr\}\}/g, '/' + USDT_QR)
     .replace(/\{\{social:(\w+)(:ct)?\}\}/g, (m, cls, ct) => social(cls, !!ct)).replace('{{code}}', () => code).replace('{{games}}', () => G.more.map(card).join('\n')).replace('{{ogGames}}', () => ogGames).replace('{{cp.logo}}', () => CP.logo).replace('{{cp.events}}', () => cpEvents).replace('{{od.events}}', () => odEvents)
-    .replace('{{od.trails}}', () => G.orbitdash.trails.map(([n, r]) => `<li class="${r}">${n}</li>`).join(''))
+    // the trail chips: names as the game writes them (never translated); a Cyrillic one (ЛАСТІВКА, 6.0) says its own language
+    .replace('{{od.trails}}', () => G.orbitdash.trails.map(([n, r]) => `<li class="${r}"${/[\u0400-\u04ff]/.test(n) ? ' lang="uk"' : ''}>${n}</li>`).join(''))
+    // the DAILY month (6.0): 31 days — the claimed ones lit, ORB days in their colours (SILVER and GOLD every week, DIAMOND on the last day), today ringed
+    .replace('{{od.calendar}}', () => '<span class="od-cal">' + Array.from({ length: 31 }, (_, i) => { const d = i + 1;
+      const c = d === 31 ? 'd' : d % 7 === 0 ? 'g' : d % 7 === 3 ? 's' : d < 13 ? 'y' : ''; return `<i${c || d === 13 ? ` class="${[c, d === 13 ? 't' : ''].filter(Boolean).join(' ')}"` : ''}></i>`; }).join('') + '</span>')
+    .replace('{{od.trailsAria}}', () => esc(G.orbitdash.trails.map(([n]) => n).join(', ')))
     .replace(/\{\{(url|host|mail|year|devPage|cp\.site|cp\.demo|cp\.privacy|cp\.icon|cp\.play|cp\.appstore|cp\.version|od\.site|od\.web|od\.embed|od\.poster|od\.play|od\.appstore|od\.privacy|od\.icon|od\.version)\}\}/g, (m, k) => ({
       url: SITE, host: HOST, mail: MAIL, year: YEAR, devPage: G.devPage, 'cp.site': cpLink(G.cubepix.site), 'cp.demo': cpLink(G.cubepix.demo), 'cp.privacy': gameLink(G.cubepix.privacy), 'cp.icon': G.cubepix.icon, 'cp.play': G.cubepix.play, 'cp.appstore': G.cubepix.appStore || '', 'cp.version': G.cubepix.version,
       'od.site': odLink(G.orbitdash.site), 'od.web': odLink(G.orbitdash.demo), 'od.embed': G.orbitdash.embed, 'od.poster': G.orbitdash.poster,
@@ -305,7 +317,11 @@ const fill = (html) => {
   return html;
 };
 const out = (p, s) => writeFileSync(new URL(p, ROOT), s);
-out('index.html', fill(read('src/index.html').replace('{{langBoot}}', () => langBoot('/lang/', DATA.v))));
+out('index.html', fill(read('src/index.html').replace('{{langBoot}}', () => langBoot('/lang/', DATA.v))
+  // [WINTER] the winter season on the main page (owner 13.12.2026): its window (src/games.json → winter, both days inclusive) for the <head>
+  // switch, the look (src/winter.css) and the decor (src/winter.js). The /brand/ and /press/ pages are the standard — never dressed up
+  .replace('{{winter.season}}', () => JSON.stringify(G.winter || null))
+  .replace('{{winterCss}}', () => read('src/winter.css')).replace('{{winterJs}}', () => read('src/winter.js'))));
 // the privacy page (English, like the games' policies): what lewydo.com itself does — only the visit counter
 out('privacy.html', fill(read('src/privacy.html')));
 const NF = Object.fromEntries(IDS.map((L) => [L, Object.fromEntries(['nf.title', 'nf.text', 'nf.home', 'contact.mail'].map((k) => [k, S[L][k]]))]));
