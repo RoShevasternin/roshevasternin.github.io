@@ -214,8 +214,8 @@ lewydo, slogan, brand_line, Lewydo/Lockup → lockup.png, Lewydo/Signature → p
      (сайт гри його й не видає) — зберігає лише картки `kind: "update"`. Загальний код карток `.od-ev` (оновлення, а для свята — «ще N днів»
      і `od.evLeft`) лишився; **наступне свято — новим кодом** (слова + картинка + запис у `events`). Стереже тест «no Halloween theme at all…».
      **Картка оновлення Orbit Dash** (власник 22.11.2026: «зробить про нове оновлення і теж лотті на сайт… щоб про оновлення знали»; на питання
-     «4.0.0 ще не в магазинах» — «Публікувати одразу»): `src/orbitdash.json` → `events.<id>` з `kind: "update"` (зараз **`update5`** — 5.0.0, 27.11–31.12.2026;
-     до нього `update4` — 4.0.0, 22.11–15.12, прибрано разом з картинками й словами; вікно включно за годинником відвідувача; знімок `npm run orbitdash` такі
+     «4.0.0 ще не в магазинах» — «Публікувати одразу»): `src/orbitdash.json` → `events.<id>` з `kind: "update"` (зараз **`update6`** — 6.0.0, різдвяне, 13.12.2026–20.02.2027;
+     до нього `update5` — 5.0.0 і `update4` — 4.0.0, прибрано разом з картинками й словами; вікно включно за годинником відвідувача; знімок `npm run orbitdash` такі
      події **зберігає**). Під «що нового» — `.od-ev.od-up` (база — жар THE FABULOUS; update5 — свої барви `.od-up[data-ev="update5"]`: гіпно-червоний HYPNOTIC #ff3b5c і бузок SPECIAL #e98cff):
      згори кадр 16:9 `assets/games/orbitdash-<id>.webp` (480 × 270, для чітких екранів `-1280.webp`), поверх — **Lottie** `assets/games/orbitdash-<id>.json`
      (подія Play гри: 5.0.0 — `market/results/2026-11-26-release-5.0.0/event/play/event-lottie.json` і кадр `event-1920x1080.jpg` приватного репо; 4.0.0 була
@@ -224,6 +224,19 @@ lewydo, slogan, brand_line, Lewydo/Lockup → lockup.png, Lewydo/Signature → p
      грає лише на екрані; «менше руху» (і `?og`) — лише картинка, програвач не вантажиться. Слова `od.ev_<id>`, `od.evText_<id>` (82 мови,
      з сайту гри — 5.0: `site/tools/strings/<мова>.json` → `upd.update5.t` / `upd.update5.d`, ті самі слова, що в блоці «Update 5.0» на orbitdash.lewydo.com;
      4.0 — з `market/claude/tools/release-4.0.0/events/site-event.json` → `words`), посилання → сайт гри (`game.site`, з міткою й `?lang=`).
+     **6.0 (власник 13.12.2026, «онови секцію про гру… можеш додати Бліпа… може ORBS додай»; гра подана в обидва магазини — сайт пише як про вийшлу):**
+     картка `update6` — Lottie й кадр події Play 6.0.0 (`market/results/2026-12-10-release-6.0.0/event/play/`), барви `.od-up[data-ev="update6"]` (зимова ніч, червоний і золото
+     гірлянди), слова: заголовок `od.ev_update6` = «Orbit Dash 6.0: » + назва колекції CHRISTMAS з гри, текст `od.evText_update6` — затверджене «що нового» Play
+     (`listing.json` → `whatsNewPlay`, рядок на пункт, `white-space:pre-line`; 11 мов без тексту в лістингу — наш переклад словами гри); посилання на ролик — **з його обкладинкою**
+     (`assets/games/orbitdash-<id>-yt.webp`, 320 × 180, наша копія; є файл — збірка малює `.od-up-yt`, плеєра й запитів на YouTube немає; ролик `lfMM_kvzeRU`).
+     Під карткою — скляна панель **ORBS · ЩОДНЯ · музика меню** (`.od-feat`; слова гри: `od.orbsT/D`, `od.dailyT/D`, `od.recT` — з `Orbit Dash/assets/i18n`, `od.recD` — рядок
+     «платівки меню» з `listing.json` → `full`, IN ORDER / SHUFFLE — словами гри; картинки — сфери з банера 6.0 `assets/games/orbitdash-orbs.webp`, місяць ЩОДНЯ — `{{od.calendar}}`
+     у збірці, платівка — CSS); у скриньці хвостів — **27 хвостів** гри + святковий **GARLAND** окремою пігулкою й рядком подарунка `od.giftT/D` (NOEL + GARLAND + MERRY до 20 лют.);
+     під кнопками — картка **Бліпа** в різдвяному костюмі (`assets/games/orbitdash-blip.webp` — арт гри з банера 6.0; `od.blipT/D`, думка `od.blip.hi`, тап — стрибок і наступна
+     його фраза з гри `od.blip.1…5`, «менше руху» — без стрибка; `od.blipTap` — `blip.tap` сайту гри; посилання → сайт гри `#blip`). Іконка — різдвяна з кутиком Lewydo
+     `orbitdash-icon-christmas.webp` (`games.json` → `icon`; після свята — назад `orbitdash-icon.webp`). На ПК телефон з живою грою тепер `position:sticky` поруч із довгим текстом.
+     Рівні стрілок (`npm run orbitdash`) — **ще знімок 5.0**: сайт гри / веб-гра ще не 6.0 (їх оновлює своя сесія); вийде веб 6.0 — перезняти знімок.
+     Стереже тест «the Orbit Dash 6.0 update card…» і «Orbit Dash 6.0: ORBS, DAILY…».
      **YouTube одним рядком даних:** у `events.update4` замінити `"youtube": null` на `"youtube": "<id ролика, 11 знаків>"` → `npm run build` — у картці
      з'явиться «▶ Дивитися на YouTube» (`od.yt`, 82 мови вже є) → `https://www.youtube.com/watch?v=<id>` (лише посилання, плеєра на сторінці немає;
      збірка перевіряє формат id; 5.0 — `Pk3LJ2ZYDeM`, «Update 5.0.0 | Portals and Shape-Shifting Orbits»). Стереже тест «the Orbit Dash 5.0 update card…».
@@ -235,7 +248,7 @@ lewydo, slogan, brand_line, Lewydo/Lockup → lockup.png, Lewydo/Signature → p
      Кнопки: **«Грати в браузері»** → `https://orbitdash.lewydo.com/play/` (уся гра у вебі, з 04.10.2026),
      далі Google Play і сайт гри — тим самим порядком, що в CubePix.
      **Світ Orbit Dash — у стилі гри 2.0, «D1 Clean Neon»** (UI v2 гри, 14.10.2026): небо гри (сяйво м'яча, фіолетовий бік, віньєтка),
-     слово ORBIT DASH — Inter Display, як у грі; бейдж версії (`src/games.json` → `orbitdash.version`, зараз **5.0**) і **22 сліди м'яча** (з 4.0: + INFERNO, PETAL, PRISM; з 5.0: + MESMER — легендарний HYPNOTIC, MIRAGE — ABRACADABRA) — назви
+     слово ORBIT DASH — Inter Display, як у грі; бейдж версії (`src/games.json` → `orbitdash.version`, зараз **6.0**; з 6.0 — **27 хвостів**: + FROSTBITE, ЛАСТІВКА, DUNE, CHAINS, PING; GARLAND — подарунок свята, окремо) і **22 сліди м'яча** (з 4.0: + INFERNO, PETAL, PRISM; з 5.0: + MESMER — легендарний HYPNOTIC, MIRAGE — ABRACADABRA) — назви
      й рідкість з гри (`orbitdash.trails`: c/r/e/l — за ціною в самоцвітах, m — за пройдений музичний рівень, x — лише виграти в RANKS
      (FLARE, ★); назви не перекладаються; легендарні хвости рівнів Демон — CAPE, KEYS, INFERNO, MESMER — теж m);
      **SPECIAL** (з 5.0.0, 27.11.2026): у знімку `col: "special"` — HYPNOTIC (DEMON, телепорти) і ABRACADABRA (INSANE, орбіти міняють форму); це звичайні
@@ -405,6 +418,14 @@ lewydo, slogan, brand_line, Lewydo/Lockup → lockup.png, Lewydo/Signature → p
    пігулкою), серцебиття з графіком і кодом,
    завантаження, **«Як ми працюємо»** (спершу прототип, потім гра — `#work`, `brand.json` → `workflow`), інструкція для розробників
    і готовий текст для Claude в іншому проєкті (з тим самим правилом).
+
+**[WINTER] Зима на сайті студії — 01.12.2026–20.02.2027** (власник 13.12.2026: «зроби в зимово-різдвяній тематиці»; кінець — Різдво самих ігор: Orbit Dash 6.0
+і CubePix 4.0 — до 20 лютого): вікно — `src/games.json` → `winter` (збірка перевіряє дати), скрипт у `<head>` ставить `html.winter` за датою відвідувача (`?winter=1|0`,
+`?today=yyyy-mm-dd`; ніколи на `?og` / `?kit`, `/brand/` і `/press/` не вбираються). Вигляд — `src/winter.css`, декор — `src/winter.js` (вставки `{{winter.season}}`, `{{winterCss}}`,
+`{{winterJs}}`, усе з позначкою `[WINTER]`): сніг трьома шарами градієнтів за всім текстом (лише transform, у світах ігор — тихіше), гірлянда вздовж верху першого екрана (SVG-плитка,
+дві хвилі світіння — лише opacity), м'який замет на дні героя і пігулка над серцем `xm.pill` «Різдво в наших іграх · до 20 лют.» → `#worlds` (дата — словами гри з її рядка подарунка,
+82 мови). Знак Lewydo не чіпаємо; усе `aria-hidden`, без дотиків; «менше руху» — сніг стоїть, вогники світять. **21.02.2027 зникає саме; потім — прибрати код** (як Хелловін):
+`src/winter.*`, `[WINTER]` у шаблоні й збірці, `winter` / `_winter` у `games.json`, `xm.pill` у 82 мовах, тест «the winter season…».
 
 **Свято на сайті студії (Хелловін) — прибрано 01.12.2026** (власник: «поприбирати хеловінську тему… щоб все чистенько було»; з 31.10 до
 30.11.2026 головна вбиралась до Хелловіну Orbit Dash: нічне небо з місяцем, кажани, відьма, павутиння, гарбузи й свічки, павук, пігулка

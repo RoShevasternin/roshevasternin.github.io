@@ -1,0 +1,69 @@
+/* ── [WINTER] the winter season on the studio page (src/winter.css + src/winter.js; tools/build.mjs puts them into src/index.html) ────────────
+   Owner 13.12.2026: «зроби в зимово-різдвяній тематиці». On only inside src/games.json → winter (1.12.2026 … 20.02.2027 — the games' own Christmas:
+   Orbit Dash 6.0 and CubePix 4.0 keep it until February 20): the script in <head> puts .winter on <html> by the visitor's LOCAL date before the
+   first paint; on February 21 it is gone by itself (?winter=1 | 0, ?today=yyyy-mm-dd to check; never on ?og / ?kit — the brand pictures).
+   THE SIGN IS NEVER TOUCHED (the brand standard: the background and the light only): nothing sits on the heart, the word, the slogan, the line
+   or the menu pill, nothing recolours them. Only: snow behind the page, a string of lights along the top of the first screen, a soft drift on
+   its floor, and one pill of words above the heart (xm.pill → the games).
+   Snow: three layers of flakes (one tile each, CSS gradients — no pictures, no canvas), each moved whole by transform (the GPU composes it),
+   behind every word and card (z-index −1, after the sparks); the games' worlds keep it quieter. The lights: one wire and its bulbs in an SVG
+   tile repeated along the edge; two glow layers over them trade places slowly (a chase), opacity only. prefers-reduced-motion: the snow stands
+   still and the lights stay lit. Nothing takes a tap (pointer-events:none), all of it is aria-hidden. Colours stay readable: the snow is behind
+   the glass of the cards, never over a word. */
+.xm-pill{display:none;}
+.wn{pointer-events:none;}
+
+/* the pill above the heart: «Christmas in our games · until February 20» → the games (#worlds). Warm red-and-gold glass, 4.5 : 1 and more */
+.winter .xm-pill{display:inline-flex;align-items:center;gap:8px;margin-bottom:18px;padding:7px 14px 7px 10px;border-radius:999px;text-decoration:none;
+  color:#ffe7b0;font-weight:900;font-size:14px;line-height:1.25;letter-spacing:.02em;text-align:start;max-width:100%;
+  background:linear-gradient(180deg,rgba(120,20,40,.5),rgba(70,14,34,.42));box-shadow:inset 0 0 0 1px rgba(255,120,120,.45),0 0 22px rgba(255,77,94,.18);
+  transition:box-shadow .2s ease,transform .2s ease;}
+.winter .xm-pill svg{flex:none;width:16px;height:16px;}
+.winter .xm-pill .xm-go{width:7px;height:12px;}
+[dir="rtl"] .winter .xm-pill .xm-go,.winter[dir="rtl"] .xm-pill .xm-go{transform:scaleX(-1);}   /* right to left — the chevron points the way you read */
+@media (hover:hover){.winter .xm-pill:hover{transform:translateY(-1px);box-shadow:inset 0 0 0 1px rgba(255,170,150,.75),0 0 30px rgba(255,77,94,.32);}}
+.winter .xm-pill:focus-visible{outline:2px solid #ffd54a;outline-offset:3px;}
+.js .hero .xm-pill{opacity:0;transform:translateY(-8px);transition:opacity .6s ease,transform .6s ease;}
+.js .hero.s3 .xm-pill,.safe .hero .xm-pill{opacity:1;transform:none;}
+
+/* snow — behind everything you read (after the sparks' canvas), the whole page */
+.wn-snow{position:fixed;inset:0;z-index:-1;overflow:hidden;transition:opacity 1.1s ease;}
+.wn-snow i{position:absolute;left:-40px;right:-40px;top:0;height:calc(100% + var(--t));background-repeat:repeat;will-change:transform;
+  animation:wnFall var(--d) linear infinite;}
+.wn-snow i.a{--t:300px;--d:26s;opacity:.55;background-size:300px 300px;
+  background-image:radial-gradient(circle at 23px 41px,#fff 1.1px,transparent 1.9px),radial-gradient(circle at 141px 17px,#fff 1px,transparent 1.8px),
+    radial-gradient(circle at 211px 133px,#fff 1.2px,transparent 2px),radial-gradient(circle at 79px 197px,#fff 1px,transparent 1.8px),
+    radial-gradient(circle at 263px 251px,#fff 1.1px,transparent 1.9px),radial-gradient(circle at 167px 279px,#fff .9px,transparent 1.7px);}
+.wn-snow i.b{--t:420px;--d:19s;opacity:.7;background-size:420px 420px;animation-name:wnFall,wnSway;animation-duration:var(--d),7s;
+  animation-timing-function:linear,ease-in-out;animation-iteration-count:infinite;animation-direction:normal,alternate;
+  background-image:radial-gradient(circle at 61px 93px,#fff 1.6px,transparent 2.6px),radial-gradient(circle at 307px 41px,#fff 1.5px,transparent 2.5px),
+    radial-gradient(circle at 199px 239px,#fff 1.7px,transparent 2.7px),radial-gradient(circle at 377px 331px,#fff 1.5px,transparent 2.5px),
+    radial-gradient(circle at 113px 389px,#fff 1.4px,transparent 2.4px);}
+.wn-snow i.c{--t:560px;--d:15s;opacity:.8;background-size:560px 560px;animation-name:wnFall,wnSway;animation-duration:var(--d),9s;
+  animation-timing-function:linear,ease-in-out;animation-iteration-count:infinite;animation-direction:normal,alternate;
+  background-image:radial-gradient(circle at 97px 151px,rgba(255,255,255,.95) 2.2px,rgba(255,255,255,.25) 3.4px,transparent 4.6px),
+    radial-gradient(circle at 431px 307px,rgba(255,255,255,.95) 2.4px,rgba(255,255,255,.25) 3.6px,transparent 4.8px),
+    radial-gradient(circle at 271px 509px,rgba(255,255,255,.9) 2px,rgba(255,255,255,.22) 3.2px,transparent 4.4px);}
+@keyframes wnFall{from{transform:translate3d(0,calc(var(--t) * -1),0)}to{transform:translate3d(0,0,0)}}
+@keyframes wnSway{from{translate:-14px 0}to{translate:14px 0}}
+body:not([data-world="lewydo"]) .wn-snow{opacity:.5;}                           /* the games' own worlds: a quieter snow over their skies */
+@media (max-width:600px){.wn-snow i.a{opacity:.45;} .wn-snow i.c{opacity:.65;}}
+
+/* the string of lights — along the top of the first screen, under the header; it scrolls away with the heart */
+.winter .hero{padding-top:54px;}
+.wn-lights{position:absolute;left:0;right:0;top:0;height:44px;z-index:0;overflow:hidden;}
+.wn-lights i{position:absolute;inset:0;background-repeat:repeat-x;background-size:202px 44px;background-position:50% 0;}
+.wn-lights .glow{animation:wnTwinkle 2.6s ease-in-out infinite alternate;}
+.wn-lights .glow.b{animation-delay:-1.3s;}
+@keyframes wnTwinkle{from{opacity:.15}to{opacity:1}}
+@media (max-width:600px){.wn-lights i{background-size:126px 27px;} .wn-lights{height:28px;}}
+
+/* the floor of the first screen: a soft drift of snow, behind the scroll cue */
+.wn-drift{position:absolute;left:0;right:0;bottom:0;height:min(120px,16vh);z-index:-1;
+  background:radial-gradient(60% 100% at 18% 100%,rgba(214,232,255,.16),transparent 70%),radial-gradient(55% 90% at 82% 100%,rgba(214,232,255,.13),transparent 70%),
+    radial-gradient(80% 70% at 50% 100%,rgba(190,215,255,.08),transparent 72%);}
+
+@media (prefers-reduced-motion:reduce){
+  .wn-snow i,.wn-snow i:is(.a,.b,.c),.wn-lights .glow,.wn-lights .glow.b{animation:none;}
+  .wn-lights .glow{opacity:.85;}
+}
