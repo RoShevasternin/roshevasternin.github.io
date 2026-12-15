@@ -26,10 +26,12 @@
 
 **Лише стандартні вікна — жодних наших панелей-пояснень** (власник 15.12.2026: «наших панельок, що пояснюють UMP, ATT, не треба —
 вистачить і стандартних»; кожна наша картка — ще одне прохання до гравця на лоадері):
-- **форма Google UMP** (GDPR чи US state regulations — як вирішить Google) → на iPhone **системне вікно Apple ATT**; більше нічого;
+- **форма Google UMP** (GDPR чи US state regulations — як вирішить Google) → на iPhone **пояснення IDFA Google** → **системне вікно
+  Apple ATT**; більше нічого;
 - нашої картки перед формою (priming: «Вхід вільний» CubePix, KEEPING IT FREE Orbit Dash) — **немає**;
-- нашого пояснення перед ATT — **немає**; необов'язкове **пояснення IDFA в AdMob** (Privacy & messaging → IDFA explainer) — **не
-  публікуємо**: тоді вікно ATT гра кличе сама (`ATTrackingManager.requestTrackingAuthorization`) одразу після форми UMP.
+- нашого пояснення перед ATT — **немає**; **пояснення IDFA від Google в AdMob** (Privacy & messaging → IDFA explainer) — **лишаємо
+  опублікованим** (власник 15.12.2026: «лишаємо, якщо це впливає на дохід» — воно підвищує частку «Дозволити»): це стандартне вікно
+  Google, UMP малює його в тій самій формі й сам кличе вікно Apple; гра кличе ATT сама лише тоді, коли UMP його не показав.
 
 **Потік:** щозапуску `requestConsentInfoUpdate`, потім `loadAndShowConsentFormIfRequired` — Google сам вирішує за країною,
 що треба показати (GDPR чи US state regulations), і показує це тут, на лоадері → на iPhone вікно ATT (кожному новому гравцеві
