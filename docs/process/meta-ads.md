@@ -53,6 +53,26 @@ ios      { "meta": { "app_id": "<той самий App ID>", "client_token": "<�
     `site/src/privacy.html`, рядок Meta в таблиці iPhone і «Your choices»), App Privacy в App Store — Meta в даних «використання застосунку»
     й «ідентифікатори» (IDFA — лише з ATT).
 
+### 3а. AEM — перевірено на Orbit Dash 17.12.2026 (інші ігри цього НЕ перетестовують)
+
+Власник 17.12: «повідом куб пікс що все працює і як має працювати що б вона не тестувала це бо ти вже потестив». Поведінку SDK 19.0.1 з AEM
+перевірено один раз — на Orbit Dash (патч 1286, `Orbit Dash/docs/patches/1280-meta-sdk.md`); інша гра, що бере той самий SDK і той самий
+код за цим правилом, **не повторює** прогонів нижче на телефонах — лише збирає свій код і ганяє свої тести (розділ 6, перші два пункти).
+Перетестовувати — лише якщо інша версія SDK чи інша логіка.
+
+| що | як має бути (перевірено) |
+|---|---|
+| ATT «Просити програму не стежити» (DENIED) | SDK стартує; журнал гри `SDK 19.0.1 стартував — … IDFA=ні — AEM`; у запиті до Meta `advertiser_tracking_enabled = 0`, `advertiser_id_collection_enabled = 0`; усі 6 сигналів і `AdImpression` з `_valueToSum` → **Flush Result : Success** |
+| ATT «Дозволити» (AUTHORIZED) | SDK стартує з IDFA; ті самі події → Success (XR, 1285) |
+| ATT ще не відповідали цього запуску | SDK чекає («згода ще невідома (UMP / крок ATT)») — установка йде вже з правильним статусом |
+| ЄС без згоди на Meta (партнер 89) | SDK не стартує зовсім; після «Consent» у формі — `IABTCF_AddtlConsent` містить 89 → старт одразу (Redmi, 1285) |
+| згорнути й повернути гру | `fb_mobile_deactivate_app` (з тривалістю сесії) і `fb_mobile_activate_app` → Success |
+| Android release (R8) | класи Meta живі (mapping), автозапуску немає, `<queries>` Facebook / Instagram; Redmi — 6 сигналів → «Flush completed» |
+| Events Manager | набір даних «Active»: App installs, Activate app, Complete tutorial, Achieve level, Unlock achievement, Spend credits, AdImpression |
+
+Нюанс, не вада: у першому запуску після установки SDK може не записати в журнал перший `activate_app` одразу по старту — сесію він веде
+(наступний `deactivate_app` несе її тривалість), установку рахує окремо (`MOBILE_APP_INSTALL`).
+
 ## 4. Події — ті самі моменти, що TikTok, + дохід з реклами
 
 Одна мапа в спільному коді (`MetaSignals`, як `TikTokSignals`), доставка — платформа (Android `AppEventsLogger`, iOS `FBSDKAppEvents`).
