@@ -2,7 +2,7 @@
  "_about": "Made by tools/cubepix-snapshot.mjs from the CubePix site (github.com/RoShevasternin/Game-CubePix). Do not edit by hand.",
  "counts": {
   "pics": 91,
-  "floors": 9,
+  "floors": 10,
   "langs": 82
  },
  "hero": [
@@ -2275,13 +2275,6 @@
    "from": "2026-12-01",
    "to": "2027-02-20",
    "on": true
-  },
-  "update": {
-   "from": "2026-12-10",
-   "to": "2027-01-10",
-   "kind": "update",
-   "ver": "4.0.0",
-   "youtube": "EdZumJ-p5xY"
   }
  },
  "S": {
@@ -2321,9 +2314,7 @@
     "other": "Guyyaa {n} hafe"
    },
    "ev_christmas": "Kirismaasii muuziyeemii keessatti!",
-   "evText_christmas": "Hanga Guraandhala 20 qorri ismiriinii hunda irratti bu'a, sadarkaan Kiristimaasii immoo suuraalee gannaa 22 fi kanvaasii guguddoo 6 qaba, mana qorii irraa hanga “Magpie” kan Monet. Reekordiin gannaa jaha shelfii muuziqaa irratti ni taphata.\n\n🎁 HAARAA: KUUBII KENNAA\nKuubii kennaa sadii si eeggataa jiru: tokko sa'aatii 4 hunda, tokko guyyaa guyyaan fi qabeenya hin argamne torban torbaan, maallaqa, furtuu, kuubii sakkattaa, reekordii fi uffata haaraa Pix tiif: Falfalaa, Astiroonaatii, Saamicha galaanaa, Zanbaabaa fi Santa. Guddinni kee duumessa keessatti kuufama.",
-   "ev_update": "Haaromsa guddaa Muddee!",
-   "evText_update": "• Kuubii kennaa sadii: sa'aatii 4 hunda, guyyaa guyyaan fi qabeenya hin argamne torban torbaan — beeksisa ilaaluun dursa bani\n• Sadarkaa Kiristimaasii: suuraalee gannaa 22 fi kanvaasii guguddoo 6, hanga Guraandhala 20\n• Uffata haaraa Pix tiif: Falfalaa, Astiroonaatii, Saamicha galaanaa, Zanbaabaa fi Santa\n• Reekordiin haaraan suuqii keessatti, fi Shuffle; ganni muuziyeemii guutuu keessa\n• Guddinni kee duumessa keessa jira — bilbila haaraa irrattis si wajjin turti"
+   "evText_christmas": "Hanga Guraandhala 20 qorri ismiriinii hunda irratti bu'a, sadarkaan Kiristimaasii immoo suuraalee gannaa 22 fi kanvaasii guguddoo 6 qaba, mana qorii irraa hanga “Magpie” kan Monet. Reekordiin gannaa jaha shelfii muuziqaa irratti ni taphata.\n\n🎁 HAARAA: KUUBII KENNAA\nKuubii kennaa sadii si eeggataa jiru: tokko sa'aatii 4 hunda, tokko guyyaa guyyaan fi qabeenya hin argamne torban torbaan, maallaqa, furtuu, kuubii sakkattaa, reekordii fi uffata haaraa Pix tiif: Falfalaa, Astiroonaatii, Saamicha galaanaa, Zanbaabaa fi Santa. Guddinni kee duumessa keessatti kuufama."
   },
   "af": {
    "tagline": "ONTHUL DIE PRENT KUBUS VIR KUBUS",
@@ -2361,9 +2352,7 @@
     "other": "Nog {n} dae"
    },
    "ev_christmas": "Kersfees in die museum!",
-   "evText_christmas": "Tot 20 Februarie sneeu dit op elke skerm, en die Kersfeesverdieping bevat 22 winterprentjies en 6 reuse-doeke, van ’n besneeude hut tot Monet se “Die ekster”. Ses winterplate speel op die musiekrak.\n\n🎁 NUUT: GESKENKKUBUSSE\nDrie geskenkkubusse wag vir jou: een elke 4 uur, een elke dag en ’n skaars skat elke week, met munte, sleutels, kubusskins, plate en kostuums vir Pix: Towenaar, Ruimtevaarder, Seerower, Bytjie en Kersvader. Jou vordering word in die wolk gestoor.",
-   "ev_update": "Die groot Desember-opdatering!",
-   "evText_update": "• Drie geskenkkubusse: elke 4 uur, elke dag en 'n seldsame skat elke week — maak hulle vroeër oop met 'n advertensie\n• Die Kersfees-verdieping: 22 winterprente en 6 reuse-doeke, tot 20 Februarie\n• Nuwe kostuums vir Pix: Towenaar, Ruimtevaarder, Seerower, Bytjie en Kersvader\n• Nuwe plate in die winkel, en Skommel; winter deur die hele museum\n• Jou vordering in die wolk — dit bly by jou op 'n nuwe foon"
+   "evText_christmas": "Tot 20 Februarie sneeu dit op elke skerm, en die Kersfeesverdieping bevat 22 winterprentjies en 6 reuse-doeke, van ’n besneeude hut tot Monet se “Die ekster”. Ses winterplate speel op die musiekrak.\n\n🎁 NUUT: GESKENKKUBUSSE\nDrie geskenkkubusse wag vir jou: een elke 4 uur, een elke dag en ’n skaars skat elke week, met munte, sleutels, kubusskins, plate en kostuums vir Pix: Towenaar, Ruimtevaarder, Seerower, Bytjie en Kersvader. Jou vordering word in die wolk gestoor."
   },
   "az": {
    "tagline": "ŞƏKLİ KUB-KUB AÇ",
@@ -2401,9 +2390,7 @@
     "other": "{n} gün qalıb"
    },
    "ev_christmas": "Muzeydə Milad!",
-   "evText_christmas": "Fevralın 20-dək hər ekranda qar yağır, Milad mərtəbəsində isə 22 qış şəkli və 6 nəhəng kətan var, qarlı daxmadan Monenin “Sağsağan” əsərinədək. Musiqi rəfində altı qış plastinkası səslənir.\n\n🎁 YENİ: HƏDİYYƏ KUBLARI\nSəni üç hədiyyə kubu gözləyir: biri hər 4 saatdan bir, biri hər gün, nadir xəzinə isə hər həftə, içində sikkələr, açarlar, kub skinləri, plastinkalar və Pix üçün kostyumlar: Sehrbaz, Astronavt, Pirat, Arıcıq və Şaxta baba. İrəliləyişin buludda saxlanılır.",
-   "ev_update": "Böyük dekabr yeniləməsi!",
-   "evText_update": "• Üç hədiyyə kubu: hər 4 saatdan bir, hər gün və hər həftə nadir xəzinə — reklam izləyib daha tez aç\n• Milad mərtəbəsi: 22 qış rəsmi və 6 nəhəng kanvas, fevralın 20-dək\n• Pix üçün yeni kostyumlar: Sehrbaz, Astronavt, Pirat, Arıcıq və Şaxta baba\n• Mağazada yeni vinil lövhələr və Qarışıq; bütün muzeyi qış bürüyüb\n• Buludda irəliləyişin — yeni telefonda da səninlə qalır"
+   "evText_christmas": "Fevralın 20-dək hər ekranda qar yağır, Milad mərtəbəsində isə 22 qış şəkli və 6 nəhəng kətan var, qarlı daxmadan Monenin “Sağsağan” əsərinədək. Musiqi rəfində altı qış plastinkası səslənir.\n\n🎁 YENİ: HƏDİYYƏ KUBLARI\nSəni üç hədiyyə kubu gözləyir: biri hər 4 saatdan bir, biri hər gün, nadir xəzinə isə hər həftə, içində sikkələr, açarlar, kub skinləri, plastinkalar və Pix üçün kostyumlar: Sehrbaz, Astronavt, Pirat, Arıcıq və Şaxta baba. İrəliləyişin buludda saxlanılır."
   },
   "id": {
    "tagline": "UNGKAP GAMBAR KUBUS DEMI KUBUS",
@@ -2437,9 +2424,7 @@
     "other": "{n} hari lagi"
    },
    "ev_christmas": "Natal di museum!",
-   "evText_christmas": "Hingga 20 Februari, salju turun di setiap layar, dan lantai Natal menyimpan 22 gambar musim dingin serta 6 kanvas raksasa, dari pondok bersalju sampai “Burung magpie” karya Monet. Enam piringan hitam musim dingin diputar di rak musik.\n\n🎁 BARU: KUBUS HADIAH\nTiga kubus hadiah menantimu: satu setiap 4 jam, satu setiap hari, dan harta langka setiap minggu, berisi koin, kunci, skin kubus, piringan hitam, dan kostum untuk Pix: Penyihir, Astronaut, Bajak laut, Lebah mungil, dan Sinterklas. Progresmu disimpan di cloud.",
-   "ev_update": "Pembaruan besar Desember!",
-   "evText_update": "• Tiga kubus hadiah: setiap 4 jam, setiap hari, dan harta langka setiap minggu — buka lebih awal dengan iklan\n• Lantai Natal: 22 lukisan musim dingin dan 6 kanvas raksasa, sampai 20 Februari\n• Kostum baru untuk Pix: Penyihir, Astronaut, Bajak laut, Lebah mungil, dan Sinterklas\n• Piringan hitam baru di toko, dan Acak; musim dingin di seluruh museum\n• Progresmu di cloud — tetap ada di ponsel baru"
+   "evText_christmas": "Hingga 20 Februari, salju turun di setiap layar, dan lantai Natal menyimpan 22 gambar musim dingin serta 6 kanvas raksasa, dari pondok bersalju sampai “Burung magpie” karya Monet. Enam piringan hitam musim dingin diputar di rak musik.\n\n🎁 BARU: KUBUS HADIAH\nTiga kubus hadiah menantimu: satu setiap 4 jam, satu setiap hari, dan harta langka setiap minggu, berisi koin, kunci, skin kubus, piringan hitam, dan kostum untuk Pix: Penyihir, Astronaut, Bajak laut, Lebah mungil, dan Sinterklas. Progresmu disimpan di cloud."
   },
   "ms": {
    "tagline": "DEDAHKAN GAMBAR KIUB DEMI KIUB",
@@ -2473,9 +2458,7 @@
     "other": "tinggal {n} hari"
    },
    "ev_christmas": "Krismas di muzium!",
-   "evText_christmas": "Sehingga 20 Februari, salji turun pada setiap skrin, dan tingkat Krismas menempatkan 22 gambar musim sejuk serta 6 kanvas gergasi, dari pondok bersalji hingga “Burung murai” karya Monet. Enam piring hitam musim sejuk dimainkan di rak muzik.\n\n🎁 BARU: KIUB HADIAH\nTiga kiub hadiah menanti anda: satu setiap 4 jam, satu setiap hari dan harta karun jarang setiap minggu, dengan syiling, kunci, skin kiub, piring hitam dan kostum untuk Pix: Ahli sihir, Angkasawan, Lanun, Lebah comel dan Santa. Kemajuan anda disimpan dalam awan.",
-   "ev_update": "Kemas kini besar Disember!",
-   "evText_update": "• Tiga kiub hadiah: setiap 4 jam, setiap hari dan harta karun jarang setiap minggu — buka lebih awal dengan iklan\n• Tingkat Krismas: 22 lukisan musim sejuk dan 6 kanvas gergasi, hingga 20 Februari\n• Kostum baharu untuk Pix: Ahli sihir, Angkasawan, Lanun, Lebah comel dan Santa\n• Piring hitam baharu di kedai, dan Rawak; musim sejuk di seluruh muzium\n• Kemajuan anda dalam awan — kekal bersama anda di telefon baharu"
+   "evText_christmas": "Sehingga 20 Februari, salji turun pada setiap skrin, dan tingkat Krismas menempatkan 22 gambar musim sejuk serta 6 kanvas gergasi, dari pondok bersalji hingga “Burung murai” karya Monet. Enam piring hitam musim sejuk dimainkan di rak muzik.\n\n🎁 BARU: KIUB HADIAH\nTiga kiub hadiah menanti anda: satu setiap 4 jam, satu setiap hari dan harta karun jarang setiap minggu, dengan syiling, kunci, skin kiub, piring hitam dan kostum untuk Pix: Ahli sihir, Angkasawan, Lanun, Lebah comel dan Santa. Kemajuan anda disimpan dalam awan."
   },
   "bs": {
    "tagline": "OTKRIJ SLIKU KOCKU PO KOCKU",
@@ -2517,9 +2500,7 @@
     "other": "Još {n} dana"
    },
    "ev_christmas": "Božić u muzeju!",
-   "evText_christmas": "Do 20. februara snijeg pada na svakom ekranu, a Božićni sprat čuva 22 zimske slike i 6 ogromnih platna, od zasnježene kolibe do Monetove «Svrake». Šest zimskih ploča svira na polici s muzikom.\n\n🎁 NOVO: POKLON-KOCKE\nČekaju te tri poklon-kocke: jedna svaka 4 sata, jedna svaki dan i rijetko blago svake sedmice, s novčićima, ključevima, skinovima za kocke, pločama i novim kostimima za Pix: Čarobnjak, Astronaut, Gusar, Pčelica i Djed Božićnjak. Tvoj napredak je spremljen u oblaku.",
-   "ev_update": "Veliko decembarsko ažuriranje!",
-   "evText_update": "• Tri poklon-kocke: svaka 4 sata, svaki dan i rijetko blago svake sedmice — uz reklamu ih otvori ranije\n• Božićni sprat: 22 zimske slike i 6 ogromnih platna, do 20. februara\n• Novi kostimi za Pix: Čarobnjak, Astronaut, Gusar, Pčelica i Djed Božićnjak\n• Nove ploče u prodavnici i Nasumično; zima u cijelom muzeju\n• Tvoj napredak u oblaku — ostaje s tobom i na novom telefonu"
+   "evText_christmas": "Do 20. februara snijeg pada na svakom ekranu, a Božićni sprat čuva 22 zimske slike i 6 ogromnih platna, od zasnježene kolibe do Monetove «Svrake». Šest zimskih ploča svira na polici s muzikom.\n\n🎁 NOVO: POKLON-KOCKE\nČekaju te tri poklon-kocke: jedna svaka 4 sata, jedna svaki dan i rijetko blago svake sedmice, s novčićima, ključevima, skinovima za kocke, pločama i novim kostimima za Pix: Čarobnjak, Astronaut, Gusar, Pčelica i Djed Božićnjak. Tvoj napredak je spremljen u oblaku."
   },
   "ca": {
    "tagline": "DESCOBREIX LA IMATGE CUB A CUB",
@@ -2561,9 +2542,7 @@
     "other": "Queden {n} dies"
    },
    "ev_christmas": "Nadal al museu!",
-   "evText_christmas": "Fins al 20 de febrer neva a totes les pantalles, i la planta de Nadal reuneix 22 quadres d’hivern i 6 llenços gegants, des d’una cabana nevada fins a «La garsa» de Monet. Sis discos d’hivern sonen al prestatge de música.\n\n🎁 NOVETAT: CUBS DE REGAL\nEt esperen tres cubs de regal: un cada 4 hores, un cada dia i un tresor rar cada setmana, amb monedes, claus, skins de cubs, discos i disfresses per a Pix: Mag, Astronauta, Pirata, Abelleta i Pare Noel. El teu progrés es desa al núvol.",
-   "ev_update": "La gran actualització de desembre!",
-   "evText_update": "• Tres cubs de regal: cada 4 hores, cada dia i un tresor estrany cada setmana — obre'ls abans amb un anunci\n• El pis de Nadal: 22 quadres d'hivern i 6 llenços gegants, fins al 20 de febrer\n• Nous vestits per al Pix: Mag, Astronauta, Pirata, Abelleta i Pare Noel\n• Discos nous a la botiga i Aleatori; hivern a tot el museu\n• El teu progrés al núvol — et segueix en un telèfon nou"
+   "evText_christmas": "Fins al 20 de febrer neva a totes les pantalles, i la planta de Nadal reuneix 22 quadres d’hivern i 6 llenços gegants, des d’una cabana nevada fins a «La garsa» de Monet. Sis discos d’hivern sonen al prestatge de música.\n\n🎁 NOVETAT: CUBS DE REGAL\nEt esperen tres cubs de regal: un cada 4 hores, un cada dia i un tresor rar cada setmana, amb monedes, claus, skins de cubs, discos i disfresses per a Pix: Mag, Astronauta, Pirata, Abelleta i Pare Noel. El teu progrés es desa al núvol."
   },
   "cs": {
    "tagline": "ODHAL OBRAZ KOSTKU PO KOSTCE",
@@ -2609,9 +2588,7 @@
     "other": "ještě {n} dní"
    },
    "ev_christmas": "Vánoce v muzeu!",
-   "evText_christmas": "Do 20. února sněží na každé obrazovce a vánoční patro ukrývá 22 zimních obrázků a 6 obřích pláten, od zasněžené chaloupky po Monetovu „Straku“. Na hudební polici hraje šest zimních desek.\n\n🎁 NOVINKA: DÁRKOVÉ KOSTKY\nČekají na tebe tři dárkové kostky: jedna každé 4 hodiny, jedna každý den a vzácný poklad každý týden, s mincemi, klíči, skiny kostek, deskami a kostýmy pro Pixe: Čaroděj, Astronaut, Pirát, Včelička a Santa. Tvůj postup se ukládá do cloudu.",
-   "ev_update": "Velká prosincová aktualizace!",
-   "evText_update": "• Tři dárkové kostky: každé 4 hodiny, každý den a vzácný poklad každý týden — otevři je dřív za reklamu\n• Vánoční patro: 22 zimních obrazů a 6 obřích pláten, do 20. února\n• Nové kostýmy pro Pixe: Čaroděj, Astronaut, Pirát, Včelička a Santa\n• Nové desky v obchodě a Náhodně; zima v celém muzeu\n• Tvůj postup v cloudu — zůstane s tebou i na novém telefonu"
+   "evText_christmas": "Do 20. února sněží na každé obrazovce a vánoční patro ukrývá 22 zimních obrázků a 6 obřích pláten, od zasněžené chaloupky po Monetovu „Straku“. Na hudební polici hraje šest zimních desek.\n\n🎁 NOVINKA: DÁRKOVÉ KOSTKY\nČekají na tebe tři dárkové kostky: jedna každé 4 hodiny, jedna každý den a vzácný poklad každý týden, s mincemi, klíči, skiny kostek, deskami a kostýmy pro Pixe: Čaroděj, Astronaut, Pirát, Včelička a Santa. Tvůj postup se ukládá do cloudu."
   },
   "da": {
    "tagline": "AFSLØR BILLEDET KUBE FOR KUBE",
@@ -2649,9 +2626,7 @@
     "other": "{n} dage tilbage"
    },
    "ev_christmas": "Jul på museet!",
-   "evText_christmas": "Til og med 20. februar falder der sne på hver skærm, og juleetagen rummer 22 vinterbilleder og 6 kæmpelærreder, fra en snedækket hytte til Monets “Skaden”. Seks vinterplader spiller på musikhylden.\n\n🎁 NYT: GAVEKUBER\nTre gavekuber venter på dig: én hver 4. time, én hver dag og en sjælden skat hver uge, med mønter, nøgler, kubeskins, plader og kostumer til Pix: Troldmand, Astronaut, Pirat, Lille bi og Julemanden. Dine fremskridt gemmes i skyen.",
-   "ev_update": "Den store decemberopdatering!",
-   "evText_update": "• Tre gaveterninger: hver 4. time, hver dag og en sjælden skat hver uge — åbn dem tidligere med en reklame\n• Juleetagen: 22 vinterbilleder og 6 kæmpelærreder, til 20. februar\n• Nye kostumer til Pix: Troldmand, Astronaut, Pirat, Lille bi og Julemanden\n• Nye plader i butikken og Bland; vinter i hele museet\n• Dine fremskridt i skyen — de følger med til en ny telefon"
+   "evText_christmas": "Til og med 20. februar falder der sne på hver skærm, og juleetagen rummer 22 vinterbilleder og 6 kæmpelærreder, fra en snedækket hytte til Monets “Skaden”. Seks vinterplader spiller på musikhylden.\n\n🎁 NYT: GAVEKUBER\nTre gavekuber venter på dig: én hver 4. time, én hver dag og en sjælden skat hver uge, med mønter, nøgler, kubeskins, plader og kostumer til Pix: Troldmand, Astronaut, Pirat, Lille bi og Julemanden. Dine fremskridt gemmes i skyen."
   },
   "de": {
    "tagline": "DECK DAS BILD MIT WÜRFELN AUF",
@@ -2689,9 +2664,7 @@
     "other": "noch {n} Tage"
    },
    "ev_christmas": "Weihnachten im Museum!",
-   "evText_christmas": "Bis zum 20. Februar fällt auf jedem Bildschirm Schnee, und die Weihnachts-Etage zeigt 22 Winterbilder und 6 Riesenleinwände, von der verschneiten Hütte bis zu Monets „Die Elster“. Sechs winterliche Platten spielen im Musikregal.\n\n🎁 NEU: GESCHENKWÜRFEL\nDrei Geschenkwürfel warten auf dich: einer alle 4 Stunden, einer jeden Tag und ein seltener Schatz jede Woche, mit Münzen, Schlüsseln, Würfel-Skins, Platten und Kostümen für Pix: Zauberer, Astronaut, Pirat, Bienchen und Weihnachtsmann. Dein Fortschritt wird in der Cloud gespeichert.",
-   "ev_update": "Das große Dezember-Update!",
-   "evText_update": "• Drei Geschenkwürfel: alle 4 Stunden, jeden Tag und ein seltener Schatz jede Woche – mit einer Werbung früher öffnen\n• Das Weihnachtsstockwerk: 22 Winterbilder und 6 Riesenleinwände, bis zum 20. Februar\n• Neue Kostüme für Pix: Zauberer, Astronaut, Pirat, Bienchen und Weihnachtsmann\n• Neue Platten im Shop und Zufall; Winter im ganzen Museum\n• Dein Fortschritt in der Cloud – er bleibt auch auf einem neuen Handy bei dir"
+   "evText_christmas": "Bis zum 20. Februar fällt auf jedem Bildschirm Schnee, und die Weihnachts-Etage zeigt 22 Winterbilder und 6 Riesenleinwände, von der verschneiten Hütte bis zu Monets „Die Elster“. Sechs winterliche Platten spielen im Musikregal.\n\n🎁 NEU: GESCHENKWÜRFEL\nDrei Geschenkwürfel warten auf dich: einer alle 4 Stunden, einer jeden Tag und ein seltener Schatz jede Woche, mit Münzen, Schlüsseln, Würfel-Skins, Platten und Kostümen für Pix: Zauberer, Astronaut, Pirat, Bienchen und Weihnachtsmann. Dein Fortschritt wird in der Cloud gespeichert."
   },
   "et": {
    "tagline": "MAALI PILT KUUBIK KUUBIKU HAAVAL",
@@ -2729,9 +2702,7 @@
     "other": "veel {n} päeva"
    },
    "ev_christmas": "Jõulud muuseumis!",
-   "evText_christmas": "Kuni 20. veebruarini sajab igal ekraanil lund ning jõulukorrusel on 22 talvepilti ja 6 hiigelpilti, lumisest onnist Monet’ „Harakani”. Muusikariiulil mängib kuus talveplaati.\n\n🎁 UUS: KINKEKUUBIKUD\nSind ootab kolm kinkekuubikut: üks iga 4 tunni järel, üks iga päev ja haruldane aare igal nädalal, koos müntide, võtmete, kuubikute skinide, plaatide ja kostüümidega Pixile: Võlur, Astronaut, Piraat, Mesilane ja Jõuluvana. Sinu edasijõudmine salvestatakse pilve.",
-   "ev_update": "Suur detsembrivärskendus!",
-   "evText_update": "• Kolm kinkekuupi: iga 4 tunni järel, iga päev ja harv aare iga nädal — ava need varem reklaami eest\n• Jõulukorrus: 22 talvepilti ja 6 hiigellõuendit, kuni 20. veebruarini\n• Uued kostüümid Pixile: Võlur, Astronaut, Piraat, Mesilane ja Jõuluvana\n• Uued plaadid poes ja Juhuslik; talv kogu muuseumis\n• Sinu edenemine pilves — see jääb sinuga ka uues telefonis"
+   "evText_christmas": "Kuni 20. veebruarini sajab igal ekraanil lund ning jõulukorrusel on 22 talvepilti ja 6 hiigelpilti, lumisest onnist Monet’ „Harakani”. Muusikariiulil mängib kuus talveplaati.\n\n🎁 UUS: KINKEKUUBIKUD\nSind ootab kolm kinkekuubikut: üks iga 4 tunni järel, üks iga päev ja haruldane aare igal nädalal, koos müntide, võtmete, kuubikute skinide, plaatide ja kostüümidega Pixile: Võlur, Astronaut, Piraat, Mesilane ja Jõuluvana. Sinu edasijõudmine salvestatakse pilve."
   },
   "en": {
    "tagline": "REVEAL THE PICTURE CUBE BY CUBE",
@@ -2769,9 +2740,7 @@
     "other": "{n} days left"
    },
    "ev_christmas": "Christmas at the museum!",
-   "evText_christmas": "Until February 20, snow falls on every screen, and the Christmas floor holds 22 winter pictures and 6 giant canvases, from a snowy cottage to Monet’s “The Magpie”. Six winter records play on the music shelf.\n\n🎁 NEW: GIFT CUBES\nThree gift cubes wait for you: one every 4 hours, one every day and a rare treasure every week, with coins, keys, cube skins, records and new costumes for Pix: Wizard, Astronaut, Pirate, Bee and Santa. Your progress is saved in the cloud.",
-   "ev_update": "The big December update!",
-   "evText_update": "• Three gift cubes: every 4 hours, every day and a rare treasure every week — open them early for an ad\n• The Christmas floor: 22 winter pictures and 6 giant canvases, until February 20\n• New costumes for Pix: Wizard, Astronaut, Pirate, Bee and Santa\n• New records in the shop, and Shuffle; winter all over the museum\n• Your progress in the cloud — it stays with you on a new phone"
+   "evText_christmas": "Until February 20, snow falls on every screen, and the Christmas floor holds 22 winter pictures and 6 giant canvases, from a snowy cottage to Monet’s “The Magpie”. Six winter records play on the music shelf.\n\n🎁 NEW: GIFT CUBES\nThree gift cubes wait for you: one every 4 hours, one every day and a rare treasure every week, with coins, keys, cube skins, records and new costumes for Pix: Wizard, Astronaut, Pirate, Bee and Santa. Your progress is saved in the cloud."
   },
   "es": {
    "tagline": "DESCUBRE LA IMAGEN CUBO A CUBO",
@@ -2810,9 +2779,7 @@
     "other": "quedan {n} días"
    },
    "ev_christmas": "Navidad en el museo!",
-   "evText_christmas": "Hasta el 20 de febrero cae nieve en todas las pantallas, y la planta de Navidad reúne 22 cuadros de invierno y 6 lienzos gigantes, desde una cabaña nevada hasta «La urraca» de Monet. Seis discos de invierno suenan en la estantería de música.\n\n🎁 NOVEDAD: CUBOS DE REGALO\nTe esperan tres cubos de regalo: uno cada 4 horas, uno cada día y un tesoro raro cada semana, con monedas, llaves, skins de cubos, discos y disfraces para Pix: Mago, Astronauta, Pirata, Abejita y Papá Noel. Tu progreso se guarda en la nube.",
-   "ev_update": "¡La gran actualización de diciembre!",
-   "evText_update": "• Tres cubos de regalo: cada 4 horas, cada día y un tesoro raro cada semana; ábrelos antes con un anuncio\n• El piso de Navidad: 22 cuadros de invierno y 6 lienzos gigantes, hasta el 20 de febrero\n• Nuevos disfraces para Pix: Mago, Astronauta, Pirata, Abejita y Papá Noel\n• Nuevos discos en la tienda y Aleatorio; invierno en todo el museo\n• Tu progreso en la nube: te acompaña en un móvil nuevo"
+   "evText_christmas": "Hasta el 20 de febrero cae nieve en todas las pantallas, y la planta de Navidad reúne 22 cuadros de invierno y 6 lienzos gigantes, desde una cabaña nevada hasta «La urraca» de Monet. Seis discos de invierno suenan en la estantería de música.\n\n🎁 NOVEDAD: CUBOS DE REGALO\nTe esperan tres cubos de regalo: uno cada 4 horas, uno cada día y un tesoro raro cada semana, con monedas, llaves, skins de cubos, discos y disfraces para Pix: Mago, Astronauta, Pirata, Abejita y Papá Noel. Tu progreso se guarda en la nube."
   },
   "eu": {
    "tagline": "AGERRARAZI IRUDIA KUBOZ KUBO",
@@ -2850,9 +2817,7 @@
     "other": "{n} egun geratzen dira"
    },
    "ev_christmas": "Gabonak museoan!",
-   "evText_christmas": "Otsailaren 20ra arte elurra egiten du pantaila guztietan, eta Gabonetako solairuak neguko 22 irudi eta 6 oihal erraldoi ditu, elurrez estalitako txabolatik Monet-en «Mika» margolanera. Neguko sei diskok jotzen dute musika apalean.\n\n🎁 BERRIA: OPARU-KUBOAK\nHiru oparu-kubo zain dituzu: bat 4 orduro, bat egunero eta altxor bitxi bat astero, txanponekin, giltzekin, kuboen skinekin, diskoekin eta Pixentzako jantziekin: Aztia, Astronauta, Pirata, Erletxoa eta Santa Klaus. Zure aurrerapena hodeian gordetzen da.",
-   "ev_update": "Abenduko eguneratze handia!",
-   "evText_update": "• Hiru oparu-kubo: 4 orduro, egunero eta altxor arraro bat astero — ireki lehenago iragarki batekin\n• Gabonetako solairua: 22 neguko margo eta 6 oihal erraldoi, otsailaren 20ra arte\n• Pix-en jantzi berriak: Aztia, Astronauta, Pirata, Erletxoa eta Santa Klaus\n• Disko berriak dendan eta Ausaz; negua museo osoan\n• Hodeian duzun aurrerapena — telefono berri batean ere zurekin geratuko da"
+   "evText_christmas": "Otsailaren 20ra arte elurra egiten du pantaila guztietan, eta Gabonetako solairuak neguko 22 irudi eta 6 oihal erraldoi ditu, elurrez estalitako txabolatik Monet-en «Mika» margolanera. Neguko sei diskok jotzen dute musika apalean.\n\n🎁 BERRIA: OPARU-KUBOAK\nHiru oparu-kubo zain dituzu: bat 4 orduro, bat egunero eta altxor bitxi bat astero, txanponekin, giltzekin, kuboen skinekin, diskoekin eta Pixentzako jantziekin: Aztia, Astronauta, Pirata, Erletxoa eta Santa Klaus. Zure aurrerapena hodeian gordetzen da."
   },
   "fil": {
    "tagline": "ILITAW ANG OBRA, CUBE KADA CUBE",
@@ -2890,9 +2855,7 @@
     "other": "{n} araw pa"
    },
    "ev_christmas": "Pasko sa museo!",
-   "evText_christmas": "Hanggang Pebrero 20, umuulan ng niyebe sa bawat screen, at ang palapag ng Pasko ay may 22 larawang pang-taglamig at 6 na higanteng canvas, mula sa kubong may niyebe hanggang sa “Ang Magpie” ni Monet. Anim na rekord pang-taglamig ang tumutugtog sa istante ng musika.\n\n🎁 BAGO: MGA KUBONG REGALO\nNaghihintay sa iyo ang tatlong kubong regalo: isa kada 4 na oras, isa kada araw at isang bihirang yaman kada linggo, na may mga barya, susi, skin ng kubo, rekord at kasuotan para kay Pix: Salamangkero, Astronaut, Pirata, Munting bubuyog at Santa. Naka-save sa cloud ang progreso mo.",
-   "ev_update": "Ang malaking update ng Disyembre!",
-   "evText_update": "• Tatlong kubong regalo: bawat 4 oras, araw-araw at isang bihirang kayamanan kada linggo — buksan nang mas maaga gamit ang ad\n• Ang palapag ng Pasko: 22 larawang pang-taglamig at 6 higanteng canvas, hanggang Pebrero 20\n• Mga bagong costume para kay Pix: Salamangkero, Astronaut, Pirata, Munting bubuyog at Santa\n• Mga bagong record sa shop, at Halu-halo; taglamig sa buong museo\n• Ang progreso mo sa cloud — mananatili ito sa bago mong telepono"
+   "evText_christmas": "Hanggang Pebrero 20, umuulan ng niyebe sa bawat screen, at ang palapag ng Pasko ay may 22 larawang pang-taglamig at 6 na higanteng canvas, mula sa kubong may niyebe hanggang sa “Ang Magpie” ni Monet. Anim na rekord pang-taglamig ang tumutugtog sa istante ng musika.\n\n🎁 BAGO: MGA KUBONG REGALO\nNaghihintay sa iyo ang tatlong kubong regalo: isa kada 4 na oras, isa kada araw at isang bihirang yaman kada linggo, na may mga barya, susi, skin ng kubo, rekord at kasuotan para kay Pix: Salamangkero, Astronaut, Pirata, Munting bubuyog at Santa. Naka-save sa cloud ang progreso mo."
   },
   "fr": {
    "tagline": "RÉVÈLE L'IMAGE CUBE PAR CUBE",
@@ -2931,9 +2894,7 @@
     "other": "encore {n} jours"
    },
    "ev_christmas": "Noël au musée !",
-   "evText_christmas": "Jusqu’au 20 février, la neige tombe sur chaque écran, et l’étage de Noël réunit 22 tableaux d’hiver et 6 toiles géantes, de la chaumière enneigée à « La Pie » de Monet. Six disques d’hiver jouent sur l’étagère musicale.\n\n🎁 NOUVEAU : CUBES-CADEAUX\nTrois cubes-cadeaux t’attendent : un toutes les 4 heures, un chaque jour et un trésor rare chaque semaine, avec des pièces, des clés, des skins de cubes, des disques et des costumes pour Pix: Magicien, Astronaute, Pirate, Petite abeille et Père Noël. Ta progression est sauvegardée dans le cloud.",
-   "ev_update": "La grande mise à jour de décembre !",
-   "evText_update": "• Trois cubes-cadeaux : toutes les 4 heures, chaque jour et un trésor rare chaque semaine – ouvre-les plus tôt avec une pub\n• L'étage de Noël : 22 tableaux d'hiver et 6 toiles géantes, jusqu'au 20 février\n• Nouveaux costumes pour Pix : Magicien, Astronaute, Pirate, Petite abeille et Père Noël\n• Nouveaux disques à la boutique, et Aléatoire ; l'hiver dans tout le musée\n• Ta progression dans le cloud – elle te suit sur un nouveau téléphone"
+   "evText_christmas": "Jusqu’au 20 février, la neige tombe sur chaque écran, et l’étage de Noël réunit 22 tableaux d’hiver et 6 toiles géantes, de la chaumière enneigée à « La Pie » de Monet. Six disques d’hiver jouent sur l’étagère musicale.\n\n🎁 NOUVEAU : CUBES-CADEAUX\nTrois cubes-cadeaux t’attendent : un toutes les 4 heures, un chaque jour et un trésor rare chaque semaine, avec des pièces, des clés, des skins de cubes, des disques et des costumes pour Pix: Magicien, Astronaute, Pirate, Petite abeille et Père Noël. Ta progression est sauvegardée dans le cloud."
   },
   "gl": {
    "tagline": "DESCOBRE A IMAXE CUBO A CUBO",
@@ -2971,9 +2932,7 @@
     "other": "quedan {n} días"
    },
    "ev_christmas": "Nadal no museo!",
-   "evText_christmas": "Ata o 20 de febreiro neva en todas as pantallas, e a planta de Nadal reúne 22 cadros de inverno e 6 lenzos xigantes, desde unha cabana nevada ata «A pega» de Monet. Seis discos de inverno soan no andel da música.\n\n🎁 NOVIDADE: CUBOS DE AGASALLO\nTres cubos de agasallo agárdante: un cada 4 horas, un cada día e un tesouro raro cada semana, con moedas, chaves, skins de cubos, discos e disfraces para Pix: Mago, Astronauta, Pirata, Abelliña e Papá Noel. O teu progreso gárdase na nube.",
-   "ev_update": "A gran actualización de decembro!",
-   "evText_update": "• Tres cubos de agasallo: cada 4 horas, cada día e un tesouro raro cada semana — ábreos antes cun anuncio\n• O andar do Nadal: 22 cadros de inverno e 6 lenzos xigantes, ata o 20 de febreiro\n• Novos traxes para Pix: Mago, Astronauta, Pirata, Abelliña e Papá Noel\n• Novos discos na tenda e Aleatorio; inverno en todo o museo\n• O teu progreso na nube — vai contigo nun teléfono novo"
+   "evText_christmas": "Ata o 20 de febreiro neva en todas as pantallas, e a planta de Nadal reúne 22 cadros de inverno e 6 lenzos xigantes, desde unha cabana nevada ata «A pega» de Monet. Seis discos de inverno soan no andel da música.\n\n🎁 NOVIDADE: CUBOS DE AGASALLO\nTres cubos de agasallo agárdante: un cada 4 horas, un cada día e un tesouro raro cada semana, con moedas, chaves, skins de cubos, discos e disfraces para Pix: Mago, Astronauta, Pirata, Abelliña e Papá Noel. O teu progreso gárdase na nube."
   },
   "ha": {
    "tagline": "BAYYANA HOTO KUBI BAYAN KUBI",
@@ -3011,9 +2970,7 @@
     "other": "Saura kwanaki {n}"
    },
    "ev_christmas": "Kirsimeti a gidan tarihi!",
-   "evText_christmas": "Har zuwa 20 ga Fabrairu, ƙanƙara na sauka a kowane allo, kuma benen Kirsimeti yana ɗauke da zane-zane 22 na hunturu da manyan zane guda 6, daga gidan ƙanƙara zuwa “Magpie” na Monet. Faifai shida na hunturu suna kunnawa a kan shiryayyen kiɗa.\n\n🎁 SABO: KUBI NA KYAUTA\nKubi uku na kyauta suna jiranka: ɗaya kowane awa 4, ɗaya kowace rana da taska mai wuyar samu kowane mako, tare da tsabar kuɗi, makullai, kamannin kubi, faifai da sabbin tufafi na Pix: Mai Sihiri, Ɗan Sama Jannati, Ɗan Fashin Teku, Kudan zuma da Santa. An adana ci gaban wasanka a gajimare.",
-   "ev_update": "Babban sabuntawar Disamba!",
-   "evText_update": "• Kubi uku na kyauta: kowane awa 4, kowace rana da kuma taska mai wuyar samu kowane mako — buɗe su da wuri ta hanyar talla\n• Benen Kirsimeti: zane-zane 22 na hunturu da manyan zane guda 6, har zuwa 20 ga Fabrairu\n• Sabbin tufafi na Pix: Mai Sihiri, Ɗan Sama Jannati, Ɗan Fashin Teku, Kudan zuma da Santa\n• Sabbin faifai a shago, da Shuffle; hunturu a duk gidan tarihi\n• Ci gaban wasanka yana cikin gajimare — yana tare da kai a sabuwar waya"
+   "evText_christmas": "Har zuwa 20 ga Fabrairu, ƙanƙara na sauka a kowane allo, kuma benen Kirsimeti yana ɗauke da zane-zane 22 na hunturu da manyan zane guda 6, daga gidan ƙanƙara zuwa “Magpie” na Monet. Faifai shida na hunturu suna kunnawa a kan shiryayyen kiɗa.\n\n🎁 SABO: KUBI NA KYAUTA\nKubi uku na kyauta suna jiranka: ɗaya kowane awa 4, ɗaya kowace rana da taska mai wuyar samu kowane mako, tare da tsabar kuɗi, makullai, kamannin kubi, faifai da sabbin tufafi na Pix: Mai Sihiri, Ɗan Sama Jannati, Ɗan Fashin Teku, Kudan zuma da Santa. An adana ci gaban wasanka a gajimare."
   },
   "hr": {
    "tagline": "OTKRIJ SLIKU KOCKICU PO KOCKICU",
@@ -3055,9 +3012,7 @@
     "other": "još {n} dana"
    },
    "ev_christmas": "Božić u muzeju!",
-   "evText_christmas": "Do 20. veljače snijeg pada na svakom zaslonu, a božićni kat krije 22 zimske slike i 6 divovskih platna, od zasnježene kolibe do Monetove „Svrake”. Šest zimskih ploča svira na glazbenoj polici.\n\n🎁 NOVO: POKLON-KOCKE\nČekaju te tri poklon-kocke: jedna svaka 4 sata, jedna svaki dan i rijetko blago svaki tjedan, s novčićima, ključevima, skinovima kocki, pločama i kostimima za Pixa: Čarobnjak, Astronaut, Gusar, Pčelica i Djed Božićnjak. Tvoj napredak sprema se u oblaku.",
-   "ev_update": "Veliko prosinačko ažuriranje!",
-   "evText_update": "• Tri poklon-kocke: svaka 4 sata, svaki dan i rijetko blago svaki tjedan — otvori ih ranije uz oglas\n• Božićni kat: 22 zimske slike i 6 ogromnih platna, do 20. veljače\n• Novi kostimi za Pixa: Čarobnjak, Astronaut, Gusar, Pčelica i Djed Božićnjak\n• Nove ploče u trgovini i Nasumično; zima u cijelom muzeju\n• Tvoj napredak u oblaku — ostaje s tobom i na novom telefonu"
+   "evText_christmas": "Do 20. veljače snijeg pada na svakom zaslonu, a božićni kat krije 22 zimske slike i 6 divovskih platna, od zasnježene kolibe do Monetove „Svrake”. Šest zimskih ploča svira na glazbenoj polici.\n\n🎁 NOVO: POKLON-KOCKE\nČekaju te tri poklon-kocke: jedna svaka 4 sata, jedna svaki dan i rijetko blago svaki tjedan, s novčićima, ključevima, skinovima kocki, pločama i kostimima za Pixa: Čarobnjak, Astronaut, Gusar, Pčelica i Djed Božićnjak. Tvoj napredak sprema se u oblaku."
   },
   "ig": {
    "tagline": "KPUGHEE IHE OSISE CUBE NA CUBE",
@@ -3091,9 +3046,7 @@
     "other": "Ụbọchị {n} fọdụrụ"
    },
    "ev_christmas": "Ekeresimesi n'ụlọ ngosi!",
-   "evText_christmas": "Ruo February 20, snow na-ezo n'ihuenyo niile, ogo Krismas nwekwara foto oyi 22 na nnukwu canvas 6, site na obere ụlọ snow ruo “Magpie” nke Monet. Ndekọ egwu oyi isii na-egwu n'elu mbadamba egwu.\n\n🎁 ỌHỤRỤ: CUBE ONYINYE\nCube onyinye atọ na-eche gị: otu kwa awa 4, otu kwa ụbọchị na akụ dị ụkọ kwa izu, nwere mkpụrụ ego, igodo, skin cube, ndekọ egwu na uwe ọhụrụ maka Pix: Onye amoosu, Onye ọgba mbara igwe, Onye ohi osimiri, Aṅụ na Santa. A chekwara ọganihu gị n'igwe ojii.",
-   "ev_update": "Nnukwu mmelite Disemba!",
-   "evText_update": "• Cube onyinye atọ: kwa awa 4, kwa ụbọchị na akụ dị ụkọ kwa izu — meghee ha ngwa ngwa site na mgbasa ozi\n• Ogo Krismas: foto oyi 22 na nnukwu canvas 6, ruo February 20\n• Uwe ọhụrụ maka Pix: Onye amoosu, Onye ọgba mbara igwe, Onye ohi osimiri, Aṅụ na Santa\n• Ndekọ egwu ọhụrụ n'ụlọ ahịa, na Shuffle; oyi n'ụlọ ngosi nka niile\n• Ọganihu gị dị n'igwe ojii — ọ na-anọnyere gị na ekwentị ọhụrụ"
+   "evText_christmas": "Ruo February 20, snow na-ezo n'ihuenyo niile, ogo Krismas nwekwara foto oyi 22 na nnukwu canvas 6, site na obere ụlọ snow ruo “Magpie” nke Monet. Ndekọ egwu oyi isii na-egwu n'elu mbadamba egwu.\n\n🎁 ỌHỤRỤ: CUBE ONYINYE\nCube onyinye atọ na-eche gị: otu kwa awa 4, otu kwa ụbọchị na akụ dị ụkọ kwa izu, nwere mkpụrụ ego, igodo, skin cube, ndekọ egwu na uwe ọhụrụ maka Pix: Onye amoosu, Onye ọgba mbara igwe, Onye ohi osimiri, Aṅụ na Santa. A chekwara ọganihu gị n'igwe ojii."
   },
   "zu": {
    "tagline": "VEZA ISITHOMBE NGAMAKHYUBHU",
@@ -3131,9 +3084,7 @@
     "other": "Kusele izinsuku ezingu-{n}"
    },
    "ev_christmas": "UKhisimusi emnyuziyamu!",
-   "evText_christmas": "Kuze kube yi-20 kukaFebhuwari kunetha iqhwa ezikrinini zonke, futhi iflora likaKhisimusi linezithombe zasebusika ezingu-22 namakhanvasi amakhulu angu-6, kusuka endlini yeqhwa kuya ku-“Igwababa” likaMonet. Amarekhodi ayisithupha asebusika adlala eshalofini lomculo.\n\n🎁 OKUSHA: AMAKHYUBHU EZIPHO\nAmakhyubhu ezipho amathathu akulindele: elilodwa njalo emahoreni angu-4, elilodwa nsuku zonke nengcebo engavamile ngesonto ngalinye, anezinhlamvu zemali, amakhiye, izikhumba zamakhyubhu, amarekhodi nezingubo zikaPix: Umthakathi, Usonkanyezi, Umphangi wolwandle, Inyoshana noSanta. Intuthuko yakho igcinwa efwini.",
-   "ev_update": "Isibuyekezo esikhulu sikaDisemba!",
-   "evText_update": "• Amakhyubhu ezipho amathathu: emahoreni angu-4, nsuku zonke nengcebo eyivelakancane njalo ngesonto — ayivule ngesikhangiso\n• Isitezi sikaKhisimusi: izithombe zasebusika ezingu-22 nemidwebo emikhulu emi-6, kuze kube ngu-20 Febhuwari\n• Izimpahla ezintsha zikaPix: Umthakathi, Usonkanyezi, Umphangi wolwandle, Inyoshana noSanta\n• Amarekhodi amasha esitolo, ne-Hlanganisa; ubusika kuyo yonke imnyuziyamu\n• Inqubekela phambili yakho efwini — ihlala nawe efonini entsha"
+   "evText_christmas": "Kuze kube yi-20 kukaFebhuwari kunetha iqhwa ezikrinini zonke, futhi iflora likaKhisimusi linezithombe zasebusika ezingu-22 namakhanvasi amakhulu angu-6, kusuka endlini yeqhwa kuya ku-“Igwababa” likaMonet. Amarekhodi ayisithupha asebusika adlala eshalofini lomculo.\n\n🎁 OKUSHA: AMAKHYUBHU EZIPHO\nAmakhyubhu ezipho amathathu akulindele: elilodwa njalo emahoreni angu-4, elilodwa nsuku zonke nengcebo engavamile ngesonto ngalinye, anezinhlamvu zemali, amakhiye, izikhumba zamakhyubhu, amarekhodi nezingubo zikaPix: Umthakathi, Usonkanyezi, Umphangi wolwandle, Inyoshana noSanta. Intuthuko yakho igcinwa efwini."
   },
   "is": {
    "tagline": "AFHJÚPAÐU MYND KUBB FYRIR KUBB",
@@ -3171,9 +3122,7 @@
     "other": "{n} dagar eftir"
    },
    "ev_christmas": "Jól á safninu!",
-   "evText_christmas": "Til 20. febrúar snjóar á hverjum skjá og jólahæðin geymir 22 vetrarmyndir og 6 risastóra striga, allt frá snæviþöktum kofa til „Skjórans“ eftir Monet. Sex vetrarplötur hljóma í tónlistarhillunni.\n\n🎁 NÝTT: GJAFATENINGAR\nÞrír gjafateningar bíða þín: einn á 4 klukkustunda fresti, einn á hverjum degi og sjaldgæfur fjársjóður í hverri viku, með myntum, lyklum, teningaskinnum, plötum og búningum fyrir Pix: Galdramaður, Geimfari, Sjóræningi, Býfluga litla og Jólasveinn. Framvinda þín vistast í skýinu.",
-   "ev_update": "Stóra desemberuppfærslan!",
-   "evText_update": "• Þrír gjafateningar: á 4 tíma fresti, daglega og sjaldgæfur fjársjóður í hverri viku — opnaðu þá fyrr með auglýsingu\n• Jólahæðin: 22 vetrarmyndir og 6 risastriga, til 20. febrúar\n• Nýir búningar fyrir Pix: Galdramaður, Geimfari, Sjóræningi, Býfluga litla og Jólasveinn\n• Nýjar plötur í búðinni og Stokka; vetur um allt safnið\n• Framvinda þín í skýinu — hún fylgir þér í nýjan síma"
+   "evText_christmas": "Til 20. febrúar snjóar á hverjum skjá og jólahæðin geymir 22 vetrarmyndir og 6 risastóra striga, allt frá snæviþöktum kofa til „Skjórans“ eftir Monet. Sex vetrarplötur hljóma í tónlistarhillunni.\n\n🎁 NÝTT: GJAFATENINGAR\nÞrír gjafateningar bíða þín: einn á 4 klukkustunda fresti, einn á hverjum degi og sjaldgæfur fjársjóður í hverri viku, með myntum, lyklum, teningaskinnum, plötum og búningum fyrir Pix: Galdramaður, Geimfari, Sjóræningi, Býfluga litla og Jólasveinn. Framvinda þín vistast í skýinu."
   },
   "it": {
    "tagline": "SCOPRI IL QUADRO CUBO PER CUBO",
@@ -3212,9 +3161,7 @@
     "other": "ancora {n} giorni"
    },
    "ev_christmas": "Natale al museo!",
-   "evText_christmas": "Fino al 20 febbraio nevica su ogni schermo, e il piano di Natale riunisce 22 immagini invernali e 6 tele giganti, da una casetta innevata a «La gazza» di Monet. Sei dischi invernali suonano sullo scaffale della musica.\n\n🎁 NOVITÀ: CUBI REGALO\nTre cubi regalo ti aspettano: uno ogni 4 ore, uno ogni giorno e un raro tesoro ogni settimana, con monete, chiavi, skin dei cubi, dischi e costumi per Pix: Mago, Astronauta, Pirata, Apetta e Babbo Natale. I tuoi progressi sono salvati nel cloud.",
-   "ev_update": "Il grande aggiornamento di dicembre!",
-   "evText_update": "• Tre cubi regalo: ogni 4 ore, ogni giorno e un raro tesoro ogni settimana — aprili prima con un annuncio\n• Il piano di Natale: 22 quadri invernali e 6 tele giganti, fino al 20 febbraio\n• Nuovi costumi per Pix: Mago, Astronauta, Pirata, Apetta e Babbo Natale\n• Nuovi dischi nel negozio e Casuale; inverno in tutto il museo\n• I tuoi progressi nel cloud — restano con te su un telefono nuovo"
+   "evText_christmas": "Fino al 20 febbraio nevica su ogni schermo, e il piano di Natale riunisce 22 immagini invernali e 6 tele giganti, da una casetta innevata a «La gazza» di Monet. Sei dischi invernali suonano sullo scaffale della musica.\n\n🎁 NOVITÀ: CUBI REGALO\nTre cubi regalo ti aspettano: uno ogni 4 ore, uno ogni giorno e un raro tesoro ogni settimana, con monete, chiavi, skin dei cubi, dischi e costumi per Pix: Mago, Astronauta, Pirata, Apetta e Babbo Natale. I tuoi progressi sono salvati nel cloud."
   },
   "sw": {
    "tagline": "FUNUA PICHA TABAKA KWA TABAKA",
@@ -3252,9 +3199,7 @@
     "other": "Siku {n} zimebaki"
    },
    "ev_christmas": "Krismasi makumbushoni!",
-   "evText_christmas": "Hadi Februari 20 theluji inanyesha kwenye kila skrini, na ghorofa ya Krismasi ina picha 22 za majira ya baridi na turubai kubwa 6, kuanzia kibanda cha theluji hadi “Kangaja” ya Monet. Santuri sita za majira ya baridi zinachezwa kwenye rafu ya muziki.\n\n🎁 MPYA: KYUBU ZA ZAWADI\nKyubu tatu za zawadi zinakusubiri: moja kila saa 4, moja kila siku na hazina adimu kila wiki, zenye sarafu, funguo, mwonekano wa kyubu, santuri na mavazi ya Pix: Mchawi, Mwanaanga, Haramia, Kinyuki na Santa. Maendeleo yako yanahifadhiwa kwenye wingu.",
-   "ev_update": "Sasisho kubwa la Desemba!",
-   "evText_update": "• Kyubu tatu za zawadi: kila saa 4, kila siku na hazina adimu kila wiki — zifungue mapema kwa tangazo\n• Ghorofa ya Krismasi: picha 22 za majira ya baridi na turubai 6 kubwa, hadi Februari 20\n• Mavazi mapya ya Pix: Mchawi, Mwanaanga, Haramia, Kinyuki na Santa\n• Rekodi mpya dukani na Changanya; majira ya baridi kote jumba la makumbusho\n• Maendeleo yako kwenye wingu — yanabaki nawe kwenye simu mpya"
+   "evText_christmas": "Hadi Februari 20 theluji inanyesha kwenye kila skrini, na ghorofa ya Krismasi ina picha 22 za majira ya baridi na turubai kubwa 6, kuanzia kibanda cha theluji hadi “Kangaja” ya Monet. Santuri sita za majira ya baridi zinachezwa kwenye rafu ya muziki.\n\n🎁 MPYA: KYUBU ZA ZAWADI\nKyubu tatu za zawadi zinakusubiri: moja kila saa 4, moja kila siku na hazina adimu kila wiki, zenye sarafu, funguo, mwonekano wa kyubu, santuri na mavazi ya Pix: Mchawi, Mwanaanga, Haramia, Kinyuki na Santa. Maendeleo yako yanahifadhiwa kwenye wingu."
   },
   "lv": {
    "tagline": "ATKLĀJ ATTĒLU KUBIŅU PA KUBIŅAM",
@@ -3296,9 +3241,7 @@
     "other": "vēl {n} dienas"
    },
    "ev_christmas": "Ziemassvētki muzejā!",
-   "evText_christmas": "Līdz 20. februārim sniegs krīt katrā ekrānā, un Ziemassvētku stāvā ir 22 ziemas attēli un 6 milzu audekli, no apsnigušas mājiņas līdz Monē gleznai „Žagata”. Mūzikas plauktā skan seši ziemas ieraksti.\n\n🎁 JAUNUMS: DĀVANU KUBIKI\nTevi gaida trīs dāvanu kubiki: viens ik pēc 4 stundām, viens katru dienu un rets dārgums katru nedēļu, ar monētām, atslēgām, kubiku skiniem, ierakstiem un tērpiem Pix: Burvis, Astronauts, Pirāts, Bitīte un Ziemassvētku vecītis. Tavs progress tiek saglabāts mākonī.",
-   "ev_update": "Lielais decembra atjauninājums!",
-   "evText_update": "• Trīs dāvanu kubiki: ik pēc 4 stundām, katru dienu un rets dārgums katru nedēļu — atver tos ātrāk par reklāmu\n• Ziemassvētku stāvs: 22 ziemas gleznas un 6 milzu audekli, līdz 20. februārim\n• Jauni tērpi Pixam: Burvis, Astronauts, Pirāts, Bitīte un Ziemassvētku vecītis\n• Jaunas plates veikalā un Jauktā secībā; ziema visā muzejā\n• Tavs progress mākonī — tas paliek ar tevi arī jaunā telefonā"
+   "evText_christmas": "Līdz 20. februārim sniegs krīt katrā ekrānā, un Ziemassvētku stāvā ir 22 ziemas attēli un 6 milzu audekli, no apsnigušas mājiņas līdz Monē gleznai „Žagata”. Mūzikas plauktā skan seši ziemas ieraksti.\n\n🎁 JAUNUMS: DĀVANU KUBIKI\nTevi gaida trīs dāvanu kubiki: viens ik pēc 4 stundām, viens katru dienu un rets dārgums katru nedēļu, ar monētām, atslēgām, kubiku skiniem, ierakstiem un tērpiem Pix: Burvis, Astronauts, Pirāts, Bitīte un Ziemassvētku vecītis. Tavs progress tiek saglabāts mākonī."
   },
   "lt": {
    "tagline": "ATIDENK PAVEIKSLĄ PO KUBELĮ",
@@ -3344,9 +3287,7 @@
     "other": "dar {n} dienų"
    },
    "ev_christmas": "Kalėdos muziejuje!",
-   "evText_christmas": "Iki vasario 20 d. kiekviename ekrane sninga, o kalėdinis aukštas slepia 22 žiemos paveikslus ir 6 milžiniškas drobes, nuo apsnigto namelio iki Monė „Šarkos“. Muzikos lentynoje groja šešios žiemos plokštelės.\n\n🎁 NAUJIENA: DOVANŲ KUBELIAI\nTavęs laukia trys dovanų kubeliai: vienas kas 4 valandas, vienas kasdien ir retas lobis kiekvieną savaitę, su monetomis, raktais, kubelių skinais, plokštelėmis ir kostiumais Pix: Burtininkas, Astronautas, Piratas, Bitutė ir Kalėdų Senelis. Tavo pažanga saugoma debesyje.",
-   "ev_update": "Didysis gruodžio atnaujinimas!",
-   "evText_update": "• Trys dovanų kubeliai: kas 4 valandas, kasdien ir retas lobis kas savaitę — atidaryk anksčiau už reklamą\n• Kalėdų aukštas: 22 žiemos paveikslai ir 6 milžiniški paveikslai, iki vasario 20 d.\n• Nauji Pix kostiumai: Burtininkas, Astronautas, Piratas, Bitutė ir Kalėdų Senelis\n• Naujos plokštelės parduotuvėje ir Atsitiktinai; žiema visame muziejuje\n• Tavo pažanga debesyje — ji lieka su tavimi ir naujame telefone"
+   "evText_christmas": "Iki vasario 20 d. kiekviename ekrane sninga, o kalėdinis aukštas slepia 22 žiemos paveikslus ir 6 milžiniškas drobes, nuo apsnigto namelio iki Monė „Šarkos“. Muzikos lentynoje groja šešios žiemos plokštelės.\n\n🎁 NAUJIENA: DOVANŲ KUBELIAI\nTavęs laukia trys dovanų kubeliai: vienas kas 4 valandas, vienas kasdien ir retas lobis kiekvieną savaitę, su monetomis, raktais, kubelių skinais, plokštelėmis ir kostiumais Pix: Burtininkas, Astronautas, Piratas, Bitutė ir Kalėdų Senelis. Tavo pažanga saugoma debesyje."
   },
   "hu": {
    "tagline": "KOCKÁNKÉNT TÁRD FEL A KÉPET",
@@ -3384,9 +3325,7 @@
     "other": "még {n} nap"
    },
    "ev_christmas": "Karácsony a múzeumban!",
-   "evText_christmas": "Február 20-ig minden képernyőn hull a hó, a karácsonyi emelet pedig 22 téli képet és 6 óriási vásznat rejt, a behavazott kunyhótól Monet „A szarka” című festményéig. A zenepolcon hat téli lemez szól.\n\n🎁 ÚJDONSÁG: AJÁNDÉKKOCKÁK\nHárom ajándékkocka vár rád: egy minden 4 órában, egy minden nap, és egy ritka kincs minden héten, érmékkel, kulcsokkal, kockaskinekkel, lemezekkel és jelmezekkel Pixnek: Varázsló, Űrhajós, Kalóz, Méhecske és Mikulás. A haladásod a felhőben tárolódik.",
-   "ev_update": "A nagy decemberi frissítés!",
-   "evText_update": "• Három ajándékkocka: 4 óránként, naponta és hetente egy ritka kincs — nyisd ki korábban egy reklámért\n• A karácsonyi emelet: 22 téli kép és 6 óriásvászon, február 20-ig\n• Új jelmezek Pixnek: Varázsló, Űrhajós, Kalóz, Méhecske és Mikulás\n• Új lemezek a boltban és Véletlenszerű; tél az egész múzeumban\n• A haladásod a felhőben — új telefonon is megmarad"
+   "evText_christmas": "Február 20-ig minden képernyőn hull a hó, a karácsonyi emelet pedig 22 téli képet és 6 óriási vásznat rejt, a behavazott kunyhótól Monet „A szarka” című festményéig. A zenepolcon hat téli lemez szól.\n\n🎁 ÚJDONSÁG: AJÁNDÉKKOCKÁK\nHárom ajándékkocka vár rád: egy minden 4 órában, egy minden nap, és egy ritka kincs minden héten, érmékkel, kulcsokkal, kockaskinekkel, lemezekkel és jelmezekkel Pixnek: Varázsló, Űrhajós, Kalóz, Méhecske és Mikulás. A haladásod a felhőben tárolódik."
   },
   "nl": {
    "tagline": "ONTHUL HET PLAATJE MET BLOKJES",
@@ -3424,9 +3363,7 @@
     "other": "nog {n} dagen"
    },
    "ev_christmas": "Kerst in het museum!",
-   "evText_christmas": "Tot 20 februari sneeuwt het op elk scherm, en de kerstverdieping telt 22 winterse afbeeldingen en 6 gigantische doeken, van een besneeuwd huisje tot Monets “De ekster”. Zes winterplaten spelen in het muziekrek.\n\n🎁 NIEUW: CADEAUKUBUSSEN\nDrie cadeaukubussen wachten op je: een elke 4 uur, een elke dag en elke week een zeldzame schat, met munten, sleutels, kubusskins, platen en kostuums voor Pix: Tovenaar, Astronaut, Piraat, Bijtje en Kerstman. Je voortgang wordt in de cloud bewaard.",
-   "ev_update": "De grote decemberupdate!",
-   "evText_update": "• Drie cadeaukubussen: elke 4 uur, elke dag en elke week een zeldzame schat — open ze eerder met een advertentie\n• De kerstverdieping: 22 winterschilderijen en 6 reuzendoeken, tot 20 februari\n• Nieuwe kostuums voor Pix: Tovenaar, Astronaut, Piraat, Bijtje en Kerstman\n• Nieuwe platen in de winkel en Shuffle; winter in het hele museum\n• Je voortgang in de cloud — die blijft bij je op een nieuwe telefoon"
+   "evText_christmas": "Tot 20 februari sneeuwt het op elk scherm, en de kerstverdieping telt 22 winterse afbeeldingen en 6 gigantische doeken, van een besneeuwd huisje tot Monets “De ekster”. Zes winterplaten spelen in het muziekrek.\n\n🎁 NIEUW: CADEAUKUBUSSEN\nDrie cadeaukubussen wachten op je: een elke 4 uur, een elke dag en elke week een zeldzame schat, met munten, sleutels, kubusskins, platen en kostuums voor Pix: Tovenaar, Astronaut, Piraat, Bijtje en Kerstman. Je voortgang wordt in de cloud bewaard."
   },
   "nb": {
    "tagline": "AVDEKK BILDET KUBE FOR KUBE",
@@ -3464,9 +3401,7 @@
     "other": "{n} dager igjen"
    },
    "ev_christmas": "Jul på museet!",
-   "evText_christmas": "Til 20. februar faller det snø på hver skjerm, og juleetasjen rommer 22 vinterbilder og 6 kjempelerreter, fra en snødekt hytte til Monets «Skjæra». Seks vinterplater spilles i musikkhyllen.\n\n🎁 NYTT: GAVEKUBER\nTre gavekuber venter på deg: én hver 4. time, én hver dag og en sjelden skatt hver uke, med mynter, nøkler, kubeskins, plater og kostymer til Pix: Trollmann, Astronaut, Pirat, Lille bie og Julenissen. Fremgangen din lagres i skyen.",
-   "ev_update": "Den store desemberoppdateringen!",
-   "evText_update": "• Tre gaveterninger: hver 4. time, hver dag og en sjelden skatt hver uke — åpne dem tidligere med en reklame\n• Juleetasjen: 22 vinterbilder og 6 kjempelerret, til 20. februar\n• Nye kostymer til Pix: Trollmann, Astronaut, Pirat, Lille bie og Julenissen\n• Nye plater i butikken og Tilfeldig; vinter i hele museet\n• Fremgangen din i skyen — den følger med til en ny telefon"
+   "evText_christmas": "Til 20. februar faller det snø på hver skjerm, og juleetasjen rommer 22 vinterbilder og 6 kjempelerreter, fra en snødekt hytte til Monets «Skjæra». Seks vinterplater spilles i musikkhyllen.\n\n🎁 NYTT: GAVEKUBER\nTre gavekuber venter på deg: én hver 4. time, én hver dag og en sjelden skatt hver uke, med mynter, nøkler, kubeskins, plater og kostymer til Pix: Trollmann, Astronaut, Pirat, Lille bie og Julenissen. Fremgangen din lagres i skyen."
   },
   "uz": {
    "tagline": "RASMNI KUBMA-KUB OCH",
@@ -3504,9 +3439,7 @@
     "other": "{n} kun qoldi"
    },
    "ev_christmas": "Muzeyda Rojdestvo!",
-   "evText_christmas": "20-fevralgacha har bir ekranda qor yogʻadi, Rojdestvo qavatida esa 22 ta qishki rasm va 6 ta ulkan kanvas bor — qorli kulbadan Monening «Zagʻizgʻon» asarigacha. Musiqa javonida oltita qishki plastinka chalinadi.\n\n🎁 YANGI: SOVGʻA KUBLARI\nSeni uchta sovgʻa kubi kutmoqda: har 4 soatda bittadan, har kuni bittadan va har hafta noyob xazina — tangalar, kalitlar, kub terilari, plastinkalar va Pix uchun yangi kostyumlar bilan: Sehrgar, Astronavt, Qaroqchi, Asalari va Santa. Yutuqlaring bulutda saqlanadi.",
-   "ev_update": "Katta dekabr yangilanishi!",
-   "evText_update": "• Uchta sovgʻa kubi: har 4 soatda, har kuni va har hafta noyob xazina — reklama evaziga erta ochish mumkin\n• Rojdestvo qavati: 22 ta qishki rasm va 6 ta ulkan kanvas, 20-fevralgacha\n• Pix uchun yangi kostyumlar: Sehrgar, Astronavt, Qaroqchi, Asalari va Santa\n• Doʻkonda yangi plastinkalar va Aralashtirish; butun muzey qishda\n• Yutuqlaring bulutda — yangi telefonda ham saqlanadi"
+   "evText_christmas": "20-fevralgacha har bir ekranda qor yogʻadi, Rojdestvo qavatida esa 22 ta qishki rasm va 6 ta ulkan kanvas bor — qorli kulbadan Monening «Zagʻizgʻon» asarigacha. Musiqa javonida oltita qishki plastinka chalinadi.\n\n🎁 YANGI: SOVGʻA KUBLARI\nSeni uchta sovgʻa kubi kutmoqda: har 4 soatda bittadan, har kuni bittadan va har hafta noyob xazina — tangalar, kalitlar, kub terilari, plastinkalar va Pix uchun yangi kostyumlar bilan: Sehrgar, Astronavt, Qaroqchi, Asalari va Santa. Yutuqlaring bulutda saqlanadi."
   },
   "pl": {
    "tagline": "ODKRYJ OBRAZ KOSTKA PO KOSTCE",
@@ -3552,9 +3485,7 @@
     "other": "jeszcze {n} dnia"
    },
    "ev_christmas": "Boże Narodzenie w muzeum!",
-   "evText_christmas": "Do 20 lutego na każdym ekranie pada śnieg, a świąteczne piętro skrywa 22 zimowe obrazy i 6 gigantycznych płócien, od zaśnieżonej chatki po „Srokę” Moneta. Sześć zimowych płyt gra na półce z muzyką.\n\n🎁 NOWOŚĆ: KOSTKI Z PREZENTAMI\nCzekają na ciebie trzy kostki z prezentami: jedna co 4 godziny, jedna codziennie i rzadki skarb co tydzień, a w nich monety, klucze, skórki kostek, płyty i kostiumy dla Pixa: Czarodziej, Astronauta, Pirat, Pszczółka i Mikołaj. Twój postęp jest zapisywany w chmurze.",
-   "ev_update": "Wielka grudniowa aktualizacja!",
-   "evText_update": "• Trzy prezentowe kostki: co 4 godziny, codziennie i rzadki skarb co tydzień — otwórz je wcześniej za reklamę\n• Piętro Bożego Narodzenia: 22 zimowe obrazy i 6 wielkich płócien, do 20 lutego\n• Nowe stroje dla Pixa: Czarodziej, Astronauta, Pirat, Pszczółka i Mikołaj\n• Nowe płyty w sklepie i Losowo; zima w całym muzeum\n• Twój postęp w chmurze — zostanie z tobą na nowym telefonie"
+   "evText_christmas": "Do 20 lutego na każdym ekranie pada śnieg, a świąteczne piętro skrywa 22 zimowe obrazy i 6 gigantycznych płócien, od zaśnieżonej chatki po „Srokę” Moneta. Sześć zimowych płyt gra na półce z muzyką.\n\n🎁 NOWOŚĆ: KOSTKI Z PREZENTAMI\nCzekają na ciebie trzy kostki z prezentami: jedna co 4 godziny, jedna codziennie i rzadki skarb co tydzień, a w nich monety, klucze, skórki kostek, płyty i kostiumy dla Pixa: Czarodziej, Astronauta, Pirat, Pszczółka i Mikołaj. Twój postęp jest zapisywany w chmurze."
   },
   "pt": {
    "tagline": "REVELE A IMAGEM CUBO A CUBO",
@@ -3593,9 +3524,7 @@
     "other": "faltam {n} dias"
    },
    "ev_christmas": "Natal no museu!",
-   "evText_christmas": "Até 20 de fevereiro, neva em todas as telas, e o andar de Natal reúne 22 quadros de inverno e 6 telas gigantes, de uma casinha com neve até “A Pega”, de Monet. Seis discos de inverno tocam na estante de música.\n\n🎁 NOVIDADE: CUBOS DE PRESENTE\nTrês cubos de presente esperam por você: um a cada 4 horas, um por dia e um tesouro raro por semana, com moedas, chaves, skins de cubos, discos e fantasias para o Pix: Mago, Astronauta, Pirata, Abelhinha e Papai Noel. Seu progresso fica salvo na nuvem.",
-   "ev_update": "A grande atualização de dezembro!",
-   "evText_update": "• Três cubos de presente: a cada 4 horas, todo dia e um tesouro raro toda semana — abra antes com um anúncio\n• O andar do Natal: 22 quadros de inverno e 6 telas gigantes, até 20 de fevereiro\n• Novas fantasias para o Pix: Mago, Astronauta, Pirata, Abelhinha e Papai Noel\n• Novos discos na loja e Aleatório; inverno em todo o museu\n• Seu progresso na nuvem — ele fica com você em um celular novo"
+   "evText_christmas": "Até 20 de fevereiro, neva em todas as telas, e o andar de Natal reúne 22 quadros de inverno e 6 telas gigantes, de uma casinha com neve até “A Pega”, de Monet. Seis discos de inverno tocam na estante de música.\n\n🎁 NOVIDADE: CUBOS DE PRESENTE\nTrês cubos de presente esperam por você: um a cada 4 horas, um por dia e um tesouro raro por semana, com moedas, chaves, skins de cubos, discos e fantasias para o Pix: Mago, Astronauta, Pirata, Abelhinha e Papai Noel. Seu progresso fica salvo na nuvem."
   },
   "ro": {
    "tagline": "DEZVĂLUIE TABLOUL CUB CU CUB",
@@ -3637,9 +3566,7 @@
     "other": "încă {n} de zile"
    },
    "ev_christmas": "Crăciun la muzeu!",
-   "evText_christmas": "Până pe 20 februarie ninge pe fiecare ecran, iar etajul de Crăciun are 22 de imagini de iarnă și 6 pânze uriașe, de la căsuța înzăpezită până la „Cotofana” lui Monet. Șase discuri de iarnă cântă pe raftul de muzică.\n\n🎁 NOU: CUBURI-CADOU\nTrei cuburi-cadou te așteaptă: unul la fiecare 4 ore, unul în fiecare zi și o comoară rară în fiecare săptămână, cu monede, chei, skinuri de cuburi, discuri și costume pentru Pix: Vrăjitor, Astronaut, Pirat, Albinuță și Moș Crăciun. Progresul tău este salvat în cloud.",
-   "ev_update": "Marea actualizare de decembrie!",
-   "evText_update": "• Trei cuburi-cadou: la fiecare 4 ore, în fiecare zi și o comoară rară în fiecare săptămână — deschide-le mai devreme cu o reclamă\n• Etajul Crăciunului: 22 de tablouri de iarnă și 6 pânze uriașe, până pe 20 februarie\n• Costume noi pentru Pix: Vrăjitor, Astronaut, Pirat, Albinuță și Moș Crăciun\n• Discuri noi în magazin și Aleatoriu; iarnă în tot muzeul\n• Progresul tău în nor — rămâne cu tine pe un telefon nou"
+   "evText_christmas": "Până pe 20 februarie ninge pe fiecare ecran, iar etajul de Crăciun are 22 de imagini de iarnă și 6 pânze uriașe, de la căsuța înzăpezită până la „Cotofana” lui Monet. Șase discuri de iarnă cântă pe raftul de muzică.\n\n🎁 NOU: CUBURI-CADOU\nTrei cuburi-cadou te așteaptă: unul la fiecare 4 ore, unul în fiecare zi și o comoară rară în fiecare săptămână, cu monede, chei, skinuri de cuburi, discuri și costume pentru Pix: Vrăjitor, Astronaut, Pirat, Albinuță și Moș Crăciun. Progresul tău este salvat în cloud."
   },
   "sq": {
    "tagline": "ZBULO FIGURËN KUB PAS KUBI",
@@ -3677,9 +3604,7 @@
     "other": "Mbeten {n} ditë"
    },
    "ev_christmas": "Krishtlindje në muze!",
-   "evText_christmas": "Deri më 20 shkurt bie borë në çdo ekran, dhe kati i Krishtlindjes ka 22 imazhe dimri dhe 6 telajo gjigante, nga kasollja me dëborë te «Laraska» e Monesë. Gjashtë disqe dimri luajnë në raftin e muzikës.\n\n🎁 E RE: KUBE DHURATASH\nTri kube dhuratash të presin: një çdo 4 orë, një çdo ditë dhe një thesar i rrallë çdo javë, me monedha, çelësa, skina kubesh, disqe dhe kostume për Pix: Magjistar, Astronaut, Pirat, Bletëz dhe Babadimri. Përparimi yt ruhet në re.",
-   "ev_update": "Përditësimi i madh i dhjetorit!",
-   "evText_update": "• Tri kube dhuratash: çdo 4 orë, çdo ditë dhe një thesar i rrallë çdo javë — hapi më herët me një reklamë\n• Kati i Krishtlindjes: 22 piktura dimri dhe 6 telajo gjigante, deri më 20 shkurt\n• Kostume të reja për Pix: Magjistar, Astronaut, Pirat, Bletëz dhe Babadimri\n• Disqe të reja në dyqan dhe Rastësisht; dimër në të gjithë muzeun\n• Përparimi yt në re — mbetet me ty në një telefon të ri"
+   "evText_christmas": "Deri më 20 shkurt bie borë në çdo ekran, dhe kati i Krishtlindjes ka 22 imazhe dimri dhe 6 telajo gjigante, nga kasollja me dëborë te «Laraska» e Monesë. Gjashtë disqe dimri luajnë në raftin e muzikës.\n\n🎁 E RE: KUBE DHURATASH\nTri kube dhuratash të presin: një çdo 4 orë, një çdo ditë dhe një thesar i rrallë çdo javë, me monedha, çelësa, skina kubesh, disqe dhe kostume për Pix: Magjistar, Astronaut, Pirat, Bletëz dhe Babadimri. Përparimi yt ruhet në re."
   },
   "sk": {
    "tagline": "ODKRY OBRAZ KOCKU PO KOCKE",
@@ -3725,9 +3650,7 @@
     "other": "ešte {n} dní"
    },
    "ev_christmas": "Vianoce v múzeu!",
-   "evText_christmas": "Do 20. februára sneží na každej obrazovke a vianočné poschodie ukrýva 22 zimných obrázkov a 6 obrovských plátien, od zasneženej chalúpky po Monetovu „Straku“. Na hudobnej polici hrá šesť zimných platní.\n\n🎁 NOVINKA: DARČEKOVÉ KOCKY\nČakajú na teba tri darčekové kocky: jedna každé 4 hodiny, jedna každý deň a vzácny poklad každý týždeň, s mincami, kľúčmi, skinmi kociek, platňami a kostýmami pre Pixa: Čarodejník, Astronaut, Pirát, Včielka a Santa. Tvoj postup sa ukladá do cloudu.",
-   "ev_update": "Veľká decembrová aktualizácia!",
-   "evText_update": "• Tri darčekové kocky: každé 4 hodiny, každý deň a vzácny poklad každý týždeň — otvor ich skôr za reklamu\n• Vianočné poschodie: 22 zimných obrazov a 6 obrích plátien, do 20. februára\n• Nové kostýmy pre Pixa: Čarodejník, Astronaut, Pirát, Včielka a Santa\n• Nové platne v obchode a Náhodne; zima v celom múzeu\n• Tvoj postup v cloude — zostane s tebou aj na novom telefóne"
+   "evText_christmas": "Do 20. februára sneží na každej obrazovke a vianočné poschodie ukrýva 22 zimných obrázkov a 6 obrovských plátien, od zasneženej chalúpky po Monetovu „Straku“. Na hudobnej polici hrá šesť zimných platní.\n\n🎁 NOVINKA: DARČEKOVÉ KOCKY\nČakajú na teba tri darčekové kocky: jedna každé 4 hodiny, jedna každý deň a vzácny poklad každý týždeň, s mincami, kľúčmi, skinmi kociek, platňami a kostýmami pre Pixa: Čarodejník, Astronaut, Pirát, Včielka a Santa. Tvoj postup sa ukladá do cloudu."
   },
   "sl": {
    "tagline": "RAZKRIJ SLIKO KOCKO ZA KOCKO",
@@ -3773,9 +3696,7 @@
     "other": "še {n} dni"
    },
    "ev_christmas": "Božič v muzeju!",
-   "evText_christmas": "Do 20. februarja sneži na vsakem zaslonu, božično nadstropje pa skriva 22 zimskih slik in 6 orjaških platen, od zasnežene kočke do Monetove »Srake«. Na glasbeni polici igra šest zimskih plošč.\n\n🎁 NOVO: DARILNE KOCKE\nČakajo te tri darilne kocke: ena vsake 4 ure, ena vsak dan in redek zaklad vsak teden, s kovanci, ključi, skini kock, ploščami in kostumi za Pixa: Čarovnik, Astronavt, Pirat, Čebelica in Božiček. Tvoj napredek se shranjuje v oblaku.",
-   "ev_update": "Velika decembrska posodobitev!",
-   "evText_update": "• Tri darilne kocke: vsake 4 ure, vsak dan in redek zaklad vsak teden — odpri jih prej z oglasom\n• Božično nadstropje: 22 zimskih slik in 6 velikanskih platen, do 20. februarja\n• Novi kostumi za Pixa: Čarovnik, Astronavt, Pirat, Čebelica in Božiček\n• Nove plošče v trgovini in Naključno; zima po vsem muzeju\n• Tvoj napredek v oblaku — ostane s tabo tudi na novem telefonu"
+   "evText_christmas": "Do 20. februarja sneži na vsakem zaslonu, božično nadstropje pa skriva 22 zimskih slik in 6 orjaških platen, od zasnežene kočke do Monetove »Srake«. Na glasbeni polici igra šest zimskih plošč.\n\n🎁 NOVO: DARILNE KOCKE\nČakajo te tri darilne kocke: ena vsake 4 ure, ena vsak dan in redek zaklad vsak teden, s kovanci, ključi, skini kock, ploščami in kostumi za Pixa: Čarovnik, Astronavt, Pirat, Čebelica in Božiček. Tvoj napredek se shranjuje v oblaku."
   },
   "so": {
    "tagline": "MUUJI SAWIRKA KUUB-KUUB",
@@ -3813,9 +3734,7 @@
     "other": "{n} maalmood ayaa dhiman"
    },
    "ev_christmas": "Kirismaska matxafka!",
-   "evText_christmas": "Ilaa 20-ka Febraayo, baraf ayaa ka da'a shaashad kasta, dabaqa Kirismaskuna wuxuu hayaa 22 sawir oo jiilaal ah iyo 6 cambaas oo waaweyn, laga bilaabo guri baraf ku dabooshay ilaa Monet “Magpie”. Lix rikoodh oo jiilaal ah ayaa ka ciyaara khaanadda muusikada.\n\n🎁 CUSUB: KUUBKA HADIYADAHA\nSaddex kuub oo hadiyad ah ayaa kuu sugaya: mid 4 saacadood kasta, mid maalin kasta iyo khasnad dhif ah toddobaad kasta, oo ay ku jiraan lacag, furayaal, dhogorta kuubka, rikoodho iyo dhar cusub oo Pix ah: Sixirle, Hawlgalaha Dayax, Budhcad-badeed, Shinni iyo Santa. Horumarkaaga waxa lagu keydiyay daruurta.",
-   "ev_update": "Cusboonaysiinta weyn ee Diseembar!",
-   "evText_update": "• Saddex kuub oo hadiyad ah: 4 saacadood kasta, maalin kasta iyo khasnad dhif ah toddobaad kasta — hore ugu fur xayeysiis\n• Dabaqa Kirismaska: 22 sawir oo jiilaal ah iyo 6 cambaas oo waaweyn, ilaa 20-ka Febraayo\n• Dhar cusub oo Pix ah: Sixirle, Hawlgalaha Dayax, Budhcad-badeed, Shinni iyo Santa\n• Rikoodho cusub oo dukaanka ah, iyo Shuffle; jiilaal madxafka oo dhan\n• Horumarkaaga waxa uu ku jiraa daruurta — wuxuu kula joogaa taleefan cusub"
+   "evText_christmas": "Ilaa 20-ka Febraayo, baraf ayaa ka da'a shaashad kasta, dabaqa Kirismaskuna wuxuu hayaa 22 sawir oo jiilaal ah iyo 6 cambaas oo waaweyn, laga bilaabo guri baraf ku dabooshay ilaa Monet “Magpie”. Lix rikoodh oo jiilaal ah ayaa ka ciyaara khaanadda muusikada.\n\n🎁 CUSUB: KUUBKA HADIYADAHA\nSaddex kuub oo hadiyad ah ayaa kuu sugaya: mid 4 saacadood kasta, mid maalin kasta iyo khasnad dhif ah toddobaad kasta, oo ay ku jiraan lacag, furayaal, dhogorta kuubka, rikoodho iyo dhar cusub oo Pix ah: Sixirle, Hawlgalaha Dayax, Budhcad-badeed, Shinni iyo Santa. Horumarkaaga waxa lagu keydiyay daruurta."
   },
   "fi": {
    "tagline": "PALJASTA KUVA KUUTIO KERRALLAAN",
@@ -3853,9 +3772,7 @@
     "other": "vielä {n} päivää"
    },
    "ev_christmas": "Joulu museossa!",
-   "evText_christmas": "20. helmikuuta asti lunta sataa jokaisella ruudulla, ja joulukerroksessa on 22 talvikuvaa ja 6 jättiläiskangasta, lumisesta mökistä Monet’n ”Harakkaan”. Musiikkihyllyllä soi kuusi talvilevyä.\n\n🎁 UUTTA: LAHJAKUUTIOT\nKolme lahjakuutiota odottaa sinua: yksi 4 tunnin välein, yksi joka päivä ja harvinainen aarre joka viikko, mukana kolikoita, avaimia, kuutioskinejä, levyjä ja asuja Pixille: Velho, Astronautti, Merirosvo, Pikku mehiläinen ja Joulupukki. Edistymisesi tallentuu pilveen.",
-   "ev_update": "Suuri joulukuun päivitys!",
-   "evText_update": "• Kolme lahjakuutiota: 4 tunnin välein, joka päivä ja harvinainen aarre joka viikko — avaa ne aiemmin mainoksella\n• Joulukerros: 22 talvitaulua ja 6 jättikangasta, 20. helmikuuta asti\n• Uusia asuja Pixille: Velho, Astronautti, Merirosvo, Pikku mehiläinen ja Joulupukki\n• Uusia levyjä kaupassa ja Sekoita; talvi koko museossa\n• Edistymisesi pilvessä — se säilyy uudessakin puhelimessa"
+   "evText_christmas": "20. helmikuuta asti lunta sataa jokaisella ruudulla, ja joulukerroksessa on 22 talvikuvaa ja 6 jättiläiskangasta, lumisesta mökistä Monet’n ”Harakkaan”. Musiikkihyllyllä soi kuusi talvilevyä.\n\n🎁 UUTTA: LAHJAKUUTIOT\nKolme lahjakuutiota odottaa sinua: yksi 4 tunnin välein, yksi joka päivä ja harvinainen aarre joka viikko, mukana kolikoita, avaimia, kuutioskinejä, levyjä ja asuja Pixille: Velho, Astronautti, Merirosvo, Pikku mehiläinen ja Joulupukki. Edistymisesi tallentuu pilveen."
   },
   "sv": {
    "tagline": "AVSLÖJA BILDEN KUB FÖR KUB",
@@ -3893,9 +3810,7 @@
     "other": "{n} dagar kvar"
    },
    "ev_christmas": "Jul på museet!",
-   "evText_christmas": "Till och med 20 februari faller snö på varje skärm, och julvåningen rymmer 22 vinterbilder och 6 jättestora dukar, från en snötäckt stuga till Monets ”Skatan”. Sex vinterskivor spelas på musikhyllan.\n\n🎁 NYTT: PRESENTKUBER\nTre presentkuber väntar på dig: en var 4:e timme, en varje dag och en sällsynt skatt varje vecka, med mynt, nycklar, kubskins, skivor och kostymer till Pix: Trollkarl, Astronaut, Pirat, Lilla biet och Tomten. Dina framsteg sparas i molnet.",
-   "ev_update": "Den stora decemberuppdateringen!",
-   "evText_update": "• Tre presentkuber: var 4:e timme, varje dag och en sällsynt skatt varje vecka — öppna dem tidigare med en annons\n• Julvåningen: 22 vintertavlor och 6 jättedukar, till 20 februari\n• Nya kostymer till Pix: Trollkarl, Astronaut, Pirat, Lilla biet och Tomten\n• Nya skivor i butiken och Blanda; vinter i hela museet\n• Dina framsteg i molnet — de följer med till en ny telefon"
+   "evText_christmas": "Till och med 20 februari faller snö på varje skärm, och julvåningen rymmer 22 vinterbilder och 6 jättestora dukar, från en snötäckt stuga till Monets ”Skatan”. Sex vinterskivor spelas på musikhyllan.\n\n🎁 NYTT: PRESENTKUBER\nTre presentkuber väntar på dig: en var 4:e timme, en varje dag och en sällsynt skatt varje vecka, med mynt, nycklar, kubskins, skivor och kostymer till Pix: Trollkarl, Astronaut, Pirat, Lilla biet och Tomten. Dina framsteg sparas i molnet."
   },
   "vi": {
    "tagline": "HÉ LỘ BỨC TRANH TỪNG KHỐI MỘT",
@@ -3929,9 +3844,7 @@
     "other": "còn {n} ngày"
    },
    "ev_christmas": "Giáng sinh ở bảo tàng!",
-   "evText_christmas": "Đến 20 tháng 2, tuyết rơi trên mọi màn hình, và tầng Giáng sinh có 22 bức tranh mùa đông cùng 6 khung tranh khổng lồ, từ ngôi nhà gỗ phủ tuyết đến “Chim ác là” của Monet. Sáu đĩa nhạc mùa đông vang lên trên kệ nhạc.\n\n🎁 MỚI: KHỐI QUÀ\nBa khối quà đang chờ bạn: một khối mỗi 4 giờ, một khối mỗi ngày và một kho báu hiếm mỗi tuần, có xu, chìa khóa, skin khối, đĩa nhạc và trang phục cho Pix: Phù thủy, Phi hành gia, Cướp biển, Ong nhỏ và Ông già Noel. Tiến trình của bạn được lưu trên đám mây.",
-   "ev_update": "Bản cập nhật lớn tháng 12!",
-   "evText_update": "• Ba khối quà: mỗi 4 giờ, mỗi ngày và một báu vật hiếm mỗi tuần — xem quảng cáo để mở sớm hơn\n• Tầng Giáng sinh: 22 bức tranh mùa đông và 6 tranh khổng lồ, đến 20 tháng 2\n• Trang phục mới cho Pix: Phù thủy, Phi hành gia, Cướp biển, Ong nhỏ và Ông già Noel\n• Đĩa nhạc mới trong cửa hàng và Ngẫu nhiên; mùa đông khắp bảo tàng\n• Tiến trình của bạn trên đám mây — theo bạn sang điện thoại mới"
+   "evText_christmas": "Đến 20 tháng 2, tuyết rơi trên mọi màn hình, và tầng Giáng sinh có 22 bức tranh mùa đông cùng 6 khung tranh khổng lồ, từ ngôi nhà gỗ phủ tuyết đến “Chim ác là” của Monet. Sáu đĩa nhạc mùa đông vang lên trên kệ nhạc.\n\n🎁 MỚI: KHỐI QUÀ\nBa khối quà đang chờ bạn: một khối mỗi 4 giờ, một khối mỗi ngày và một kho báu hiếm mỗi tuần, có xu, chìa khóa, skin khối, đĩa nhạc và trang phục cho Pix: Phù thủy, Phi hành gia, Cướp biển, Ong nhỏ và Ông già Noel. Tiến trình của bạn được lưu trên đám mây."
   },
   "tr": {
    "tagline": "RESMİ KÜP KÜP ORTAYA ÇIKAR",
@@ -3969,9 +3882,7 @@
     "other": "{n} gün kaldı"
    },
    "ev_christmas": "Müzede Noel!",
-   "evText_christmas": "20 Şubat’a kadar her ekrana kar yağıyor, Noel katında 22 kış resmi ve 6 dev tuval var, karlı kulübeden Monet’nin “Saksağan”ına kadar. Müzik rafında altı kış plağı çalıyor.\n\n🎁 YENİ: HEDİYE KÜPLERİ\nSeni üç hediye küpü bekliyor: biri her 4 saatte, biri her gün, nadir bir hazine de her hafta, içinde madeni paralar, anahtarlar, küp görünümleri, plaklar ve Pix için kostümler: Büyücü, Astronot, Korsan, Arıcık ve Noel Baba. İlerlemen bulutta saklanır.",
-   "ev_update": "Büyük Aralık güncellemesi!",
-   "evText_update": "• Üç hediye küpü: her 4 saatte, her gün ve her hafta nadir bir hazine — reklam izleyerek daha erken aç\n• Noel katı: 22 kış tablosu ve 6 dev tuval, 20 Şubat'a kadar\n• Pix için yeni kostümler: Büyücü, Astronot, Korsan, Arıcık ve Noel Baba\n• Mağazada yeni plaklar ve Karışık çal; müzenin her yerinde kış\n• Buluttaki ilerlemen — yeni telefonda da seninle kalır"
+   "evText_christmas": "20 Şubat’a kadar her ekrana kar yağıyor, Noel katında 22 kış resmi ve 6 dev tuval var, karlı kulübeden Monet’nin “Saksağan”ına kadar. Müzik rafında altı kış plağı çalıyor.\n\n🎁 YENİ: HEDİYE KÜPLERİ\nSeni üç hediye küpü bekliyor: biri her 4 saatte, biri her gün, nadir bir hazine de her hafta, içinde madeni paralar, anahtarlar, küp görünümleri, plaklar ve Pix için kostümler: Büyücü, Astronot, Korsan, Arıcık ve Noel Baba. İlerlemen bulutta saklanır."
   },
   "tk": {
    "tagline": "SURATY KUBMA-KUB AÇ",
@@ -4009,9 +3920,7 @@
     "other": "{n} gün galdy"
    },
    "ev_christmas": "Muzeýde Roždestwo!",
-   "evText_christmas": "20-nji fewrala çenli her ekranda gar ýagýar, Roždestwo gatynda bolsa 22 gyşky surat we 6 ägirt uly kanwa bar, garly kümmeden Moneniň «Saksagan» eserine çenli. Altysy gyşky plastinka aýdym-saz tekjesinde çalýar.\n\n🎁 TÄZE: SOWGAT KUBLARY\nÜç sowgat kuby sizi garaşýar: biri her 4 sagatdan, biri her gün we seýrek hazyna her hepde, teňňeler, açarlar, kub örtükleri, plastinkalar we Pix üçin täze eşikler bilen: Jadygöý, Kosmonawt, Derýa garakçysy, Arysy we Santa. Ösüşiňiz bulutda saklanýar.",
-   "ev_update": "Dekabryň uly täzelenmesi!",
-   "evText_update": "• Üç sowgat kuby: her 4 sagatdan, her gün we her hepde seýrek hazyna — reklama bilen ir açyň\n• Roždestwo gaty: 22 gyşky surat we 6 ägirt uly kanwa, 20-nji fewrala çenli\n• Pix üçin täze eşikler: Jadygöý, Kosmonawt, Derýa garakçysy, Arysy we Santa\n• Dükanda täze plastinkalar we Garyş; muzeýiň hemme ýerinde gyş\n• Ösüşiňiz bulutda — täze telefonda hem saklanýar"
+   "evText_christmas": "20-nji fewrala çenli her ekranda gar ýagýar, Roždestwo gatynda bolsa 22 gyşky surat we 6 ägirt uly kanwa bar, garly kümmeden Moneniň «Saksagan» eserine çenli. Altysy gyşky plastinka aýdym-saz tekjesinde çalýar.\n\n🎁 TÄZE: SOWGAT KUBLARY\nÜç sowgat kuby sizi garaşýar: biri her 4 sagatdan, biri her gün we seýrek hazyna her hepde, teňňeler, açarlar, kub örtükleri, plastinkalar we Pix üçin täze eşikler bilen: Jadygöý, Kosmonawt, Derýa garakçysy, Arysy we Santa. Ösüşiňiz bulutda saklanýar."
   },
   "yo": {
    "tagline": "ṢÍ ÀWÒRÁN PAYÁ KÚBÙ LẸ́YÌN KÚBÙ",
@@ -4045,9 +3954,7 @@
     "other": "Ọjọ́ {n} ló kù"
    },
    "ev_christmas": "Kérésìmesì ní ilé ọnà!",
-   "evText_christmas": "Títí di ọjọ́ 20 oṣù Kejì, yìnyín ń rọ̀ lórí gbogbo ojú-ìwé, àjà Kérésìmesì sì ní àwòrán òtútù 22 àti kànfásì ńlá 6, láti ilé yìnyín dé “Magpie” ti Monet. Àwọn àwo orin òtútù mẹ́fà ń dún lórí pẹpẹ orin.\n\n🎁 TUNTUN: KÚBÙ Ẹ̀BÙN\nKúbù ẹ̀bùn mẹ́ta ń dúró de ọ: ọ̀kan ní wákàtí mẹ́rin-mẹ́rin, ọ̀kan lójoojúmọ́ àti ìṣúra tó ṣọ̀wọ́n lọ́sọ̀ọ̀sẹ̀, pẹ̀lú owó, kọ́kọ́rọ́, àwọ̀ kúbù, àwo orin àti aṣọ tuntun fún Pix: Oṣó, Awakọ̀ òfuurufú, Ajalèlókun, Oyin àti Santa. A fi ìtẹ̀síwájú rẹ pamọ́ sínú awọsanma.",
-   "ev_update": "Ìmúdàgbà ńlá ti oṣù Kejìlá!",
-   "evText_update": "• Kúbù ẹ̀bùn mẹ́ta: ní wákàtí mẹ́rin-mẹ́rin, lójoojúmọ́ àti ìṣúra tó ṣọ̀wọ́n lọ́sọ̀ọ̀sẹ̀ — ṣí wọn ṣáájú pẹ̀lú ìpolówó\n• Àjà Kérésìmesì: àwòrán òtútù 22 àti kànfásì ńlá 6, títí di ọjọ́ 20 oṣù Kejì\n• Aṣọ tuntun fún Pix: Oṣó, Awakọ̀ òfuurufú, Ajalèlókun, Oyin àti Santa\n• Àwọn àwo orin tuntun nínú ṣọ́ọ̀bù, àti Shuffle; òtútù jákèjádò ilé ìṣọ́\n• Ìtẹ̀síwájú rẹ wà nínú awọsanma — ó wà pẹ̀lú rẹ lórí fóònù tuntun"
+   "evText_christmas": "Títí di ọjọ́ 20 oṣù Kejì, yìnyín ń rọ̀ lórí gbogbo ojú-ìwé, àjà Kérésìmesì sì ní àwòrán òtútù 22 àti kànfásì ńlá 6, láti ilé yìnyín dé “Magpie” ti Monet. Àwọn àwo orin òtútù mẹ́fà ń dún lórí pẹpẹ orin.\n\n🎁 TUNTUN: KÚBÙ Ẹ̀BÙN\nKúbù ẹ̀bùn mẹ́ta ń dúró de ọ: ọ̀kan ní wákàtí mẹ́rin-mẹ́rin, ọ̀kan lójoojúmọ́ àti ìṣúra tó ṣọ̀wọ́n lọ́sọ̀ọ̀sẹ̀, pẹ̀lú owó, kọ́kọ́rọ́, àwọ̀ kúbù, àwo orin àti aṣọ tuntun fún Pix: Oṣó, Awakọ̀ òfuurufú, Ajalèlókun, Oyin àti Santa. A fi ìtẹ̀síwájú rẹ pamọ́ sínú awọsanma."
   },
   "el": {
    "tagline": "ΑΠΟΚΑΛΥΨΕ ΤΗΝ ΕΙΚΟΝΑ ΚΥΒΟ-ΚΥΒΟ",
@@ -4085,9 +3992,7 @@
     "other": "απομένουν {n} μέρες"
    },
    "ev_christmas": "Χριστούγεννα στο μουσείο!",
-   "evText_christmas": "Έως τις 20 Φεβρουαρίου χιονίζει σε κάθε οθόνη και ο χριστουγεννιάτικος όροφος φιλοξενεί 22 χειμερινές εικόνες και 6 γιγάντιους καμβάδες, από το χιονισμένο εξοχικό ως «Η καρακάξα» του Μονέ. Έξι χειμερινοί δίσκοι παίζουν στο ράφι της μουσικής.\n\n🎁 ΝΕΟ: ΚΥΒΟΙ-ΔΩΡΑ\nΤρεις κύβοι-δώρα σε περιμένουν: ένας κάθε 4 ώρες, ένας κάθε μέρα και ένας σπάνιος θησαυρός κάθε εβδομάδα, με νομίσματα, κλειδιά, skins κύβων, δίσκους και κοστούμια για τον Pix: Μάγος, Αστροναύτης, Πειρατής, Μελισσούλα και Άγιος Βασίλης. Η πρόοδός σου αποθηκεύεται στο cloud.",
-   "ev_update": "Η μεγάλη ενημέρωση του Δεκεμβρίου!",
-   "evText_update": "• Τρεις κύβοι-δώρα: κάθε 4 ώρες, κάθε μέρα και ένας σπάνιος θησαυρός κάθε εβδομάδα — άνοιξέ τους νωρίτερα με μια διαφήμιση\n• Ο όροφος των Χριστουγέννων: 22 χειμωνιάτικοι πίνακες και 6 γιγάντιοι καμβάδες, έως τις 20 Φεβρουαρίου\n• Νέες στολές για τον Pix: Μάγος, Αστροναύτης, Πειρατής, Μελισσούλα και Άγιος Βασίλης\n• Νέοι δίσκοι στο κατάστημα και Τυχαία σειρά· χειμώνας σε όλο το μουσείο\n• Η πρόοδός σου στο σύννεφο — μένει μαζί σου και σε νέο τηλέφωνο"
+   "evText_christmas": "Έως τις 20 Φεβρουαρίου χιονίζει σε κάθε οθόνη και ο χριστουγεννιάτικος όροφος φιλοξενεί 22 χειμερινές εικόνες και 6 γιγάντιους καμβάδες, από το χιονισμένο εξοχικό ως «Η καρακάξα» του Μονέ. Έξι χειμερινοί δίσκοι παίζουν στο ράφι της μουσικής.\n\n🎁 ΝΕΟ: ΚΥΒΟΙ-ΔΩΡΑ\nΤρεις κύβοι-δώρα σε περιμένουν: ένας κάθε 4 ώρες, ένας κάθε μέρα και ένας σπάνιος θησαυρός κάθε εβδομάδα, με νομίσματα, κλειδιά, skins κύβων, δίσκους και κοστούμια για τον Pix: Μάγος, Αστροναύτης, Πειρατής, Μελισσούλα και Άγιος Βασίλης. Η πρόοδός σου αποθηκεύεται στο cloud."
   },
   "be": {
    "tagline": "РАСКРЫЙ КАРЦІНУ КУБІКАМІ",
@@ -4133,9 +4038,7 @@
     "other": "яшчэ {n} дня"
    },
    "ev_christmas": "Каляды ў музеі!",
-   "evText_christmas": "Да 20 лютага на кожным экране ідзе снег, а калядны паверх хавае 22 зімовыя карціны і 6 гіганцкіх палотнаў, ад занесенай снегам хаты да «Сарокі» Мане. На музычнай паліцы іграюць шэсць зімовых пласцінак.\n\n🎁 НОВАЕ: КУБІКІ-ПАДАРУНКІ\nЦябе чакаюць тры кубікі-падарункі: адзін кожныя 4 гадзіны, адзін кожны дзень і рэдкі скарб кожны тыдзень, з манетамі, ключамі, скінамі кубікаў, пласцінкамі і строямі для Pix: Чараўнік, Астранаўт, Пірат, Пчолка і Санта-Клаўс. Твой прагрэс захоўваецца ў воблаку.",
-   "ev_update": "Вялікае снежаньскае абнаўленне!",
-   "evText_update": "• Тры кубікі-падарункі: кожныя 4 гадзіны, штодня і рэдкі скарб кожны тыдзень — адкрый іх раней за рэкламу\n• Калядны паверх: 22 зімовыя карціны і 6 вялікіх палотнаў, да 20 лютага\n• Новыя касцюмы для Pix: Чараўнік, Астранаўт, Пірат, Пчолка і Санта-Клаўс\n• Новыя пласцінкі ў краме і Выпадкова; зіма ва ўсім музеі\n• Твой прагрэс у воблаку — застанецца з табой і на новым тэлефоне"
+   "evText_christmas": "Да 20 лютага на кожным экране ідзе снег, а калядны паверх хавае 22 зімовыя карціны і 6 гіганцкіх палотнаў, ад занесенай снегам хаты да «Сарокі» Мане. На музычнай паліцы іграюць шэсць зімовых пласцінак.\n\n🎁 НОВАЕ: КУБІКІ-ПАДАРУНКІ\nЦябе чакаюць тры кубікі-падарункі: адзін кожныя 4 гадзіны, адзін кожны дзень і рэдкі скарб кожны тыдзень, з манетамі, ключамі, скінамі кубікаў, пласцінкамі і строямі для Pix: Чараўнік, Астранаўт, Пірат, Пчолка і Санта-Клаўс. Твой прагрэс захоўваецца ў воблаку."
   },
   "bg": {
    "tagline": "РАЗКРИЙ КАРТИНА КУБЧЕ ПО КУБЧЕ",
@@ -4173,9 +4076,7 @@
     "other": "още {n} дни"
    },
    "ev_christmas": "Коледа в музея!",
-   "evText_christmas": "До 20 февруари вали сняг на всеки екран, а коледният етаж крие 22 зимни картини и 6 гигантски платна, от заснежената къщичка до „Сврака“ на Моне. Шест зимни плочи звучат на музикалния рафт.\n\n🎁 НОВО: КУБЧЕТА-ПОДАРЪЦИ\nТри кубчета-подаръци те очакват: по едно на всеки 4 часа, всеки ден и рядко съкровище всяка седмица, с монети, ключове, скинове за кубчета, плочи и костюми за Pix: Вълшебник, Астронавт, Пират, Пчеличка и Дядо Коледа. Напредъкът ти се запазва в облака.",
-   "ev_update": "Голямата декемврийска актуализация!",
-   "evText_update": "• Три кубчета-подаръци: на всеки 4 часа, всеки ден и рядко съкровище всяка седмица — отвори ги по-рано срещу реклама\n• Коледният етаж: 22 зимни картини и 6 гигантски платна, до 20 февруари\n• Нови костюми за Pix: Вълшебник, Астронавт, Пират, Пчеличка и Дядо Коледа\n• Нови плочи в магазина и Разбъркано; зима в целия музей\n• Твоят напредък в облака — остава с теб и на нов телефон"
+   "evText_christmas": "До 20 февруари вали сняг на всеки екран, а коледният етаж крие 22 зимни картини и 6 гигантски платна, от заснежената къщичка до „Сврака“ на Моне. Шест зимни плочи звучат на музикалния рафт.\n\n🎁 НОВО: КУБЧЕТА-ПОДАРЪЦИ\nТри кубчета-подаръци те очакват: по едно на всеки 4 часа, всеки ден и рядко съкровище всяка седмица, с монети, ключове, скинове за кубчета, плочи и костюми за Pix: Вълшебник, Астронавт, Пират, Пчеличка и Дядо Коледа. Напредъкът ти се запазва в облака."
   },
   "ky": {
    "tagline": "СҮРӨТТҮ КУБ-КУБ МЕНЕН АЧ",
@@ -4213,9 +4114,7 @@
     "other": "{n} күн калды"
    },
    "ev_christmas": "Музейде Рождество!",
-   "evText_christmas": "20-февралга чейин ар бир экранга кар жаайт, ал эми Рождество кабатында 22 кышкы сүрөт жана 6 алп полотно бар: карлуу кепеден Монену «Сагызган» картинасына чейин. Музыка текчесинде алты кышкы пластинка ойнойт.\n\n🎁 ЖАҢЫ: БЕЛЕК КУБДАР\nСизди үч белек куб күтөт: бири ар 4 саат сайын, бири күн сайын, ал сейрек казына ар апта сайын, ичинде тыйындар, ачкычтар, куб скиндери, пластинкалар жана Pix үчүн кийимдер: Сыйкырчы, Космонавт, Каракчы, Бал аарычак жана Санта. Прогрессиңиз булутта сакталат.",
-   "ev_update": "Чоң декабрь жаңыртуусу!",
-   "evText_update": "• Үч белек куб: ар 4 саат сайын, күн сайын жана ар жумада сейрек казына — жарнама көрүп эртерээк ач\n• Рождество кабаты: 22 кышкы сүрөт жана 6 чоң полотно, 20-февралга чейин\n• Pix үчүн жаңы костюмдар: Сыйкырчы, Космонавт, Каракчы, Бал аарычак жана Санта\n• Дүкөндө жаңы пластинкалар жана Аралаш; музейдин баары кышка айланды\n• Булуттагы прогрессиң — жаңы телефондо да сен менен калат"
+   "evText_christmas": "20-февралга чейин ар бир экранга кар жаайт, ал эми Рождество кабатында 22 кышкы сүрөт жана 6 алп полотно бар: карлуу кепеден Монену «Сагызган» картинасына чейин. Музыка текчесинде алты кышкы пластинка ойнойт.\n\n🎁 ЖАҢЫ: БЕЛЕК КУБДАР\nСизди үч белек куб күтөт: бири ар 4 саат сайын, бири күн сайын, ал сейрек казына ар апта сайын, ичинде тыйындар, ачкычтар, куб скиндери, пластинкалар жана Pix үчүн кийимдер: Сыйкырчы, Космонавт, Каракчы, Бал аарычак жана Санта. Прогрессиңиз булутта сакталат."
   },
   "kk": {
    "tagline": "СУРЕТТІ ТЕКШЕЛЕП АШ",
@@ -4253,9 +4152,7 @@
     "other": "{n} күн қалды"
    },
    "ev_christmas": "Музейде Рождество!",
-   "evText_christmas": "20 ақпанға дейін әр экранға қар жауады, ал Рождество қабатында 22 қысқы сурет пен 6 алып кенеп бар: қарлы саятшылықтан бастап Моненің «Сауысқан» картинасына дейін. Музыка сөресінде алты қысқы күйтабақ ойнайды.\n\n🎁 ЖАҢА: СЫЙЛЫҚ КУБТАР\nСізді үш сыйлық куб күтеді: бірі әр 4 сағат сайын, бірі күн сайын, ал сирек қазына апта сайын, ішінде тиындар, кілттер, куб скиндері, күйтабақтар және Pix үшін киімдер: Сиқыршы, Ғарышкер, Қарақшы, Ара балақай және Аяз ата. Прогресіңіз бұлтта сақталады.",
-   "ev_update": "Үлкен желтоқсан жаңартуы!",
-   "evText_update": "• Үш сыйлық куб: әр 4 сағат сайын, күн сайын және апта сайын сирек қазына — жарнама үшін ертерек аш\n• Рождество қабаты: 22 қысқы сурет пен 6 алып кенеп, 20 ақпанға дейін\n• Pix үшін жаңа костюмдер: Сиқыршы, Ғарышкер, Қарақшы, Ара балақай және Аяз ата\n• Дүкенде жаңа пластинкалар және Кездейсоқ; бүкіл мұражайда қыс\n• Бұлттағы прогресің — жаңа телефонда да сенімен қалады"
+   "evText_christmas": "20 ақпанға дейін әр экранға қар жауады, ал Рождество қабатында 22 қысқы сурет пен 6 алып кенеп бар: қарлы саятшылықтан бастап Моненің «Сауысқан» картинасына дейін. Музыка сөресінде алты қысқы күйтабақ ойнайды.\n\n🎁 ЖАҢА: СЫЙЛЫҚ КУБТАР\nСізді үш сыйлық куб күтеді: бірі әр 4 сағат сайын, бірі күн сайын, ал сирек қазына апта сайын, ішінде тиындар, кілттер, куб скиндері, күйтабақтар және Pix үшін киімдер: Сиқыршы, Ғарышкер, Қарақшы, Ара балақай және Аяз ата. Прогресіңіз бұлтта сақталады."
   },
   "mk": {
    "tagline": "ОТКРИЈ ЈА СЛИКАТА КОЦКА ПО КОЦКА",
@@ -4293,9 +4190,7 @@
     "other": "Уште {n} дена"
    },
    "ev_christmas": "Божиќ во музејот!",
-   "evText_christmas": "До 20 февруари снег паѓа на секој екран, а божиќниот кат крие 22 зимски слики и 6 џиновски платна, од снежната колиба до „Сврака“ на Моне. Шест зимски плочи свират на музичката полица.\n\n🎁 НОВО: КОЦКИ-ПОДАРОЦИ\nТе чекаат три коцки-подароци: една на секои 4 часа, една секој ден и ретко богатство секоја недела, со монети, клучеви, скинови за коцки, плочи и костуми за Pix: Волшебник, Астронаут, Пират, Пчеличка и Дедо Мраз. Твојот напредок се чува во облакот.",
-   "ev_update": "Големото декемвриско ажурирање!",
-   "evText_update": "• Три коцки-подароци: на секои 4 часа, секој ден и ретко богатство секоја недела — отвори ги порано со реклама\n• Божиќниот кат: 22 зимски слики и 6 гигантски платна, до 20 февруари\n• Нови костуми за Pix: Волшебник, Астронаут, Пират, Пчеличка и Дедо Мраз\n• Нови плочи во продавницата и Случајно; зима во целиот музеј\n• Твојот напредок во облакот — останува со тебе и на нов телефон"
+   "evText_christmas": "До 20 февруари снег паѓа на секој екран, а божиќниот кат крие 22 зимски слики и 6 џиновски платна, од снежната колиба до „Сврака“ на Моне. Шест зимски плочи свират на музичката полица.\n\n🎁 НОВО: КОЦКИ-ПОДАРОЦИ\nТе чекаат три коцки-подароци: една на секои 4 часа, една секој ден и ретко богатство секоја недела, со монети, клучеви, скинови за коцки, плочи и костуми за Pix: Волшебник, Астронаут, Пират, Пчеличка и Дедо Мраз. Твојот напредок се чува во облакот."
   },
   "mn": {
    "tagline": "ЗУРГИЙГ КУБ КУБААР НЭЭ",
@@ -4333,9 +4228,7 @@
     "other": "{n} өдөр үлдлээ"
    },
    "ev_christmas": "Музейд Мэндэлсний баяр!",
-   "evText_christmas": "2-р сарын 20 хүртэл дэлгэц бүр дээр цас орно, Мэндэлсний давхарт өвлийн 22 зураг, 6 аварга зотон байна: цастай овооноос Монегийн «Шаазгай» хүртэл. Хөгжмийн тавиур дээр өвлийн зургаан пянз эгшиглэнэ.\n\n🎁 ШИНЭ: БЭЛЭГ КУБУУД\nГурван бэлэг куб чамайг хүлээж байна: нэг нь 4 цаг тутам, нэг нь өдөр бүр, ховор эрдэнэ нь долоо хоног бүр, дотор нь зоос, түлхүүр, кубын скин, пянз, Pix-ийн хувцас байна: Шидтэн, Сансрын нисгэгч, Далайн дээрэмчин, Зөгийхөн ба Өвлийн өвөө. Таны ахиц үүлэнд хадгалагдана.",
-   "ev_update": "12-р сарын том шинэчлэл!",
-   "evText_update": "• Гурван бэлэг куб: 4 цаг тутамд, өдөр бүр, долоо хоног бүр ховор эрдэнэ — сурталчилгаа үзээд эрт нээ\n• Мэндэлсний баярын давхар: өвлийн 22 зураг, асар том 6 зураг, 2-р сарын 20 хүртэл\n• Pix-ийн шинэ хувцас: Шидтэн, Сансрын нисгэгч, Далайн дээрэмчин, Зөгийхөн ба Өвлийн өвөө\n• Дэлгүүрт шинэ пянзнууд ба Санамсаргүй; музей бүхэлдээ өвөл болжээ\n• Үүл дэх ахиц чинь — шинэ утсан дээр ч чамтай хамт үлдэнэ"
+   "evText_christmas": "2-р сарын 20 хүртэл дэлгэц бүр дээр цас орно, Мэндэлсний давхарт өвлийн 22 зураг, 6 аварга зотон байна: цастай овооноос Монегийн «Шаазгай» хүртэл. Хөгжмийн тавиур дээр өвлийн зургаан пянз эгшиглэнэ.\n\n🎁 ШИНЭ: БЭЛЭГ КУБУУД\nГурван бэлэг куб чамайг хүлээж байна: нэг нь 4 цаг тутам, нэг нь өдөр бүр, ховор эрдэнэ нь долоо хоног бүр, дотор нь зоос, түлхүүр, кубын скин, пянз, Pix-ийн хувцас байна: Шидтэн, Сансрын нисгэгч, Далайн дээрэмчин, Зөгийхөн ба Өвлийн өвөө. Таны ахиц үүлэнд хадгалагдана."
   },
   "sr": {
    "tagline": "ОТКРИЈ СЛИКУ КОЦКУ ПО КОЦКУ",
@@ -4377,9 +4270,7 @@
     "other": "Још {n} дана"
    },
    "ev_christmas": "Божић у музеју!",
-   "evText_christmas": "До 20. фебруара снег пада на сваком екрану, а божићни спрат крије 22 зимске слике и 6 џиновских платна, од залеђене колибе до Монеове „Сврака”. Шест зимских плоча свира на музичкој полици.\n\n🎁 НОВО: ПОКЛОН-КОЦКЕ\nЧекају вас три поклон-коцке: једна на сваких 4 сата, једна сваког дана и ретко благо сваке недеље, са новчићима, кључевима, скинама коцки, плочама и костимима за Pix: Чаробњак, Астронаут, Гусар, Пчелица и Деда Мраз. Ваш напредак се чува у облаку.",
-   "ev_update": "Велико децембарско ажурирање!",
-   "evText_update": "• Три поклон-коцке: свака 4 сата, сваки дан и ретко благо сваке недеље — отвори их раније уз оглас\n• Божићни спрат: 22 зимске слике и 6 огромних платна, до 20. фебруара\n• Нови костими за Pix: Чаробњак, Астронаут, Гусар, Пчелица и Деда Мраз\n• Нове плоче у продавници и Насумично; зима у целом музеју\n• Твој напредак у облаку — остаје с тобом и на новом телефону"
+   "evText_christmas": "До 20. фебруара снег пада на сваком екрану, а божићни спрат крије 22 зимске слике и 6 џиновских платна, од залеђене колибе до Монеове „Сврака”. Шест зимских плоча свира на музичкој полици.\n\n🎁 НОВО: ПОКЛОН-КОЦКЕ\nЧекају вас три поклон-коцке: једна на сваких 4 сата, једна сваког дана и ретко благо сваке недеље, са новчићима, кључевима, скинама коцки, плочама и костимима за Pix: Чаробњак, Астронаут, Гусар, Пчелица и Деда Мраз. Ваш напредак се чува у облаку."
   },
   "tg": {
    "tagline": "РАСМРО КУБИК БА КУБИК КУШО",
@@ -4417,9 +4308,7 @@
     "other": "боз {n} рӯз"
    },
    "ev_christmas": "Крисмас дар осорхона!",
-   "evText_christmas": "То 20 феврал дар ҳар экран барф меборад, ва ошёнаи Солинав 22 расми зимистона ва 6 матои азим дорад, аз кулбаи барфпӯш то «Акка»-и Моне. Шаш пластинкаи зимистона дар рафи мусиқӣ садо медиҳад.\n\n🎁 НАВ: КУБИКҲОИ ТӮҲФА\nСе кубики тӯҳфа интизори шумост: яке ҳар 4 соат, яке ҳар рӯз ва хазинаи нодир ҳар ҳафта, бо танга, калид, пӯсти кубик, пластинка ва либосҳои нав барои Pix: Ҷодугар, Кайҳоннавард, Роҳзан, Занбӯр ва Санта. Пешрафти шумо дар абр захира мешавад.",
-   "ev_update": "Навсозии бузурги декабр!",
-   "evText_update": "• Се кубики тӯҳфа: ҳар 4 соат, ҳар рӯз ва ҳар ҳафта хазинаи нодир — онҳоро бо реклама барвақтар кушоед\n• Ошёнаи Солинав: 22 расми зимистона ва 6 матои азим, то 20 феврал\n• Либосҳои нав барои Pix: Ҷодугар, Кайҳоннавард, Роҳзан, Занбӯр ва Санта\n• Пластинкаҳои нав дар мағоза ва «Омехта»; зимистон дар тамоми осорхона\n• Пешрафти шумо дар абр — дар телефони нав низ мемонад"
+   "evText_christmas": "То 20 феврал дар ҳар экран барф меборад, ва ошёнаи Солинав 22 расми зимистона ва 6 матои азим дорад, аз кулбаи барфпӯш то «Акка»-и Моне. Шаш пластинкаи зимистона дар рафи мусиқӣ садо медиҳад.\n\n🎁 НАВ: КУБИКҲОИ ТӮҲФА\nСе кубики тӯҳфа интизори шумост: яке ҳар 4 соат, яке ҳар рӯз ва хазинаи нодир ҳар ҳафта, бо танга, калид, пӯсти кубик, пластинка ва либосҳои нав барои Pix: Ҷодугар, Кайҳоннавард, Роҳзан, Занбӯр ва Санта. Пешрафти шумо дар абр захира мешавад."
   },
   "uk": {
    "tagline": "РОЗКРИЙ КАРТИНУ КУБИКАМИ",
@@ -4465,9 +4354,7 @@
     "other": "ще {n} дня"
    },
    "ev_christmas": "Різдво в музеї!",
-   "evText_christmas": "До 20 лютого на кожному екрані падає сніг, а на поверсі «Різдво» — 22 зимові картини й 6 велетенських полотен, від засніженої хатинки до «Сороки» Моне. На полиці з платівками — шість зимових мелодій.\n\n🎁 НОВЕ: КУБИКИ-ПОДАРУНКИ\nНа тебе чекають три кубики-подарунки: кожні 4 години, щодня й рідкісний скарб щотижня — монети, ключі, скіни кубиків, платівки й нові костюми для Pix: Чарівник, Астронавт, Пірат, Бджілка й Санта. Прогрес зберігається в хмарі.",
-   "ev_update": "Велике грудневе оновлення!",
-   "evText_update": "• Три кубики-подарунки: кожні 4 години, щодня й рідкісний скарб щотижня — за рекламу можна відкрити раніше\n• Поверх «Різдво»: 22 зимові картини й 6 велетенських полотен — до 20 лютого\n• Нові костюми для Pix: Чарівник, Астронавт, Пірат, Бджілка й Санта\n• Нові платівки в магазині й «Випадково»; зима в усьому музеї\n• Прогрес у хмарі — збережеться й на новому телефоні"
+   "evText_christmas": "До 20 лютого на кожному екрані падає сніг, а на поверсі «Різдво» — 22 зимові картини й 6 велетенських полотен, від засніженої хатинки до «Сороки» Моне. На полиці з платівками — шість зимових мелодій.\n\n🎁 НОВЕ: КУБИКИ-ПОДАРУНКИ\nНа тебе чекають три кубики-подарунки: кожні 4 години, щодня й рідкісний скарб щотижня — монети, ключі, скіни кубиків, платівки й нові костюми для Pix: Чарівник, Астронавт, Пірат, Бджілка й Санта. Прогрес зберігається в хмарі."
   },
   "ka": {
    "tagline": "გამოაჩინე სურათი კუბ-კუბად",
@@ -4505,9 +4392,7 @@
     "other": "დარჩა {n} დღე"
    },
    "ev_christmas": "შობა მუზეუმში!",
-   "evText_christmas": "20 თებერვლამდე ყველა ეკრანზე თოვს, ხოლო შობის სართულზე ზამთრის 22 სურათი და 6 გიგანტური ტილოა, თოვლიანი ქოხიდან მონეს «კაჭკაჭამდე». მუსიკის თაროზე ზამთრის ექვსი ფირფიტა უკრავს.\n\n🎁 ახალი: საჩუქრის კუბები\nსამი საჩუქრის კუბი გელოდება: ერთი ყოველ 4 საათში, ერთი ყოველდღე და იშვიათი განძი ყოველ კვირას, მონეტებით, გასაღებებით, კუბის სკინებით, ფირფიტებით და Pix-ის კოსტიუმებით: ჯადოქარი, ასტრონავტი, მეკობრე, ფუტკრუნა და შობა ბაბუა. შენი პროგრესი ინახება ღრუბელში.",
-   "ev_update": "დეკემბრის დიდი განახლება!",
-   "evText_update": "• სამი საჩუქრის კუბი: ყოველ 4 საათში, ყოველდღე და იშვიათი განძი ყოველ კვირას — რეკლამით უფრო ადრე გახსენი\n• საშობაო სართული: 22 ზამთრის ნახატი და 6 გიგანტური ტილო, 20 თებერვლამდე\n• ახალი კოსტიუმები Pix-ისთვის: ჯადოქარი, ასტრონავტი, მეკობრე, ფუტკრუნა და შობა ბაბუა\n• ახალი ფირფიტები მაღაზიაში და არეულად; ზამთარი მთელ მუზეუმში\n• პროგრესი ღრუბელში — ახალ ტელეფონზეც შენთან დარჩება"
+   "evText_christmas": "20 თებერვლამდე ყველა ეკრანზე თოვს, ხოლო შობის სართულზე ზამთრის 22 სურათი და 6 გიგანტური ტილოა, თოვლიანი ქოხიდან მონეს «კაჭკაჭამდე». მუსიკის თაროზე ზამთრის ექვსი ფირფიტა უკრავს.\n\n🎁 ახალი: საჩუქრის კუბები\nსამი საჩუქრის კუბი გელოდება: ერთი ყოველ 4 საათში, ერთი ყოველდღე და იშვიათი განძი ყოველ კვირას, მონეტებით, გასაღებებით, კუბის სკინებით, ფირფიტებით და Pix-ის კოსტიუმებით: ჯადოქარი, ასტრონავტი, მეკობრე, ფუტკრუნა და შობა ბაბუა. შენი პროგრესი ინახება ღრუბელში."
   },
   "hy": {
    "tagline": "ՆԿԱՐԸ՝ ԽՈՐԱՆԱՐԴ ԱՌ ԽՈՐԱՆԱՐԴ",
@@ -4545,9 +4430,7 @@
     "other": "{n} օր է մնացել"
    },
    "ev_christmas": "Սուրբ Ծնունդ թանգարանում!",
-   "evText_christmas": "Փետրվարի 20-ը ներառյալ՝ ամեն էկրանին ձյուն է գալիս, իսկ Սուրբ Ծննդյան հարկում ձմեռային 22 նկար և 6 հսկայական կտավ կա՝ ձյունածածկ խրճիթից մինչև Մոնեի «Կաչաղակ»-ը։ Երաժշտության դարակում ձմեռային վեց ձայնապնակ է հնչում։\n\n🎁 ՆՈՐՈՒԹՅՈՒՆ. ՆՎԵՐ-ԽՈՐԱՆԱՐԴՆԵՐ\nԵրեք նվեր-խորանարդ սպասում է քեզ՝ մեկը ամեն 4 ժամը մեկ, մեկը ամեն օր և հազվագյուտ գանձ ամեն շաբաթ՝ մետաղադրամներով, բանալիներով, խորանարդների սքինով, ձայնապնակներով և Pix-ի համար հագուստով: Կախարդ, Տիեզերագնաց, Ծովահեն, Մեղվիկ և Ձմեռ պապ։ Քո առաջընթացը պահվում է ամպում։",
-   "ev_update": "Դեկտեմբերի մեծ թարմացումը!",
-   "evText_update": "• Երեք նվեր-խորանարդ՝ ամեն 4 ժամը մեկ, ամեն օր և հազվագյուտ գանձ ամեն շաբաթ — բացիր ավելի շուտ գովազդի դիմաց\n• Ծննդյան հարկը՝ 22 ձմեռային նկար և 6 հսկա կտավ, մինչև փետրվարի 20-ը\n• Pix-ի նոր տարազներ՝ Կախարդ, Տիեզերագնաց, Ծովահեն, Մեղվիկ և Ձմեռ պապ\n• Նոր ձայնասկավառակներ խանութում և Պատահական՝ ձմեռ ամբողջ թանգարանում\n• Առաջընթացը ամպում — նոր հեռախոսում էլ քեզ հետ կմնա"
+   "evText_christmas": "Փետրվարի 20-ը ներառյալ՝ ամեն էկրանին ձյուն է գալիս, իսկ Սուրբ Ծննդյան հարկում ձմեռային 22 նկար և 6 հսկայական կտավ կա՝ ձյունածածկ խրճիթից մինչև Մոնեի «Կաչաղակ»-ը։ Երաժշտության դարակում ձմեռային վեց ձայնապնակ է հնչում։\n\n🎁 ՆՈՐՈՒԹՅՈՒՆ. ՆՎԵՐ-ԽՈՐԱՆԱՐԴՆԵՐ\nԵրեք նվեր-խորանարդ սպասում է քեզ՝ մեկը ամեն 4 ժամը մեկ, մեկը ամեն օր և հազվագյուտ գանձ ամեն շաբաթ՝ մետաղադրամներով, բանալիներով, խորանարդների սքինով, ձայնապնակներով և Pix-ի համար հագուստով: Կախարդ, Տիեզերագնաց, Ծովահեն, Մեղվիկ և Ձմեռ պապ։ Քո առաջընթացը պահվում է ամպում։"
   },
   "he": {
    "tagline": "חשפו את התמונה קובייה אחר קובייה",
@@ -4589,9 +4472,7 @@
     "other": "נותרו {n} ימים"
    },
    "ev_christmas": "חג המולד במוזיאון!",
-   "evText_christmas": "עד 20 בפברואר יורד שלג בכל מסך, ובקומת חג המולד יש 22 תמונות חורף ו-6 קנבסים ענקיים, מהצריף המושלג ועד «העורבני» של מונה. שישה תקליטי חורף מתנגנים על מדף המוזיקה.\n\n🎁 חדש: קוביות מתנה\nשלוש קוביות מתנה מחכות לך: אחת כל 4 שעות, אחת בכל יום ואוצר נדיר בכל שבוע, עם מטבעות, מפתחות, סקינים לקוביות, תקליטים ותחפושות בשביל Pix: קוסם, אסטרונאוט, פיראט, דבורה קטנה וסנטה. ההתקדמות שלך נשמרת בענן.",
-   "ev_update": "העדכון הגדול של דצמבר!",
-   "evText_update": "• שלוש קוביות מתנה: כל 4 שעות, כל יום ואוצר נדיר כל שבוע — אפשר לפתוח מוקדם יותר תמורת פרסומת\n• קומת חג המולד: 22 תמונות חורף ו-6 קנבסים ענקיים, עד 20 בפברואר\n• תחפושות חדשות ל-Pix: קוסם, אסטרונאוט, פיראט, דבורה קטנה וסנטה\n• תקליטים חדשים בחנות ואקראי; חורף בכל המוזיאון\n• ההתקדמות שלך בענן — נשארת איתך גם בטלפון חדש"
+   "evText_christmas": "עד 20 בפברואר יורד שלג בכל מסך, ובקומת חג המולד יש 22 תמונות חורף ו-6 קנבסים ענקיים, מהצריף המושלג ועד «העורבני» של מונה. שישה תקליטי חורף מתנגנים על מדף המוזיקה.\n\n🎁 חדש: קוביות מתנה\nשלוש קוביות מתנה מחכות לך: אחת כל 4 שעות, אחת בכל יום ואוצר נדיר בכל שבוע, עם מטבעות, מפתחות, סקינים לקוביות, תקליטים ותחפושות בשביל Pix: קוסם, אסטרונאוט, פיראט, דבורה קטנה וסנטה. ההתקדמות שלך נשמרת בענן."
   },
   "ur": {
    "tagline": "کیوب بہ کیوب تصویر ظاہر کرو",
@@ -4629,9 +4510,7 @@
     "other": "{n} دن باقی"
    },
    "ev_christmas": "میوزیم میں کرسمس!",
-   "evText_christmas": "20 فروری تک ہر اسکرین پر برف گرتی ہے، اور کرسمس منزل پر سردیوں کی 22 تصویریں اور 6 بڑے کینوس ہیں، برف سے ڈھکی جھونپڑی سے لے کر مونے کی «کاگ» تک۔ موسیقی کی شیلف پر سردیوں کے چھ ریکارڈ بجتے ہیں۔\n\n🎁 نیا: تحفے کے کیوب\nتین تحفے کے کیوب آپ کے منتظر ہیں: ایک ہر 4 گھنٹے بعد، ایک ہر روز اور ایک نایاب خزانہ ہر ہفتے، جن میں سکے، چابیاں، کیوب اسکن، ریکارڈ اور Pix کے لیے لباس ہیں: جادوگر، خلاباز، بحری قزاق، ننھی مکھی اور سانتا۔ آپ کی پیش رفت کلاؤڈ میں محفوظ ہوتی ہے۔",
-   "ev_update": "دسمبر کا بڑا اپ ڈیٹ!",
-   "evText_update": "• تین تحفے کے کیوب: ہر 4 گھنٹے بعد، ہر دن اور ہر ہفتے ایک نایاب خزانہ — اشتہار دیکھ کر جلدی کھولو\n• کرسمس کی منزل: 22 سردیوں کی تصویریں اور 6 دیو ہیکل کینوس، 20 فروری تک\n• Pix کے نئے لباس: جادوگر، خلاباز، بحری قزاق، ننھی مکھی اور سانتا\n• دکان میں نئے ریکارڈ اور ملا جلا؛ پورے میوزیم میں سردی\n• کلاؤڈ میں پیش رفت — نئے فون پر بھی تمہارے ساتھ رہے گی"
+   "evText_christmas": "20 فروری تک ہر اسکرین پر برف گرتی ہے، اور کرسمس منزل پر سردیوں کی 22 تصویریں اور 6 بڑے کینوس ہیں، برف سے ڈھکی جھونپڑی سے لے کر مونے کی «کاگ» تک۔ موسیقی کی شیلف پر سردیوں کے چھ ریکارڈ بجتے ہیں۔\n\n🎁 نیا: تحفے کے کیوب\nتین تحفے کے کیوب آپ کے منتظر ہیں: ایک ہر 4 گھنٹے بعد، ایک ہر روز اور ایک نایاب خزانہ ہر ہفتے، جن میں سکے، چابیاں، کیوب اسکن، ریکارڈ اور Pix کے لیے لباس ہیں: جادوگر، خلاباز، بحری قزاق، ننھی مکھی اور سانتا۔ آپ کی پیش رفت کلاؤڈ میں محفوظ ہوتی ہے۔"
   },
   "ar": {
    "tagline": "اكشف اللوحة مكعبًا بعد مكعب",
@@ -4685,9 +4564,7 @@
     "other": "بقي {n} يوم"
    },
    "ev_christmas": "عيد الميلاد في المتحف!",
-   "evText_christmas": "حتى 20 فبراير يتساقط الثلج على كل شاشة، ويضم طابق الميلاد 22 لوحة شتوية و6 لوحات عملاقة، من الكوخ المثلج حتى «العقعق» لمونيه. وتدور ستة أسطوانات شتوية على رف الموسيقى.\n\n🎁 جديد: مكعبات الهدايا\nثلاثة مكعبات هدايا تنتظرك: واحد كل 4 ساعات، وواحد كل يوم، وكنز نادر كل أسبوع، فيها عملات ومفاتيح وأشكال للمكعبات وأسطوانات وأزياء لـ Pix: ساحر ورائد فضاء وقرصان ونحلة صغيرة وبابا نويل. يُحفظ تقدّمك في السحابة.",
-   "ev_update": "التحديث الكبير لشهر ديسمبر!",
-   "evText_update": "• ثلاثة مكعبات هدايا: كل 4 ساعات وكل يوم وكنز نادر كل أسبوع — افتحها أبكر بمشاهدة إعلان\n• طابق الميلاد: 22 لوحة شتوية و6 لوحات عملاقة، حتى 20 فبراير\n• أزياء جديدة لـ Pix: ساحر ورائد فضاء وقرصان ونحلة صغيرة وبابا نويل\n• أسطوانات جديدة في المتجر وعشوائي؛ الشتاء في المتحف كله\n• تقدّمك في السحابة — يبقى معك على هاتف جديد"
+   "evText_christmas": "حتى 20 فبراير يتساقط الثلج على كل شاشة، ويضم طابق الميلاد 22 لوحة شتوية و6 لوحات عملاقة، من الكوخ المثلج حتى «العقعق» لمونيه. وتدور ستة أسطوانات شتوية على رف الموسيقى.\n\n🎁 جديد: مكعبات الهدايا\nثلاثة مكعبات هدايا تنتظرك: واحد كل 4 ساعات، وواحد كل يوم، وكنز نادر كل أسبوع، فيها عملات ومفاتيح وأشكال للمكعبات وأسطوانات وأزياء لـ Pix: ساحر ورائد فضاء وقرصان ونحلة صغيرة وبابا نويل. يُحفظ تقدّمك في السحابة."
   },
   "ps": {
    "tagline": "انځور مکعب په مکعب څرګند کړه",
@@ -4725,9 +4602,7 @@
     "other": "{n} ورځې پاتې دي"
    },
    "ev_christmas": "په موزیم کې کریسمس!",
-   "evText_christmas": "تر 20 فبرورۍ پورې په هر سکرین کې واوره اوري، او د کرسمس پوړ 22 ژمني انځورونه او 6 لوی کینوسونه لري، له واورین کوټۍ څخه د مونې «زاغي» پورې. شپږ ژمني ریکارډونه د موسیقۍ په المارۍ کې غږیږي.\n\n🎁 نوی: ډالۍ مکعبونه\nدرې ډالۍ مکعبونه ستا انتظار باسي: هر 4 ساعته یو، هره ورځ یو او هره اونۍ یو نادر خزانه، له سکو، کیلیو، د مکعب پوستکو، ریکارډونو او د Pix لپاره له نویو جامو سره: جادوګر، فضانورد، سمندري ډاکو، مچۍ او سانتا. ستا پرمختګ په کلاوډ کې ساتل کیږي.",
-   "ev_update": "د دسمبر لوی تازه کول!",
-   "evText_update": "• درې ډالۍ مکعبونه: هر 4 ساعته، هره ورځ او هره اونۍ یو نادر خزانه — د اعلان په بدل کې یې مخکې خلاص کړه\n• د کرسمس پوړ: 22 ژمني انځورونه او 6 لوی کینوسونه، تر 20 فبرورۍ پورې\n• د Pix لپاره نوي جامې: جادوګر، فضانورد، سمندري ډاکو، مچۍ او سانتا\n• په هټۍ کې نوې ریکارډونه او ګډوډول؛ په ټول موزیم کې ژمی\n• ستا پرمختګ په کلاوډ کې دی — په نوي ټیلیفون کې هم درسره پاتې کیږي"
+   "evText_christmas": "تر 20 فبرورۍ پورې په هر سکرین کې واوره اوري، او د کرسمس پوړ 22 ژمني انځورونه او 6 لوی کینوسونه لري، له واورین کوټۍ څخه د مونې «زاغي» پورې. شپږ ژمني ریکارډونه د موسیقۍ په المارۍ کې غږیږي.\n\n🎁 نوی: ډالۍ مکعبونه\nدرې ډالۍ مکعبونه ستا انتظار باسي: هر 4 ساعته یو، هره ورځ یو او هره اونۍ یو نادر خزانه، له سکو، کیلیو، د مکعب پوستکو، ریکارډونو او د Pix لپاره له نویو جامو سره: جادوګر، فضانورد، سمندري ډاکو، مچۍ او سانتا. ستا پرمختګ په کلاوډ کې ساتل کیږي."
   },
   "fa": {
    "tagline": "تصویر را مکعب به مکعب آشکار کن",
@@ -4765,9 +4640,7 @@
     "other": "{n} روز مانده"
    },
    "ev_christmas": "کریسمس در موزه!",
-   "evText_christmas": "تا ۲۰ فوریه روی هر صفحه برف می‌بارد و طبقهٔ کریسمس ۲۲ تصویر زمستانی و ۶ بوم غول‌پیکر دارد، از کلبهٔ برفی تا «زاغی» اثر مونه. شش صفحه‌گرام زمستانی روی قفسهٔ موسیقی پخش می‌شود.\n\n🎁 جدید: مکعب‌های هدیه\nسه مکعب هدیه منتظر توست: یکی هر ۴ ساعت، یکی هر روز و یک گنج کمیاب هر هفته، با سکه، کلید، پوستهٔ مکعب، صفحه‌گرام و لباس برای Pix: جادوگر، فضانورد، دزد دریایی، زنبور کوچولو و بابانوئل. پیشرفت تو در ابر ذخیره می‌شود.",
-   "ev_update": "به‌روزرسانی بزرگ دسامبر!",
-   "evText_update": "• سه مکعب هدیه: هر ۴ ساعت، هر روز و یک گنج کمیاب هر هفته — با دیدن تبلیغ زودتر بازشان کن\n• طبقهٔ کریسمس: 22 تابلوی زمستانی و 6 بوم غول‌پیکر، تا 20 فوریه\n• لباس‌های جدید برای Pix: جادوگر، فضانورد، دزد دریایی، زنبور کوچولو و بابانوئل\n• صفحه‌های جدید در فروشگاه و تصادفی؛ زمستان در سراسر موزه\n• پیشرفتت در ابر — روی گوشی جدید هم با تو می‌ماند"
+   "evText_christmas": "تا ۲۰ فوریه روی هر صفحه برف می‌بارد و طبقهٔ کریسمس ۲۲ تصویر زمستانی و ۶ بوم غول‌پیکر دارد، از کلبهٔ برفی تا «زاغی» اثر مونه. شش صفحه‌گرام زمستانی روی قفسهٔ موسیقی پخش می‌شود.\n\n🎁 جدید: مکعب‌های هدیه\nسه مکعب هدیه منتظر توست: یکی هر ۴ ساعت، یکی هر روز و یک گنج کمیاب هر هفته، با سکه، کلید، پوستهٔ مکعب، صفحه‌گرام و لباس برای Pix: جادوگر، فضانورد، دزد دریایی، زنبور کوچولو و بابانوئل. پیشرفت تو در ابر ذخیره می‌شود."
   },
   "am": {
    "tagline": "ሥዕሉን ኪዩብ በኪዩብ ግለጥ",
@@ -4805,9 +4678,7 @@
     "other": "{n} ቀናት ቀርተዋል"
    },
    "ev_christmas": "በሙዚየሙ ገና!",
-   "evText_christmas": "እስከ የካቲት 20 ድረስ በእያንዳንዱ ማያ ላይ በረዶ ይወርዳል፣ የገና ወለሉም 22 የክረምት ሥዕሎችና 6 ግዙፍ ሸራዎች አሉት፣ ከበረዶ ከተሸፈነ ጎጆ እስከ የሞኔ “አርጓጓ ወፍ” ድረስ። በሙዚቃ መደርደሪያው ላይ ስድስት የክረምት ሸክላዎች ይጫወታሉ።\n\n🎁 አዲስ፦ የስጦታ ኩቦች\nሦስት የስጦታ ኩቦች ይጠብቁዎታል፦ አንዱ በየ4 ሰዓቱ፣ አንዱ በየቀኑ እና ብርቅ ሀብት በየሳምንቱ፣ ሳንቲሞች፣ ቁልፎች፣ የኩብ ቆዳዎች፣ ሸክላዎች እና ለPix ልብሶች ይዘዋል: ጠንቋይ፣ ጠፈርተኛ፣ የባሕር ወንበዴ፣ ትንሿ ንብ እና ሳንታ። እድገትዎ በደመና ውስጥ ይቀመጣል።",
-   "ev_update": "ትልቁ የታኅሣሥ ዝመና!",
-   "evText_update": "• ሦስት የስጦታ ኩቦች፦ በየ4 ሰዓቱ፣ በየቀኑ እና በየሳምንቱ አንድ ብርቅ ሀብት — በማስታወቂያ ቀደም ብለው ይክፈቱ\n• የገና ፎቅ፦ 22 የክረምት ሥዕሎችና 6 ግዙፍ ሸራዎች፣ እስከ የካቲት 20\n• ለPix አዳዲስ ልብሶች፦ ጠንቋይ፣ ጠፈርተኛ፣ የባሕር ወንበዴ፣ ትንሿ ንብ እና ሳንታ\n• በሱቅ ውስጥ አዳዲስ ሸክላዎችና በዘፈቀደ፤ በመላው ሙዚየም ክረምት\n• በደመና ውስጥ ሂደት — በአዲስ ስልክም ከእርስዎ ጋር ይቆያል"
+   "evText_christmas": "እስከ የካቲት 20 ድረስ በእያንዳንዱ ማያ ላይ በረዶ ይወርዳል፣ የገና ወለሉም 22 የክረምት ሥዕሎችና 6 ግዙፍ ሸራዎች አሉት፣ ከበረዶ ከተሸፈነ ጎጆ እስከ የሞኔ “አርጓጓ ወፍ” ድረስ። በሙዚቃ መደርደሪያው ላይ ስድስት የክረምት ሸክላዎች ይጫወታሉ።\n\n🎁 አዲስ፦ የስጦታ ኩቦች\nሦስት የስጦታ ኩቦች ይጠብቁዎታል፦ አንዱ በየ4 ሰዓቱ፣ አንዱ በየቀኑ እና ብርቅ ሀብት በየሳምንቱ፣ ሳንቲሞች፣ ቁልፎች፣ የኩብ ቆዳዎች፣ ሸክላዎች እና ለPix ልብሶች ይዘዋል: ጠንቋይ፣ ጠፈርተኛ፣ የባሕር ወንበዴ፣ ትንሿ ንብ እና ሳንታ። እድገትዎ በደመና ውስጥ ይቀመጣል።"
   },
   "ne": {
    "tagline": "क्युब-क्युब गर्दै चित्र खोल",
@@ -4845,9 +4716,7 @@
     "other": "{n} दिन बाँकी"
    },
    "ev_christmas": "संग्रहालयमा क्रिसमस!",
-   "evText_christmas": "फेब्रुअरी 20 सम्म हरेक स्क्रिनमा हिउँ पर्छ, र क्रिसमस तलामा जाडोका 22 चित्र र 6 विशाल क्यानभास छन्, हिउँले ढाकिएको कुटीदेखि मोनेको «मगपाई» सम्म। संगीतको दराजमा जाडोका छ वटा रेकर्ड बज्छन्।\n\n🎁 नयाँ: उपहार क्यूब\nतीन उपहार क्यूब तपाईंलाई पर्खिरहेका छन्: एउटा हरेक 4 घण्टामा, एउटा हरेक दिन र एउटा दुर्लभ खजाना हरेक हप्ता, जसमा सिक्का, साँचो, क्यूब स्किन, रेकर्ड र Pix का लागि पोसाक छन्: जादुगर, अन्तरिक्ष यात्री, समुद्री डाँकु, सानो मौरी र सान्ता। तपाईंको प्रगति क्लाउडमा सुरक्षित हुन्छ।",
-   "ev_update": "डिसेम्बरको ठूलो अपडेट!",
-   "evText_update": "• तीन उपहार क्यूब: हरेक 4 घण्टामा, हरेक दिन र हरेक हप्ता एउटा दुर्लभ खजाना — विज्ञापन हेरेर चाँडै खोल\n• क्रिसमसको तल्ला: 22 वटा जाडोका चित्र र 6 वटा विशाल क्यानभास, फेब्रुअरी 20 सम्म\n• Pix का लागि नयाँ पोशाक: जादुगर, अन्तरिक्ष यात्री, समुद्री डाँकु, सानो मौरी र सान्ता\n• पसलमा नयाँ रेकर्ड र मिसाएर बजाऊ; सम्पूर्ण संग्रहालयमा जाडो\n• क्लाउडमा प्रगति — नयाँ फोनमा पनि तिम्रै साथमा रहन्छ"
+   "evText_christmas": "फेब्रुअरी 20 सम्म हरेक स्क्रिनमा हिउँ पर्छ, र क्रिसमस तलामा जाडोका 22 चित्र र 6 विशाल क्यानभास छन्, हिउँले ढाकिएको कुटीदेखि मोनेको «मगपाई» सम्म। संगीतको दराजमा जाडोका छ वटा रेकर्ड बज्छन्।\n\n🎁 नयाँ: उपहार क्यूब\nतीन उपहार क्यूब तपाईंलाई पर्खिरहेका छन्: एउटा हरेक 4 घण्टामा, एउटा हरेक दिन र एउटा दुर्लभ खजाना हरेक हप्ता, जसमा सिक्का, साँचो, क्यूब स्किन, रेकर्ड र Pix का लागि पोसाक छन्: जादुगर, अन्तरिक्ष यात्री, समुद्री डाँकु, सानो मौरी र सान्ता। तपाईंको प्रगति क्लाउडमा सुरक्षित हुन्छ।"
   },
   "mr": {
    "tagline": "क्यूब-क्यूबने चित्र उलगड",
@@ -4885,9 +4754,7 @@
     "other": "{n} दिवस बाकी"
    },
    "ev_christmas": "संग्रहालयात ख्रिसमस!",
-   "evText_christmas": "20 फेब्रुवारीपर्यंत प्रत्येक स्क्रीनवर बर्फ पडतो, आणि ख्रिसमस मजल्यावर हिवाळ्यातील 22 चित्रे आणि 6 अवाढव्य कॅनव्हास आहेत, बर्फाच्छादित झोपडीपासून मोनेच्या «मॅगपाय»पर्यंत. संगीताच्या कपाटात हिवाळ्यातील सहा रेकॉर्ड वाजतात.\n\n🎁 नवीन: भेट-क्यूब\nतीन भेट-क्यूब तुमची वाट पाहत आहेत: एक दर 4 तासांनी, एक रोज आणि एक दुर्मिळ खजिना दर आठवड्याला, ज्यांत नाणी, चाव्या, क्यूब स्किन, रेकॉर्ड आणि Pix साठी पोशाख आहेत: जादूगार, अंतराळवीर, समुद्री चाचा, छोटी मधमाशी आणि सांता. तुमची प्रगती क्लाउडमध्ये सेव्ह होते.",
-   "ev_update": "डिसेंबरचे मोठे अपडेट!",
-   "evText_update": "• तीन भेट-क्यूब: दर 4 तासांनी, रोज आणि दर आठवड्याला एक दुर्मिळ खजिना — जाहिरात पाहून लवकर उघड\n• ख्रिसमसचा मजला: 22 हिवाळी चित्रे आणि 6 महाकाय कॅनव्हास, 20 फेब्रुवारीपर्यंत\n• Pix साठी नवे पोशाख: जादूगार, अंतराळवीर, समुद्री चाचा, छोटी मधमाशी आणि सांता\n• दुकानात नवे रेकॉर्ड आणि मिसळून वाजवा; संपूर्ण संग्रहालयात हिवाळा\n• क्लाउडमधील प्रगती — नव्या फोनवरही तुझ्यासोबत राहील"
+   "evText_christmas": "20 फेब्रुवारीपर्यंत प्रत्येक स्क्रीनवर बर्फ पडतो, आणि ख्रिसमस मजल्यावर हिवाळ्यातील 22 चित्रे आणि 6 अवाढव्य कॅनव्हास आहेत, बर्फाच्छादित झोपडीपासून मोनेच्या «मॅगपाय»पर्यंत. संगीताच्या कपाटात हिवाळ्यातील सहा रेकॉर्ड वाजतात.\n\n🎁 नवीन: भेट-क्यूब\nतीन भेट-क्यूब तुमची वाट पाहत आहेत: एक दर 4 तासांनी, एक रोज आणि एक दुर्मिळ खजिना दर आठवड्याला, ज्यांत नाणी, चाव्या, क्यूब स्किन, रेकॉर्ड आणि Pix साठी पोशाख आहेत: जादूगार, अंतराळवीर, समुद्री चाचा, छोटी मधमाशी आणि सांता. तुमची प्रगती क्लाउडमध्ये सेव्ह होते."
   },
   "hi": {
    "tagline": "क्यूब-दर-क्यूब तस्वीर खोलो",
@@ -4925,9 +4792,7 @@
     "other": "{n} दिन बाकी"
    },
    "ev_christmas": "म्यूज़ियम में क्रिसमस!",
-   "evText_christmas": "20 फ़रवरी तक हर स्क्रीन पर बर्फ़ गिरती है, और क्रिसमस मंज़िल पर 22 सर्दियों की तस्वीरें और 6 विशाल कैनवास हैं, बर्फ़ीली झोपड़ी से लेकर मोने की «मैगपाई» तक। संगीत की अलमारी में सर्दियों के छह रिकॉर्ड बजते हैं।\n\n🎁 नया: तोहफ़ा-क्यूब\nतीन तोहफ़ा-क्यूब आपका इंतज़ार कर रहे हैं: एक हर 4 घंटे में, एक हर दिन और एक दुर्लभ ख़ज़ाना हर हफ़्ते, जिनमें सिक्के, चाबियाँ, क्यूब स्किन, रिकॉर्ड और Pix के लिए पोशाकें हैं: जादूगर, अंतरिक्ष यात्री, समुद्री डाकू, नन्ही मधुमक्खी और सांता। आपकी प्रगति क्लाउड में सेव होती है।",
-   "ev_update": "दिसंबर का बड़ा अपडेट!",
-   "evText_update": "• तीन तोहफ़ा-क्यूब: हर 4 घंटे, हर दिन और हर हफ़्ते एक दुर्लभ ख़ज़ाना — विज्ञापन देखकर जल्दी खोलो\n• क्रिसमस की मंज़िल: 22 सर्दी की तस्वीरें और 6 विशाल कैनवास, 20 फ़रवरी तक\n• Pix के नए कॉस्ट्यूम: जादूगर, अंतरिक्ष यात्री, समुद्री डाकू, नन्ही मधुमक्खी और सांता\n• दुकान में नए रिकॉर्ड और मिलाकर चलाएँ; पूरे म्यूज़ियम में सर्दी\n• क्लाउड में प्रगति — नए फ़ोन पर भी तुम्हारे साथ रहेगी"
+   "evText_christmas": "20 फ़रवरी तक हर स्क्रीन पर बर्फ़ गिरती है, और क्रिसमस मंज़िल पर 22 सर्दियों की तस्वीरें और 6 विशाल कैनवास हैं, बर्फ़ीली झोपड़ी से लेकर मोने की «मैगपाई» तक। संगीत की अलमारी में सर्दियों के छह रिकॉर्ड बजते हैं।\n\n🎁 नया: तोहफ़ा-क्यूब\nतीन तोहफ़ा-क्यूब आपका इंतज़ार कर रहे हैं: एक हर 4 घंटे में, एक हर दिन और एक दुर्लभ ख़ज़ाना हर हफ़्ते, जिनमें सिक्के, चाबियाँ, क्यूब स्किन, रिकॉर्ड और Pix के लिए पोशाकें हैं: जादूगर, अंतरिक्ष यात्री, समुद्री डाकू, नन्ही मधुमक्खी और सांता। आपकी प्रगति क्लाउड में सेव होती है।"
   },
   "as": {
    "tagline": "কিউবে কিউবে ছবিখন প্ৰকাশ কৰা",
@@ -4965,9 +4830,7 @@
     "other": "আৰু {n} দিন বাকী"
    },
    "ev_christmas": "সংগ্ৰহালয়ত বৰদিন!",
-   "evText_christmas": "20 ফেব্ৰুৱাৰীলৈকে প্ৰতিখন স্ক্ৰীনত বৰফ পৰে, আৰু ক্ৰিছমাছ মহলাত 22খন শীতৰ ছবি আৰু 6খন বিশাল কেনভাছ আছে, বৰফেৰে ঢকা কুঁৰাঘৰৰ পৰা মনেৰ “মেগপাই” লৈকে। সংগীতৰ থাকত ছখন শীতৰ ৰেকৰ্ড বাজে।\n\n🎁 নতুন: উপহাৰ কিউব\nতিনিটা উপহাৰ কিউবে আপোনাৰ বাবে অপেক্ষা কৰি আছে: প্ৰতি 4 ঘণ্টাত এটা, প্ৰতিদিনে এটা আৰু প্ৰতি সপ্তাহত এটা দুৰ্লভ ভাণ্ডাৰ, মুদ্ৰা, চাবি, কিউব স্কিন, ৰেকৰ্ড আৰু Pix ৰ বাবে নতুন সাজৰ সৈতে: যাদুকৰ, মহাকাশচাৰী, জলদস্যু, মৌমাখি আৰু ছান্টা। আপোনাৰ প্ৰগতি ক্লাউডত সংৰক্ষিত হয়।",
-   "ev_update": "ডিচেম্বৰৰ ডাঙৰ আপডেট!",
-   "evText_update": "• তিনিটা উপহাৰ কিউব: প্ৰতি 4 ঘণ্টাত, প্ৰতিদিনে আৰু প্ৰতি সপ্তাহত এটা দুৰ্লভ ভাণ্ডাৰ — বিজ্ঞাপনৰ বিনিময়ত আগতে খোলক\n• ক্ৰিছমাছ মহলা: 22খন শীতৰ ছবি আৰু 6খন বিশাল কেনভাছ, 20 ফেব্ৰুৱাৰীলৈকে\n• Pix ৰ বাবে নতুন সাজ: যাদুকৰ, মহাকাশচাৰী, জলদস্যু, মৌমাখি আৰু ছান্টা\n• দোকানত নতুন ৰেকৰ্ড, আৰু শ্বাফল; গোটেই সংগ্ৰহালয়ত শীত\n• আপোনাৰ প্ৰগতি ক্লাউডত — নতুন ফোনতো থাকিব"
+   "evText_christmas": "20 ফেব্ৰুৱাৰীলৈকে প্ৰতিখন স্ক্ৰীনত বৰফ পৰে, আৰু ক্ৰিছমাছ মহলাত 22খন শীতৰ ছবি আৰু 6খন বিশাল কেনভাছ আছে, বৰফেৰে ঢকা কুঁৰাঘৰৰ পৰা মনেৰ “মেগপাই” লৈকে। সংগীতৰ থাকত ছখন শীতৰ ৰেকৰ্ড বাজে।\n\n🎁 নতুন: উপহাৰ কিউব\nতিনিটা উপহাৰ কিউবে আপোনাৰ বাবে অপেক্ষা কৰি আছে: প্ৰতি 4 ঘণ্টাত এটা, প্ৰতিদিনে এটা আৰু প্ৰতি সপ্তাহত এটা দুৰ্লভ ভাণ্ডাৰ, মুদ্ৰা, চাবি, কিউব স্কিন, ৰেকৰ্ড আৰু Pix ৰ বাবে নতুন সাজৰ সৈতে: যাদুকৰ, মহাকাশচাৰী, জলদস্যু, মৌমাখি আৰু ছান্টা। আপোনাৰ প্ৰগতি ক্লাউডত সংৰক্ষিত হয়।"
   },
   "bn": {
    "tagline": "কিউবে কিউবে ছবি ফুটিয়ে তোলো",
@@ -5005,9 +4868,7 @@
     "other": "আর {n} দিন বাকি"
    },
    "ev_christmas": "জাদুঘরে বড়দিন!",
-   "evText_christmas": "20 ফেব্রুয়ারি পর্যন্ত প্রতিটি স্ক্রিনে তুষার ঝরছে, আর বড়দিনের তলায় আছে শীতের 22টি ছবি ও 6টি বিশাল ক্যানভাস, তুষারে ঢাকা কুটির থেকে মোনের «ম্যাগপাই» পর্যন্ত। সংগীতের তাকে শীতের ছয়টি গানের রেকর্ড বাজে।\n\n🎁 নতুন: উপহার-কিউব\nতিনটি উপহার-কিউব আপনার অপেক্ষায়: একটি প্রতি 4 ঘণ্টায়, একটি প্রতিদিন আর একটি বিরল ধন প্রতি সপ্তাহে, যাতে আছে মুদ্রা, চাবি, কিউব স্কিন, গানের রেকর্ড আর Pix-এর পোশাক: জাদুকর, মহাকাশচারী, জলদস্যু, ছোট্ট মৌমাছি আর সান্তা। আপনার অগ্রগতি ক্লাউডে সংরক্ষিত থাকে।",
-   "ev_update": "ডিসেম্বরের বড় আপডেট!",
-   "evText_update": "• তিনটি উপহার-কিউব: প্রতি 4 ঘণ্টায়, প্রতিদিন আর প্রতি সপ্তাহে একটি দুর্লভ ধন — বিজ্ঞাপন দেখে আগেই খোলো\n• বড়দিনের তলা: 22টি শীতের ছবি আর 6টি বিশাল ক্যানভাস, 20 ফেব্রুয়ারি পর্যন্ত\n• Pix-এর নতুন পোশাক: জাদুকর, মহাকাশচারী, জলদস্যু, ছোট্ট মৌমাছি আর সান্তা\n• দোকানে নতুন রেকর্ড আর এলোমেলো; পুরো জাদুঘরে শীত\n• ক্লাউডে অগ্রগতি — নতুন ফোনেও তোমার সঙ্গে থাকবে"
+   "evText_christmas": "20 ফেব্রুয়ারি পর্যন্ত প্রতিটি স্ক্রিনে তুষার ঝরছে, আর বড়দিনের তলায় আছে শীতের 22টি ছবি ও 6টি বিশাল ক্যানভাস, তুষারে ঢাকা কুটির থেকে মোনের «ম্যাগপাই» পর্যন্ত। সংগীতের তাকে শীতের ছয়টি গানের রেকর্ড বাজে।\n\n🎁 নতুন: উপহার-কিউব\nতিনটি উপহার-কিউব আপনার অপেক্ষায়: একটি প্রতি 4 ঘণ্টায়, একটি প্রতিদিন আর একটি বিরল ধন প্রতি সপ্তাহে, যাতে আছে মুদ্রা, চাবি, কিউব স্কিন, গানের রেকর্ড আর Pix-এর পোশাক: জাদুকর, মহাকাশচারী, জলদস্যু, ছোট্ট মৌমাছি আর সান্তা। আপনার অগ্রগতি ক্লাউডে সংরক্ষিত থাকে।"
   },
   "pa": {
    "tagline": "ਕਿਊਬ-ਦਰ-ਕਿਊਬ ਤਸਵੀਰ ਉਭਾਰੋ",
@@ -5045,9 +4906,7 @@
     "other": "{n} ਦਿਨ ਬਾਕੀ"
    },
    "ev_christmas": "ਅਜਾਇਬਘਰ ਵਿੱਚ ਕ੍ਰਿਸਮਸ!",
-   "evText_christmas": "20 ਫ਼ਰਵਰੀ ਤੱਕ ਹਰ ਸਕ੍ਰੀਨ ਉੱਤੇ ਬਰਫ਼ ਪੈਂਦੀ ਹੈ, ਅਤੇ ਕ੍ਰਿਸਮਸ ਮੰਜ਼ਿਲ ਉੱਤੇ ਸਰਦੀਆਂ ਦੀਆਂ 22 ਤਸਵੀਰਾਂ ਅਤੇ 6 ਵਿਸ਼ਾਲ ਕੈਨਵਸ ਹਨ, ਬਰਫ਼ ਨਾਲ ਢਕੀ ਝੌਂਪੜੀ ਤੋਂ ਲੈ ਕੇ ਮੋਨੇ ਦੀ «ਮੈਗਪਾਈ» ਤੱਕ। ਸੰਗੀਤ ਦੀ ਸ਼ੈਲਫ਼ ਉੱਤੇ ਸਰਦੀਆਂ ਦੇ ਛੇ ਰਿਕਾਰਡ ਵੱਜਦੇ ਹਨ।\n\n🎁 ਨਵਾਂ: ਤੋਹਫ਼ਾ-ਕਿਊਬ\nਤਿੰਨ ਤੋਹਫ਼ਾ-ਕਿਊਬ ਤੁਹਾਡਾ ਇੰਤਜ਼ਾਰ ਕਰ ਰਹੇ ਹਨ: ਇੱਕ ਹਰ 4 ਘੰਟੇ ਬਾਅਦ, ਇੱਕ ਹਰ ਰੋਜ਼ ਅਤੇ ਇੱਕ ਦੁਰਲੱਭ ਖ਼ਜ਼ਾਨਾ ਹਰ ਹਫ਼ਤੇ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਸਿੱਕੇ, ਚਾਬੀਆਂ, ਕਿਊਬ ਸਕਿਨ, ਰਿਕਾਰਡ ਅਤੇ Pix ਲਈ ਪੋਸ਼ਾਕਾਂ ਹਨ: ਜਾਦੂਗਰ, ਪੁਲਾੜ ਯਾਤਰੀ, ਸਮੁੰਦਰੀ ਡਾਕੂ, ਨਿੱਕੀ ਮਧੂਮੱਖੀ ਅਤੇ ਸਾਂਤਾ। ਤੁਹਾਡੀ ਪ੍ਰਗਤੀ ਕਲਾਊਡ ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਹੁੰਦੀ ਹੈ।",
-   "ev_update": "ਦਸੰਬਰ ਦਾ ਵੱਡਾ ਅੱਪਡੇਟ!",
-   "evText_update": "• ਤਿੰਨ ਤੋਹਫ਼ਾ-ਕਿਊਬ: ਹਰ 4 ਘੰਟੇ, ਹਰ ਦਿਨ ਅਤੇ ਹਰ ਹਫ਼ਤੇ ਇੱਕ ਦੁਰਲੱਭ ਖ਼ਜ਼ਾਨਾ — ਇਸ਼ਤਿਹਾਰ ਦੇਖ ਕੇ ਪਹਿਲਾਂ ਖੋਲ੍ਹੋ\n• ਕ੍ਰਿਸਮਸ ਦੀ ਮੰਜ਼ਿਲ: 22 ਸਰਦੀਆਂ ਦੀਆਂ ਤਸਵੀਰਾਂ ਅਤੇ 6 ਵਿਸ਼ਾਲ ਕੈਨਵਸ, 20 ਫ਼ਰਵਰੀ ਤੱਕ\n• Pix ਲਈ ਨਵੇਂ ਪੋਸ਼ਾਕ: ਜਾਦੂਗਰ, ਪੁਲਾੜ ਯਾਤਰੀ, ਸਮੁੰਦਰੀ ਡਾਕੂ, ਨਿੱਕੀ ਮਧੂਮੱਖੀ ਅਤੇ ਸਾਂਤਾ\n• ਦੁਕਾਨ ਵਿੱਚ ਨਵੇਂ ਰਿਕਾਰਡ ਅਤੇ ਰਲਾ ਕੇ ਚਲਾਓ; ਪੂਰੇ ਅਜਾਇਬ ਘਰ ਵਿੱਚ ਸਰਦੀ\n• ਕਲਾਊਡ ਵਿੱਚ ਪ੍ਰਗਤੀ — ਨਵੇਂ ਫ਼ੋਨ 'ਤੇ ਵੀ ਤੁਹਾਡੇ ਨਾਲ ਰਹੇਗੀ"
+   "evText_christmas": "20 ਫ਼ਰਵਰੀ ਤੱਕ ਹਰ ਸਕ੍ਰੀਨ ਉੱਤੇ ਬਰਫ਼ ਪੈਂਦੀ ਹੈ, ਅਤੇ ਕ੍ਰਿਸਮਸ ਮੰਜ਼ਿਲ ਉੱਤੇ ਸਰਦੀਆਂ ਦੀਆਂ 22 ਤਸਵੀਰਾਂ ਅਤੇ 6 ਵਿਸ਼ਾਲ ਕੈਨਵਸ ਹਨ, ਬਰਫ਼ ਨਾਲ ਢਕੀ ਝੌਂਪੜੀ ਤੋਂ ਲੈ ਕੇ ਮੋਨੇ ਦੀ «ਮੈਗਪਾਈ» ਤੱਕ। ਸੰਗੀਤ ਦੀ ਸ਼ੈਲਫ਼ ਉੱਤੇ ਸਰਦੀਆਂ ਦੇ ਛੇ ਰਿਕਾਰਡ ਵੱਜਦੇ ਹਨ।\n\n🎁 ਨਵਾਂ: ਤੋਹਫ਼ਾ-ਕਿਊਬ\nਤਿੰਨ ਤੋਹਫ਼ਾ-ਕਿਊਬ ਤੁਹਾਡਾ ਇੰਤਜ਼ਾਰ ਕਰ ਰਹੇ ਹਨ: ਇੱਕ ਹਰ 4 ਘੰਟੇ ਬਾਅਦ, ਇੱਕ ਹਰ ਰੋਜ਼ ਅਤੇ ਇੱਕ ਦੁਰਲੱਭ ਖ਼ਜ਼ਾਨਾ ਹਰ ਹਫ਼ਤੇ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਸਿੱਕੇ, ਚਾਬੀਆਂ, ਕਿਊਬ ਸਕਿਨ, ਰਿਕਾਰਡ ਅਤੇ Pix ਲਈ ਪੋਸ਼ਾਕਾਂ ਹਨ: ਜਾਦੂਗਰ, ਪੁਲਾੜ ਯਾਤਰੀ, ਸਮੁੰਦਰੀ ਡਾਕੂ, ਨਿੱਕੀ ਮਧੂਮੱਖੀ ਅਤੇ ਸਾਂਤਾ। ਤੁਹਾਡੀ ਪ੍ਰਗਤੀ ਕਲਾਊਡ ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਹੁੰਦੀ ਹੈ।"
   },
   "gu": {
    "tagline": "ક્યુબે ક્યુબે ચિત્ર ખોલ",
@@ -5085,9 +4944,7 @@
     "other": "{n} દિવસ બાકી"
    },
    "ev_christmas": "મ્યુઝિયમમાં ક્રિસમસ!",
-   "evText_christmas": "20 ફેબ્રુઆરી સુધી દરેક સ્ક્રીન પર બરફ પડે છે, અને ક્રિસમસ માળે શિયાળાના 22 ચિત્રો અને 6 વિશાળ કેનવાસ છે, બરફથી ઢંકાયેલી ઝૂંપડીથી લઈને મોનેના «મેગપાઇ» સુધી. સંગીતના છાજલા પર શિયાળાના છ રેકોર્ડ વાગે છે.\n\n🎁 નવું: ભેટ-ક્યુબ\nત્રણ ભેટ-ક્યુબ તમારી રાહ જુએ છે: એક દર 4 કલાકે, એક રોજ અને એક દુર્લભ ખજાનો દર અઠવાડિયે, જેમાં સિક્કા, ચાવીઓ, ક્યુબ સ્કિન, રેકોર્ડ અને Pix માટે પોશાક છે: જાદુગર, અવકાશયાત્રી, ચાંચિયો, નાની મધમાખી અને સાન્ટા. તમારી પ્રગતિ ક્લાઉડમાં સેવ થાય છે.",
-   "ev_update": "ડિસેમ્બરનું મોટું અપડેટ!",
-   "evText_update": "• ત્રણ ભેટ-ક્યુબ: દર 4 કલાકે, દરરોજ અને દર અઠવાડિયે એક દુર્લભ ખજાનો — જાહેરાત જોઈને વહેલા ખોલો\n• ક્રિસમસનો માળ: 22 શિયાળુ ચિત્રો અને 6 વિશાળ કેનવાસ, 20 ફેબ્રુઆરી સુધી\n• Pix માટે નવા પોશાક: જાદુગર, અવકાશયાત્રી, ચાંચિયો, નાની મધમાખી અને સાન્ટા\n• દુકાનમાં નવા રેકોર્ડ અને શફલ; આખા મ્યુઝિયમમાં શિયાળો\n• ક્લાઉડમાં પ્રગતિ — નવા ફોનમાં પણ તમારી સાથે રહેશે"
+   "evText_christmas": "20 ફેબ્રુઆરી સુધી દરેક સ્ક્રીન પર બરફ પડે છે, અને ક્રિસમસ માળે શિયાળાના 22 ચિત્રો અને 6 વિશાળ કેનવાસ છે, બરફથી ઢંકાયેલી ઝૂંપડીથી લઈને મોનેના «મેગપાઇ» સુધી. સંગીતના છાજલા પર શિયાળાના છ રેકોર્ડ વાગે છે.\n\n🎁 નવું: ભેટ-ક્યુબ\nત્રણ ભેટ-ક્યુબ તમારી રાહ જુએ છે: એક દર 4 કલાકે, એક રોજ અને એક દુર્લભ ખજાનો દર અઠવાડિયે, જેમાં સિક્કા, ચાવીઓ, ક્યુબ સ્કિન, રેકોર્ડ અને Pix માટે પોશાક છે: જાદુગર, અવકાશયાત્રી, ચાંચિયો, નાની મધમાખી અને સાન્ટા. તમારી પ્રગતિ ક્લાઉડમાં સેવ થાય છે."
   },
   "or": {
    "tagline": "କ୍ୟୁବ୍ ପରେ କ୍ୟୁବ୍, ଛବି ଫୁଟାଅ",
@@ -5125,9 +4982,7 @@
     "other": "{n} ଦିନ ବାକି"
    },
    "ev_christmas": "ସଂଗ୍ରହାଳୟରେ ବଡ଼ଦିନ!",
-   "evText_christmas": "ଫେବୃଆରୀ 20 ପର୍ଯ୍ୟନ୍ତ ପ୍ରତ୍ୟେକ ସ୍କ୍ରିନ୍‌ରେ ବରଫ ପଡ଼ୁଥାଏ, ଆଉ କ୍ରିସମାସ୍ ମହଲାରେ 22ଟି ଶୀତକାଳୀନ ଚିତ୍ର ଏବଂ 6ଟି ବିଶାଳ କ୍ୟାନଭାସ୍ ଅଛି, ବରଫାବୃତ କୁଡ଼ିଆ ଠାରୁ ମୋନେଙ୍କ “ମାଗପାଏ” ପର୍ଯ୍ୟନ୍ତ। ସଙ୍ଗୀତ ତାକରେ ଛଅଟି ଶୀତକାଳୀନ ରେକର୍ଡ୍ ବାଜେ।\n\n🎁 ନୂଆ: ଉପହାର କ୍ୟୁବ୍\nତିନୋଟି ଉପହାର କ୍ୟୁବ୍ ଆପଣଙ୍କ ପାଇଁ ଅପେକ୍ଷା କରିଛି: ପ୍ରତି 4 ଘଣ୍ଟାରେ ଗୋଟିଏ, ପ୍ରତିଦିନ ଗୋଟିଏ ଏବଂ ପ୍ରତି ସପ୍ତାହରେ ଏକ ବିରଳ ଭଣ୍ଡାର, ମୁଦ୍ରା, ଚାବି, କ୍ୟୁବ୍ ସ୍କିନ୍, ରେକର୍ଡ୍ ଏବଂ Pix ପାଇଁ ନୂଆ ପୋଷାକ ସହିତ: ଯାଦୁଗର, ମହାକାଶଚାରୀ, ଜଳଦସ୍ୟୁ, ମହୁମାଛି ଏବଂ ସାଣ୍ଟା। ଆପଣଙ୍କ ପ୍ରଗତି କ୍ଲାଉଡ୍‌ରେ ସେଭ୍ ହୋଇଛି।",
-   "ev_update": "ଡିସେମ୍ବରର ବଡ଼ ଅପଡେଟ୍!",
-   "evText_update": "• ତିନୋଟି ଉପହାର କ୍ୟୁବ୍: ପ୍ରତି 4 ଘଣ୍ଟାରେ, ପ୍ରତିଦିନ ଏବଂ ପ୍ରତି ସପ୍ତାହରେ ଏକ ବିରଳ ଭଣ୍ଡାର — ବିଜ୍ଞାପନ ଦେଖି ଆଗୁଆ ଖୋଲନ୍ତୁ\n• କ୍ରିସମାସ୍ ମହଲା: 22ଟି ଶୀତକାଳୀନ ଚିତ୍ର ଏବଂ 6ଟି ବିଶାଳ କ୍ୟାନଭାସ୍, ଫେବୃଆରୀ 20 ପର୍ଯ୍ୟନ୍ତ\n• Pix ପାଇଁ ନୂଆ ପୋଷାକ: ଯାଦୁଗର, ମହାକାଶଚାରୀ, ଜଳଦସ୍ୟୁ, ମହୁମାଛି ଏବଂ ସାଣ୍ଟା\n• ଦୋକାନରେ ନୂଆ ରେକର୍ଡ୍, ଏବଂ ଶଫଲ୍; ସମଗ୍ର ସଂଗ୍ରହାଳୟରେ ଶୀତ\n• ଆପଣଙ୍କ ପ୍ରଗତି କ୍ଲାଉଡ୍‌ରେ — ନୂଆ ଫୋନ୍‌ରେ ମଧ୍ୟ ରହିବ"
+   "evText_christmas": "ଫେବୃଆରୀ 20 ପର୍ଯ୍ୟନ୍ତ ପ୍ରତ୍ୟେକ ସ୍କ୍ରିନ୍‌ରେ ବରଫ ପଡ଼ୁଥାଏ, ଆଉ କ୍ରିସମାସ୍ ମହଲାରେ 22ଟି ଶୀତକାଳୀନ ଚିତ୍ର ଏବଂ 6ଟି ବିଶାଳ କ୍ୟାନଭାସ୍ ଅଛି, ବରଫାବୃତ କୁଡ଼ିଆ ଠାରୁ ମୋନେଙ୍କ “ମାଗପାଏ” ପର୍ଯ୍ୟନ୍ତ। ସଙ୍ଗୀତ ତାକରେ ଛଅଟି ଶୀତକାଳୀନ ରେକର୍ଡ୍ ବାଜେ।\n\n🎁 ନୂଆ: ଉପହାର କ୍ୟୁବ୍\nତିନୋଟି ଉପହାର କ୍ୟୁବ୍ ଆପଣଙ୍କ ପାଇଁ ଅପେକ୍ଷା କରିଛି: ପ୍ରତି 4 ଘଣ୍ଟାରେ ଗୋଟିଏ, ପ୍ରତିଦିନ ଗୋଟିଏ ଏବଂ ପ୍ରତି ସପ୍ତାହରେ ଏକ ବିରଳ ଭଣ୍ଡାର, ମୁଦ୍ରା, ଚାବି, କ୍ୟୁବ୍ ସ୍କିନ୍, ରେକର୍ଡ୍ ଏବଂ Pix ପାଇଁ ନୂଆ ପୋଷାକ ସହିତ: ଯାଦୁଗର, ମହାକାଶଚାରୀ, ଜଳଦସ୍ୟୁ, ମହୁମାଛି ଏବଂ ସାଣ୍ଟା। ଆପଣଙ୍କ ପ୍ରଗତି କ୍ଲାଉଡ୍‌ରେ ସେଭ୍ ହୋଇଛି।"
   },
   "ta": {
    "tagline": "க்யூப் க்யூபாகப் படத்தை வெளிப்படுத்து",
@@ -5165,9 +5020,7 @@
     "other": "இன்னும் {n} நாட்கள்"
    },
    "ev_christmas": "அருங்காட்சியகத்தில் கிறிஸ்துமஸ்!",
-   "evText_christmas": "பிப்ரவரி 20 வரை ஒவ்வொரு திரையிலும் பனி பொழிகிறது. கிறிஸ்துமஸ் தளத்தில் 22 குளிர்காலப் படங்களும் 6 பெரிய கேன்வாஸ்களும் உள்ளன, பனி மூடிய குடிசை முதல் மோனேயின் “மேக்பை” வரை. இசை அலமாரியில் ஆறு குளிர்கால இசைத்தட்டுகள் ஒலிக்கின்றன.\n\n🎁 புதியது: பரிசு கியூப்கள்\nமூன்று பரிசு கியூப்கள் உங்களுக்காகக் காத்திருக்கின்றன: ஒன்று ஒவ்வொரு 4 மணி நேரத்திலும், ஒன்று தினமும், அரிய புதையல் வாரந்தோறும், அவற்றில் நாணயங்கள், சாவிகள், கியூப் ஸ்கின்கள், இசைத்தட்டுகள், Pix-க்கான உடைகள் உள்ளன: மந்திரவாதி, விண்வெளி வீரர், கடற்கொள்ளையன், குட்டித் தேனீ மற்றும் சாண்டா. உங்கள் முன்னேற்றம் கிளவுடில் சேமிக்கப்படும்.",
-   "ev_update": "டிசம்பரின் பெரிய புதுப்பிப்பு!",
-   "evText_update": "• மூன்று பரிசு கியூப்கள்: ஒவ்வொரு 4 மணி நேரத்திலும், ஒவ்வொரு நாளும், வாரந்தோறும் ஒரு அரிய பொக்கிஷம் — விளம்பரம் பார்த்து முன்பே திற\n• கிறிஸ்துமஸ் தளம்: 22 குளிர்கால ஓவியங்கள் மற்றும் 6 மாபெரும் கேன்வாஸ்கள், பிப்ரவரி 20 வரை\n• Pix-க்கு புதிய உடைகள்: மந்திரவாதி, விண்வெளி வீரர், கடற்கொள்ளையன், குட்டித் தேனீ மற்றும் சாண்டா\n• கடையில் புதிய இசைத்தட்டுகள் மற்றும் கலந்து இசை; அருங்காட்சியகம் முழுவதும் குளிர்காலம்\n• கிளவுடில் முன்னேற்றம் — புதிய போனிலும் உன்னுடன் இருக்கும்"
+   "evText_christmas": "பிப்ரவரி 20 வரை ஒவ்வொரு திரையிலும் பனி பொழிகிறது. கிறிஸ்துமஸ் தளத்தில் 22 குளிர்காலப் படங்களும் 6 பெரிய கேன்வாஸ்களும் உள்ளன, பனி மூடிய குடிசை முதல் மோனேயின் “மேக்பை” வரை. இசை அலமாரியில் ஆறு குளிர்கால இசைத்தட்டுகள் ஒலிக்கின்றன.\n\n🎁 புதியது: பரிசு கியூப்கள்\nமூன்று பரிசு கியூப்கள் உங்களுக்காகக் காத்திருக்கின்றன: ஒன்று ஒவ்வொரு 4 மணி நேரத்திலும், ஒன்று தினமும், அரிய புதையல் வாரந்தோறும், அவற்றில் நாணயங்கள், சாவிகள், கியூப் ஸ்கின்கள், இசைத்தட்டுகள், Pix-க்கான உடைகள் உள்ளன: மந்திரவாதி, விண்வெளி வீரர், கடற்கொள்ளையன், குட்டித் தேனீ மற்றும் சாண்டா. உங்கள் முன்னேற்றம் கிளவுடில் சேமிக்கப்படும்."
   },
   "te": {
    "tagline": "క్యూబ్ క్యూబ్‌గా చిత్రాన్ని బయటపెట్టు",
@@ -5205,9 +5058,7 @@
     "other": "{n} రోజులు మిగిలాయి"
    },
    "ev_christmas": "మ్యూజియంలో క్రిస్మస్!",
-   "evText_christmas": "ఫిబ్రవరి 20 వరకు ప్రతి స్క్రీన్‌పై మంచు కురుస్తుంది, క్రిస్మస్ అంతస్తులో 22 శీతాకాలపు చిత్రాలు, 6 భారీ కాన్వాస్‌లు ఉన్నాయి, మంచుతో కప్పబడిన కుటీరం నుంచి మోనే «మాగ్పై» వరకు. సంగీత అరలో శీతాకాలపు ఆరు రికార్డులు వినిపిస్తాయి.\n\n🎁 కొత్తది: బహుమతి క్యూబ్‌లు\nమూడు బహుమతి క్యూబ్‌లు మీ కోసం ఎదురుచూస్తున్నాయి: ఒకటి ప్రతి 4 గంటలకు, ఒకటి ప్రతిరోజూ, అరుదైన నిధి ప్రతి వారం, వాటిలో నాణేలు, తాళాలు, క్యూబ్ స్కిన్‌లు, రికార్డులు, Pix కోసం దుస్తులు ఉంటాయి: మాంత్రికుడు, వ్యోమగామి, సముద్రపు దొంగ, చిన్ని తేనెటీగ, శాంటా. మీ పురోగతి క్లౌడ్‌లో సేవ్ అవుతుంది.",
-   "ev_update": "డిసెంబర్ పెద్ద అప్‌డేట్!",
-   "evText_update": "• మూడు బహుమతి క్యూబ్‌లు: ప్రతి 4 గంటలకు, ప్రతిరోజూ, ప్రతి వారం ఒక అరుదైన నిధి — ప్రకటన చూసి ముందే తెరువు\n• క్రిస్మస్ అంతస్తు: 22 చలికాలపు చిత్రాలు, 6 భారీ కాన్వాస్‌లు, ఫిబ్రవరి 20 వరకు\n• Pix కోసం కొత్త దుస్తులు: మాంత్రికుడు, వ్యోమగామి, సముద్రపు దొంగ, చిన్ని తేనెటీగ, శాంటా\n• షాపులో కొత్త రికార్డులు, షఫుల్; మ్యూజియం అంతా చలికాలం\n• క్లౌడ్‌లో పురోగతి — కొత్త ఫోన్‌లోనూ నీతోనే ఉంటుంది"
+   "evText_christmas": "ఫిబ్రవరి 20 వరకు ప్రతి స్క్రీన్‌పై మంచు కురుస్తుంది, క్రిస్మస్ అంతస్తులో 22 శీతాకాలపు చిత్రాలు, 6 భారీ కాన్వాస్‌లు ఉన్నాయి, మంచుతో కప్పబడిన కుటీరం నుంచి మోనే «మాగ్పై» వరకు. సంగీత అరలో శీతాకాలపు ఆరు రికార్డులు వినిపిస్తాయి.\n\n🎁 కొత్తది: బహుమతి క్యూబ్‌లు\nమూడు బహుమతి క్యూబ్‌లు మీ కోసం ఎదురుచూస్తున్నాయి: ఒకటి ప్రతి 4 గంటలకు, ఒకటి ప్రతిరోజూ, అరుదైన నిధి ప్రతి వారం, వాటిలో నాణేలు, తాళాలు, క్యూబ్ స్కిన్‌లు, రికార్డులు, Pix కోసం దుస్తులు ఉంటాయి: మాంత్రికుడు, వ్యోమగామి, సముద్రపు దొంగ, చిన్ని తేనెటీగ, శాంటా. మీ పురోగతి క్లౌడ్‌లో సేవ్ అవుతుంది."
   },
   "kn": {
    "tagline": "ಒಂದೊಂದೇ ಕ್ಯೂಬ್‌ನಿಂದ ಚಿತ್ರ ಮೂಡಿಸು",
@@ -5245,9 +5096,7 @@
     "other": "{n} ದಿನಗಳು ಬಾಕಿ"
    },
    "ev_christmas": "ಮ್ಯೂಸಿಯಂನಲ್ಲಿ ಕ್ರಿಸ್‌ಮಸ್!",
-   "evText_christmas": "ಫೆಬ್ರವರಿ 20ರವರೆಗೆ ಪ್ರತಿ ಪರದೆಯ ಮೇಲೆ ಹಿಮ ಬೀಳುತ್ತದೆ, ಕ್ರಿಸ್‌ಮಸ್ ಮಹಡಿಯಲ್ಲಿ 22 ಚಳಿಗಾಲದ ಚಿತ್ರಗಳು ಮತ್ತು 6 ದೈತ್ಯ ಕ್ಯಾನ್ವಾಸ್‌ಗಳಿವೆ, ಹಿಮಾವೃತ ಗುಡಿಸಲಿನಿಂದ ಮೋನೆಯ «ಮ್ಯಾಗ್‌ಪೈ»ವರೆಗೆ. ಸಂಗೀತದ ಕಪಾಟಿನಲ್ಲಿ ಚಳಿಗಾಲದ ಆರು ರೆಕಾರ್ಡ್‌ಗಳು ಮೊಳಗುತ್ತವೆ.\n\n🎁 ಹೊಸದು: ಉಡುಗೊರೆ ಕ್ಯೂಬ್‌ಗಳು\nಮೂರು ಉಡುಗೊರೆ ಕ್ಯೂಬ್‌ಗಳು ನಿಮಗಾಗಿ ಕಾಯುತ್ತಿವೆ: ಒಂದು ಪ್ರತಿ 4 ಗಂಟೆಗೆ, ಒಂದು ಪ್ರತಿದಿನ, ಅಪರೂಪದ ನಿಧಿ ಪ್ರತಿ ವಾರ, ಅವುಗಳಲ್ಲಿ ನಾಣ್ಯಗಳು, ಕೀಲಿಗಳು, ಕ್ಯೂಬ್ ಸ್ಕಿನ್‌ಗಳು, ರೆಕಾರ್ಡ್‌ಗಳು ಮತ್ತು Pix ಗಾಗಿ ವೇಷಗಳಿವೆ: ಮಾಂತ್ರಿಕ, ಗಗನಯಾತ್ರಿ, ಕಡಲ್ಗಳ್ಳ, ಪುಟ್ಟ ಜೇನುನೊಣ ಮತ್ತು ಸಾಂತಾ. ನಿಮ್ಮ ಪ್ರಗತಿ ಕ್ಲೌಡ್‌ನಲ್ಲಿ ಉಳಿಯುತ್ತದೆ.",
-   "ev_update": "ಡಿಸೆಂಬರ್‌ನ ದೊಡ್ಡ ಅಪ್‌ಡೇಟ್!",
-   "evText_update": "• ಮೂರು ಉಡುಗೊರೆ ಕ್ಯೂಬ್‌ಗಳು: ಪ್ರತಿ 4 ಗಂಟೆಗೆ, ಪ್ರತಿದಿನ ಮತ್ತು ಪ್ರತಿ ವಾರ ಒಂದು ಅಪರೂಪದ ನಿಧಿ — ಜಾಹೀರಾತು ನೋಡಿ ಮೊದಲೇ ತೆರೆ\n• ಕ್ರಿಸ್‌ಮಸ್ ಮಹಡಿ: 22 ಚಳಿಗಾಲದ ಚಿತ್ರಗಳು ಮತ್ತು 6 ದೈತ್ಯ ಕ್ಯಾನ್ವಾಸ್‌ಗಳು, ಫೆಬ್ರವರಿ 20ರವರೆಗೆ\n• Pix ಗಾಗಿ ಹೊಸ ವೇಷಗಳು: ಮಾಂತ್ರಿಕ, ಗಗನಯಾತ್ರಿ, ಕಡಲ್ಗಳ್ಳ, ಪುಟ್ಟ ಜೇನುನೊಣ ಮತ್ತು ಸಾಂತಾ\n• ಅಂಗಡಿಯಲ್ಲಿ ಹೊಸ ರೆಕಾರ್ಡ್‌ಗಳು ಮತ್ತು ಷಫಲ್; ಇಡೀ ಮ್ಯೂಸಿಯಂನಲ್ಲಿ ಚಳಿಗಾಲ\n• ಕ್ಲೌಡ್‌ನಲ್ಲಿ ಪ್ರಗತಿ — ಹೊಸ ಫೋನ್‌ನಲ್ಲೂ ನಿಮ್ಮೊಂದಿಗೆ ಇರುತ್ತದೆ"
+   "evText_christmas": "ಫೆಬ್ರವರಿ 20ರವರೆಗೆ ಪ್ರತಿ ಪರದೆಯ ಮೇಲೆ ಹಿಮ ಬೀಳುತ್ತದೆ, ಕ್ರಿಸ್‌ಮಸ್ ಮಹಡಿಯಲ್ಲಿ 22 ಚಳಿಗಾಲದ ಚಿತ್ರಗಳು ಮತ್ತು 6 ದೈತ್ಯ ಕ್ಯಾನ್ವಾಸ್‌ಗಳಿವೆ, ಹಿಮಾವೃತ ಗುಡಿಸಲಿನಿಂದ ಮೋನೆಯ «ಮ್ಯಾಗ್‌ಪೈ»ವರೆಗೆ. ಸಂಗೀತದ ಕಪಾಟಿನಲ್ಲಿ ಚಳಿಗಾಲದ ಆರು ರೆಕಾರ್ಡ್‌ಗಳು ಮೊಳಗುತ್ತವೆ.\n\n🎁 ಹೊಸದು: ಉಡುಗೊರೆ ಕ್ಯೂಬ್‌ಗಳು\nಮೂರು ಉಡುಗೊರೆ ಕ್ಯೂಬ್‌ಗಳು ನಿಮಗಾಗಿ ಕಾಯುತ್ತಿವೆ: ಒಂದು ಪ್ರತಿ 4 ಗಂಟೆಗೆ, ಒಂದು ಪ್ರತಿದಿನ, ಅಪರೂಪದ ನಿಧಿ ಪ್ರತಿ ವಾರ, ಅವುಗಳಲ್ಲಿ ನಾಣ್ಯಗಳು, ಕೀಲಿಗಳು, ಕ್ಯೂಬ್ ಸ್ಕಿನ್‌ಗಳು, ರೆಕಾರ್ಡ್‌ಗಳು ಮತ್ತು Pix ಗಾಗಿ ವೇಷಗಳಿವೆ: ಮಾಂತ್ರಿಕ, ಗಗನಯಾತ್ರಿ, ಕಡಲ್ಗಳ್ಳ, ಪುಟ್ಟ ಜೇನುನೊಣ ಮತ್ತು ಸಾಂತಾ. ನಿಮ್ಮ ಪ್ರಗತಿ ಕ್ಲೌಡ್‌ನಲ್ಲಿ ಉಳಿಯುತ್ತದೆ."
   },
   "ml": {
    "tagline": "ക്യൂബ് ക്യൂബായി ചിത്രം തെളിയിക്കൂ",
@@ -5285,9 +5134,7 @@
     "other": "{n} ദിവസം ബാക്കി"
    },
    "ev_christmas": "മ്യൂസിയത്തിൽ ക്രിസ്മസ്!",
-   "evText_christmas": "ഫെബ്രുവരി 20 വരെ ഓരോ സ്ക്രീനിലും മഞ്ഞ് പെയ്യുന്നു, ക്രിസ്മസ് നിലയിൽ 22 ശൈത്യകാല ചിത്രങ്ങളും 6 കൂറ്റൻ ക്യാൻവാസുകളുമുണ്ട്, മഞ്ഞുമൂടിയ കുടിൽ മുതൽ മോണെയുടെ «മാഗ്പൈ» വരെ. സംഗീത ഷെൽഫിൽ ശൈത്യകാലത്തെ ആറ് റെക്കോർഡുകൾ കേൾക്കാം.\n\n🎁 പുതിയത്: സമ്മാന ക്യൂബുകൾ\nമൂന്ന് സമ്മാന ക്യൂബുകൾ നിങ്ങളെ കാത്തിരിക്കുന്നു: ഒന്ന് ഓരോ 4 മണിക്കൂറിലും, ഒന്ന് ദിവസവും, അപൂർവ നിധി ആഴ്ചതോറും, അവയിൽ നാണയങ്ങൾ, താക്കോലുകൾ, ക്യൂബ് സ്കിനുകൾ, റെക്കോർഡുകൾ, Pix-നുള്ള വേഷങ്ങൾ എന്നിവയുണ്ട്: മാന്ത്രികൻ, ബഹിരാകാശയാത്രികൻ, കടൽക്കൊള്ളക്കാരൻ, കുഞ്ഞു തേനീച്ച, സാന്ത. നിങ്ങളുടെ പുരോഗതി ക്ലൗഡിൽ സേവ് ചെയ്യപ്പെടുന്നു.",
-   "ev_update": "ഡിസംബറിലെ വലിയ അപ്ഡേറ്റ്!",
-   "evText_update": "• മൂന്ന് സമ്മാന ക്യൂബുകൾ: ഓരോ 4 മണിക്കൂറിലും, ദിവസവും, ആഴ്ചതോറും ഒരു അപൂർവ നിധി — പരസ്യം കണ്ട് നേരത്തേ തുറക്കൂ\n• ക്രിസ്മസ് നില: 22 ശൈത്യകാല ചിത്രങ്ങളും 6 ഭീമൻ ക്യാൻവാസുകളും, ഫെബ്രുവരി 20 വരെ\n• Pix-ന് പുതിയ വേഷങ്ങൾ: മാന്ത്രികൻ, ബഹിരാകാശയാത്രികൻ, കടൽക്കൊള്ളക്കാരൻ, കുഞ്ഞു തേനീച്ച, സാന്ത\n• കടയിൽ പുതിയ റെക്കോർഡുകളും ഷഫിളും; മ്യൂസിയം മുഴുവൻ ശൈത്യകാലം\n• ക്ലൗഡിൽ പുരോഗതി — പുതിയ ഫോണിലും നിങ്ങളോടൊപ്പം ഉണ്ടാകും"
+   "evText_christmas": "ഫെബ്രുവരി 20 വരെ ഓരോ സ്ക്രീനിലും മഞ്ഞ് പെയ്യുന്നു, ക്രിസ്മസ് നിലയിൽ 22 ശൈത്യകാല ചിത്രങ്ങളും 6 കൂറ്റൻ ക്യാൻവാസുകളുമുണ്ട്, മഞ്ഞുമൂടിയ കുടിൽ മുതൽ മോണെയുടെ «മാഗ്പൈ» വരെ. സംഗീത ഷെൽഫിൽ ശൈത്യകാലത്തെ ആറ് റെക്കോർഡുകൾ കേൾക്കാം.\n\n🎁 പുതിയത്: സമ്മാന ക്യൂബുകൾ\nമൂന്ന് സമ്മാന ക്യൂബുകൾ നിങ്ങളെ കാത്തിരിക്കുന്നു: ഒന്ന് ഓരോ 4 മണിക്കൂറിലും, ഒന്ന് ദിവസവും, അപൂർവ നിധി ആഴ്ചതോറും, അവയിൽ നാണയങ്ങൾ, താക്കോലുകൾ, ക്യൂബ് സ്കിനുകൾ, റെക്കോർഡുകൾ, Pix-നുള്ള വേഷങ്ങൾ എന്നിവയുണ്ട്: മാന്ത്രികൻ, ബഹിരാകാശയാത്രികൻ, കടൽക്കൊള്ളക്കാരൻ, കുഞ്ഞു തേനീച്ച, സാന്ത. നിങ്ങളുടെ പുരോഗതി ക്ലൗഡിൽ സേവ് ചെയ്യപ്പെടുന്നു."
   },
   "si": {
    "tagline": "කියුබෙන් කියුබ පින්තූරය මතු කරන්න",
@@ -5325,9 +5172,7 @@
     "other": "තව දින {n}යි"
    },
    "ev_christmas": "කෞතුකාගාරයේ නත්තල!",
-   "evText_christmas": "පෙබරවාරි 20 දක්වා සෑම තිරයකම හිම වැටේ, නත්තල් මහලේ ශීත ඍතුවේ පින්තූර 22ක් සහ දැවැන්ත රෙදි කැන්වස් 6ක් ඇත, හිමෙන් වැසුණු පැල්පතේ සිට මොනේගේ «මැග්පයි» දක්වා. සංගීත රාක්කයේ ශීත ඍතුවේ සංගීත තැටි හයක් වාදනය වේ.\n\n🎁 අලුත්: තෑගි කියුබ්\nතෑගි කියුබ් තුනක් ඔබ බලා සිටී: එකක් පැය 4 කට වරක්, එකක් සෑම දිනකම, දුර්ලභ නිධානයක් සෑම සතියකම, ඒවායේ කාසි, යතුරු, කියුබ් ස්කින්, සංගීත තැටි සහ Pix සඳහා ඇඳුම් ඇත: මායාකාරයා, අභ්‍යවකාශගාමියා, මුහුදු කොල්ලකරු, පුංචි මීමැස්සා සහ සැන්ටා. ඔබේ ප්‍රගතිය වලාකුළේ සුරැකේ.",
-   "ev_update": "දෙසැම්බර් මහා යාවත්කාලීනය!",
-   "evText_update": "• තෑගි කියුබ් තුනක්: පැය 4 කට වරක්, දිනපතා සහ සතියකට වරක් දුර්ලභ නිධානයක් — දැන්වීමක් බලා කලින් අරින්න\n• නත්තල් මහල: ශීත චිත්‍ර 22ක් සහ යෝධ කැන්වස් 6ක්, පෙබරවාරි 20 දක්වා\n• Pix සඳහා නව ඇඳුම්: මායාකාරයා, අභ්‍යවකාශගාමියා, මුහුදු කොල්ලකරු, පුංචි මීමැස්සා සහ සැන්ටා\n• වෙළඳසැලේ නව වාර්තා සහ අහඹු ලෙස; කෞතුකාගාරය පුරා ශීතය\n• වලාකුළේ ප්‍රගතිය — නව දුරකථනයේත් ඔබ සමඟ රැඳේ"
+   "evText_christmas": "පෙබරවාරි 20 දක්වා සෑම තිරයකම හිම වැටේ, නත්තල් මහලේ ශීත ඍතුවේ පින්තූර 22ක් සහ දැවැන්ත රෙදි කැන්වස් 6ක් ඇත, හිමෙන් වැසුණු පැල්පතේ සිට මොනේගේ «මැග්පයි» දක්වා. සංගීත රාක්කයේ ශීත ඍතුවේ සංගීත තැටි හයක් වාදනය වේ.\n\n🎁 අලුත්: තෑගි කියුබ්\nතෑගි කියුබ් තුනක් ඔබ බලා සිටී: එකක් පැය 4 කට වරක්, එකක් සෑම දිනකම, දුර්ලභ නිධානයක් සෑම සතියකම, ඒවායේ කාසි, යතුරු, කියුබ් ස්කින්, සංගීත තැටි සහ Pix සඳහා ඇඳුම් ඇත: මායාකාරයා, අභ්‍යවකාශගාමියා, මුහුදු කොල්ලකරු, පුංචි මීමැස්සා සහ සැන්ටා. ඔබේ ප්‍රගතිය වලාකුළේ සුරැකේ."
   },
   "th": {
    "tagline": "เผยภาพทีละคิวบ์",
@@ -5361,9 +5206,7 @@
     "other": "เหลืออีก {n} วัน"
    },
    "ev_christmas": "คริสต์มาสที่พิพิธภัณฑ์!",
-   "evText_christmas": "ถึงวันที่ 20 กุมภาพันธ์ หิมะโปรยบนทุกหน้าจอ และชั้นคริสต์มาสมีภาพฤดูหนาว 22 ภาพกับผืนผ้าใบยักษ์ 6 ผืน ตั้งแต่กระท่อมหิมะไปจนถึง “นกกางเขน” ของโมเนต์ ชั้นดนตรีมีแผ่นเสียงฤดูหนาวหกแผ่นให้ฟัง\n\n🎁 ใหม่: คิวบ์ของขวัญ\nคิวบ์ของขวัญสามก้อนรอคุณอยู่: ก้อนหนึ่งทุก 4 ชั่วโมง ก้อนหนึ่งทุกวัน และสมบัติหายากทุกสัปดาห์ ภายในมีเหรียญ กุญแจ สกินคิวบ์ แผ่นเสียง และชุดสำหรับ Pix: พ่อมด นักบินอวกาศ โจรสลัด ผึ้งน้อย และซานตาคลอส ความคืบหน้าของคุณจะถูกบันทึกบนคลาวด์",
-   "ev_update": "อัปเดตใหญ่เดือนธันวาคม!",
-   "evText_update": "• คิวบ์ของขวัญสามก้อน: ทุก 4 ชั่วโมง ทุกวัน และสมบัติหายากทุกสัปดาห์ — ดูโฆษณาเพื่อเปิดเร็วขึ้น\n• ชั้นคริสต์มาส: ภาพฤดูหนาว 22 ภาพและผ้าใบยักษ์ 6 ผืน ถึง 20 กุมภาพันธ์\n• ชุดใหม่ของ Pix: พ่อมด นักบินอวกาศ โจรสลัด ผึ้งน้อย และซานตาคลอส\n• แผ่นเสียงใหม่ในร้านค้า และสุ่มเล่น ฤดูหนาวทั่วพิพิธภัณฑ์\n• ความคืบหน้าบนคลาวด์ — ยังอยู่กับคุณบนโทรศัพท์เครื่องใหม่"
+   "evText_christmas": "ถึงวันที่ 20 กุมภาพันธ์ หิมะโปรยบนทุกหน้าจอ และชั้นคริสต์มาสมีภาพฤดูหนาว 22 ภาพกับผืนผ้าใบยักษ์ 6 ผืน ตั้งแต่กระท่อมหิมะไปจนถึง “นกกางเขน” ของโมเนต์ ชั้นดนตรีมีแผ่นเสียงฤดูหนาวหกแผ่นให้ฟัง\n\n🎁 ใหม่: คิวบ์ของขวัญ\nคิวบ์ของขวัญสามก้อนรอคุณอยู่: ก้อนหนึ่งทุก 4 ชั่วโมง ก้อนหนึ่งทุกวัน และสมบัติหายากทุกสัปดาห์ ภายในมีเหรียญ กุญแจ สกินคิวบ์ แผ่นเสียง และชุดสำหรับ Pix: พ่อมด นักบินอวกาศ โจรสลัด ผึ้งน้อย และซานตาคลอส ความคืบหน้าของคุณจะถูกบันทึกบนคลาวด์"
   },
   "lo": {
    "tagline": "ເປີດເຜີຍຮູບ ເທື່ອລະລູກບາດ",
@@ -5397,9 +5240,7 @@
     "other": "ເຫຼືອ {n} ມື້"
    },
    "ev_christmas": "ຄຣິດສະມາດທີ່ຫໍພິພິທະພັນ!",
-   "evText_christmas": "ຮອດວັນທີ 20 ກຸມພາ ຫິມະຕົກໃນທຸກໜ້າຈໍ ແລະຊັ້ນຄຣິດສະມາດມີຮູບລະດູໜາວ 22 ຮູບ ກັບຜ້າໃບຍັກ 6 ຜືນ ຕັ້ງແຕ່ກະຕູບຫິມະຈົນເຖິງ “ນົກກາງແກ” ຂອງໂມເນ. ແຜ່ນສຽງລະດູໜາວຫົກແຜ່ນດັງຢູ່ຊັ້ນດົນຕີ.\n\n🎁 ໃໝ່: ກ້ອນຄິວບ໌ຂອງຂວັນ\nກ້ອນຄິວບ໌ຂອງຂວັນສາມອັນລໍຖ້າເຈົ້າຢູ່: ອັນໜຶ່ງທຸກ 4 ຊົ່ວໂມງ ອັນໜຶ່ງທຸກວັນ ແລະສົມບັດຫາຍາກທຸກອາທິດ ມີຫຼຽນ ກະແຈ ສະກິນຄິວບ໌ ແຜ່ນສຽງ ແລະຊຸດສຳລັບ Pix: ພໍ່ມົດ, ນັກອາວະກາດ, ໂຈນສະລັດ, ເຜິ້ງນ້ອຍ ແລະຊານຕາ ຄວາມຄືບໜ້າຂອງເຈົ້າຖືກບັນທຶກໃນຄລາວ",
-   "ev_update": "ອັບເດດໃຫຍ່ເດືອນທັນວາ!",
-   "evText_update": "• ກ້ອນຄິວບ໌ຂອງຂວັນສາມອັນ: ທຸກ 4 ຊົ່ວໂມງ, ທຸກວັນ ແລະສົມບັດຫາຍາກທຸກອາທິດ — ເບິ່ງໂຄສະນາເພື່ອເປີດໄວຂຶ້ນ\n• ຊັ້ນຄຣິດສະມາດ: ຮູບລະດູໜາວ 22 ຮູບ ແລະຜ້າໃບຍັກ 6 ຜືນ, ຮອດວັນທີ 20 ກຸມພາ\n• ຊຸດໃໝ່ຂອງ Pix: ພໍ່ມົດ, ນັກອາວະກາດ, ໂຈນສະລັດ, ເຜິ້ງນ້ອຍ ແລະຊານຕາ\n• ແຜ່ນສຽງໃໝ່ໃນຮ້ານ ແລະສຸ່ມ; ລະດູໜາວທົ່ວພິພິທະພັນ\n• ຄວາມຄືບໜ້າໃນຄລາວ — ຢູ່ກັບເຈົ້າໃນໂທລະສັບເຄື່ອງໃໝ່"
+   "evText_christmas": "ຮອດວັນທີ 20 ກຸມພາ ຫິມະຕົກໃນທຸກໜ້າຈໍ ແລະຊັ້ນຄຣິດສະມາດມີຮູບລະດູໜາວ 22 ຮູບ ກັບຜ້າໃບຍັກ 6 ຜືນ ຕັ້ງແຕ່ກະຕູບຫິມະຈົນເຖິງ “ນົກກາງແກ” ຂອງໂມເນ. ແຜ່ນສຽງລະດູໜາວຫົກແຜ່ນດັງຢູ່ຊັ້ນດົນຕີ.\n\n🎁 ໃໝ່: ກ້ອນຄິວບ໌ຂອງຂວັນ\nກ້ອນຄິວບ໌ຂອງຂວັນສາມອັນລໍຖ້າເຈົ້າຢູ່: ອັນໜຶ່ງທຸກ 4 ຊົ່ວໂມງ ອັນໜຶ່ງທຸກວັນ ແລະສົມບັດຫາຍາກທຸກອາທິດ ມີຫຼຽນ ກະແຈ ສະກິນຄິວບ໌ ແຜ່ນສຽງ ແລະຊຸດສຳລັບ Pix: ພໍ່ມົດ, ນັກອາວະກາດ, ໂຈນສະລັດ, ເຜິ້ງນ້ອຍ ແລະຊານຕາ ຄວາມຄືບໜ້າຂອງເຈົ້າຖືກບັນທຶກໃນຄລາວ"
   },
   "my": {
    "tagline": "ပုံကို ကုဗတစ်တုံးချင်း ဖော်ပါ",
@@ -5433,9 +5274,7 @@
     "other": "{n} ရက် ကျန်တယ်"
    },
    "ev_christmas": "ပြတိုက်မှာ ခရစ္စမတ်!",
-   "evText_christmas": "ဖေဖော်ဝါရီ 20 အထိ မျက်နှာပြင်တိုင်းတွင် နှင်းကျပြီး ခရစ္စမတ်ထပ်တွင် ဆောင်းရာသီပုံ 22 ပုံနှင့် ကြီးမားသော ကင်းဗတ် 6 ချပ် ရှိသည်၊ နှင်းဖုံးတဲမှ မိုနေး၏ “ငှက်ကျား” အထိ။ ဂီတစင်ပေါ်တွင် ဆောင်းရာသီ ဓာတ်ပြား ခြောက်ချပ် တီးခတ်နေသည်။\n\n🎁 အသစ်: လက်ဆောင်ကုဗများ\nလက်ဆောင်ကုဗ သုံးခု သင့်ကို စောင့်နေသည်: တစ်ခု 4 နာရီတိုင်း၊ တစ်ခု နေ့တိုင်း၊ ရှားပါးရတနာ တစ်ခု အပတ်တိုင်း၊ အထဲတွင် ဒင်္ဂါးများ၊ သော့များ၊ ကုဗ ဆင်ကင်များ၊ ဓာတ်ပြားများနှင့် Pix အတွက် အဝတ်အစားများ ပါသည်: မှော်ဆရာ၊ အာကာသယာဉ်မှူး၊ ပင်လယ်ဓားပြ၊ ပျားကလေးနှင့် ဆန်တာ။ သင်၏ တိုးတက်မှုကို cloud တွင် သိမ်းဆည်းထားသည်။",
-   "ev_update": "ဒီဇင်ဘာ အဓိက အပ်ဒိတ်!",
-   "evText_update": "• လက်ဆောင်ကုဗ သုံးခု- ၄ နာရီတိုင်း၊ နေ့တိုင်းနှင့် အပတ်စဉ် ရှားပါးသိုက်မဏိ — ကြော်ငြာကြည့်ပြီး စောစောဖွင့်ပါ\n• ခရစ္စမတ်ထပ်- ဆောင်းရာသီပုံ 22 ပုံနဲ့ ဧရာမကင်းဗတ်စ် 6 ချပ်၊ ဖေဖော်ဝါရီ 20 အထိ\n• Pix အတွက် အဝတ်အစားသစ်များ- မှော်ဆရာ၊ အာကာသယာဉ်မှူး၊ ပင်လယ်ဓားပြ၊ ပျားကလေးနှင့် ဆန်တာ\n• ဆိုင်တွင် မှတ်တမ်းအသစ်များနှင့် ကျပန်း၊ ပြတိုက်တစ်ခုလုံး ဆောင်းရာသီ\n• Cloud ပေါ်တွင် တိုးတက်မှု — ဖုန်းအသစ်ပေါ်တွင်လည်း သင်နှင့်အတူ ရှိနေမည်"
+   "evText_christmas": "ဖေဖော်ဝါရီ 20 အထိ မျက်နှာပြင်တိုင်းတွင် နှင်းကျပြီး ခရစ္စမတ်ထပ်တွင် ဆောင်းရာသီပုံ 22 ပုံနှင့် ကြီးမားသော ကင်းဗတ် 6 ချပ် ရှိသည်၊ နှင်းဖုံးတဲမှ မိုနေး၏ “ငှက်ကျား” အထိ။ ဂီတစင်ပေါ်တွင် ဆောင်းရာသီ ဓာတ်ပြား ခြောက်ချပ် တီးခတ်နေသည်။\n\n🎁 အသစ်: လက်ဆောင်ကုဗများ\nလက်ဆောင်ကုဗ သုံးခု သင့်ကို စောင့်နေသည်: တစ်ခု 4 နာရီတိုင်း၊ တစ်ခု နေ့တိုင်း၊ ရှားပါးရတနာ တစ်ခု အပတ်တိုင်း၊ အထဲတွင် ဒင်္ဂါးများ၊ သော့များ၊ ကုဗ ဆင်ကင်များ၊ ဓာတ်ပြားများနှင့် Pix အတွက် အဝတ်အစားများ ပါသည်: မှော်ဆရာ၊ အာကာသယာဉ်မှူး၊ ပင်လယ်ဓားပြ၊ ပျားကလေးနှင့် ဆန်တာ။ သင်၏ တိုးတက်မှုကို cloud တွင် သိမ်းဆည်းထားသည်။"
   },
   "km": {
    "tagline": "បង្ហាញរូបភាពម្ដងមួយគូបៗ",
@@ -5469,9 +5308,7 @@
     "other": "នៅសល់ {n} ថ្ងៃ"
    },
    "ev_christmas": "បុណ្យណូអែលនៅសារមន្ទីរ!",
-   "evText_christmas": "រហូតដល់ថ្ងៃទី 20 ខែកុម្ភៈ មានព្រិលធ្លាក់លើគ្រប់អេក្រង់ ហើយជាន់ណូអែលមានរូបភាពរដូវរងា 22 និងផ្ទាំងក្រណាត់យក្ស 6 ចាប់ពីខ្ទមព្រិលរហូតដល់ «ស្លាបអៀម» របស់ម៉ូណេ។ ថាសចម្រៀងរដូវរងាចំនួនប្រាំមួយលេងនៅលើធ្នើតន្ត្រី។\n\n🎁 ថ្មី: គូបអំណោយ\nគូបអំណោយបីដុំកំពុងរង់ចាំអ្នក: មួយរាល់ 4 ម៉ោង មួយរាល់ថ្ងៃ និងកំណប់កម្រមួយរាល់សប្តាហ៍ មានកាក់ កូនសោ ស្បែកគូប ថាសចម្រៀង និងសម្លៀកបំពាក់សម្រាប់ Pix: គ្រូមន្ត អវកាសយានិក ចោរសមុទ្រ ឃ្មុំតូច និងសាន់តា។ ដំណើរការរបស់អ្នកត្រូវបានរក្សាទុកក្នុង cloud។",
-   "ev_update": "ការអាប់ដេតធំខែធ្នូ!",
-   "evText_update": "• គូបអំណោយបីដុំ៖ រៀងរាល់ 4 ម៉ោង រាល់ថ្ងៃ និងកំណប់កម្រមួយរៀងរាល់សប្តាហ៍ — មើលពាណិជ្ជកម្មដើម្បីបើកលឿនជាងមុន\n• ជាន់ណូអែល៖ រូបរដូវរងា 22 និងផ្ទាំងបាវយក្ស 6 ដល់ថ្ងៃទី 20 កុម្ភៈ\n• សម្លៀកបំពាក់ថ្មីសម្រាប់ Pix៖ គ្រូមន្ត អវកាសយានិក ចោរសមុទ្រ ឃ្មុំតូច និងសាន់តា\n• ថាសថ្មីក្នុងហាង និងចៃដន្យ៖ រដូវរងាពេញសារមន្ទីរ\n• ដំណើរការលើពពក — នៅជាមួយអ្នកលើទូរសព្ទថ្មី"
+   "evText_christmas": "រហូតដល់ថ្ងៃទី 20 ខែកុម្ភៈ មានព្រិលធ្លាក់លើគ្រប់អេក្រង់ ហើយជាន់ណូអែលមានរូបភាពរដូវរងា 22 និងផ្ទាំងក្រណាត់យក្ស 6 ចាប់ពីខ្ទមព្រិលរហូតដល់ «ស្លាបអៀម» របស់ម៉ូណេ។ ថាសចម្រៀងរដូវរងាចំនួនប្រាំមួយលេងនៅលើធ្នើតន្ត្រី។\n\n🎁 ថ្មី: គូបអំណោយ\nគូបអំណោយបីដុំកំពុងរង់ចាំអ្នក: មួយរាល់ 4 ម៉ោង មួយរាល់ថ្ងៃ និងកំណប់កម្រមួយរាល់សប្តាហ៍ មានកាក់ កូនសោ ស្បែកគូប ថាសចម្រៀង និងសម្លៀកបំពាក់សម្រាប់ Pix: គ្រូមន្ត អវកាសយានិក ចោរសមុទ្រ ឃ្មុំតូច និងសាន់តា។ ដំណើរការរបស់អ្នកត្រូវបានរក្សាទុកក្នុង cloud។"
   },
   "ko": {
    "tagline": "큐브 하나씩 그림을 드러내요",
@@ -5505,9 +5342,7 @@
     "other": "{n}일 남음"
    },
    "ev_christmas": "박물관의 크리스마스!",
-   "evText_christmas": "2월 20일까지 모든 화면에 눈이 내리고, 크리스마스 층에는 눈 덮인 오두막부터 모네의 「까치」까지 22점의 겨울 그림과 6개의 거대한 캔버스가 있습니다. 음악 선반에서는 겨울 레코드 6장이 흘러나옵니다.\n\n🎁 신규: 선물 큐브\n선물 큐브 세 개가 기다립니다. 4시간마다 하나, 매일 하나, 매주 희귀한 보물 하나가 열리며, 코인, 열쇠, 큐브 스킨, 레코드, 그리고 Pix의 의상이 들어 있습니다: 마법사, 우주비행사, 해적, 꿀벌, 산타. 진행 상황은 클라우드에 저장됩니다.",
-   "ev_update": "12월 대형 업데이트!",
-   "evText_update": "• 선물 큐브 세 개: 4시간마다, 매일, 그리고 매주 희귀한 보물 — 광고를 보면 더 일찍 열 수 있어요\n• 크리스마스 층: 겨울 그림 22점과 거대 캔버스 6개, 2월 20일까지\n• Pix의 새 의상: 마법사, 우주비행사, 해적, 꿀벌, 산타\n• 상점의 새 레코드와 무작위 재생, 박물관 전체가 겨울 풍경\n• 클라우드에 저장된 진행 상황 — 새 휴대폰에서도 그대로예요"
+   "evText_christmas": "2월 20일까지 모든 화면에 눈이 내리고, 크리스마스 층에는 눈 덮인 오두막부터 모네의 「까치」까지 22점의 겨울 그림과 6개의 거대한 캔버스가 있습니다. 음악 선반에서는 겨울 레코드 6장이 흘러나옵니다.\n\n🎁 신규: 선물 큐브\n선물 큐브 세 개가 기다립니다. 4시간마다 하나, 매일 하나, 매주 희귀한 보물 하나가 열리며, 코인, 열쇠, 큐브 스킨, 레코드, 그리고 Pix의 의상이 들어 있습니다: 마법사, 우주비행사, 해적, 꿀벌, 산타. 진행 상황은 클라우드에 저장됩니다."
   },
   "ja": {
    "tagline": "キューブで絵を描き出そう",
@@ -5541,9 +5376,7 @@
     "other": "あと{n}日"
    },
    "ev_christmas": "美術館でクリスマス！",
-   "evText_christmas": "2月20日まで、すべての画面に雪が降り、クリスマスの階には22枚の冬の絵と6枚の巨大キャンバスが並びます。雪の小屋からモネの「カササギ」まで。音楽の棚では6枚の冬のレコードが流れます。\n\n🎁 登場：プレゼントキューブ\nプレゼントキューブが3つ待っています。4時間ごとに1つ、毎日1つ、毎週レアな宝物が1つ。コイン、鍵、キューブのスキン、レコード、そしてPixの衣装が手に入ります：魔法使い、宇宙飛行士、海賊、ハチさん、サンタ。進行状況はクラウドに保存されます。",
-   "ev_update": "12月の大型アップデート！",
-   "evText_update": "• プレゼントキューブ3つ：4時間ごと、毎日、そして毎週のレアなお宝。広告を見ると早く開けられます\n• クリスマスの階：冬の絵22枚と巨大キャンバス6枚、2月20日まで\n• Pixの新コスチューム：魔法使い、宇宙飛行士、海賊、ハチさん、サンタ\n• ショップに新しいレコード、そしてシャッフル。美術館中が冬景色に\n• クラウドで進行状況を保存。新しいスマホでも引き継げます"
+   "evText_christmas": "2月20日まで、すべての画面に雪が降り、クリスマスの階には22枚の冬の絵と6枚の巨大キャンバスが並びます。雪の小屋からモネの「カササギ」まで。音楽の棚では6枚の冬のレコードが流れます。\n\n🎁 登場：プレゼントキューブ\nプレゼントキューブが3つ待っています。4時間ごとに1つ、毎日1つ、毎週レアな宝物が1つ。コイン、鍵、キューブのスキン、レコード、そしてPixの衣装が手に入ります：魔法使い、宇宙飛行士、海賊、ハチさん、サンタ。進行状況はクラウドに保存されます。"
   },
   "zh-CN": {
    "tagline": "用方块一块块揭开画作",
@@ -5577,9 +5410,7 @@
     "other": "还剩 {n} 天"
    },
    "ev_christmas": "博物馆里过圣诞！",
-   "evText_christmas": "到 2 月 20 日，每个屏幕都在飘雪，圣诞楼层陈列着 22 幅冬日画作和 6 幅巨幅画布，从雪中小屋到莫奈的《喜鹊》。音乐架上还有六张冬日唱片。\n\n🎁 新增：礼物方块\n三个礼物方块在等你：每 4 小时一个，每天一个，每周还有一份稀有宝藏，里面有金币、钥匙、方块皮肤、唱片和 Pix 的服装：魔法师、宇航员、海盗、小蜜蜂和圣诞老人。你的进度会保存在云端。",
-   "ev_update": "12 月大更新！",
-   "evText_update": "• 三个礼物方块：每 4 小时、每天，以及每周一次的稀有宝藏——看广告可提前打开\n• 圣诞楼层：22 幅冬日画作和 6 幅巨幅画布，到 2 月 20 日\n• Pix 的新服装：魔法师、宇航员、海盗、小蜜蜂和圣诞老人\n• 商店新增唱片，还有随机播放；整座博物馆都是冬日景象\n• 进度存在云端——换新手机也不会丢"
+   "evText_christmas": "到 2 月 20 日，每个屏幕都在飘雪，圣诞楼层陈列着 22 幅冬日画作和 6 幅巨幅画布，从雪中小屋到莫奈的《喜鹊》。音乐架上还有六张冬日唱片。\n\n🎁 新增：礼物方块\n三个礼物方块在等你：每 4 小时一个，每天一个，每周还有一份稀有宝藏，里面有金币、钥匙、方块皮肤、唱片和 Pix 的服装：魔法师、宇航员、海盗、小蜜蜂和圣诞老人。你的进度会保存在云端。"
   },
   "zh-TW": {
    "tagline": "用方塊一塊塊揭開畫作",
@@ -5613,9 +5444,7 @@
     "other": "剩 {n} 天"
    },
    "ev_christmas": "博物館裡過聖誕！",
-   "evText_christmas": "到 2 月 20 日，每個螢幕都在飄雪，聖誕樓層陳列著 22 幅冬日畫作和 6 幅巨幅畫布，從雪中小屋到莫內的《喜鵲》。音樂架上還有六張冬日唱片。\n\n🎁 新增：禮物方塊\n三個禮物方塊在等你：每 4 小時一個，每天一個，每週還有一份稀有寶藏，裡面有金幣、鑰匙、方塊外觀、唱片和 Pix 的服裝：魔法師、太空人、海盜、小蜜蜂和聖誕老人。你的進度會儲存在雲端。",
-   "ev_update": "12 月大更新！",
-   "evText_update": "• 三個禮物方塊：每 4 小時、每天，以及每週一次的稀有寶藏——看廣告可提前打開\n• 聖誕樓層：22 幅冬日畫作和 6 幅巨幅畫布，到 2 月 20 日\n• Pix 的新服裝：魔法師、太空人、海盜、小蜜蜂和聖誕老人\n• 商店新增唱片，還有隨機播放；整座博物館都是冬日景象\n• 進度存在雲端——換新手機也不會丟"
+   "evText_christmas": "到 2 月 20 日，每個螢幕都在飄雪，聖誕樓層陳列著 22 幅冬日畫作和 6 幅巨幅畫布，從雪中小屋到莫內的《喜鵲》。音樂架上還有六張冬日唱片。\n\n🎁 新增：禮物方塊\n三個禮物方塊在等你：每 4 小時一個，每天一個，每週還有一份稀有寶藏，裡面有金幣、鑰匙、方塊外觀、唱片和 Pix 的服裝：魔法師、太空人、海盜、小蜜蜂和聖誕老人。你的進度會儲存在雲端。"
   }
  },
  "logo": "<div class=\"plogo\" role=\"img\" aria-label=\"CubePix\"><div class=\"pl-row\"><div class=\"pl-l\" style=\"--cols:4;--dl:0.00s\"><b></b><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.00s\"></i><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.00s\"></i><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.00s\"></i><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.05s\"></i><b></b><b></b><b></b><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.10s\"></i><b></b><b></b><b></b><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.15s\"></i><b></b><b></b><b></b><b></b><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.20s\"></i><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.20s\"></i><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.20s\"></i></div><div class=\"pl-l\" style=\"--cols:4;--dl:0.16s\"><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.07s\"></i><b></b><b></b><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.07s\"></i><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.12s\"></i><b></b><b></b><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.12s\"></i><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.17s\"></i><b></b><b></b><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.17s\"></i><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.22s\"></i><b></b><b></b><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.22s\"></i><b></b><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.27s\"></i><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.27s\"></i><b></b></div><div class=\"pl-l\" style=\"--cols:4;--dl:0.32s\"><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.14s\"></i><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.14s\"></i><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.14s\"></i><b></b><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.19s\"></i><b></b><b></b><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.19s\"></i><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.24s\"></i><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.24s\"></i><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.24s\"></i><b></b><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.29s\"></i><b></b><b></b><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.29s\"></i><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.34s\"></i><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.34s\"></i><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.34s\"></i><b></b></div><div class=\"pl-l\" style=\"--cols:4;--dl:0.48s\"><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.21s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.21s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.21s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.21s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.26s\"></i><b></b><b></b><b></b><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.31s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.31s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.31s\"></i><b></b><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.36s\"></i><b></b><b></b><b></b><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.41s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.41s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.41s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.41s\"></i></div></div><div class=\"pl-row\"><div class=\"pl-l\" style=\"--cols:4;--dl:0.64s\"><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.28s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.28s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.28s\"></i><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.33s\"></i><b></b><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.33s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.38s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.38s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.38s\"></i><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.43s\"></i><b></b><b></b><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.48s\"></i><b></b><b></b><b></b></div><div class=\"pl-l\" style=\"--cols:3;--dl:0.80s\"><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.35s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.35s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.35s\"></i><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.40s\"></i><b></b><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.45s\"></i><b></b><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.50s\"></i><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.55s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.55s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.55s\"></i></div><div class=\"pl-l\" style=\"--cols:5;--dl:0.96s\"><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.42s\"></i><b></b><b></b><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.42s\"></i><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.47s\"></i><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.47s\"></i><b></b><b></b><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.52s\"></i><b></b><b></b><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.57s\"></i><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.57s\"></i><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.62s\"></i><b></b><b></b><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.62s\"></i></div></div></div>"
