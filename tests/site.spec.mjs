@@ -1139,7 +1139,7 @@ test('the story: a million views on TikTok (29.11.2026) — the 1M emblem on the
     await expect(page.locator('html')).toHaveAttribute('data-words', lang);
     const li = page.locator('#million');
     await expect(li).toHaveClass(/\bopen\b/); await expect(li).toHaveClass(/\bmillion\b/);
-    expect(await li.evaluate((e) => [e.previousElementSibling?.id, e.nextElementSibling]), tag).toEqual(['first-video', null]);   // the newest — last
+    expect(await li.evaluate((e) => [e.previousElementSibling?.id, e.nextElementSibling?.id]), tag).toEqual(['first-video', 'space-ball']);   // by date; #space-ball (20.12) after it
     if (TITLE[lang]) await expect(li.locator('h3')).toHaveText(TITLE[lang]);
     await expect(li.locator('.tl-when')).toHaveText('29 · 11 · 2026');
     expect(await li.locator('.tl-when').evaluate((e) => getComputedStyle(e, '::after').content), tag).toBe('"1M"');
