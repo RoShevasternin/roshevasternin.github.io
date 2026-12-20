@@ -469,6 +469,13 @@ body[data-world="lewydo"] .w-lewydo,body[data-world="cubepix"] .w-cubepix,body[d
 .gcard h3{font-weight:900;font-size:19px;line-height:1.25;}
 .gcard p{flex:1;color:var(--ink3);font-size:15px;line-height:1.55;}
 .gcard .btn{align-self:flex-start;margin-top:8px;background:color-mix(in srgb,var(--c) 16%,transparent);color:#fff;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--c) 70%,transparent);}
+.gcard .gb{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;} .gcard .gb .btn{margin-top:0;} .gcard .btn svg.apple{width:17px;height:19px;margin-top:-2px;}
+/* 20.12.2026 (owner): Space Ball — the wide card, first on the shelf: the whole row from 680 px, the banner beside the words from 1160 px (narrower, its
+   logo would be cut), a usual card on a phone */
+@media (min-width:680px){.gcard.wide{grid-column:1/-1;} .gcard.wide .ban{aspect-ratio:1024/500;} .gcard.wide h3{font-size:24px;} .gcard.wide p{font-size:17px;}}
+@media (min-width:1160px){.gcard.wide{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);grid-template-rows:auto 1fr;}
+  .gcard.wide .ban{grid-row:1/-1;aspect-ratio:auto;position:relative;min-height:330px;} .gcard.wide .ban img{position:absolute;inset:0;object-position:15% 50%;}
+  .gcard.wide .ico{margin-top:24px;margin-inline-start:26px;} .gcard.wide .body{padding:12px 26px 24px;} .gcard.wide h3{font-size:26px;} .gcard.wide p{flex:0 1 auto;} .gcard.wide .gb{margin-top:auto;padding-top:10px;}}
 .gcard .btn:hover{background:color-mix(in srgb,var(--c) 30%,transparent);}
 .shine{position:absolute;inset:0;pointer-events:none;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,.13),transparent 42%);opacity:0;transition:opacity .3s;}
 .gcard:hover .shine{opacity:1;}
@@ -661,6 +668,10 @@ html:not(.js) .since{display:none;}
 .egg-lead{max-width:560px;margin:14px auto 0;color:var(--ink2);font-size:17px;line-height:1.6;text-align:center;text-wrap:balance;}
 .tl.egg-hide .tl-card{opacity:0;}
 .egg-cv{position:fixed;inset:0;width:100vw;height:100vh;z-index:60;pointer-events:none;}
+/* 20.12.2026 (owner): Space Ball, from practice to a full Lewydo game — the usual dot, the date and the buttons in the game's nebula violet */
+.sball .tl-when{color:#C9A8FF;}
+.sball .tl-links a{background:rgba(182,140,255,.12);box-shadow:inset 0 0 0 1px rgba(182,140,255,.5);}
+.sball .tl-links a:hover{background:rgba(182,140,255,.24);}
 /* 10.11.2026 — a milestone: Orbit Dash 3.0, our first game with an online mode (VERSUS LIVE). In place of the dot — our own emblem
    (assets/story/versus.svg): two orbits, a cyan ball and a magenta one, linked, with a live signal rising from where they meet; Orbit Dash's
    cyan → magenta on the date, an ONLINE badge (like LIVE), and the only card on the line with a glowing edge — the moment the studio went online */
@@ -1240,6 +1251,8 @@ html.kit #kit{display:flex;flex-wrap:wrap;align-items:flex-start;gap:20px;}
             <source src="/assets/story/toccata-million.mp4" type="video/mp4"></video></figure>
           <blockquote class="tl-thanks"><p data-t="story.million.thanks"></p><footer data-t="story.live.sign"></footer></blockquote>
           <div class="tl-links" data-plane-avoid><a href="https://www.tiktok.com/@lewydo_game/video/7706895199229758740" rel="noopener">{{ico:tiktok}}<span data-t="story.million.watch"></span></a><a href="https://youtube.com/shorts/byGRUYK0C-g" rel="noopener">{{ico:youtube}}<span dir="ltr">YouTube Shorts</span></a></div></li>
+        <li class="tl-i sball rv" id="space-ball" data-thumb="/assets/games/spaceball-icon.webp"><p class="tl-when" data-t="story.sb.when"></p><h3 data-t="story.sb.t"></h3><p data-t="story.sb.d"></p>
+          <div class="tl-links" data-plane-avoid><a class="tl-store" href="{{sb.play}}" rel="noopener">{{gpIn}}</a><a class="tl-store" href="{{sb.appstore}}" rel="noopener">{{asIn}}</a></div></li>
       </ol>
       <!-- the fold (31.10.2026): only with JS (the script shows it when there are more than 4 entries); without it every entry simply shows -->
       <div class="tl-more" id="tlMore" hidden>

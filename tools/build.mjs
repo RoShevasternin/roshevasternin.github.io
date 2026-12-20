@@ -183,13 +183,14 @@ const hl = (line) => line.replace(/(\/\/.*$)|("[^"]*")|\b(package|object|const|v
   (m, com, str, kw, num, fn) => (com ? `<span class="c">${escT(com)}</span>` : str ? `<span class="s">${escT(str)}</span>` : kw ? `<span class="k">${kw}</span>`
     : num ? `<span class="n">${num}</span>` : fn ? `<span class="f">${fn}</span>` : escT(m)));
 const kt = read('src/heart.kt').trimEnd().split('\n'), code = [...kt, '', ...kt].map(hl).join('\n');   // twice, so it fills the whole heart
-const card = (g) => `<article class="gcard rv" style="--c:${g.color}">` +
+const card = (g) => `<article class="gcard${g.wide ? ' wide' : ''} rv" id="game-${g.id}" style="--c:${g.color}">` +
   `<div class="ban"${g.bg ? ` style="background-color:${g.bg}"` : ''}><img src="${g.banner}" alt="" width="800" height="391" loading="lazy" decoding="async"${g.fit ? ` style="object-fit:${g.fit}"` : ''}></div>` +
   `<img class="ico" src="${g.icon}" alt="" width="64" height="64" loading="lazy" decoding="async">` +
   `<div class="body"><span class="genre" data-t="game.${g.id}.genre"></span><h3>${esc(g.name)}</h3><p data-t="game.${g.id}.d"></p>` +
-  `<a class="btn btn-sm" href="${g.play}" rel="noopener">${gpIcon}<span>Google Play</span></a></div><i class="shine"></i></article>`;
+  `<div class="gb"><a class="btn btn-sm" href="${g.play}" rel="noopener">${gpIcon}<span>Google Play</span></a>${g.appStore ? `<a class="btn btn-sm" href="${g.appStore}" rel="noopener">${asIcon}<span>App Store</span></a>` : ''}</div></div><i class="shine"></i></article>`;
 const ogGames = [G.cubepix.icon, G.orbitdash.icon, ...G.more.map((g) => g.icon)].map((s) => `<img src="${s}" alt="" width="74" height="74">`).join('');
 
+const SB = G.more.find((g) => g.id === 'spaceball');   // Space Ball's store links — its card and its entry in the story
 const counts = { people: 2, games: 2 + G.more.length, langs: IDS.length, pics: CP.counts.pics, floors: CP.counts.floors, cpLangs: CP.counts.langs };
 const SMAIN = Object.fromEntries(IDS.map((L) => [L, Object.fromEntries(Object.entries(S[L]).filter(([k]) => !k.startsWith('b.') && !k.startsWith('press.')))]));   // the brand and press pages' words stay on their pages
 const enPics = Object.fromEntries(Object.keys(CP.pics).map((p) => [p, CP.pics[p].en]));
@@ -298,10 +299,10 @@ const fill = (html) => {
     .replace('{{od.calendar}}', () => '<span class="od-cal">' + Array.from({ length: 31 }, (_, i) => { const d = i + 1;
       const c = d === 31 ? 'd' : d % 7 === 0 ? 'g' : d % 7 === 3 ? 's' : d < 13 ? 'y' : ''; return `<i${c || d === 13 ? ` class="${[c, d === 13 ? 't' : ''].filter(Boolean).join(' ')}"` : ''}></i>`; }).join('') + '</span>')
     .replace('{{od.trailsAria}}', () => esc(G.orbitdash.trails.map(([n]) => n).join(', ')))
-    .replace(/\{\{(url|host|mail|year|devPage|cp\.site|cp\.demo|cp\.privacy|cp\.icon|cp\.play|cp\.appstore|cp\.version|od\.site|od\.web|od\.embed|od\.poster|od\.play|od\.appstore|od\.privacy|od\.icon|od\.version)\}\}/g, (m, k) => ({
+    .replace(/\{\{(url|sb\.play|sb\.appstore|host|mail|year|devPage|cp\.site|cp\.demo|cp\.privacy|cp\.icon|cp\.play|cp\.appstore|cp\.version|od\.site|od\.web|od\.embed|od\.poster|od\.play|od\.appstore|od\.privacy|od\.icon|od\.version)\}\}/g, (m, k) => ({
       url: SITE, host: HOST, mail: MAIL, year: YEAR, devPage: G.devPage, 'cp.site': cpLink(G.cubepix.site), 'cp.demo': cpLink(G.cubepix.demo), 'cp.privacy': gameLink(G.cubepix.privacy), 'cp.icon': G.cubepix.icon, 'cp.play': G.cubepix.play, 'cp.appstore': G.cubepix.appStore || '', 'cp.version': G.cubepix.version,
       'od.site': odLink(G.orbitdash.site), 'od.web': odLink(G.orbitdash.demo), 'od.embed': G.orbitdash.embed, 'od.poster': G.orbitdash.poster,
-      'od.play': G.orbitdash.play, 'od.appstore': G.orbitdash.appStore, 'od.privacy': gameLink(G.orbitdash.privacy), 'od.icon': G.orbitdash.icon, 'od.version': G.orbitdash.version }[k]))
+      'sb.play': SB.play, 'sb.appstore': SB.appStore, 'od.play': G.orbitdash.play, 'od.appstore': G.orbitdash.appStore, 'od.privacy': gameLink(G.orbitdash.privacy), 'od.icon': G.orbitdash.icon, 'od.version': G.orbitdash.version }[k]))
     .replace(/\{\{langCss\}\}/g, () => langCss).replace('{{langFonts}}', () => langFonts).replace('{{langJs}}', () => langJs)
     .replace('{{hreflang}}', () => [...IDS.map((L) => `<link rel="alternate" hreflang="${L}" href="${SITE}?lang=${L}">`), `<link rel="alternate" hreflang="x-default" href="${SITE}">`].join('\n'))
     .replace('{{ldjson}}', () => JSON.stringify(ld).replace(/</g, '\\u003c'))

@@ -1139,7 +1139,7 @@ test('the story: a million views on TikTok (29.11.2026) — the 1M emblem on the
     await expect(page.locator('html')).toHaveAttribute('data-words', lang);
     const li = page.locator('#million');
     await expect(li).toHaveClass(/\bopen\b/); await expect(li).toHaveClass(/\bmillion\b/);
-    expect(await li.evaluate((e) => [e.previousElementSibling?.id, e.nextElementSibling]), tag).toEqual(['first-video', null]);   // the newest — last
+    expect(await li.evaluate((e) => [e.previousElementSibling?.id, e.nextElementSibling?.id]), tag).toEqual(['first-video', 'space-ball']);   // by date; #space-ball (20.12) after it
     if (TITLE[lang]) await expect(li.locator('h3')).toHaveText(TITLE[lang]);
     await expect(li.locator('.tl-when')).toHaveText('29 · 11 · 2026');
     expect(await li.locator('.tl-when').evaluate((e) => getComputedStyle(e, '::after').content), tag).toBe('"1M"');
@@ -1196,10 +1196,29 @@ test('the story: a million views on TikTok (29.11.2026) — the 1M emblem on the
   }
 });
 
+// Space Ball (owner 20.12.2026): the newest entry of the story and the wide card, first on the shelf — Google Play and the App Store in both
+test('Space Ball: the story entry (20.12.2026) and the wide card — both stores, RTL, 320 px without sideways scroll', async ({ browser }) => {
+  const GP = /^https:\/\/play\.google\.com\/store\/apps\/details\?id=com\.rostislav\.spaceball&/, AS = /^https:\/\/apps\.apple\.com\/app\/apple-store\/id6848209613\?/;
+  for (const [w, L] of [[1440, 'uk'], [768, 'de'], [390, 'ar'], [320, 'en']]) {
+    const page = await browser.newPage({ viewport: { width: w, height: 900 } }), tag = `${w} ${L}`; await page.goto(`./?lang=${L}#space-ball`);
+    const T = JSON.parse(readFileSync(new URL(`../src/i18n/${L}.json`, import.meta.url), 'utf8')).site;
+    const li = page.locator('#space-ball'); await expect(li.locator('.tl-links'), tag).toBeVisible();
+    expect(await li.evaluate((e) => e.previousElementSibling?.id), tag).toBe('million');                  // by date
+    await expect(li.locator('h3'), tag).toContainText(T['story.sb.t'].slice(12)); await expect(li, tag).toContainText(T['story.sb.d'].slice(-30));
+    await expect(li.locator('a.tl-store').nth(0), tag).toHaveAttribute('href', GP); await expect(li.locator('a.tl-store').nth(1), tag).toHaveAttribute('href', AS);
+    const card = page.locator('.shelf .gcard').first(); await expect(card, tag).toHaveId('game-spaceball'); await card.scrollIntoViewIfNeeded();
+    await expect(card.locator('p'), tag).toHaveText(T['game.spaceball.d']);
+    await expect(card.locator('a').nth(0), tag).toHaveAttribute('href', GP); await expect(card.locator('a').nth(1), tag).toHaveAttribute('href', AS);
+    const b = await card.boundingBox(), s = await page.locator('.shelf').boundingBox(); expect(Math.abs(b.width - s.width), tag).toBeLessThan(1.5);   // the whole row
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), tag).toBeLessThanOrEqual(0);
+    await page.close();
+  }
+});
+
 // 31.10.2026 (owner): «спочатку перші 3 частини, а потім по 1… або одразу все» — the story folds, and still scales as it grows
 test('the story folds: the first 3, then one more at a time (under the finger) or all of it; collapse; links open their entry; RTL; 320 px; reduced motion', async ({ browser }) => {
   test.setTimeout(240_000);
-  const LINKS = ['languages-82', 'first-live', 'web', 'first-sale', 'app-store', 'first-fan', 'first-twitch', 'first-ios', 'first-online', 'first-review', 'first-video', 'million'];
+  const LINKS = ['languages-82', 'first-live', 'web', 'first-sale', 'app-store', 'first-fan', 'first-twitch', 'first-ios', 'first-online', 'first-review', 'first-video', 'million', 'space-ball'];
   const vis = (page) => page.evaluate(() => [...document.querySelectorAll('#tl .tl-i')].filter((l) => !l.hidden).length);
   const focused = (page, i) => page.evaluate((i) => document.activeElement === document.querySelectorAll('#tl .tl-i')[i].querySelector('.tl-tog'), i);
   // the reveal's own animations (scripted; CSS transitions such as a dot lighting up don't count)
