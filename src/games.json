@@ -152,6 +152,17 @@
  },
  "more": [
   {
+   "id": "spaceball",
+   "name": "Space Ball",
+   "_about": "20.12.2026 (owner): the wide card, first on the shelf — our new game. `wide` — the card takes the whole row from 680 px; `appStore` — its second button (without it: Google Play only).",
+   "wide": true,
+   "color": "#B68CFF",
+   "icon": "/assets/games/spaceball-icon.webp",
+   "banner": "/assets/games/spaceball-banner.webp",
+   "play": "https://play.google.com/store/apps/details?id=com.rostislav.spaceball&referrer=utm_source%3Dlewydo%26utm_medium%3Dstudio_site",
+   "appStore": "https://apps.apple.com/app/apple-store/id6848209613?pt=129589688&ct=studio_site&mt=8"
+  },
+  {
    "id": "imc",
    "name": "IMC: Idle Merge Cubes 2026",
    "color": "#FFB03A",
