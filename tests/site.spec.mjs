@@ -1206,6 +1206,11 @@ test('Space Ball: the story entry (20.12.2026) and the wide card — both stores
     expect(await li.evaluate((e) => e.previousElementSibling?.id), tag).toBe('million');                  // by date
     await expect(li.locator('h3'), tag).toContainText(T['story.sb.t'].slice(12)); await expect(li, tag).toContainText(T['story.sb.d'].slice(-30));
     await expect(li.locator('a.tl-store').nth(0), tag).toHaveAttribute('href', GP); await expect(li.locator('a.tl-store').nth(1), tag).toHaveAttribute('href', AS);
+    // the ball from the icon is the dot (36 px), centred on the line
+    expect(await li.evaluate((e) => getComputedStyle(e, '::before').backgroundImage), tag).toContain('/assets/story/space-ball.webp');
+    const off = await li.evaluate((e) => { const c = getComputedStyle(e, '::before'), tl = e.closest('.tl'), l = getComputedStyle(tl, '::before'), r = e.getBoundingClientRect(), lr = tl.getBoundingClientRect();
+      const mid = (s, b) => (s.left !== 'auto' ? b.left + parseFloat(s.left) : b.right - parseFloat(s.right) - parseFloat(s.width)) + parseFloat(s.marginLeft) + parseFloat(s.width) / 2; return mid(c, r) - mid(l, lr); });
+    expect(Math.abs(off), tag).toBeLessThanOrEqual(.5);
     const card = page.locator('.shelf .gcard').first(); await expect(card, tag).toHaveId('game-spaceball'); await card.scrollIntoViewIfNeeded();
     await expect(card.locator('p'), tag).toHaveText(T['game.spaceball.d']);
     await expect(card.locator('a').nth(0), tag).toHaveAttribute('href', GP); await expect(card.locator('a').nth(1), tag).toHaveAttribute('href', AS);
