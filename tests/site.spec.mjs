@@ -867,7 +867,7 @@ test('the contacts’ address: hello@lewydo.com with «Copy», and «Write to us
 
 test('the story: the first streamer to play our game live (22.10.2026) — our own clip, loaded only when needed; the thank-you; his links', async ({ page, request }) => {
   const w = watch(page), media = [];
-  page.on('request', (r) => { if (/\/assets\/story\/(?!(?:twitch|ios|apple-mark|million)\.svg)/.test(r.url())) media.push(new URL(r.url()).pathname); });   // the small vector marks of the dots and dates (apple-mark — 07.12); twitch.svg — the dots of the 03.11 and 10.11 entries (1 KB vectors, like the other dots), not media
+  page.on('request', (r) => { if (/\/assets\/story\/(?!(?:(?:twitch|ios|apple-mark|million)\.svg|space-ball\.webp))/.test(r.url())) media.push(new URL(r.url()).pathname); });   // the small vector marks of the dots and dates (apple-mark — 07.12); space-ball.webp — the 7 KB ball dot of the newest entry (20.12), on the first screen by design; twitch.svg — the dots of the 03.11 and 10.11 entries (1 KB vectors, like the other dots), not media
   await page.goto('./?lang=uk');
   const li = page.locator('#first-live');
   await expect(li.locator('h3')).toHaveText('Orbit Dash у прямому ефірі TikTok');
