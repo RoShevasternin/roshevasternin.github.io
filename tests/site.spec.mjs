@@ -1879,13 +1879,13 @@ test('«time since»: every language at 320 px — whole words, inside its card,
 // more taps — the usual story, folded, the heart still shown; four taps — nothing; «less motion» — the same swap at once
 test('the story: the secret story — five taps on the Lewydo heart swap in the hidden entries and back; four do nothing; reduced motion', async ({ browser, request }) => {
   test.setTimeout(120_000);
-  for (const f of ['./assets/story/icon-corner.webp', './assets/story/layers-living.webp', './assets/story/first-voice.webp']) expect((await request.get(f)).status(), f).toBe(200);
+  for (const f of ['./assets/story/icon-corner.webp', './assets/story/layers-living.webp', './assets/story/first-voice.webp', './assets/story/first-income.webp']) expect((await request.get(f)).status(), f).toBe(200);
   const html = await (await request.get('./')).text();
-  for (const s of ['icon-corner', 'Наше серце', 'Our heart on every game icon', 'layers-living', 'живі картини', 'living pictures', 'first-voice', 'перше відео з голосом', 'first video with a voice']) expect(html.includes(s), s).toBe(false);   // not readable in the page
+  for (const s of ['icon-corner', 'Наше серце', 'Our heart on every game icon', 'layers-living', 'живі картини', 'living pictures', 'first-voice', 'перше відео з голосом', 'first video with a voice', 'first-income', '139.22', 'Перший прибуток']) expect(html.includes(s), s).toBe(false);   // not readable in the page
   for (const [lang, width, rm] of [['uk', 390, false], ['en', 1440, false], ['uk', 1440, true]]) {
     const ctx = await browser.newContext({ viewport: { width, height: 844 }, reducedMotion: rm ? 'reduce' : 'no-preference' });
     const page = await ctx.newPage(), w = watch(page), tag = `${lang} ${width}${rm ? ' rm' : ''}`, got = [];
-    page.on('request', (r) => { if (/\/assets\/story\/(icon-corner|layers-living|first-voice)\./.test(r.url())) got.push(new URL(r.url()).pathname); });
+    page.on('request', (r) => { if (/\/assets\/story\/(icon-corner|layers-living|first-voice|first-income)\./.test(r.url())) got.push(new URL(r.url()).pathname); });
     await page.goto(`./?lang=${lang}`);
     await expect(page.locator('html')).toHaveAttribute('data-words', lang);
     await page.locator('#tlOne').click();
@@ -1904,17 +1904,19 @@ test('the story: the secret story — five taps on the Lewydo heart swap in the 
     await expect(lay, tag).toHaveCount(1, { timeout: 6000 }); await expect(page.locator('#story .h2')).toHaveText(title[1]);
     await expect(lay.locator('.tl-when')).toContainText('11 · 12 · 2026'); await expect(lay.locator('.tl-thumb'), tag).toHaveCount(0);   // no picture by the date (owner 12.12: the heart belongs to the other entry)
     await expect(lay.locator('.tl-links a'), tag).toHaveAttribute('href', 'https://youtube.com/shorts/3H5rbs2tCGY');
-    const sec = page.locator('#first-voice');   // the newest: 14.12.2026, the first CubePix video with a voice (owner 14.12)
+    const voice = page.locator('#first-voice');   // 14.12.2026, the first CubePix video with a voice (owner 14.12)
+    await expect(voice.locator('.tl-links a'), tag).toHaveAttribute('href', 'https://youtube.com/shorts/8MFNeyQZXp8');
+    const sec = page.locator('#first-income');   // the newest: 22.12.2026, the first income from our own games (owner 22.12)
     await expect(sec, tag).toHaveCount(1, { timeout: 6000 });
     await expect(page.locator('.egg-cv')).toHaveCount(0, { timeout: 6000 });   // the cubes are gone
-    await expect(sec).toHaveClass(/\bopen\b/, { timeout: 6000 }); await expect(sec.locator('.tl-when')).toContainText('14 · 12 · 2026');
+    await expect(sec).toHaveClass(/\bopen\b/, { timeout: 6000 }); await expect(sec.locator('.tl-when')).toContainText('22 · 12 · 2026'); await expect(sec).toContainText('$139.22');
     await expect(sec.locator('.tl-thumb'), tag).toHaveCount(0);
-    await expect(sec.locator('.tl-links a'), tag).toHaveAttribute('href', 'https://youtube.com/shorts/8MFNeyQZXp8');
+    await expect(sec.locator('.tl-links'), tag).toHaveCount(0);   // no link
     expect(await page.locator('#tl .tl-i[hidden]').count(), tag).toBe(0); await expect(page.locator('#tlMore')).toBeHidden();
     expect(await sec.evaluate((e) => e.nextElementSibling), tag).toBe(null);   // the newest — last
     await brand.scrollIntoViewIfNeeded(); await page.waitForTimeout(400);
     await tap(5);
-    await expect(page.locator('#icon-corner, #layers-living, #first-voice'), tag).toHaveCount(0, { timeout: 6000 }); await expect(page.locator('#story .h2')).toHaveText(title[0]);
+    await expect(page.locator('#icon-corner, #layers-living, #first-voice, #first-income'), tag).toHaveCount(0, { timeout: 6000 }); await expect(page.locator('#story .h2')).toHaveText(title[0]);
     await expect(page.locator('.egg-cv')).toHaveCount(0, { timeout: 6000 }); await expect(brand).toBeVisible(); await expect(page.locator('#tlMore')).toBeVisible();
     expect(w.errs, tag).toEqual([]); expect([...w.ext], tag).toEqual([]);
     await ctx.close();
