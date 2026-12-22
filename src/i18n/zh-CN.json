@@ -57,8 +57,8 @@
   "od.blip.3": "圣诞快乐！",
   "od.blip.4": "哇呜！",
   "od.blip.5": "很高兴认识你！",
-  "od.ev_update6": "Orbit Dash 6.0: 圣诞节",
-  "od.evText_update6": "• 圣诞节：5 个节日关卡和 KRAMPUS Boss、冬季唱片、银装素裹的画面，还有换上圣诞装的 Blip\n• 人人有份的礼物：NOEL 主题和 GARLAND 拖尾\n• 新关卡：ICEBREAKER、SIROCCO、SONAR\n• 礼物 ORBS 和整月的每日日历\n• 无尽：新道具和电影般的 PULSE\n• 云存档，VERSUS 支持全部 27 个关卡",
+  "od.ev_update666": "Orbit Dash 6.6.6：九个新关卡，现已 3D 化",
+  "od.evText_update666": "新增 9 个主关卡：ROBOT SYMPHONY 中机器人指挥整支乐团，长音符要按住不放；ORBIT DASH 是一首关于我们游戏的说唱颂歌；还有 4 首 PHONK NIGHT 曲目（AURORA、STROBE、NEON RAIN 和 SUNDOWN）以及 ULTRASHOCK（GLITCH、PHOTON 和 EVENT HORIZON）。Blip、宝石和 ORBS 现已 3D 化，新增 3 颗典藏球（AURUM、DIAMOND 和 STARDUST），可在“设置”中关闭“跳出文字”，VERSUS 竞速开放全部 36 个关卡。",
   "od.yt": "在 YouTube 上观看",
   "od.evLeft": {
    "other": "还剩 {n} 天"

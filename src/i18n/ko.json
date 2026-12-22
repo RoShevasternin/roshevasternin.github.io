@@ -57,8 +57,8 @@
   "od.blip.3": "메리 크리스마스!",
   "od.blip.4": "어질어질!",
   "od.blip.5": "만나서 반가워요!",
-  "od.ev_update6": "Orbit Dash 6.0: 크리스마스",
-  "od.evText_update6": "• 크리스마스: KRAMPUS 보스가 있는 홀리데이 레벨 5개, 겨울 레코드, 눈 덮인 분위기, 의상을 입은 Blip\n• 모두를 위한 선물: NOEL 테마와 GARLAND 트레일\n• 새 레벨: ICEBREAKER, SIROCCO, SONAR\n• 선물 ORBS와 한 달짜리 일일 캘린더\n• 무한 모드: 새 부스터와 영화 같은 PULSE\n• 클라우드 저장, 그리고 27개 레벨 전부에서 VERSUS",
+  "od.ev_update666": "Orbit Dash 6.6.6: 새 레벨 9개, 이제 3D로",
+  "od.evText_update666": "새 메인 레벨 9개: ROBOT SYMPHONY에서는 로봇이 오케스트라 전체를 지휘하고, 긴 노트는 길게 눌러야 해요. ORBIT DASH는 우리 게임에 대한 랩 앤섬이고, PHONK NIGHT 트랙 4곡(AURORA, STROBE, NEON RAIN, SUNDOWN)과 ULTRASHOCK(GLITCH, PHOTON, EVENT HORIZON)도 있어요. 블립, 젬, ORBS가 이제 3D로 바뀌었고, 새 프레스티지 공 3개(AURUM, DIAMOND, STARDUST)가 추가됐어요. 뜨는 문구는 설정에서 끌 수 있고, VERSUS 레이스는 36개 레벨 모두에서 열려요.",
   "od.yt": "YouTube에서 보기",
   "od.evLeft": {
    "other": "{n}일 남음"

@@ -57,8 +57,8 @@
   "od.blip.3": "Зул сарын мэнд!",
   "od.blip.4": "Ууу!",
   "od.blip.5": "Танилцсандаа таатай байна!",
-  "od.ev_update6": "Orbit Dash 6.0: ЗУЛ САРЫН",
-  "od.evText_update6": "• Зул сар: KRAMPUS босстой баярын 5 түвшин, өвлийн ялтас, цасан төрх, хувцастай Blip\n• Бүгдэд бэлэг: NOEL сэдэв, GARLAND мөр\n• Шинэ түвшин: ICEBREAKER, SIROCCO, SONAR\n• Бэлгийн ORBS, бүтэн сарын ӨДӨР БҮР календарь\n• ТӨГСГӨЛГҮЙ: шинэ буст, кино шиг PULSE\n• Үүлэн хадгалалт, бүх 27 түвшинд VERSUS",
+  "od.ev_update666": "Orbit Dash 6.6.6: есөн шинэ түвшин, одоо 3D",
+  "od.evText_update666": "Есөн шинэ үндсэн түвшин: ROBOT SYMPHONY-д робот бүхэл бүтэн найрал хөгжмийг удирдах бөгөөд урт нотуудыг дараад барина, ORBIT DASH-д манай тоглоомын тухай рэп дуулал, PHONK NIGHT-ын дөрвөн трек (AURORA, STROBE, NEON RAIN, SUNDOWN) болон ULTRASHOCK (GLITCH, PHOTON, EVENT HORIZON). Блип, эрдэнэ болон ORBS одоо 3D боллоо, гурван шинэ престиж бөмбөг (AURUM, DIAMOND, STARDUST) нэмэгдэж, ГАРЧ ИРЭХ ҮГС-ийг ТОХИРГОО-нд унтрааж болно, VERSUS уралдаан 36 түвшин бүгдэд явна.",
   "od.yt": "YouTube дээр үзэх",
   "od.evLeft": {
    "one": "{n} өдөр үлдлээ",
