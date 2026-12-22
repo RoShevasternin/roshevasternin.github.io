@@ -382,6 +382,186 @@
    "col": "main"
   },
   {
+   "id": "odrap",
+   "name": "ORBIT DASH",
+   "genre": "MEMPHIS RAP",
+   "dots": 3,
+   "bpm": 121,
+   "palette": {
+    "bg": "0E0405",
+    "ring": "A86A7A",
+    "player": "FFE6EC",
+    "gem": "7DF9FF",
+    "spike": "FF3A5C"
+   },
+   "sky": {
+    "speed": 0.3,
+    "fill": 0.2,
+    "twinkle": 0.3
+   },
+   "col": "main"
+  },
+  {
+   "id": "aurora2",
+   "name": "AURORA",
+   "genre": "MELODIC PHONK",
+   "dots": 2,
+   "bpm": 124,
+   "palette": {
+    "bg": "03060F",
+    "ring": "2E6A6A",
+    "player": "EAF7FF",
+    "gem": "7DF9FF",
+    "spike": "FF5A8A"
+   },
+   "sky": {
+    "speed": 0.2,
+    "fill": 0.5,
+    "twinkle": 0.6
+   },
+   "col": "main"
+  },
+  {
+   "id": "strobe",
+   "name": "STROBE",
+   "genre": "ELECTRO HOUSE",
+   "dots": 3,
+   "bpm": 128,
+   "palette": {
+    "bg": "07020F",
+    "ring": "6A2A8A",
+    "player": "F4EEFF",
+    "gem": "FF8AD8",
+    "spike": "3FE0FF"
+   },
+   "sky": {
+    "speed": 0.1,
+    "fill": 0.1,
+    "twinkle": 0.2
+   },
+   "col": "main"
+  },
+  {
+   "id": "neonrain",
+   "name": "NEON RAIN",
+   "genre": "DARK SYNTHWAVE",
+   "dots": 4,
+   "bpm": 118,
+   "palette": {
+    "bg": "02070D",
+    "ring": "2A6A80",
+    "player": "8EE8FF",
+    "gem": "7DF9FF",
+    "spike": "FF4FD8"
+   },
+   "sky": {
+    "speed": 0.2,
+    "fill": 0.15,
+    "twinkle": 0.3
+   },
+   "col": "main"
+  },
+  {
+   "id": "sundown",
+   "name": "SUNDOWN",
+   "genre": "CHILLWAVE",
+   "dots": 2,
+   "bpm": 100,
+   "palette": {
+    "bg": "1A1038",
+    "ring": "5CE1FF",
+    "player": "FFF6EC",
+    "gem": "FFD45C",
+    "spike": "FF5C8A"
+   },
+   "sky": {
+    "speed": 0.08,
+    "fill": 0.05,
+    "twinkle": 0.1
+   },
+   "col": "main"
+  },
+  {
+   "id": "robot-symphony",
+   "name": "ROBOT SYMPHONY",
+   "genre": "SYMPHONY",
+   "dots": 5,
+   "bpm": 168,
+   "palette": {
+    "bg": "05060E",
+    "ring": "4C86D8",
+    "player": "8FE6FF",
+    "gem": "FFC96B",
+    "spike": "FF3F6B"
+   },
+   "sky": {
+    "speed": 0.1,
+    "fill": 0,
+    "twinkle": 0.2
+   },
+   "col": "main"
+  },
+  {
+   "id": "glitch",
+   "name": "GLITCH",
+   "genre": "ELECTRO",
+   "dots": 4,
+   "bpm": 150,
+   "palette": {
+    "bg": "040806",
+    "ring": "2F8A5F",
+    "player": "C8FFE0",
+    "gem": "7DFFC0",
+    "spike": "FF3FD2"
+   },
+   "sky": {
+    "speed": 0.3,
+    "fill": 0.2,
+    "twinkle": 0.3
+   },
+   "col": "main"
+  },
+  {
+   "id": "photon",
+   "name": "PHOTON",
+   "genre": "HYPERSPEED ELECTRO",
+   "dots": 4,
+   "bpm": 166,
+   "palette": {
+    "bg": "02030C",
+    "ring": "5A6CFF",
+    "player": "FFF6D8",
+    "gem": "FFE7A0",
+    "spike": "FF5CC8"
+   },
+   "sky": {
+    "speed": 0.3,
+    "fill": 0.35,
+    "twinkle": 0.5
+   },
+   "col": "main"
+  },
+  {
+   "id": "horizon",
+   "name": "EVENT HORIZON",
+   "genre": "DRUM & BASS",
+   "dots": 4,
+   "bpm": 172,
+   "palette": {
+    "bg": "010103",
+    "ring": "4A3A7A",
+    "player": "E0D4FF",
+    "gem": "FFC07A",
+    "spike": "FF4F7A"
+   },
+   "sky": {
+    "speed": 0.15,
+    "fill": 0.4,
+    "twinkle": 0.2
+   },
+   "col": "main"
+  },
+  {
    "id": "snowglobe",
    "name": "SNOWGLOBE",
    "genre": "WINTER LO-FI",

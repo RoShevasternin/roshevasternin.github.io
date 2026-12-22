@@ -32,8 +32,8 @@
   "poster": "https://orbitdash.lewydo.com/assets/media/poster.webp",
   "privacy": "https://orbitdash.lewydo.com/privacy.html",
   "released": true,
-  "version": "6.0",
-  "_trails": "The twenty-seven ball trails of Orbit Dash 6.0, the game's order (prototype/trails.mjs → TRAILS) without the season's gift GARLAND (names are never translated; ЛАСТІВКА is its name in every language, like the level ЩЕДРИК): bought with gems — rarity by price (c common, r rare ≤ 900, e epic ≤ 1 500, l legendary), m — earned by clearing a music level (the Demon levels' own legendary trails too: CAPE, KEYS, INFERNO, MESMER, FROSTBITE, CHAINS), x — won on RANKS only (FLARE, 2.2). 4.0 added INFERNO, PETAL, PRISM; 5.0 — MESMER, MIRAGE; 6.0 — FROSTBITE (ICEBREAKER), ЛАСТІВКА (ЩЕДРИК), DUNE (SIROCCO), CHAINS (KRAMPUS), PING (SONAR). GARLAND — the Christmas gift for everyone (until 20.02.2027) — is its own chip after them (od.gift*), not one of the 27.",
+  "version": "6.6.6",
+  "_trails": "The thirty-six ball trails of Orbit Dash 6.6.6, the game's order (prototype/trails.mjs → TRAILS) without the season's gift GARLAND (names are never translated; ЛАСТІВКА is its name in every language, like the level ЩЕДРИК): bought with gems — rarity by price (c common, r rare ≤ 900, e epic ≤ 1 500, l legendary), m — earned by clearing a music level (the Demon levels' own legendary trails too: CAPE, KEYS, INFERNO, MESMER, FROSTBITE, CHAINS), x — won on RANKS only (FLARE, 2.2). 4.0 added INFERNO, PETAL, PRISM; 5.0 — MESMER, MIRAGE; 6.0 — FROSTBITE (ICEBREAKER), ЛАСТІВКА (ЩЕДРИК), DUNE (SIROCCO), CHAINS (KRAMPUS), PING (SONAR); 6.6.6 — 808 (ORBIT DASH), BOREALIS (AURORA), LASER (STROBE), DRIZZLE (NEON RAIN), SUNSET (SUNDOWN), DATAMOSH (GLITCH), LUMEN (PHOTON), REDSHIFT (EVENT HORIZON), CODA (ROBOT SYMPHONY). GARLAND — the Christmas gift for everyone (until 20.02.2027) — is its own chip after them (od.gift*), not one of the 36.",
   "trails": [
    [
     "COMET",
@@ -141,6 +141,42 @@
    ],
    [
     "PING",
+    "m"
+   ],
+   [
+    "808",
+    "m"
+   ],
+   [
+    "BOREALIS",
+    "m"
+   ],
+   [
+    "LASER",
+    "m"
+   ],
+   [
+    "DRIZZLE",
+    "m"
+   ],
+   [
+    "SUNSET",
+    "m"
+   ],
+   [
+    "DATAMOSH",
+    "m"
+   ],
+   [
+    "LUMEN",
+    "m"
+   ],
+   [
+    "REDSHIFT",
+    "m"
+   ],
+   [
+    "CODA",
     "m"
    ]
   ],

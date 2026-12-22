@@ -171,9 +171,9 @@ test('both games show themselves right on the page: CubePix plays, Orbit Dash is
   // 27.11.2026 (owner: «прибрати кучу кнопок під екраном і прибрати про хеловін»): no level pills, no holiday card — the arrows walk
   // the game's MAIN and SPECIAL levels only (the snapshot still carries the holiday ones, the page never shows them)
   const LV = L.filter((l) => l.col === 'main' || l.col === 'special'), ids = LV.map((l) => l.id);
-  // 6.0 (13.12.2026): no SPECIAL tab in the game any more — HYPNOTIC and ABRACADABRA are MAIN; the 19 MAIN levels walk, the Christmas and Halloween ones never do
+  // 6.0 (13.12.2026): no SPECIAL tab in the game any more — HYPNOTIC and ABRACADABRA are MAIN; the 28 MAIN levels (6.6.6) walk, the Christmas and Halloween ones never do
   expect(L.filter((l) => l.col === 'special')).toEqual([]);
-  expect(ids).toEqual(expect.arrayContaining(['hypnotic', 'abracadabra', 'sirocco', 'sonar', 'icebreaker'])); expect(ids).toHaveLength(19);
+  expect(ids).toEqual(expect.arrayContaining(['hypnotic', 'abracadabra', 'sirocco', 'sonar', 'icebreaker'])); expect(ids).toHaveLength(28);
   expect(L.some((l) => l.col === 'halloween')).toBe(true); expect(L.filter((l) => l.col === 'christmas').map((l) => l.id)).toContain('krampus');
   await page.locator('#orbitdash').scrollIntoViewIfNeeded();                                        // the game loads when you get to it
   await expect(page.locator('#orbitdash .od-pill, #odPills, #orbitdash .od-hol, #orbitdash [data-od-level]')).toHaveCount(0);
@@ -374,10 +374,10 @@ test('the Orbit Dash 6.0 update card: its window, the visitor’s words, a lazy 
   expect(lottie.every((u) => new URL(u).hostname === 'localhost'), lottie.join(' ')).toBe(true);       // this site's own copies
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
   const box = await card.boundingBox(); expect(box.x).toBeGreaterThanOrEqual(0); expect(box.x + box.width).toBeLessThanOrEqual(390);
-  await expect(page.locator('#orbitdash .od-ver')).toHaveText('6.0');
+  await expect(page.locator('#orbitdash .od-ver')).toHaveText('6.6.6');
   // owner 22.11.2026: no od.new paragraph repeating the card — the update card comes first, above the trail chips (the HALLOWEEN card is gone, 27.11.2026)
   await expect(page.locator('#orbitdash [data-t="od.new"]')).toHaveCount(0);
-  await expect(page.locator('#orbitdash .od-trails li')).toHaveCount(28);   // 27 trails of the game + GARLAND, the season's gift
+  await expect(page.locator('#orbitdash .od-trails li')).toHaveCount(37);   // 36 trails of the game (6.6.6) + GARLAND, the season's gift
   const order = await page.evaluate(() => ['.od-ev[data-ev="update6"]', '.od-tr'].map((q) => document.querySelector('#orbitdash ' + q)?.getBoundingClientRect().top ?? -1));
   expect(order[0] >= 0 && order[0] < order[1], order.join(' ')).toBe(true);
   for (const L of ['ar', 'he']) {                                                                    // right to left
@@ -457,14 +457,14 @@ test('the winter season: in its window only, snow and lights behind the words, t
 });
 
 // Orbit Dash 6.0 in its world (owner 13.12.2026: «онови секцію про гру… можеш додати Бліпа… може ORBS додай»): ORBS, the DAILY month and the
-// menu records in the game's own words, 27 trails + the season's GARLAND, the Christmas icon, and Blip in his costume — a tap: he hops and
+// menu records in the game's own words, 36 trails + the season's GARLAND, the Christmas icon, and Blip in his costume — a tap: he hops and
 // says his next line from the game; every language fits a phone
 test('Orbit Dash 6.0: ORBS, DAILY, records, the gift, the Christmas icon and Blip, who answers a tap', async ({ browser }) => {
   const ctx = await browser.newContext({ viewport: { width: 320, height: 700 } });
   const page = await ctx.newPage(), w = watch(page);
   await page.goto('./?lang=uk');
   const od = page.locator('#orbitdash');
-  await expect(od.locator('.chap-lead')).toContainText('27 рівнів'); await expect(od.locator('.chap-lead')).toContainText('27 хвостів');
+  await expect(od.locator('.chap-lead')).toContainText('36 рівнів'); await expect(od.locator('.chap-lead')).toContainText('36 хвостів');
   await expect(od.locator('.od-f b')).toHaveText(['БЕЗКОШТОВНІ ORBS', 'ЩОДНЯ ТЕПЕР — МІСЯЦЬ', 'МУЗИКА МЕНЮ']);
   await expect(od.locator('.od-cal i')).toHaveCount(31);
   await expect(od.locator('.od-trails li').last()).toHaveText('GARLAND');
