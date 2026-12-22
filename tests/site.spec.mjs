@@ -28,7 +28,7 @@ const REAL_OD = !!process.env.OD_SITE;
 const SITE_PORT = +(process.env.SITE_PORT || 5190), OD = `http://localhost:${+(process.env.OD_PORT || SITE_PORT + 1)}`;
 const OD_REAL = 'https://orbitdash.lewydo.com', CP = 'https://cubepix.lewydo.com', MARK = 'utm_source=lewydo&utm_medium=studio_site';
 const ROOT = new URL('../', import.meta.url), disk = (p) => readFileSync(new URL(p, ROOT), 'utf8');
-// Orbit Dash's cards (src/orbitdash.json → events): the update card (update6 — 6.0.0, the Christmas update, 13.12.2026; update5 — 5.0.0, update4 — 4.0.0 before it)
+// Orbit Dash's cards (src/orbitdash.json → events): the update card (update666 — 6.6.6, 21.12.2026; update6 — 6.0.0, update5 — 5.0.0, update4 — 4.0.0 before it)
 const ODEVENTS = JSON.parse(disk('src/orbitdash.json')).events || {};
 // CubePix's holiday window (src/cubepix.json → events; on: false — the owner switched it off, 22.11.2026: «хеловін … прибрати»)
 const CPEVENTS = JSON.parse(disk('src/cubepix.json')).events || {}, CP_HW_ON = !!CPEVENTS.halloween && CPEVENTS.halloween.on !== false;
@@ -344,33 +344,33 @@ test('no Halloween theme at all: no festive page, no pill, no decor, no Orbit Da
 });
 
 // owner 22.11.2026 («зробить про нове оновлення і теж лотті на сайт»; 27.11.2026 — 5.0.0, «тепер так будемо про оновлення розказувати»): the Orbit
-// Dash update card (now 6.0.0, the Christmas update) in its world while its window is on (src/orbitdash.json → events.update6, kind "update"): the game's art with its Lottie over it (lottie-web from this site, fetched only when
+// Dash update card (now 6.6.6, no Lottie — a still, as on the game's site) in its world while its window is on (src/orbitdash.json → events.update666, kind "update"): the game's covers (a Lottie, when a card has one, is fetched only when
 // the card comes near, playing only on screen), the visitor's words, → the game's site with our mark; less motion — the picture, no player;
 // a phone and right to left — nothing scrolls sideways; the day after the window — gone by itself; YouTube only if the data names a video
-test('the Orbit Dash 6.0 update card: its window, the visitor’s words, a lazy self-hosted Lottie, the picture with less motion, phone and RTL', async ({ browser }) => {
-  const U = ODEVENTS.update6;
-  test.skip(!U, 'no update6 window');
-  expect(ODEVENTS.update5, 'the old 5.0 card is gone (owner 27.11.2026: the old event goes when the new one comes)').toBeUndefined();
-  for (const f of ['orbitdash-update5.webp', 'orbitdash-update5-1280.webp', 'orbitdash-update5.json']) expect(existsSync(new URL('assets/games/' + f, ROOT)), f).toBe(false);
+test('the Orbit Dash 6.6.6 update card: its window, the visitor’s words, a still picture without a Lottie, less motion, phone and RTL', async ({ browser }) => {
+  const U = ODEVENTS.update666;
+  test.skip(!U, 'no update666 window');
+  expect(ODEVENTS.update6, 'the old 6.0 card is gone (owner 27.11.2026: the old event goes when the new one comes)').toBeUndefined();
+  for (const f of ['orbitdash-update6.webp', 'orbitdash-update6-1280.webp', 'orbitdash-update6-yt.webp', 'orbitdash-update6.json', 'orbitdash-update666.json']) expect(existsSync(new URL('assets/games/' + f, ROOT)), f).toBe(false);
   const ctx = await browser.newContext({ viewport: { width: 390, height: 844 } });
   const page = await ctx.newPage(), w = watch(page), lottie = [];
-  page.on('request', (r) => { if (/lottie|orbitdash-update6\.json/.test(r.url())) lottie.push(r.url()); });
+  page.on('request', (r) => { if (/lottie|orbitdash-update666\.json/.test(r.url())) lottie.push(r.url()); });
   await page.clock.setFixedTime(new Date(U.from + 'T12:00:00'));
   await page.goto('./?lang=uk');
-  const card = page.locator('.od-ev[data-ev="update6"]');
+  const card = page.locator('.od-ev[data-ev="update666"]');
   await expect(card).toBeAttached(); await expect(card).not.toHaveAttribute('hidden', /.*/);
   expect(lottie, 'nothing is fetched before the card comes near').toEqual([]);
   await card.scrollIntoViewIfNeeded();
   await expect(card).toBeVisible();
-  await expect(card.locator('b')).toHaveText('Orbit Dash 6.0: РІЗДВО');
-  await expect(card).toContainText('KRAMPUS'); await expect(card).toContainText('ICEBREAKER, SIROCCO, SONAR'); await expect(card).toContainText('ЩОДНЯ');
+  await expect(card.locator('b')).toHaveText("Orbit Dash 6.6.6: дев'ять нових рівнів, тепер у 3D");
+  for (const t of ['ROBOT SYMPHONY', 'ORBIT DASH', 'PHONK NIGHT', 'ULTRASHOCK', '36 рівнях']) await expect(card).toContainText(t);
   await expect(card.locator('.od-up-go a').first()).toHaveAttribute('href', `${OD}/?${MARK}&lang=uk`);
   await expect(card.locator('.od-up-go a').first()).toContainText('Сайт гри');
   await expect(card.locator('.od-up-go a')).toHaveCount(U.youtube ? 2 : 1);
   if (U.youtube) await expect(card.locator('.od-up-go a').nth(1)).toHaveAttribute('href', `https://www.youtube.com/watch?v=${U.youtube}`);
-  if (U.youtube) await expect(card.locator('.od-up-yt img')).toHaveAttribute('src', '/assets/games/orbitdash-update6-yt.webp');   // the cover is our copy — a link, no player
-  await expect(card.locator('.od-up-lot svg')).toHaveCount(1, { timeout: 10000 });                    // the animation is on
-  await expect(card.locator('.od-up-lot')).toHaveAttribute('data-ready', '1');
+  if (U.youtube) await expect(card.locator('.od-up-yt img')).toHaveAttribute('src', '/assets/games/orbitdash-update666-yt.webp');   // the cover is our copy — a link, no player
+  await expect(card.locator('.od-up-lot')).toHaveCount(0);                                            // a still, no animation
+  await expect.poll(() => card.locator('.od-up-fig img').evaluate((i) => i.complete && i.naturalWidth)).toBeGreaterThan(0);
   expect(lottie.every((u) => new URL(u).hostname === 'localhost'), lottie.join(' ')).toBe(true);       // this site's own copies
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
   const box = await card.boundingBox(); expect(box.x).toBeGreaterThanOrEqual(0); expect(box.x + box.width).toBeLessThanOrEqual(390);
@@ -378,7 +378,7 @@ test('the Orbit Dash 6.0 update card: its window, the visitor’s words, a lazy 
   // owner 22.11.2026: no od.new paragraph repeating the card — the update card comes first, above the trail chips (the HALLOWEEN card is gone, 27.11.2026)
   await expect(page.locator('#orbitdash [data-t="od.new"]')).toHaveCount(0);
   await expect(page.locator('#orbitdash .od-trails li')).toHaveCount(37);   // 36 trails of the game (6.6.6) + GARLAND, the season's gift
-  const order = await page.evaluate(() => ['.od-ev[data-ev="update6"]', '.od-tr'].map((q) => document.querySelector('#orbitdash ' + q)?.getBoundingClientRect().top ?? -1));
+  const order = await page.evaluate(() => ['.od-ev[data-ev="update666"]', '.od-tr'].map((q) => document.querySelector('#orbitdash ' + q)?.getBoundingClientRect().top ?? -1));
   expect(order[0] >= 0 && order[0] < order[1], order.join(' ')).toBe(true);
   for (const L of ['ar', 'he']) {                                                                    // right to left
     await page.goto(`./?lang=${L}`); await expect(page.locator('html')).toHaveAttribute('dir', 'rtl');
@@ -396,10 +396,10 @@ test('the Orbit Dash 6.0 update card: its window, the visitor’s words, a lazy 
   // less motion: the picture, and the player is never fetched
   const rm = await browser.newContext({ viewport: { width: 1280, height: 900 }, reducedMotion: 'reduce' });
   const p2 = await rm.newPage(), w2 = watch(p2), got = [];
-  p2.on('request', (r) => { if (/lottie|orbitdash-update6\.json/.test(r.url())) got.push(r.url()); });
+  p2.on('request', (r) => { if (/lottie|orbitdash-update666\.json/.test(r.url())) got.push(r.url()); });
   await p2.clock.setFixedTime(new Date(U.from + 'T12:00:00'));
   await p2.goto('./?lang=en');
-  const c2 = p2.locator('.od-ev[data-ev="update6"]'); await c2.scrollIntoViewIfNeeded();
+  const c2 = p2.locator('.od-ev[data-ev="update666"]'); await c2.scrollIntoViewIfNeeded();
   await expect(c2.locator('.od-up-fig img')).toBeVisible();
   await expect.poll(() => c2.locator('.od-up-fig img').evaluate((i) => i.complete && i.naturalWidth)).toBeGreaterThan(0);
   await p2.waitForTimeout(800);

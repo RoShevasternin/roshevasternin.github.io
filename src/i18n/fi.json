@@ -57,8 +57,8 @@
   "od.blip.3": "Hyvää joulua!",
   "od.blip.4": "Hurraa!",
   "od.blip.5": "Hauska tutustua!",
-  "od.ev_update6": "Orbit Dash 6.0: JOULU",
-  "od.evText_update6": "• Joulu: 5 juhlatasoa ja KRAMPUS-pomo, talvilevyt, luminen ilme ja Blip jouluasussa\n• Lahja kaikille: NOEL-teema ja GARLAND-vana\n• Uudet tasot: ICEBREAKER, SIROCCO, SONAR\n• Lahja-ORBS ja TÄNÄÄN koko kuukauden kalenterina\n• LOPUTON: uudet tehosteet ja elokuvamainen PULSE\n• Pilvitallennus ja VERSUS kaikilla 27 tasolla",
+  "od.ev_update666": "Orbit Dash 6.6.6: yhdeksän uutta tasoa, nyt 3D:nä",
+  "od.evText_update666": "Yhdeksän uutta päätasoa: robotti johtaa kokonaista orkesteria ROBOT SYMPHONY -tasolla, jossa pitkät nuotit napautetaan ja pidetään pohjassa, räppihymni pelistämme ORBIT DASH -tasolla, neljä PHONK NIGHT -kappaletta (AURORA, STROBE, NEON RAIN ja SUNDOWN) sekä ULTRASHOCK (GLITCH, PHOTON ja EVENT HORIZON). Blip, jalokivet ja ORBS ovat nyt 3D:nä, mukana on kolme uutta prestiisipalloa (AURUM, DIAMOND ja STARDUST), PONNAHDUSSANAT voi kytkeä pois ASETUKSISTA, ja VERSUS-kisat toimivat kaikilla 36 tasolla.",
   "od.yt": "Katso YouTubessa",
   "od.evLeft": {
    "one": "vielä {n} päivä",

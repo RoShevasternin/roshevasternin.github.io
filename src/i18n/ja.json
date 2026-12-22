@@ -57,8 +57,8 @@
   "od.blip.3": "メリークリスマス！",
   "od.blip.4": "ひゃっほー！",
   "od.blip.5": "はじめまして！",
-  "od.ev_update6": "Orbit Dash 6.0: クリスマス",
-  "od.evText_update6": "• クリスマス：KRAMPUSボスが待つホリデーステージ5つ、冬のレコード、雪化粧した画面、衣装姿のBlip\n• みんなにプレゼント：NOELテーマとGARLANDトレイル\n• 新ステージ：ICEBREAKER、SIROCCO、SONAR\n• プレゼントのORBSと1か月分のデイリーカレンダー\n• エンドレス：新しいブーストと映画のようなPULSE\n• クラウドセーブと、全27ステージでVERSUS",
+  "od.ev_update666": "Orbit Dash 6.6.6:新ステージ9つ、3Dに進化",
+  "od.evText_update666": "新しいメインステージが9つ。ROBOT SYMPHONYではロボットがオーケストラ全体を指揮し、長いノーツは長押しで演奏します。ORBIT DASHは本作をテーマにしたラップアンセム。さらにPHONK NIGHTの4曲（AURORA、STROBE、NEON RAIN、SUNDOWN）とULTRASHOCK（GLITCH、PHOTON、EVENT HORIZON）も登場しました。ブリップ、ジェム、ORBSが3Dになり、新しいプレステージボールが3つ（AURUM、DIAMOND、STARDUST）加わりました。ポップアップ文字は設定でオフにでき、VERSUSは全36ステージで対戦できます。",
   "od.yt": "YouTubeで見る",
   "od.evLeft": {
    "other": "あと{n}日"
