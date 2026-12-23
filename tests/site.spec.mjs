@@ -1038,7 +1038,7 @@ test('the story: Orbit Dash goes online (10.11.2026) — the milestone emblem, t
 });
 
 // 17.11.2026 — our first video from a creator: FablessBridge (X) offered to make a video for Orbit Dash for free, and made it — «Orbit Dash in 30 seconds».
-// The newest entry (after #first-review); our own film emblem is the dot and the thumbnail — on the line, centred, at 390 and 1440, either side, RTL;
+// The newest entry (after #first-online); our own film emblem is the dot and the thumbnail — on the line, centred, at 390 and 1440, either side, RTL;
 // 29.11.2026 (owner): his two trailers — Orbit Dash and CubePix — in a reel that swipes sideways: our own posters, nothing from YouTube until a tap,
 // then YouTube's own player for that very video; the game pills jump the reel and follow it; the X post and his profile — links only
 // (nothing from x.com before a tap); the thank-you carries the founder's sign; the paper plane never sits on the card; 320 px
@@ -1055,7 +1055,7 @@ test('the story: our first video from a creator (17.11.2026) — the film emblem
     await expect(page.locator('html')).toHaveAttribute('data-words', lang);
     const li = page.locator('#first-video');
     await expect(li).toHaveClass(/\bopen\b/); await expect(li).toHaveClass(/\bfilm\b/);
-    expect(await li.evaluate((e) => [e.previousElementSibling?.id, e.nextElementSibling?.id]), tag).toEqual(['first-review', 'million']);   // by date; #million (29.11) after it
+    expect(await li.evaluate((e) => [e.previousElementSibling?.id, e.nextElementSibling?.id]), tag).toEqual(['first-online', 'million']);   // by date; #million (29.11) after it
     if (TITLE[lang]) await expect(li.locator('h3')).toHaveText(TITLE[lang]);
     await expect(li.locator('.tl-when')).toHaveText('17 · 11 · 2026');
     const d = await li.locator('.tl-pad > p').first().innerText(), d2 = await li.locator('.tl-pad > p').nth(1).innerText(), thanks = await li.locator('.tl-thanks p').innerText();
@@ -1223,7 +1223,7 @@ test('Space Ball: the story entry (20.12.2026) and the wide card — both stores
 // 31.10.2026 (owner): «спочатку перші 3 частини, а потім по 1… або одразу все» — the story folds, and still scales as it grows
 test('the story folds: the first 3, then one more at a time (under the finger) or all of it; collapse; links open their entry; RTL; 320 px; reduced motion', async ({ browser }) => {
   test.setTimeout(240_000);
-  const LINKS = ['languages-82', 'first-live', 'web', 'first-sale', 'app-store', 'first-fan', 'first-twitch', 'first-ios', 'first-online', 'first-review', 'first-video', 'million', 'space-ball'];
+  const LINKS = ['languages-82', 'first-live', 'web', 'first-sale', 'app-store', 'first-fan', 'first-twitch', 'first-ios', 'first-online', 'first-video', 'million', 'space-ball'];
   const vis = (page) => page.evaluate(() => [...document.querySelectorAll('#tl .tl-i')].filter((l) => !l.hidden).length);
   const focused = (page, i) => page.evaluate((i) => document.activeElement === document.querySelectorAll('#tl .tl-i')[i].querySelector('.tl-tog'), i);
   // the reveal's own animations (scripted; CSS transitions such as a dot lighting up don't count)
@@ -1607,28 +1607,6 @@ test('the visit counter: a tap on the paper plane or a contact button — exactl
   expect([...w.ext]).toEqual([]);
   expect(w.errs).toEqual([]);
   await ctx.close();
-});
-
-// our first game review on a stream (owner 12.11.2026): atoozan's 20 minutes on Twitch in the story — Twitch's own player, only after a tap
-test('the story: atoozan’s stream on Twitch — nothing from Twitch until «Watch the stream», then Twitch’s own player for this page', async ({ page }) => {
-  const w = watch(page);
-  await page.route(/twitch\.tv/, (r) => r.abort());                                                      // offline here: what matters is what the page asks for
-  await page.goto('./?lang=uk');
-  const it = page.locator('#first-review');
-  await expect(it.locator('h3')).toHaveText('Наш перший огляд гри на стрімі — 20 хвилин');
-  await expect(it.locator('.tl-thanks p')).toContainText('atoozan');
-  await expect(it.locator('.tl-links a').last()).toHaveAttribute('href', 'https://www.twitch.tv/atoozan');
-  await page.click('#tlAll');                                                                             // the story folds — show it all
-  await it.scrollIntoViewIfNeeded();
-  if (await it.locator('.tl-tog').count()) await it.locator('.tl-tog').click();                          // the entry is a card — open it
-  await page.waitForTimeout(500);
-  expect([...w.ext].filter((o) => /twitch/.test(o))).toEqual([]);                                         // nothing from Twitch yet
-  const btn = it.locator('.tl-tw button');
-  await expect(btn).toBeVisible();
-  await btn.click();
-  const src = await it.locator('.tl-tw iframe').getAttribute('src');
-  expect(src).toBe('https://player.twitch.tv/?video=2926629558&parent=localhost&autoplay=true');         // his video, this page as the parent
-  expect(disk('privacy.html')).toContain('player.twitch.tv');                                            // the policy says so
 });
 
 // the press page (owner 17.11.2026, the studio rule docs/process/press-kit.md; «the press page has to be in every language too» — the same day):
