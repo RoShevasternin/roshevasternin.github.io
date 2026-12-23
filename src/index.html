@@ -599,20 +599,6 @@ html:not(.js) .since{display:none;}
 .twitch .tl-when{color:#b98cff;}
 .twitch .tl-links a{background:rgba(145,70,255,.14);box-shadow:inset 0 0 0 1px rgba(145,70,255,.55);}
 .twitch .tl-links a:hover{background:rgba(145,70,255,.27);}
-/* 12.11.2026 — our first game review on a stream: atoozan's 20 minutes of Orbit Dash on Twitch. In place of the dot — our own emblem
-   (assets/story/twitch-review.svg): Twitch's glitch with a Lewydo-green lens and a play mark, «a review»; Twitch purple on the date and buttons.
-   The stream itself plays inside the entry — Twitch's own player (so every view counts on his channel), but only after a tap: until then
-   nothing loads from Twitch (privacy.html, «Things that load from other sites»); the poster is our own frame of the stream. */
-.review .tl-when{color:#b98cff;}
-.review .tl-links a{background:rgba(145,70,255,.14);box-shadow:inset 0 0 0 1px rgba(145,70,255,.55);}
-.review .tl-links a:hover{background:rgba(145,70,255,.27);}
-.tl-tw{position:relative;margin:14px 0 0;max-width:640px;border-radius:18px;overflow:hidden;background:#05060f;aspect-ratio:16/9;box-shadow:inset 0 0 0 1px rgba(145,70,255,.45),0 18px 50px rgba(0,0,0,.4);}
-.tl-tw img,.tl-tw iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;}
-.tl-tw button{position:absolute;inset:0;width:100%;border:0;padding:0;background:linear-gradient(180deg,transparent 45%,rgba(5,6,15,.78));cursor:pointer;color:#fff;font:inherit;}
-.tl-tw button b{position:absolute;inset-inline-start:16px;bottom:14px;display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 16px 0 12px;border-radius:999px;background:#9146FF;font-weight:900;font-size:15px;box-shadow:0 6px 20px rgba(145,70,255,.5);}
-.tl-tw button b::before{content:"";width:0;height:0;border-style:solid;border-width:7px 0 7px 11px;border-color:transparent transparent transparent #fff;}
-.tl-tw button:hover b,.tl-tw button:focus-visible b{background:#a970ff;}
-.tl-tw button small{position:absolute;inset-inline-end:14px;bottom:24px;font-size:12px;font-weight:700;color:rgba(255,255,255,.75);}
 /* 17.11.2026 — our first video from a creator: FablessBridge (on X) offered to make a video for Orbit Dash for free, and made it —
    «Orbit Dash in 30 seconds», a 16:9 trailer. In place of the dot — our own emblem (assets/story/film.svg): a film frame with a play mark in
    Orbit Dash's cyan → magenta (not the X logo — a trademark). The clip is our own file, like #first-live: the poster only once the story is
@@ -680,8 +666,8 @@ html:not(.js) .since{display:none;}
    cyan → magenta on the date, an ONLINE badge (like LIVE), and the only card on the line with a glowing edge — the moment the studio went online */
 .versus .tl-when{color:#5CEFFF;}
 .versus .tl-when::after{content:"ONLINE";display:inline-block;margin-inline-start:10px;padding:2px 7px;border-radius:5px;background:linear-gradient(90deg,#00B8D4,#E040C8);color:#fff;font-size:11px;letter-spacing:.12em;vertical-align:1px;}
-/* 07.12.2026 (owner: «поприбирай іконки пунктів — тут звичайні пункти»): #first-online, #first-review, #first-video — the usual green dot
-   on the line; #first-online and #first-video — no thumbnail (their emblems versus.svg / film.svg / twitch-review.svg are gone) */
+/* 07.12.2026 (owner: «поприбирай іконки пунктів — тут звичайні пункти»): #first-online, #first-video — the usual green dot
+   on the line; #first-online and #first-video — no thumbnail (their emblems versus.svg / film.svg are gone) */
 .tl-i.versus .tl-card{background:linear-gradient(135deg,rgba(0,229,255,.07),rgba(255,79,216,.05) 60%,transparent),var(--panel);box-shadow:inset 0 0 0 1px rgba(0,229,255,.34),0 0 26px -10px rgba(0,229,255,.5);}
 .tl-i.versus .tl-card:hover,.tl-i.versus.open .tl-card{box-shadow:inset 0 0 0 1px rgba(0,229,255,.55),0 0 30px -8px rgba(255,79,216,.45);}
 .versus .tl-links a{background:rgba(0,229,255,.1);box-shadow:inset 0 0 0 1px rgba(0,229,255,.45);}
@@ -786,7 +772,7 @@ html:not(.js) .since{display:none;}
 .tl-slot[data-kind=love] .tl-pw{color:#ff9ec0;} .tl-slot[data-kind=brand] .tl-pw{color:#6DF593;} .tl-slot[data-kind=pix] .tl-pw{color:#ff8fc7;}
 .tl-slot[data-kind=live] .tl-pw{color:#ff8aa0;} .tl-slot[data-kind=next] .tl-pw{font-style:italic;}
 .tl-slot[data-kind=twitch] .tl-pw{color:#b98cff;} .tl-slot[data-kind=versus] .tl-pw{color:#5CEFFF;} .tl-slot[data-kind=iosfirst] .tl-pw{color:#CFE0FF;}
-.tl-slot[data-kind=review] .tl-pw{color:#b98cff;} .tl-slot[data-kind=film] .tl-pw{color:#5CEFFF;} .tl-slot[data-kind=million] .tl-pw{color:#7FF7F3;}
+.tl-slot[data-kind=film] .tl-pw{color:#5CEFFF;} .tl-slot[data-kind=million] .tl-pw{color:#7FF7F3;}
 .tl-one:active{transform:scale(.985);}
 .tl-one:focus-visible{outline:2px solid var(--mint);outline-offset:3px;}
 /* two more cards peek out under the slot (only their strip below it is drawn — the slot is see-through) */
@@ -1238,10 +1224,6 @@ html.kit #kit{display:flex;flex-wrap:wrap;align-items:flex-start;gap:20px;}
           <div class="tl-links"><a class="tl-store" href="{{od.appstore}}" rel="noopener">{{asIn}}</a><a href="{{od.web}}" data-lang-link="od"><img src="{{od.icon}}" alt="" width="22" height="22"><span data-t="od.browser"></span></a></div></li>
         <li class="tl-i versus rv" id="first-online"><p class="tl-when" data-t="story.online.when"></p><h3 data-t="story.online.t"></h3><p data-t="story.online.d"></p>
           <div class="tl-links"><a class="tl-store" href="{{od.play}}" rel="noopener">{{gpIn}}</a><a href="{{od.web}}" data-lang-link="od"><img src="{{od.icon}}" alt="" width="22" height="22"><span data-t="od.browser"></span></a></div></li>
-        <li class="tl-i review rv" id="first-review" data-thumb="/assets/story/atoozan-cam.webp"><p class="tl-when" data-t="story.review.when"></p><h3 data-t="story.review.t"></h3><p data-t="story.review.d"></p>
-          <figure class="tl-tw" data-video="2926629558"><img src="/assets/story/atoozan-review.webp" width="1200" height="592" loading="lazy" decoding="async" alt=""><button type="button" data-ta="aria-label:story.review.watch"><b data-t="story.review.watch"></b><small>Twitch</small></button></figure>
-          <blockquote class="tl-thanks"><p data-t="story.review.thanks"></p><footer data-t="story.live.sign"></footer></blockquote>
-          <div class="tl-links"><a href="https://www.twitch.tv/videos/2926629558" rel="noopener">{{ico:twitch}}<span data-t="story.review.vod"></span></a><a href="https://www.twitch.tv/atoozan" rel="noopener">{{ico:twitch}}<span dir="ltr">atoozan</span></a></div></li>
         <li class="tl-i film rv" id="first-video"><p class="tl-when" data-t="story.video.when"></p><h3 data-t="story.video.t"></h3><p data-t="story.video.d"></p><p data-t="story.video.d2"></p>
           <div class="tl-reel" id="fbReel" data-plane-avoid>
             <figure class="tl-yt" data-yt="I9x4CkwxJ6A"><img src="/assets/story/fb-orbitdash.webp" width="960" height="540" loading="lazy" decoding="async" alt=""><button type="button" data-ta="aria-label:story.video.label"><b><img src="{{od.icon}}" alt="" width="22" height="22">Orbit Dash</b><small>YouTube</small></button></figure>
@@ -1708,7 +1690,7 @@ const storyCards = () => {
   const FIRST = 3, N = items.length, HEAD = 64, DOT = 37.5;   // HEAD — the sticky header; DOT — a dot's centre from its entry's top (26 + 23/2)
   const box = $('#tlBox'), more = $('#tlMore'), slot = $('.tl-slot', more), one = $('#tlOne'), all = $('#tlAll'), back = $('#tlFold'), say = $('#tlSay');
   const peek = $('.tl-peek', one), allT = $('.t', all), allN = $('.n', all), allI = $('svg', all), e1 = $('.e1', slot), e2 = $('.e2', slot);
-  const KINDS = ['love', 'brand', 'pix', 'live', 'twitch', 'versus', 'iosfirst', 'review', 'film', 'million', 'sale', 'ios', 'lang', 'web', 'next'];
+  const KINDS = ['love', 'brand', 'pix', 'live', 'twitch', 'versus', 'iosfirst', 'film', 'million', 'sale', 'ios', 'lang', 'web', 'next'];
   // the folded ones: hidden="until-found" where the browser has it (find-in-page and #:~:text= can still open them), plain hidden elsewhere
   const HID = 'onbeforematch' in document.body ? 'until-found' : '';
   let shown = N > FIRST + 1 ? FIRST : N, anim = null;
@@ -2004,14 +1986,6 @@ $$('.tl-tip[data-at]').forEach((b) => b.addEventListener('click', () => {
   const at = +b.dataset.at, go = () => { v.currentTime = at; v.play().catch(() => {}); };
   if (v.readyState >= 1) go(); else { v.preload = 'auto'; v.addEventListener('loadedmetadata', go, { once: true }); v.load(); }
 }));
-// [12.11.2026] the review on Twitch (#first-review): Twitch's own player — only on a tap (until then nothing loads from Twitch); parent = this host
-$$('.tl-tw[data-video]').forEach((f) => { const b = f.querySelector('button'); if (!b) return; b.addEventListener('click', () => {
-  const v = f.dataset.video; if (!/^\d+$/.test(v)) return;
-  const i = document.createElement('iframe');
-  i.src = `https://player.twitch.tv/?video=${v}&parent=${encodeURIComponent(location.hostname)}&autoplay=true`;
-  i.allow = 'autoplay; fullscreen'; i.allowFullscreen = true; i.title = b.getAttribute('aria-label') || 'Twitch';
-  f.replaceChildren(i);
-}); });
 // [29.11.2026] FablessBridge's two trailers (#first-video): YouTube's own player only on a tap; the pills jump the reel and follow it
 $$('.tl-yt[data-yt]').forEach((f) => { const b = f.querySelector('button'); if (!b) return; b.addEventListener('click', () => {
   const v = f.dataset.yt; if (!/^[A-Za-z0-9_-]{11}$/.test(v)) return;
