@@ -90,8 +90,9 @@
 - Internal testing — лише для себе і **до** заповнення форм: потім і він чекає перевірки. 14 діб він не рахує, і тестувальників туди не кликати: хто в Internal, той не отримує закритого тесту, доки не вийде.
 - Порядок: політика наживо → «так» на ключ → підписана збірка → застосунок у консолі → Internal → форми й сторінка магазину → закритий тест на перевірку → посилання людям.
 - Тому перша збірка — **мала, але чесна**: повне коло гри, збереження, плавність; без реклами, покупок, входу й мережі. Так менше форм і довших перевірок. Сервіси — оновленнями під час тесту, вони відліку не збивають.
-  **До виходу для всіх у грі вже мають бути Firebase Analytics та Install Referrer** (`docs/process/install-source.md`).
-- Сервіси в наступних збірках — одразу за законами: згода (`docs/ux/consent-timing.md`), реклама (`docs/process/app-open-ads.md`, `docs/ux/ad-audio.md`), джерела гравців (`docs/process/install-source.md`),
+  **До виходу для всіх у грі вже мають бути Firebase Analytics та Install Referrer** (`docs/process/install-source.md`) **і всі обов'язкові події** (`docs/process/analytics.md`): схему, журнал подій
+  і сторож-тест робити ще до Firebase, тоді на першій збірці з ним усе вже перевірено.
+- Сервіси в наступних збірках — одразу за законами: згода (`docs/ux/consent-timing.md`), реклама (`docs/process/app-open-ads.md`, `docs/ux/ad-audio.md`), джерела гравців (`docs/process/install-source.md`), події (`docs/process/analytics.md`),
   падіння (`docs/process/crash-reporting.md`), хмара (`docs/ux/cloud-save.md`), оновлення (`docs/ux/android-updates.md`, `docs/ux/ios-updates.md`).
 
 ## 8. Лише з прямого «так» власника
