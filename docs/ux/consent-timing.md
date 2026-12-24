@@ -63,7 +63,45 @@ iPhone, незалежно від країни). Хто вже відповід�
   `e` (shown | accept | decline | manage · shown | allow | deny), `w` (start), `o` (personalized | non_personalized | limited |
   authorized | denied | restricted | none), `gdpr` (0 | 1 | x); один запит на крок, у фоні, без повторів, лише release-збірки → картка
   «🛡 Згода» в ранковому звіті.
+- **Android: захистити метод згоди від R8**, інакше відмова мовчки не доходить до Firebase. Правила keep для `FirebaseAnalytics.setConsent`,
+  `$ConsentType` і `$ConsentStatus` — у `proguard-rules.pro` кожної гри з UMP і Firebase; текст правил і перевірка — нижче,
+  «Відповідь гравця має дійти до Google Analytics».
 ```
+
+## Відповідь гравця має дійти до Google Analytics (24.12.2026)
+
+**Як це влаштовано.** Після форми UMP сам записує чотири стани Firebase: `analytics_storage`, `ad_storage`, `ad_user_data`, `ad_personalization`. Умови Google:
+в AdMob → Privacy & messaging → European regulations → Settings увімкнено consent mode для реклами й для аналітики, а Firebase стартував раніше за UMP
+(https://developers.google.com/admob/android/privacy/consent-mode, те саме для iOS).
+
+**Чому на Android відповідь може мовчки не дійти.** UMP шукає `FirebaseAnalytics.setConsent`, `$ConsentType` і `$ConsentStatus` **за назвою**, а R8 у release перейменовує ці класи й
+викидає метод, якщо гра його сама не кличе. Гра помилки не бачить: UMP лише пише рядок у logcat. У debug усе гаразд — там R8 немає, тому дивитись треба release. Без цих станів не доходить ні
+відмова (`analytics_storage` лишається granted), ні згода (`ad_user_data` і `ad_personalization` у Європі лишаються denied, і Google Ads втрачає дані). На iPhone такого стискання немає.
+
+**Правила в `proguard-rules.pro`** (гра з UMP і Firebase Analytics):
+
+```proguard
+# UMP передає згоду гравця у Firebase, шукаючи метод за назвою: без цих правил відмова й згода не доходять
+-keep class com.google.firebase.analytics.FirebaseAnalytics {
+    public static com.google.firebase.analytics.FirebaseAnalytics getInstance(android.content.Context);
+    public void setConsent(java.util.Map);
+}
+-keep class com.google.firebase.analytics.FirebaseAnalytics$ConsentType { *; }
+-keep class com.google.firebase.analytics.FirebaseAnalytics$ConsentStatus { *; }
+```
+
+**Записувач — один.** Наш шлях — UMP; свого `setConsent` поруч не писати. Гра, яка пише сама, пише всі чотири стани за відповіддю гравця, і після повної відмови
+`analytics_storage` теж denied: `canRequestAds` тут не годиться, після відмови він лишається true.
+
+**Перевірка:**
+1. `mapping.txt` release: обидва класи й `setConsent` мають назви самі в себе (`… -> …` однакові з обох боків).
+2. Форму перевіряти лише зі **справжнім App ID** (блоки реклами — тестові). З тестовим App ID Google UMP завжди пише `UMP_consentModeValues` = `4444` — режим не налаштовано, і з такого
+   прогону не можна робити висновків. Зі справжнім App ID поза Європою там `3333`.
+3. Android, logcat `UserMessagingPlatform`: є «Update Firebase» (рівень debug), немає «No Firebase class found» і «Failed to invoke» (warning). iPhone — рядки `I-ACS023221`.
+4. Після виходу оновлення — звірити анонімний лічильник (`decline`) з `consent_result` = `limited` у GA4 за ті самі дні: у GA4 таких 0 або одиниці, на Android так само, як на iPhone.
+
+**Числа після цього.** Гра, яка додала правила пізніше, побачить у Європі на Android трохи менше «нових» і «активних» у GA4: там не буде тих, хто відмовив, як і має бути. Це не втрата гравців —
+порівнювати версію з версією і з лічильником магазину.
 
 ## Чому на лоадері, а не в момент радості (15.12.2026)
 
