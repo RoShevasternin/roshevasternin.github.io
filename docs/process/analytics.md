@@ -53,7 +53,7 @@
 | 13 | чи не накручують рекламу | `ad_click` шле сам SDK, **гра цього імені не шле**; `ad_guard` — лише разом із самим захистом | `reason`, `format` |
 | 14 | де губимо покупців | `iap_offer` → `iap_start` → `iap_result` | `item_name`, `source`; `outcome` `purchased · pending · canceled · failed · restored`. Гроші — лише з `in_app_purchase` |
 | 15 | звідки монети, на що йдуть, чого не вистачило | `earn_virtual_currency`, `spend_virtual_currency`, `shop_need` | `virtual_currency_name`, `value` число, `source` / `item_name` |
-| 16 | чи діляться грою | `share_game` | `source`, `method`; посилання — з міткою |
+| 16 | чи діляться грою | `share_game` (вікно відкрито); кнопка «похвалитись результатом» — ще й `share_offer` (кнопку показано) → `share_game` → `share_result` (що відповіло вікно) | `source`, `method`; посилання — з міткою. Для результату: `result` `perfect · first_clear · clear · record …`, `state` `sent · picked · closed · error` — чи справді надіслали, система не каже, тож «надіслали» не писати |
 | 17 | чому прийшли | мітки посилань (`install-source.md`) + властивість `install_src` (Android, Install Referrer) | `tiktok · meta · google_ads · organic · share · site · social · other · none`. Лише кошик: сирий рядок джерела не слати й не зберігати |
 | 18 | що заважає грати | `app_error`, `load_slow`, `perf` | `where`, `error_code` словом; `bucket`: `load_slow` — секунди `8-15 · 15-30 · 30+` (швидкий вхід не слати), `perf` — кадри за секунду на рівні `0-30 · 30-45 · 45-55 · 55+`. Усе — раз на сесію. Падіння — Crashlytics |
 | 19 | що перемикають, якою мовою грають | `settings_change`; властивості `game_lang`, `music_on`, `sfx_on`, `vibro_on` | `setting`, `setting_value` |
