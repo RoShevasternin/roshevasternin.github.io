@@ -367,9 +367,12 @@ lewydo, slogan, brand_line, Lewydo/Lockup → lockup.png, Lewydo/Signature → p
    До тапу — **наш постер** (кадр YouTube, `assets/story/fb-orbitdash.webp` / `fb-cubepix.webp`, 960×540) і червона кнопка з назвою гри; тап — iframe `youtube-nocookie.com/embed/<id>?autoplay=1&rel=0&playsinline=1`
    (перегляди йдуть на канал); до тапу — жодного запиту на YouTube (privacy.html, «Things that load from other sites»). Слова: `story.video.d2` (друге відео, CubePix, «гортай убік»), `story.video.cp` (aria-label CubePix;
    Orbit Dash — `story.video.label`). Файли `fablessbridge.mp4/.jpg` прибрано (git). Тест — «our first video from a creator».
-   **20.12.2026 — Space Ball, від практики до повноцінної гри Lewydo** (`#space-ball`, **остання**, після `#million`; слова власника 20.12): сьогодні публікуємо повноцінно в Google Play й App Store;
+   **20.12.2026 — Space Ball, від практики до повноцінної гри Lewydo** (`#space-ball`, після `#million`; слова власника 20.12): сьогодні публікуємо повноцінно в Google Play й App Store;
    у Google Play вона з 2024 року (Play: «Released on» 16.06.2024 — раніше за всі інші наші ігри там); «мабуть, найперша, але це не точно» — так і лишати; була практикою, щоб навчитися підключати рекламу.
    Крапка на лінії — **м'яч з іконки гри** (`assets/story/space-ball.webp`, 36 px; власник 20.12). `story.sb.when/.t/.d`, 82 мови; кнопки — `{{sb.play}}`, `{{sb.appstore}}` (з `games.json` → `more`). Посилання App Store (id6848209613) запрацює, коли Apple випустить гру. Тест — «Space Ball: the story entry…».
+   **27.12.2026 — CubePix у зовсім новому вигляді** (`#new-look`, клас `fresh`, **остання**, після `#space-ball`; власник 27.12: «пункт про те, що ми повністю змінили візуальний стиль гри CubePix і що вона тепер зовсім
+   по-новому виглядає»; «не кружок зелений, а новий піксик»): крапка на лінії — **новий Pix** (`assets/story/pix-new.webp`, 48 px), фото — старий і новий вигляд поруч (`assets/story/new-look.webp`, 1200×900).
+   Слова — `story.look.when/.t/.d/.d2/.photo`, 82 мови. **Далі — відео «було → стало»:** власник викладе його на YouTube і дасть лінк; місце позначене коментарем перед `<li>` — `.tl-reel` з одним `.tl-yt cp`, як у `#first-video`. Тест — «the story: CubePix gets a whole new look…».
    **Секретна історія — пасхалка «лише для обраних»** (власник 06.12.2026: «таємну історію типу як пасхалка, що її побачать тільки обрані… 5 разів натискаю на
    іконку бренду в історії шляху… історія розсипається на кубики і розлітається і бамс збирається пасхальна… ця ж історія, просто доповнена пунктами»): **5 тапів по
    серцю Lewydo** (точка `::before` пункту «Народжується Lewydo», `.tl-i.brand`; тап рахується лише біля серця, між тапами ≤ 0,9 с, кожен — серце б'ється сильніше) →

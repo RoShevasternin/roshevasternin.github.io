@@ -867,7 +867,7 @@ test('the contacts’ address: hello@lewydo.com with «Copy», and «Write to us
 
 test('the story: the first streamer to play our game live (22.10.2026) — our own clip, loaded only when needed; the thank-you; his links', async ({ page, request }) => {
   const w = watch(page), media = [];
-  page.on('request', (r) => { if (/\/assets\/story\/(?!(?:(?:twitch|ios|apple-mark|million)\.svg|space-ball\.webp))/.test(r.url())) media.push(new URL(r.url()).pathname); });   // the small vector marks of the dots and dates (apple-mark — 07.12); space-ball.webp — the 7 KB ball dot of the newest entry (20.12), on the first screen by design; twitch.svg — the dots of the 03.11 and 10.11 entries (1 KB vectors, like the other dots), not media
+  page.on('request', (r) => { if (/\/assets\/story\/(?!(?:(?:twitch|ios|apple-mark|million)\.svg|(?:space-ball|pix-new)\.webp))/.test(r.url())) media.push(new URL(r.url()).pathname); });   // the small vector marks of the dots and dates (apple-mark — 07.12); space-ball.webp and pix-new.webp — the small dots of the 20.12 and 27.12 entries (7 and 9 KB), on the first screen by design; twitch.svg — the dots of the 03.11 and 10.11 entries (1 KB vectors, like the other dots), not media
   await page.goto('./?lang=uk');
   const li = page.locator('#first-live');
   await expect(li.locator('h3')).toHaveText('Orbit Dash у прямому ефірі TikTok');
@@ -1196,14 +1196,14 @@ test('the story: a million views on TikTok (29.11.2026) — the 1M emblem on the
   }
 });
 
-// Space Ball (owner 20.12.2026): the newest entry of the story and the wide card, first on the shelf — Google Play and the App Store in both
+// Space Ball (owner 20.12.2026): the story's entry and the wide card, first on the shelf — Google Play and the App Store in both
 test('Space Ball: the story entry (20.12.2026) and the wide card — both stores, RTL, 320 px without sideways scroll', async ({ browser }) => {
   const GP = /^https:\/\/play\.google\.com\/store\/apps\/details\?id=com\.rostislav\.spaceball&/, AS = /^https:\/\/apps\.apple\.com\/app\/apple-store\/id6848209613\?/;
   for (const [w, L] of [[1440, 'uk'], [768, 'de'], [390, 'ar'], [320, 'en']]) {
     const page = await browser.newPage({ viewport: { width: w, height: 900 } }), tag = `${w} ${L}`; await page.goto(`./?lang=${L}#space-ball`);
     const T = JSON.parse(readFileSync(new URL(`../src/i18n/${L}.json`, import.meta.url), 'utf8')).site;
     const li = page.locator('#space-ball'); await expect(li.locator('.tl-links'), tag).toBeVisible();
-    expect(await li.evaluate((e) => e.previousElementSibling?.id), tag).toBe('million');                  // by date
+    expect(await li.evaluate((e) => [e.previousElementSibling?.id, e.nextElementSibling?.id]), tag).toEqual(['million', 'new-look']);   // by date
     await expect(li.locator('h3'), tag).toContainText(T['story.sb.t'].slice(12)); await expect(li, tag).toContainText(T['story.sb.d'].slice(-30));
     await expect(li.locator('a.tl-store').nth(0), tag).toHaveAttribute('href', GP); await expect(li.locator('a.tl-store').nth(1), tag).toHaveAttribute('href', AS);
     // the ball from the icon is the dot (36 px), centred on the line
@@ -1220,10 +1220,34 @@ test('Space Ball: the story entry (20.12.2026) and the wide card — both stores
   }
 });
 
+// CubePix in its new look (owner 27.12.2026: «ми повністю змінили візуальний стиль… пункт історії не кружок зелений, а новий піксик»): the newest
+// entry; the new Pix is the dot (48 px, centred on the line) and the thumbnail; the photo «then and now» — ours, 4:3; the video comes later
+test('the story: CubePix gets a whole new look (27.12.2026) — the new Pix on the line, the photo of both looks; RTL; 320 px', async ({ browser }) => {
+  for (const [w, L] of [[1440, 'uk'], [768, 'de'], [390, 'ar'], [320, 'ta'], [320, 'en']]) {
+    const page = await browser.newPage({ viewport: { width: w, height: 900 } }), tag = `${w} ${L}`; await page.goto(`./?lang=${L}#new-look`);
+    const T = JSON.parse(readFileSync(new URL(`../src/i18n/${L}.json`, import.meta.url), 'utf8')).site;
+    const li = page.locator('#new-look'), img = li.locator('.tl-photo img'); await expect(li, tag).toHaveClass(/\bopen\b/);
+    expect(await li.evaluate((e) => [e.previousElementSibling?.id, !e.nextElementSibling]), tag).toEqual(['space-ball', true]);   // by date — the last
+    await expect(li.locator('.tl-when'), tag).toHaveText('27 · 12 · 2026'); await expect(li.locator('h3'), tag).toContainText('CubePix');
+    await expect(li, tag).toContainText(T['story.look.d'].slice(-30)); await expect(li, tag).toContainText(T['story.look.d2'].slice(-25));
+    await img.scrollIntoViewIfNeeded(); await expect.poll(() => img.evaluate((e) => e.complete && e.naturalWidth), tag).toBe(1200);
+    await expect(li.locator('figcaption'), tag).toContainText(T['story.look.photo'].slice(-15));
+    expect(await li.evaluate((e) => getComputedStyle(e, '::before').backgroundImage), tag).toContain('/assets/story/pix-new.webp');
+    await expect(li.locator('.tl-thumb'), tag).toHaveAttribute('src', '/assets/story/pix-new.webp');
+    const dot = await li.evaluate((e) => { const c = getComputedStyle(e, '::before'); return [parseFloat(c.width), parseFloat(c.top) + parseFloat(c.height) / 2]; });
+    expect(dot, tag).toEqual([48, 37.5]);
+    const off = await li.evaluate((e) => { const c = getComputedStyle(e, '::before'), tl = e.closest('.tl'), l = getComputedStyle(tl, '::before'), r = e.getBoundingClientRect(), lr = tl.getBoundingClientRect();
+      const mid = (s, b) => (s.left !== 'auto' ? b.left + parseFloat(s.left) : b.right - parseFloat(s.right) - parseFloat(s.width)) + parseFloat(s.marginLeft) + parseFloat(s.width) / 2; return mid(c, r) - mid(l, lr); });
+    expect(Math.abs(off), tag).toBeLessThanOrEqual(.5);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth), tag).toBeLessThanOrEqual(0);
+    await page.close();
+  }
+});
+
 // 31.10.2026 (owner): «спочатку перші 3 частини, а потім по 1… або одразу все» — the story folds, and still scales as it grows
 test('the story folds: the first 3, then one more at a time (under the finger) or all of it; collapse; links open their entry; RTL; 320 px; reduced motion', async ({ browser }) => {
   test.setTimeout(240_000);
-  const LINKS = ['languages-82', 'first-live', 'web', 'first-sale', 'app-store', 'first-fan', 'first-twitch', 'first-ios', 'first-online', 'first-video', 'million', 'space-ball'];
+  const LINKS = ['languages-82', 'first-live', 'web', 'first-sale', 'app-store', 'first-fan', 'first-twitch', 'first-ios', 'first-online', 'first-video', 'million', 'space-ball', 'new-look'];
   const vis = (page) => page.evaluate(() => [...document.querySelectorAll('#tl .tl-i')].filter((l) => !l.hidden).length);
   const focused = (page, i) => page.evaluate((i) => document.activeElement === document.querySelectorAll('#tl .tl-i')[i].querySelector('.tl-tog'), i);
   // the reveal's own animations (scripted; CSS transitions such as a dot lighting up don't count)
