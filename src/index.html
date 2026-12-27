@@ -661,6 +661,10 @@ html:not(.js) .since{display:none;}
 .sball .tl-when{color:#C9A8FF;}
 .sball .tl-links a{background:rgba(182,140,255,.12);box-shadow:inset 0 0 0 1px rgba(182,140,255,.5);}
 .sball .tl-links a:hover{background:rgba(182,140,255,.24);}
+/* 27.12.2026 — CubePix in its new look: the new Pix himself is the dot (48 px) */
+.tl-i.fresh::before{width:48px;height:48px;top:13.5px;margin-inline-start:-12.5px;border-radius:0;background:url(/assets/story/pix-new.webp) 50% 50%/100% no-repeat,transparent;box-shadow:none;}
+.tl-i.fresh.on::before{box-shadow:none;filter:drop-shadow(0 0 8px rgba(255,96,160,.75));}
+.fresh .tl-when{color:#FF9CC4;}
 /* 10.11.2026 — a milestone: Orbit Dash 3.0, our first game with an online mode (VERSUS LIVE). In place of the dot — our own emblem
    (assets/story/versus.svg): two orbits, a cyan ball and a magenta one, linked, with a live signal rising from where they meet; Orbit Dash's
    cyan → magenta on the date, an ONLINE badge (like LIVE), and the only card on the line with a glowing edge — the moment the studio went online */
@@ -808,6 +812,7 @@ html:not(.js) .since{display:none;}
   .tl-i.twitch::before{margin:0;inset-inline-end:-16px;} .tl-i.twitch:nth-child(even)::before{inset-inline-start:-16px;inset-inline-end:auto;}
   .tl-i.iosfirst::before{margin:0;inset-inline-end:-16px;} .tl-i.iosfirst:nth-child(even)::before{inset-inline-start:-16px;inset-inline-end:auto;}
   .tl-i.sball::before{margin:0;inset-inline-end:-18px;} .tl-i.sball:nth-child(even)::before{inset-inline-start:-18px;inset-inline-end:auto;}
+  .tl-i.fresh::before{margin:0;inset-inline-end:-24px;} .tl-i.fresh:nth-child(even)::before{inset-inline-start:-24px;inset-inline-end:auto;}
   .tl-i.million::before{margin:0;inset-inline-end:-16px;} .tl-i.million:nth-child(even)::before{inset-inline-start:-16px;inset-inline-end:auto;}  .tl-i .tl-thanks,.tl-i .tl-links{margin-inline-start:auto;} .tl-i .tl-links{justify-content:flex-end;}
   .tl-i .tl-reel,.tl-i .tl-reel-nav{margin-inline-start:auto;} .tl-i .tl-reel-nav{justify-content:flex-end;}
   .tl-i:nth-child(even) .tl-reel,.tl-i:nth-child(even) .tl-reel-nav{margin-inline-start:0;} .tl-i:nth-child(even) .tl-reel-nav{justify-content:flex-start;}
@@ -1239,6 +1244,9 @@ html.kit #kit{display:flex;flex-wrap:wrap;align-items:flex-start;gap:20px;}
           <div class="tl-links" data-plane-avoid><a href="https://www.tiktok.com/@lewydo_game/video/7706895199229758740" rel="noopener">{{ico:tiktok}}<span data-t="story.million.watch"></span></a><a href="https://youtube.com/shorts/byGRUYK0C-g" rel="noopener">{{ico:youtube}}<span dir="ltr">YouTube Shorts</span></a></div></li>
         <li class="tl-i sball rv" id="space-ball" data-thumb="/assets/games/spaceball-icon.webp"><p class="tl-when" data-t="story.sb.when"></p><h3 data-t="story.sb.t"></h3><p data-t="story.sb.d"></p>
           <div class="tl-links" data-plane-avoid><a class="tl-store" href="{{sb.play}}" rel="noopener">{{gpIn}}</a><a class="tl-store" href="{{sb.appstore}}" rel="noopener">{{asIn}}</a></div></li>
+        <!-- 27.12.2026: the owner's «then and now» video goes here once it is on YouTube — a .tl-reel with one .tl-yt, like #first-video -->
+        <li class="tl-i fresh rv" id="new-look" data-thumb="/assets/story/pix-new.webp" data-fit="contain"><p class="tl-when" data-t="story.look.when"></p><h3 data-t="story.look.t"></h3><p data-t="story.look.d"></p><p data-t="story.look.d2"></p>
+          <figure class="tl-photo"><img src="/assets/story/new-look.webp" width="1200" height="900" loading="lazy" decoding="async" data-ta="alt:story.look.photo"><figcaption data-t="story.look.photo"></figcaption></figure></li>
       </ol>
       <!-- the fold (31.10.2026): only with JS (the script shows it when there are more than 4 entries); without it every entry simply shows -->
       <div class="tl-more" id="tlMore" hidden>
