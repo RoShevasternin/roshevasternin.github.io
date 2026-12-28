@@ -11,11 +11,8 @@ if (!src) { console.error('✗ node tools/cubepix-snapshot.mjs <Game-CubePix clo
 const html = readFileSync(src, 'utf8');
 const D = JSON.parse(html.match(/<script id="data" type="application\/json">([\s\S]*?)<\/script>/)[1]);
 
-// the pixel logo: the <div class="plogo">…</div> element, found by counting nested divs
-const at = html.indexOf('<div class="plogo"'); if (at < 0) throw new Error('no CubePix logo in ' + src);
-let depth = 0, i = at, end = -1;
-for (const m of html.slice(at).matchAll(/<\/?div\b/g)) { depth += m[0] === '<div' ? 1 : -1; if (!depth) { end = at + m.index + '</div>'.length; break; } }
-const logo = html.slice(at, end);
+// the logo: the game's new look (28.12.2026) wears its painted wordmark — a picture (assets/games/cubepix-logo.webp, from the CubePix site's assets/look/logo.webp)
+const logo = '<img class="cp-logo" src="/assets/games/cubepix-logo.webp" alt="CubePix" width="720" height="144">';
 
 const KEYS = { tagline: 'g:menu.tagline', lead: 'hero.lead', play: 'cta.play', soon: 'cta.gpSoon',
   pics: 'chip.pics', floors: 'chip.floors', langs: 'chip.langs', free: 'chip.free', layer: 'g:game.layer', revealed: 'g:game.revealed',
@@ -31,10 +28,11 @@ for (const ev of Object.keys(EVENTS)) if (EVENTS[ev].kind !== 'update') { KEYS['
 // the update (owner 22.11.2026: «що б про оновлення знали на сайтах ігор і на сайті студії в сегментах про певну гру»): the CubePix
 // site's own update section (D.update — site.json → update: version, from / to, its YouTube Short) → an update card in the CubePix world,
 // like Orbit Dash's: the store event's picture and Lottie (assets/games/cubepix-update.*), its words — the CubePix site's upd.title / upd.d
-if (D.update && D.update.from) { EVENTS.update = { from: D.update.from, to: D.update.to, kind: 'update', ver: D.update.ver, youtube: D.update.youtube || null };
+if (D.update && D.update.from) { EVENTS.update = { from: D.update.from, to: D.update.to, kind: 'update', ver: D.update.ver, youtube: D.update.youtube || null, short: D.update.short || null };
   KEYS.ev_update = 'upd.title'; KEYS.evText_update = 'upd.d'; }
 for (const ev of Object.keys(EVENTS)) if (EVENTS[ev].kind !== 'update' && D.S.en && D.S.en['event.' + ev + '.dress']) KEYS['evDress_' + ev] = 'event.' + ev + '.dress';
 const S = Object.fromEntries(Object.keys(D.S).map((L) => [L, Object.fromEntries(Object.entries(KEYS).map(([k, g]) => [k, D.S[L][g]]))]));
+for (const o of Object.values(S)) for (const k of Object.keys(o)) if (k.startsWith('evText_') && o[k]) o[k] = o[k].split('\n\n')[0];   // the card tells the news in one paragraph; the whole story is on the CubePix site
 const hero = D.hero, puzzle = D.how;                                   // the showcase paintings; the small picture to play
 const out = {
   _about: 'Made by tools/cubepix-snapshot.mjs from the CubePix site (github.com/RoShevasternin/Game-CubePix). Do not edit by hand.',

@@ -1,14 +1,14 @@
 {
  "_about": "Made by tools/cubepix-snapshot.mjs from the CubePix site (github.com/RoShevasternin/Game-CubePix). Do not edit by hand.",
  "counts": {
-  "pics": 91,
+  "pics": 87,
   "floors": 10,
   "langs": 82
  },
  "hero": [
   "great_wave",
-  "starry_night",
-  "irises",
+  "almond_blossom",
+  "rousseau_tiger",
   "water_lilies"
  ],
  "puzzle": "strawberry",
@@ -37,55 +37,41 @@
     "#fdfcf6"
    ]
   },
-  "starry_night": {
-   "w": 60,
-   "h": 42,
-   "rows": "2222gggg222c1312222gg3122gg1111222gghhh444221277677ggg888776/2222gggg222c1312222ggg133ggg212222ggghhh4441227776gggi888866/222ggjjgg22ce14222ggjg13ggjgg2222gggjjgh44422767gggiijjji888/222ggjjgg22cee44222ggg444ggg22222ggjjjjgh444267gggiiiijjji88/2222gggg222cee44g2244444444222222ggjjjjgh242266ggiiiiiijjj88/22222gg2222cee4gggg44444444444444gggjjhh222227gggiiiiiijjjj8/54442222222ceeggjggg44445555554433gghhh221227hgggiiiiiijjjj8/54444422222ceegjjjgg1144555555563331hh2211166ghgiiiiiiijjjj8/5554444422cceeggjgg111333111666666631221gggg66hgiiiiiijjjjj8/335544444ccceegggg3333331116655555666221gjjgg66jggiiijjjjji8/333355444cccee33g3333331216665555554666hgjjjg66jjggjjjjjiii8/313333333eefccc111111111166116663815467ggjjgg66gjjjjjjjiii88/551133333eefccc11111g1116636613368834471gggg11666jjjjjj68883/55551113eeefccc1111ggg16663631333888447111111116666jjj666633/55555555eeefccc111ggjg665563366bb388447111111111666666666311/333355531eefccc1111gg666556116bbb336446111111113331133444444/113333331ccffccc11166666553116bbb666463633333311333333444444/11311133ecccffccc6666666853861777761661666788331444488888888/1333g133ecccffccc555566685556611111166661111866166888iiiiiii/13gggggeecccffccc5555666665556333316166333333861688iiiiiiiii/11gjjjggecccffccc1166ggggg755576776611633668366188iiiiiii888/11gjjjggcccffdeee116gggjggg761111122116333336318888888bbbaaa/15ggjggccccfcdeee166ggjjjgg67111111111681111638888888bbbaaaa/555ggg66cccfdceee666gjjjjjg6614444444338888838888bbbb9aaaaaa/66666666cccfdccee666ggjjggg888866888888888888899bbbbba9aaaaa/66666666cccffdcee666gggjgg8888888886688888889999b999aa999999/66666666ccccffcce6ee6gggg88444444664442222999999aaaa9bbbbbbb/1111111cccccffcdcceee666661111111672222229999999999bbbbbbbbb/111111ccccccffcdecdee666112111111772222249999999bbbbbbbbbbbb/999999ccfcccdffdedffce11222221444774444444444444444455555444/999999ccfcccddfdddffcc11224444444774447777744444444455767767/999999ccfcccddfdddffccc1444444444774447777794444444445766676/999999ccffcdddffdddffccc33333999977944744339b347644bb5456444/999999cccffccddffdddfccc3339999977779bb33433333999b9b5544554/999999cccffcccdffdccffcca3aaa99777779aba33334333999449444445/fffff9cccffdccdffcdcdffdaaa33337777799aaa7jj7443333449666669/ffffffeccffdcdddffdddffdcaa777777jj7aaaaa7777997jj699966j669/ffffffeccffddcdddfddcffdcca777777j77aaaa37779997j6699963j699/44ffffccccffcddddffdcddfccaa77777777333333399997666335333399/444fffeccccfcdddddffddddcccaa333aa99997jj79333339a9996jj6a33/4444ffeecccffcddddffddddcccc333399aaa97j77bb43333aa996j66a93/4444ffeeeecdffcdddffdccdccccc33339aa9a77779943333aaaa6666994",
+  "almond_blossom": {
+   "w": 30,
+   "h": 24,
+   "rows": "141111111551155115111551113111/141112221585177158511771131222/114711111177131117711111131111/114711115513333331111155311111/111411117733111553333177311351/551311111111111585111333333585/774431112211551177111111111177/441113111111771113441151111731/111113115111111131111585111731/115511355711115134455177111311/115851317111158531177111221311/111773133333117711111111133111/111112213111311311151113331611/221511111311133111586131116671/115571133311143111177311111711/111733315531143111411311131111/113311158531143151413114312211/331113447713143557413443111222/111513444444143171444331111111/115851333444444111433111222111/111771111333444444311661111122/551111111555333444444771122211/771111111585344333444444111111/222211111177344333333333311222",
    "pal": [
-    "#1f47a8",
-    "#002895",
-    "#5564b5",
-    "#4a7fd6",
-    "#76a5f8",
-    "#a6cdea",
-    "#7b9fc3",
-    "#d5fafe",
-    "#1b2a66",
-    "#001247",
-    "#3d4c91",
-    "#22382a",
-    "#0b2010",
-    "#45605a",
-    "#4d6d3c",
-    "#f1efb8",
-    "#c0babd",
-    "#fdfc85",
-    "#f7c325"
+    "#6cb6c8",
+    "#4f93b3",
+    "#3f4636",
+    "#93b47f",
+    "#f5f2de",
+    "#d4dad0",
+    "#eab9c0",
+    "#c8506a"
    ]
   },
-  "irises": {
-   "w": 48,
+  "rousseau_tiger": {
+   "w": 45,
    "h": 36,
-   "rows": "hhhhh444455555hhh5566546444444cccccc44444iddeeee/hhhhh444444444hhh544455444444ccccccc4444dddddeee/hhhh4444hhh4455hh455hh5544444ccccccc444ddddddeee/hhh54665hhhh555544544hh544444ccchccf444fddhhccee/hh445555hhhh455456646h4444444fffhff44444ffhecdde/554hhh564hh45hhhh66666454cccc4ffff4444444fffehhe/55hhhh5644hhh555446644664cchhc44a4444ddd441fffff/hhhhhh56664hhd5554666666ccchhc44a444dddddd111fff/hhfccf6iii45cdd444661666ffff1114a11ccchddc111iii/hhffffiiiii5cdhc665c111cccc11111a11ffffdc111iiie/hhffffiiii44dfhc15ccc11ccccc1111a11ffff11111iiie/hhcccfiiih44ff1111ff111chhccc1iccc11fff11dcc1iif/iicccc11aacicc2333aa111ffff1cccccc1111accchhe33e/iccccc11aacccc2313aa211fff121ccccc2212accchhe3ec/ffccc111acccccc231aa211aaa122fccff2212affff23ece/ffff1111afcccff21ccc213aaa2222ffff2222a22a223fff/fff11111afffff22ccccc33aaa22222ff21122a22a1133ff/11a11111a11fff1cccccc13aa3212122a12112a22a133311/1aa11a111111aa121ffff11333cc1112a11211a22a331311/aaa11aa11111aa1211ff313132cc1221a11111a11a331331/aa1111aa1111aa2133aa313312fhh111a11111a11a331331/1aa111aa1111aa213aa1331312177133a21111a113231331/11aa11aa1111aa113a1133112117777aa21211a133233331/111aa111a111aa13aaicccc12ff77777312221a33eeee131/g113aa311aa3aa3aa2ccchhcff77777132c21333cccccc11/fgg33aa31a13a33a33ccchhc77777771ccccc33ccccccc22/99ggf3aa31333313332fff2277777711ccchcc22fchhcf22/8999gf991313231333222222cc777333ffff2222ffffff12/88899f773333211333212222cccc33333ff2221122fff231/88888899g333fff113212ffffchc22133aa2222222bcccc3/78888888833gf7ff3133ff7ffff222213aa22c2222cccccc/788888888gg97777f33377777ff222221aaccccc22cccccc/777778888gg977777f3377777772cccc11achhccc2cchcff/779798888797777777ff7777cc7ccchhc12ffff222fffff1/777978787979777777f77777c77ccchhc222ff22222ff211/788877799779777777777777ff7fffff2222bb222222b221",
+   "rows": "55ddd5554454445554444555554445544444455eee444/55ddd455555444554444454444444455445555eee4544/55ddd45555544455444454444444444455454eeee4454/55dddddddd54455444445444444444444454eeeeee454/55dddddddddd555544454444444444444445eeeeee544/55dddbb9ddddddd544454444444444444544555ee4544/12dddbb992292dddddd5444445544444445445e545544/12ddd3399129922dddddd4444444444455555ee455444/12ddd333b319922991dddddddd4444444444ee4444544/12ddd333331299299922999dddddddd44554454444444/1dddd333331291129922999dddddddddd555455444444/9bddd33bbb3221122222299111ddd1dddd55554544444/ab9ab999cccdcc1111122331229999113333ff21ff111/a9bab99ccccdccc22332231222999911333fff21fff11/ddcddcddccddcccddd221312222992211fffff1ffffff/33ccdddccddccccddccc112222222211fffffffffffff/333ccdcccddcccddccccd12222222211fffffffffffff/333ccddccddcccdccccddc22222222111fffff1ffffff/633cccddccccccdcccddccc322223c111113cc1122222/666cccddccccccdcccddcccd31223cc1133ccc1222222/666ccccddcccccccccddcccdc3111dcc13ccccc122772/886ccccddcccccccccccccddcc22ccccccccccc112772/888ccccddcccccccccccccddcc1cccccccccccc122777/688cccddcccccccddccccddcccdccccccccccccc22777/688cccccccccccdd8cccddcccddcceeccceeeecc22777/668cccccccccccd88ccddccccddccccccceeeecccc777/668ccccccccccc888cdd6cccddccccccceeeeecccc776/6863cccccc3333888cc88ccccccccccceeeeeeeeee766/68631cccc333338683888cccccccccceeeeeeeeeee766/66631cccc33316663388833cc88ccceefeefffeff2776/66611cccc31116663388833388331cceeffffffff2777/66611cccc1116673138883338833133cefffffff22777/66611eee113167713388813388833833ceeeeeee22777/666113331136771338881311888833333322222227777/666113331117773338881316688661333322222227777/666113331117773338881136688661133122222227777",
    "pal": [
-    "#62b394",
-    "#499793",
-    "#78ce98",
-    "#9fae44",
-    "#859548",
-    "#bac745",
-    "#c4643c",
-    "#ad4a31",
-    "#d6814f",
-    "#2e6b55",
-    "#155351",
-    "#4e64d6",
-    "#004bd7",
-    "#7b80d3",
-    "#2b2d8a",
-    "#594a8c",
-    "#f2a92e",
-    "#f4f2e8"
+    "#2f5a2c",
+    "#044329",
+    "#4c702e",
+    "#8a88a6",
+    "#6b7296",
+    "#b7b43e",
+    "#96953d",
+    "#d7cf3f",
+    "#6f9a3a",
+    "#4f8335",
+    "#8db13f",
+    "#e5892c",
+    "#3e2c20",
+    "#f4e3b4",
+    "#d9362a"
    ]
   },
   "water_lilies": {
@@ -539,828 +525,828 @@
     "y": "約1831"
    }
   },
-  "starry_night": {
+  "almond_blossom": {
    "om": {
-    "n": "Halkan Urjii Qabeessa",
+    "n": "Daraaraa Aalmandii",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "af": {
-    "n": "Die sterrenag",
+    "n": "Amandelbloeisel",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "az": {
-    "n": "Ulduzlu gecə",
+    "n": "Badam çiçəkləri",
     "a": "Vinsent van Qoq",
-    "y": "1889"
+    "y": "1890"
    },
    "id": {
-    "n": "Malam Berbintang",
+    "n": "Bunga Almond",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "ms": {
-    "n": "Malam Berbintang",
+    "n": "Bunga Badam",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "bs": {
-    "n": "Zvjezdana noć",
+    "n": "Cvjetovi badema",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "ca": {
-    "n": "La nit estelada",
+    "n": "Branca d'ametller en flor",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "cs": {
-    "n": "Hvězdná noc",
+    "n": "Kvetoucí mandloň",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "da": {
-    "n": "Stjernenat",
+    "n": "Mandelblomst",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "de": {
-    "n": "Die Sternennacht",
+    "n": "Mandelblüte",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "et": {
-    "n": "Tähine öö",
+    "n": "Mandliõied",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "en": {
-    "n": "The Starry Night",
+    "n": "Almond Blossom",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "es": {
-    "n": "La noche estrellada",
+    "n": "Almendro en flor",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "eu": {
-    "n": "Gau izartsua",
+    "n": "Almendrondo loratua",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "fil": {
-    "n": "Ang Mabituing Gabi",
+    "n": "Bulaklak ng Almendras",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "fr": {
-    "n": "La Nuit étoilée",
+    "n": "Amandier en fleurs",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "gl": {
-    "n": "A noite estrelada",
+    "n": "Amendoeira en flor",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "ha": {
-    "n": "Daren Taurari",
+    "n": "Furen Almond",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "hr": {
-    "n": "Zvjezdana noć",
+    "n": "Cvjetovi badema",
     "a": "Vincent van Gogh",
-    "y": "1889."
+    "y": "1890."
    },
    "ig": {
-    "n": "Abalị Kpakpando",
+    "n": "Okooko Almọnd",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "zu": {
-    "n": "Ubusuku Obunezinkanyezi",
+    "n": "Izimbali Ze-alimondi",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "is": {
-    "n": "Stjörnunóttin",
+    "n": "Möndlublóm",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "it": {
-    "n": "Notte stellata",
+    "n": "Mandorlo in fiore",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "sw": {
-    "n": "Usiku wa Nyota",
+    "n": "Maua ya Mlozi",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "lv": {
-    "n": "Zvaigžņotā nakts",
+    "n": "Mandeļkoka ziedi",
     "a": "Vinsents van Gogs",
-    "y": "1889"
+    "y": "1890"
    },
    "lt": {
-    "n": "Žvaigždėta naktis",
+    "n": "Žydintis migdolas",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "hu": {
-    "n": "Csillagos éj",
+    "n": "Virágzó mandulaág",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "nl": {
-    "n": "De sterrennacht",
+    "n": "Amandelbloesem",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "nb": {
-    "n": "Stjernenatt",
+    "n": "Mandelblomster",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "uz": {
-    "n": "Yulduzli tun",
+    "n": "Gullagan bodom",
     "a": "Vinsent van Gog",
-    "y": "1889"
+    "y": "1890"
    },
    "pl": {
-    "n": "Gwiaździsta noc",
+    "n": "Kwitnący migdałowiec",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "pt": {
-    "n": "A Noite Estrelada",
+    "n": "Amendoeira em Flor",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "ro": {
-    "n": "Noapte înstelată",
+    "n": "Ramuri de migdal în floare",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "sq": {
-    "n": "Nata me yje",
+    "n": "Lule bajameje",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "sk": {
-    "n": "Hviezdna noc",
+    "n": "Kvitnúca mandľa",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "sl": {
-    "n": "Zvezdna noč",
+    "n": "Cvetoči mandljevec",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "so": {
-    "n": "Habeenka Xiddigaha leh",
+    "n": "Ubaxa Yicibta",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "fi": {
-    "n": "Tähtikirkas yö",
+    "n": "Mantelinkukat",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "sv": {
-    "n": "Stjärnenatten",
+    "n": "Mandelblom",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "vi": {
-    "n": "Đêm đầy sao",
+    "n": "Hoa hạnh nhân",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "tr": {
-    "n": "Yıldızlı Gece",
+    "n": "Badem Çiçekleri",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "tk": {
-    "n": "Ýyldyzly gije",
+    "n": "Gülleýän badam şahalary",
     "a": "Winsent wan Gog",
-    "y": "1889"
+    "y": "1890"
    },
    "yo": {
-    "n": "Alẹ́ Ìràwọ̀",
+    "n": "Ìtànná Álímọ́ńdì",
     "a": "Vincent van Gogh",
-    "y": "1889"
+    "y": "1890"
    },
    "el": {
-    "n": "Έναστρη νύχτα",
+    "n": "Άνθη αμυγδαλιάς",
     "a": "Βίνσεντ βαν Γκογκ",
-    "y": "1889"
+    "y": "1890"
    },
    "be": {
-    "n": "Зорная ноч",
+    "n": "Квітучы міндаль",
     "a": "Вінцэнт ван Гог",
-    "y": "1889"
+    "y": "1890"
    },
    "bg": {
-    "n": "Звездна нощ",
+    "n": "Бадемов цвят",
     "a": "Винсент ван Гог",
-    "y": "1889"
+    "y": "1890"
    },
    "ky": {
-    "n": "Жылдыздуу түн",
+    "n": "Гүлдөгөн бадам бутактары",
     "a": "Винсент ван Гог",
-    "y": "1889"
+    "y": "1890"
    },
    "kk": {
-    "n": "Жұлдызды түн",
+    "n": "Бадам гүлдері",
     "a": "Винсент ван Гог",
-    "y": "1889"
+    "y": "1890"
    },
    "mk": {
-    "n": "Ѕвездена ноќ",
+    "n": "Бадемов цвет",
     "a": "Винсент ван Гог",
-    "y": "1889"
+    "y": "1890"
    },
    "mn": {
-    "n": "Одтой шөнө",
+    "n": "Цэцэглэсэн бүйлс",
     "a": "Винсент ван Гог",
-    "y": "1889"
+    "y": "1890"
    },
    "sr": {
-    "n": "Звездана ноћ",
+    "n": "Бадемов цвет",
     "a": "Винсент ван Гог",
-    "y": "1889."
+    "y": "1890."
    },
    "tg": {
-    "n": "Шаби пурситора",
+    "n": "Шукуфаи бодом",
     "a": "Винсент ван Гог",
-    "y": "1889"
+    "y": "1890"
    },
    "uk": {
-    "n": "Зоряна ніч",
+    "n": "Квітучий мигдаль",
     "a": "Вінсент ван Гог",
-    "y": "1889"
+    "y": "1890"
    },
    "ka": {
-    "n": "ვარსკვლავიანი ღამე",
+    "n": "აყვავებული ნუში",
     "a": "ვინსენტ ვან გოგი",
-    "y": "1889"
+    "y": "1890"
    },
    "hy": {
-    "n": "Աստղալից գիշեր",
+    "n": "Ծաղկած նշենի",
     "a": "Վինսենթ վան Գոգ",
-    "y": "1889"
+    "y": "1890"
    },
    "he": {
-    "n": "ליל כוכבים",
+    "n": "פריחת השקד",
     "a": "וינסנט ואן גוך",
-    "y": "1889"
+    "y": "1890"
    },
    "ur": {
-    "n": "تاروں بھری رات",
+    "n": "بادام کے شگوفے",
     "a": "ونسنٹ وین گو",
-    "y": "1889"
+    "y": "1890"
    },
    "ar": {
-    "n": "ليلة النجوم",
+    "n": "أزهار اللوز",
     "a": "فنسنت فان غوخ",
-    "y": "1889"
+    "y": "1890"
    },
    "ps": {
-    "n": "ستوري شپه",
+    "n": "د بادامو ګلونه",
     "a": "وینسنټ وان ګوګ",
-    "y": "1889"
+    "y": "1890"
    },
    "fa": {
-    "n": "شب پرستاره",
+    "n": "شکوفه‌های بادام",
     "a": "وینسنت ون گوگ",
-    "y": "1889"
+    "y": "1890"
    },
    "am": {
-    "n": "በከዋክብት የተሞላው ሌሊት",
+    "n": "የለውዝ አበባ",
     "a": "ቪንሰንት ቫን ጎ",
-    "y": "1889"
+    "y": "1890"
    },
    "ne": {
-    "n": "तारामय रात",
+    "n": "बदामको फूल",
     "a": "भिन्सेन्ट भ्यान गग",
-    "y": "1889"
+    "y": "1890"
    },
    "mr": {
-    "n": "तारांकित रात्र",
+    "n": "बदामाचा मोहोर",
     "a": "व्हिन्सेंट व्हॅन गॉग",
-    "y": "1889"
+    "y": "1890"
    },
    "hi": {
-    "n": "तारों भरी रात",
+    "n": "बादाम के फूल",
     "a": "विन्सेंट वैन गॉग",
-    "y": "1889"
+    "y": "1890"
    },
    "as": {
-    "n": "তৰাভৰা ৰাতি",
+    "n": "বাদামৰ ফুল",
     "a": "ভিনচেণ্ট ভান গখ",
-    "y": "1889"
+    "y": "1890"
    },
    "bn": {
-    "n": "তারাভরা রাত",
+    "n": "কাঠবাদামের ফুল",
     "a": "ভিনসেন্ট ভ্যান গগ",
-    "y": "1889"
+    "y": "1890"
    },
    "pa": {
-    "n": "ਤਾਰਿਆਂ ਭਰੀ ਰਾਤ",
+    "n": "ਬਦਾਮ ਦੇ ਫੁੱਲ",
     "a": "ਵਿਨਸੈਂਟ ਵੈਨ ਗੌਗ",
-    "y": "1889"
+    "y": "1890"
    },
    "gu": {
-    "n": "તારાભરી રાત",
+    "n": "બદામનાં ફૂલ",
     "a": "વિન્સેન્ટ વાન ગો",
-    "y": "1889"
+    "y": "1890"
    },
    "or": {
-    "n": "ତାରାଭରା ରାତି",
+    "n": "ବାଦାମ ଫୁଲ",
     "a": "ଭିନ୍ସେଣ୍ଟ ଭାନ୍ ଗଗ୍",
-    "y": "1889"
+    "y": "1890"
    },
    "ta": {
-    "n": "விண்மீன்கள் நிறைந்த இரவு",
+    "n": "பாதாம் மலர்கள்",
     "a": "வின்சென்ட் வான் கோ",
-    "y": "1889"
+    "y": "1890"
    },
    "te": {
-    "n": "నక్షత్రాల రాత్రి",
+    "n": "బాదం పూత",
     "a": "విన్సెంట్ వాన్ గోహ్",
-    "y": "1889"
+    "y": "1890"
    },
    "kn": {
-    "n": "ತಾರಾಮಯ ರಾತ್ರಿ",
+    "n": "ಬಾದಾಮಿ ಹೂವು",
     "a": "ವಿನ್ಸೆಂಟ್ ವ್ಯಾನ್ ಗಾಗ್",
-    "y": "1889"
+    "y": "1890"
    },
    "ml": {
-    "n": "നക്ഷത്രരാത്രി",
+    "n": "ബദാം പൂക്കൾ",
     "a": "വിൻസെന്റ് വാൻ ഗോഗ്",
-    "y": "1889"
+    "y": "1890"
    },
    "si": {
-    "n": "තරු පිරි රාත්‍රිය",
+    "n": "ආමන්ඩ් මල්",
     "a": "වින්සන්ට් වැන් ගෝ",
-    "y": "1889"
+    "y": "1890"
    },
    "th": {
-    "n": "ราตรีประดับดาว",
+    "n": "ดอกอัลมอนด์บาน",
     "a": "วินเซนต์ แวน โก๊ะ",
-    "y": "1889"
+    "y": "1890"
    },
    "lo": {
-    "n": "ຄ່ຳຄືນແຫ່ງດວງດາວ",
+    "n": "ດອກອາມອນບານ",
     "a": "ວິນເຊັນ ແວນ ໂກະ",
-    "y": "1889"
+    "y": "1890"
    },
    "my": {
-    "n": "ကြယ်စုံသော ည",
+    "n": "ဗာဒံပွင့်များ",
     "a": "ဗင်းဆင့် ဗန်ဂိုး",
-    "y": "1889"
+    "y": "1890"
    },
    "km": {
-    "n": "រាត្រីពោរពេញដោយផ្កាយ",
+    "n": "ផ្កាអាល់ម៉ុន",
     "a": "វ៉ាំងសង់ វ៉ាន់ហ្គោក",
-    "y": "1889"
+    "y": "1890"
    },
    "ko": {
-    "n": "별이 빛나는 밤",
+    "n": "꽃 피는 아몬드 나무",
     "a": "빈센트 반 고흐",
-    "y": "1889"
+    "y": "1890"
    },
    "ja": {
-    "n": "星月夜",
+    "n": "アーモンドの花",
     "a": "フィンセント・ファン・ゴッホ",
-    "y": "1889"
+    "y": "1890"
    },
    "zh-CN": {
-    "n": "星月夜",
+    "n": "盛开的杏花",
     "a": "文森特·梵高",
-    "y": "1889年"
+    "y": "1890年"
    },
    "zh-TW": {
-    "n": "星夜",
+    "n": "盛開的杏花",
     "a": "文森·梵谷",
-    "y": "1889"
+    "y": "1890"
    }
   },
-  "irises": {
+  "rousseau_tiger": {
    "om": {
-    "n": "Abaaboo Irisii",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Rifate!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "af": {
-    "n": "Irisse",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Verras!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "az": {
-    "n": "Süsənlər",
-    "a": "Vinsent van Qoq",
-    "y": "1889"
+    "n": "Tropik fırtınada pələng",
+    "a": "Anri Russo",
+    "y": "1891"
    },
    "id": {
-    "n": "Bunga Iris",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Terkejut!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "ms": {
-    "n": "Bunga Iris",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Terkejut!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "bs": {
-    "n": "Perunike",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Iznenađen!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "ca": {
-    "n": "Lliris",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Sorprès!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "cs": {
-    "n": "Kosatce",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Překvapen!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "da": {
-    "n": "Iris",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Overrasket!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "de": {
-    "n": "Schwertlilien",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Überrascht!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "et": {
-    "n": "Iirised",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Tiiger troopilises tormis",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "en": {
-    "n": "Irises",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Surprised!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "es": {
-    "n": "Lirios",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "¡Sorprendido!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "eu": {
-    "n": "Lirioak",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Ezustean!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "fil": {
-    "n": "Mga Iris",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Nagulat!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "fr": {
-    "n": "Les Iris",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Surpris !",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "gl": {
-    "n": "Lirios",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Sorprendido!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "ha": {
-    "n": "Furannin Iris",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Abin Mamaki!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "hr": {
-    "n": "Perunike",
-    "a": "Vincent van Gogh",
-    "y": "1889."
+    "n": "Iznenađenje!",
+    "a": "Henri Rousseau",
+    "y": "1891."
    },
    "ig": {
-    "n": "Okooko Iris",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "O Juru Ya Anya!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "zu": {
-    "n": "Ama-iris",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Isimanga!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "is": {
-    "n": "Sverðliljur",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Óvænt!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "it": {
-    "n": "Iris",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Sorpresa!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "sw": {
-    "n": "Irisi",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Ameshtuka!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "lv": {
-    "n": "Īrisi",
-    "a": "Vinsents van Gogs",
-    "y": "1889"
+    "n": "Tīģeris tropu vētrā",
+    "a": "Anrī Ruso",
+    "y": "1891"
    },
    "lt": {
-    "n": "Irisai",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Tigras tropinėje audroje",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "hu": {
-    "n": "Íriszek",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Meglepetés!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "nl": {
-    "n": "Irissen",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Verrast!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "nb": {
-    "n": "Iriser",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Overrasket!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "uz": {
-    "n": "Gulsafsarlar",
-    "a": "Vinsent van Gog",
-    "y": "1889"
+    "n": "Kutilmaganda!",
+    "a": "Anri Russo",
+    "y": "1891"
    },
    "pl": {
-    "n": "Irysy",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Zaskoczony!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "pt": {
-    "n": "Os Lírios",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Surpreendido!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "ro": {
-    "n": "Irișii",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Surprins!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "sq": {
-    "n": "Shpatoret",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "I befasuar!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "sk": {
-    "n": "Kosatce",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Prekvapený!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "sl": {
-    "n": "Perunike",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Tiger v tropski nevihti",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "so": {
-    "n": "Ubaxyada Iris",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "La yaabay!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "fi": {
-    "n": "Kurjenmiekat",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Yllätetty!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "sv": {
-    "n": "Irisar",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Överraskad!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "vi": {
-    "n": "Hoa diên vĩ",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Hổ trong bão nhiệt đới",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "tr": {
-    "n": "Süsenler",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Tropik Fırtınada Kaplan",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "tk": {
-    "n": "Irisler",
-    "a": "Winsent wan Gog",
-    "y": "1889"
+    "n": "Tupandaky ýolbars",
+    "a": "Anri Russo",
+    "y": "1891"
    },
    "yo": {
-    "n": "Òdòdó Iris",
-    "a": "Vincent van Gogh",
-    "y": "1889"
+    "n": "Ìyàlẹ́nu!",
+    "a": "Henri Rousseau",
+    "y": "1891"
    },
    "el": {
-    "n": "Ίριδες",
-    "a": "Βίνσεντ βαν Γκογκ",
-    "y": "1889"
+    "n": "Έκπληξη!",
+    "a": "Ανρί Ρουσό",
+    "y": "1891"
    },
    "be": {
-    "n": "Ірысы",
-    "a": "Вінцэнт ван Гог",
-    "y": "1889"
+    "n": "Тыгр у трапічнай буры",
+    "a": "Анры Русо",
+    "y": "1891"
    },
    "bg": {
-    "n": "Ириси",
-    "a": "Винсент ван Гог",
-    "y": "1889"
+    "n": "Изненада!",
+    "a": "Анри Русо",
+    "y": "1891"
    },
    "ky": {
-    "n": "Иристер",
-    "a": "Винсент ван Гог",
-    "y": "1889"
+    "n": "Капыстан!",
+    "a": "Анри Руссо",
+    "y": "1891"
    },
    "kk": {
-    "n": "Құртқашаштар",
-    "a": "Винсент ван Гог",
-    "y": "1889"
+    "n": "Күтпеген жерден!",
+    "a": "Анри Руссо",
+    "y": "1891"
    },
    "mk": {
-    "n": "Перуники",
-    "a": "Винсент ван Гог",
-    "y": "1889"
+    "n": "Изненаден!",
+    "a": "Анри Русо",
+    "y": "1891"
    },
    "mn": {
-    "n": "Цахилдаг",
-    "a": "Винсент ван Гог",
-    "y": "1889"
+    "n": "Гэнэт!",
+    "a": "Анри Руссо",
+    "y": "1891"
    },
    "sr": {
-    "n": "Перунике",
-    "a": "Винсент ван Гог",
-    "y": "1889."
+    "n": "Изненађење!",
+    "a": "Анри Русо",
+    "y": "1891."
    },
    "tg": {
-    "n": "Савсанҳо",
-    "a": "Винсент ван Гог",
-    "y": "1889"
+    "n": "Ногаҳон!",
+    "a": "Анри Руссо",
+    "y": "1891"
    },
    "uk": {
-    "n": "Іриси",
-    "a": "Вінсент ван Гог",
-    "y": "1889"
+    "n": "Тигр у тропічній бурі",
+    "a": "Анрі Руссо",
+    "y": "1891"
    },
    "ka": {
-    "n": "ზამბახები",
-    "a": "ვინსენტ ვან გოგი",
-    "y": "1889"
+    "n": "გაკვირვებული!",
+    "a": "ანრი რუსო",
+    "y": "1891"
    },
    "hy": {
-    "n": "Հիրիկներ",
-    "a": "Վինսենթ վան Գոգ",
-    "y": "1889"
+    "n": "Անակնկալ!",
+    "a": "Անրի Ռուսո",
+    "y": "1891"
    },
    "he": {
-    "n": "אירוסים",
-    "a": "וינסנט ואן גוך",
-    "y": "1889"
+    "n": "מופתע!",
+    "a": "אנרי רוסו",
+    "y": "1891"
    },
    "ur": {
-    "n": "آئرس کے پھول",
-    "a": "ونسنٹ وین گو",
-    "y": "1889"
+    "n": "حیران!",
+    "a": "آنری روسو",
+    "y": "1891"
    },
    "ar": {
-    "n": "زهور السوسن",
-    "a": "فنسنت فان غوخ",
-    "y": "1889"
+    "n": "مفاجأة!",
+    "a": "هنري روسو",
+    "y": "1891"
    },
    "ps": {
-    "n": "زنبقونه",
-    "a": "وینسنټ وان ګوګ",
-    "y": "1889"
+    "n": "غافلګیر!",
+    "a": "هانري روسو",
+    "y": "1891"
    },
    "fa": {
-    "n": "زنبق‌ها",
-    "a": "وینسنت ون گوگ",
-    "y": "1889"
+    "n": "غافلگیر!",
+    "a": "هانری روسو",
+    "y": "1891"
    },
    "am": {
-    "n": "አይሪስ አበቦች",
-    "a": "ቪንሰንት ቫን ጎ",
-    "y": "1889"
+    "n": "ድንገተኛ!",
+    "a": "አንሪ ሩሶ",
+    "y": "1891"
    },
    "ne": {
-    "n": "आइरिसका फूल",
-    "a": "भिन्सेन्ट भ्यान गग",
-    "y": "1889"
+    "n": "चकित!",
+    "a": "अन्री रुसो",
+    "y": "1891"
    },
    "mr": {
-    "n": "आयरिस फुले",
-    "a": "व्हिन्सेंट व्हॅन गॉग",
-    "y": "1889"
+    "n": "चकित!",
+    "a": "हेन्री रूसो",
+    "y": "1891"
    },
    "hi": {
-    "n": "आइरिस",
-    "a": "विन्सेंट वैन गॉग",
-    "y": "1889"
+    "n": "हैरान!",
+    "a": "हेनरी रूसो",
+    "y": "1891"
    },
    "as": {
-    "n": "আইৰিছ",
-    "a": "ভিনচেণ্ট ভান গখ",
-    "y": "1889"
+    "n": "আচৰিত!",
+    "a": "অঁৰি ৰুছো",
+    "y": "1891"
    },
    "bn": {
-    "n": "আইরিস",
-    "a": "ভিনসেন্ট ভ্যান গগ",
-    "y": "1889"
+    "n": "বিস্মিত!",
+    "a": "অঁরি রুসো",
+    "y": "1891"
    },
    "pa": {
-    "n": "ਸੋਸਨ ਦੇ ਫੁੱਲ",
-    "a": "ਵਿਨਸੈਂਟ ਵੈਨ ਗੌਗ",
-    "y": "1889"
+    "n": "ਹੈਰਾਨ!",
+    "a": "ਆਨਰੀ ਰੂਸੋ",
+    "y": "1891"
    },
    "gu": {
-    "n": "આઇરિસનાં ફૂલ",
-    "a": "વિન્સેન્ટ વાન ગો",
-    "y": "1889"
+    "n": "ચોંકી ગયો!",
+    "a": "આંરી રુસો",
+    "y": "1891"
    },
    "or": {
-    "n": "ଆଇରିସ୍",
-    "a": "ଭିନ୍ସେଣ୍ଟ ଭାନ୍ ଗଗ୍",
-    "y": "1889"
+    "n": "ଆଶ୍ଚର୍ଯ୍ୟ!",
+    "a": "ଅଁରି ରୁସୋ",
+    "y": "1891"
    },
    "ta": {
-    "n": "ஐரிஸ் மலர்கள்",
-    "a": "வின்சென்ட் வான் கோ",
-    "y": "1889"
+    "n": "ஆச்சரியம்!",
+    "a": "ஹென்றி ரூசோ",
+    "y": "1891"
    },
    "te": {
-    "n": "ఐరిస్ పూలు",
-    "a": "విన్సెంట్ వాన్ గోహ్",
-    "y": "1889"
+    "n": "ఆశ్చర్యం!",
+    "a": "ఆన్రీ రూసో",
+    "y": "1891"
    },
    "kn": {
-    "n": "ಐರಿಸ್ ಹೂಗಳು",
-    "a": "ವಿನ್ಸೆಂಟ್ ವ್ಯಾನ್ ಗಾಗ್",
-    "y": "1889"
+    "n": "ಅಚ್ಚರಿ!",
+    "a": "ಹೆನ್ರಿ ರುಸೋ",
+    "y": "1891"
    },
    "ml": {
-    "n": "ഐറിസുകൾ",
-    "a": "വിൻസെന്റ് വാൻ ഗോഗ്",
-    "y": "1889"
+    "n": "അപ്രതീക്ഷിതം!",
+    "a": "ഹെൻറി റൂസോ",
+    "y": "1891"
    },
    "si": {
-    "n": "අයිරිස් මල්",
-    "a": "වින්සන්ට් වැන් ගෝ",
-    "y": "1889"
+    "n": "පුදුමයි!",
+    "a": "ඔන්‍රි රූසෝ",
+    "y": "1891"
    },
    "th": {
-    "n": "ดอกไอริส",
-    "a": "วินเซนต์ แวน โก๊ะ",
-    "y": "1889"
+    "n": "ประหลาดใจ!",
+    "a": "อ็องรี รูโซ",
+    "y": "1891"
    },
    "lo": {
-    "n": "ດອກໄອຣິສ",
-    "a": "ວິນເຊັນ ແວນ ໂກະ",
-    "y": "1889"
+    "n": "ຕົກໃຈ!",
+    "a": "ອົງຣີ ຣູໂຊ",
+    "y": "1891"
    },
    "my": {
-    "n": "အိုင်းရစ်ပန်းများ",
-    "a": "ဗင်းဆင့် ဗန်ဂိုး",
-    "y": "1889"
+    "n": "အံ့အားသင့်ခြင်း!",
+    "a": "ဟင်နရီ ရူဆို",
+    "y": "1891"
    },
    "km": {
-    "n": "ផ្កាអាយរីស",
-    "a": "វ៉ាំងសង់ វ៉ាន់ហ្គោក",
-    "y": "1889"
+    "n": "ភ្ញាក់ផ្អើល!",
+    "a": "អង់រី រូសូ",
+    "y": "1891"
    },
    "ko": {
-    "n": "붓꽃",
-    "a": "빈센트 반 고흐",
-    "y": "1889"
+    "n": "열대 폭풍 속의 호랑이",
+    "a": "앙리 루소",
+    "y": "1891"
    },
    "ja": {
-    "n": "アイリス",
-    "a": "フィンセント・ファン・ゴッホ",
-    "y": "1889"
+    "n": "熱帯嵐のなかのトラ",
+    "a": "アンリ・ルソー",
+    "y": "1891"
    },
    "zh-CN": {
-    "n": "鸢尾花",
-    "a": "文森特·梵高",
-    "y": "1889年"
+    "n": "热带风暴中的老虎",
+    "a": "亨利·卢梭",
+    "y": "1891年"
    },
    "zh-TW": {
-    "n": "鳶尾花",
-    "a": "文森·梵谷",
-    "y": "1889"
+    "n": "熱帶風暴中的老虎",
+    "a": "亨利·盧梭",
+    "y": "1891"
    }
   },
   "water_lilies": {
@@ -2275,11 +2261,19 @@
    "from": "2026-12-01",
    "to": "2027-02-20",
    "on": true
+  },
+  "update": {
+   "from": "2026-12-29",
+   "to": "2027-01-26",
+   "kind": "update",
+   "ver": "5.0.1",
+   "youtube": "2zwjL1G_En0",
+   "short": "AyrLcj6TjM8"
   }
  },
  "S": {
   "om": {
-   "tagline": "SUURAA KUUBII KUUBIIN MUL'ISI",
+   "tagline": "Suuraa kuubii kuubiin mul'isi",
    "lead": "Tapha qalbii tasgabbaa'aa jaallattoota aartiitiif. Kuubiiwwan dachaa dachaadhaan guuti, fakkiiwwan beekamoon, ajaa'ibni addunyaa fi qabeenyi piksalii xixiqqoon lubbuu horatu. Suuraan hundi ibsa muuziyeemii fi seenaa dhugaa tokkoon xumurama.",
    "play": "Brawuzarii keessatti taphadhu",
    "soon": "Dhiyootti ni dhufa",
@@ -2296,8 +2290,8 @@
     "other": "afaan {n}"
    },
    "free": "Bilisa",
-   "layer": "DACHAA {a} / {b}",
-   "revealed": "SUURAAN MUL'ATE",
+   "layer": "Dachaa {a} / {b}",
+   "revealed": "Suuraan mul'ate",
    "about": "Lewydo istuudiyoo taphaa walabaa nama lamaa, Yukireen irraa ti. Vlad koodii barreessa, Lilya dizaayinii hojjetti. Waliin taphoota nuti taphachuu jaallannu hojjenna.",
    "thanks": "Taphachuu keetiif galatoomi!",
    "site": "Weebsaayitii keenya",
@@ -2314,10 +2308,12 @@
     "other": "Guyyaa {n} hafe"
    },
    "ev_christmas": "Kirismaasii muuziyeemii keessatti!",
-   "evText_christmas": "Hanga Guraandhala 20 qorri ismiriinii hunda irratti bu'a, sadarkaan Kiristimaasii immoo suuraalee gannaa 22 fi kanvaasii guguddoo 6 qaba, mana qorii irraa hanga “Magpie” kan Monet. Reekordiin gannaa jaha shelfii muuziqaa irratti ni taphata.\n\n🎁 HAARAA: KUUBII KENNAA\nKuubii kennaa sadii si eeggataa jiru: tokko sa'aatii 4 hunda, tokko guyyaa guyyaan fi qabeenya hin argamne torban torbaan, maallaqa, furtuu, kuubii sakkattaa, reekordii fi uffata haaraa Pix tiif: Falfalaa, Astiroonaatii, Saamicha galaanaa, Zanbaabaa fi Santa. Guddinni kee duumessa keessatti kuufama."
+   "evText_christmas": "Hanga Guraandhala 20 qorri ismiriinii hunda irratti bu'a, sadarkaan Kiristimaasii immoo suuraalee gannaa 22 fi kanvaasii guguddoo 6 qaba, mana qorii irraa hanga “Magpie” kan Monet. Reekordiin gannaa jaha shelfii muuziqaa irratti ni taphata.",
+   "ev_update": "Bifa haaraa: kuubonni fakkii bishaanii ta'u",
+   "evText_update": "CubePix amma guutummaatti jijjiirameera. Muuziyeemiin piikselii dukkanaa'aa ture amma ifaa fi 3D ta'eera, uffata ayyaana bonaatiin."
   },
   "af": {
-   "tagline": "ONTHUL DIE PRENT KUBUS VIR KUBUS",
+   "tagline": "Onthul die prent kubus vir kubus",
    "lead": "’n Kalm raaisel vir kunsliefhebbers. Vul die kubusse laag vir laag, en beroemde skilderye, wêreldwonders en klein pikselskatte kom lewendig. Elke prent eindig met ’n museumbordjie en ’n ware storie.",
    "play": "Speel in die blaaier",
    "soon": "Binnekort op",
@@ -2334,8 +2330,8 @@
     "other": "{n} tale"
    },
    "free": "Gratis",
-   "layer": "LAAG {a} / {b}",
-   "revealed": "PRENT ONTHUL",
+   "layer": "Laag {a} / {b}",
+   "revealed": "Prent onthul",
    "about": "Lewydo is ’n indie-speletjiesateljee van twee mense uit Oekraïne. Vlad kodeer, Lilya ontwerp. Saam maak ons die speletjies wat ons self graag speel.",
    "thanks": "Dankie dat jy speel!",
    "site": "Ons webwerf",
@@ -2352,10 +2348,12 @@
     "other": "Nog {n} dae"
    },
    "ev_christmas": "Kersfees in die museum!",
-   "evText_christmas": "Tot 20 Februarie sneeu dit op elke skerm, en die Kersfeesverdieping bevat 22 winterprentjies en 6 reuse-doeke, van ’n besneeude hut tot Monet se “Die ekster”. Ses winterplate speel op die musiekrak.\n\n🎁 NUUT: GESKENKKUBUSSE\nDrie geskenkkubusse wag vir jou: een elke 4 uur, een elke dag en ’n skaars skat elke week, met munte, sleutels, kubusskins, plate en kostuums vir Pix: Towenaar, Ruimtevaarder, Seerower, Bytjie en Kersvader. Jou vordering word in die wolk gestoor."
+   "evText_christmas": "Tot 20 Februarie sneeu dit op elke skerm, en die Kersfeesverdieping bevat 22 winterprentjies en 6 reuse-doeke, van ’n besneeude hut tot Monet se “Die ekster”. Ses winterplate speel op die musiekrak.",
+   "ev_update": "Vars voorkoms: kubusse word waterverfkuns",
+   "evText_update": "CubePix lyk heeltemal anders. Die donker pixelmuseum het ’n helder 3D-museum geword, versier vir die winterfeeste."
   },
   "az": {
-   "tagline": "ŞƏKLİ KUB-KUB AÇ",
+   "tagline": "Şəkli kub-kub aç",
    "lead": "İncəsənəti sevənlər üçün sakit tapmaca. Kubları qat-qat doldur — məşhur tablolar, dünya möcüzələri və kiçik piksel xəzinələr canlansın. Hər şəkil muzey etiketi və real hekayə ilə bitir.",
    "play": "Brauzerdə oyna",
    "soon": "Tezliklə:",
@@ -2372,8 +2370,8 @@
     "other": "{n} dil"
    },
    "free": "Pulsuz",
-   "layer": "QAT {a} / {b}",
-   "revealed": "ŞƏKİL AÇILDI",
+   "layer": "Qat {a} / {b}",
+   "revealed": "Şəkil açıldı",
    "about": "Lewydo — Ukraynadan iki nəfərlik müstəqil oyun studiyasıdır. Vlad kod yazır, Lilya dizayn edir. Birlikdə özümüzün oynamağı sevdiyimiz oyunları yaradırıq.",
    "thanks": "Oynadığın üçün sağ ol!",
    "site": "Saytımız",
@@ -2390,10 +2388,12 @@
     "other": "{n} gün qalıb"
    },
    "ev_christmas": "Muzeydə Milad!",
-   "evText_christmas": "Fevralın 20-dək hər ekranda qar yağır, Milad mərtəbəsində isə 22 qış şəkli və 6 nəhəng kətan var, qarlı daxmadan Monenin “Sağsağan” əsərinədək. Musiqi rəfində altı qış plastinkası səslənir.\n\n🎁 YENİ: HƏDİYYƏ KUBLARI\nSəni üç hədiyyə kubu gözləyir: biri hər 4 saatdan bir, biri hər gün, nadir xəzinə isə hər həftə, içində sikkələr, açarlar, kub skinləri, plastinkalar və Pix üçün kostyumlar: Sehrbaz, Astronavt, Pirat, Arıcıq və Şaxta baba. İrəliləyişin buludda saxlanılır."
+   "evText_christmas": "Fevralın 20-dək hər ekranda qar yağır, Milad mərtəbəsində isə 22 qış şəkli və 6 nəhəng kətan var, qarlı daxmadan Monenin “Sağsağan” əsərinədək. Musiqi rəfində altı qış plastinkası səslənir.",
+   "ev_update": "Yenilənmiş görünüş: kublar akvarelə çevrilir",
+   "evText_update": "CubePix görünüşünü tamamilə dəyişib. Qaranlıq piksel muzeyi indi qış bayramlarına bəzənmiş işıqlı 3D muzeydir."
   },
   "id": {
-   "tagline": "UNGKAP GAMBAR KUBUS DEMI KUBUS",
+   "tagline": "Ungkap gambar kubus demi kubus",
    "lead": "Puzzle santai untuk pencinta seni. Isi kubus lapis demi lapis, dan lukisan terkenal, keajaiban dunia, serta harta karun pixel kecil pun hidup. Setiap gambar diakhiri label museum dan kisah nyata.",
    "play": "Main di browser",
    "soon": "Segera hadir di",
@@ -2407,8 +2407,8 @@
     "other": "{n} bahasa"
    },
    "free": "Gratis",
-   "layer": "LAPIS {a} / {b}",
-   "revealed": "GAMBAR TERUNGKAP",
+   "layer": "Lapis {a} / {b}",
+   "revealed": "Gambar terungkap",
    "about": "Lewydo adalah studio game indie dua orang dari Ukraina. Vlad menulis kode, Lilya mendesain. Bersama, kami membuat game yang kami sendiri suka mainkan.",
    "thanks": "Terima kasih sudah bermain!",
    "site": "Situs kami",
@@ -2424,10 +2424,12 @@
     "other": "{n} hari lagi"
    },
    "ev_christmas": "Natal di museum!",
-   "evText_christmas": "Hingga 20 Februari, salju turun di setiap layar, dan lantai Natal menyimpan 22 gambar musim dingin serta 6 kanvas raksasa, dari pondok bersalju sampai “Burung magpie” karya Monet. Enam piringan hitam musim dingin diputar di rak musik.\n\n🎁 BARU: KUBUS HADIAH\nTiga kubus hadiah menantimu: satu setiap 4 jam, satu setiap hari, dan harta langka setiap minggu, berisi koin, kunci, skin kubus, piringan hitam, dan kostum untuk Pix: Penyihir, Astronaut, Bajak laut, Lebah mungil, dan Sinterklas. Progresmu disimpan di cloud."
+   "evText_christmas": "Hingga 20 Februari, salju turun di setiap layar, dan lantai Natal menyimpan 22 gambar musim dingin serta 6 kanvas raksasa, dari pondok bersalju sampai “Burung magpie” karya Monet. Enam piringan hitam musim dingin diputar di rak musik.",
+   "ev_update": "Tampilan segar: kubus jadi lukisan cat air",
+   "evText_update": "CubePix kini berubah total. Museum piksel yang gelap sekarang jadi museum 3D yang cerah, berhias untuk liburan musim dingin."
   },
   "ms": {
-   "tagline": "DEDAHKAN GAMBAR KIUB DEMI KIUB",
+   "tagline": "Dedahkan gambar kiub demi kiub",
    "lead": "Teka-teki yang tenang untuk pencinta seni. Isi kiub lapisan demi lapisan, dan lukisan terkenal, keajaiban dunia serta khazanah piksel kecil akan menjadi hidup. Setiap gambar diakhiri dengan label muzium dan kisah benar.",
    "play": "Main dalam pelayar",
    "soon": "Akan datang di",
@@ -2441,8 +2443,8 @@
     "other": "{n} bahasa"
    },
    "free": "Percuma",
-   "layer": "LAPISAN {a} / {b}",
-   "revealed": "GAMBAR TERDEDAH",
+   "layer": "Lapisan {a} / {b}",
+   "revealed": "Gambar terdedah",
    "about": "Lewydo ialah studio permainan indie dua orang dari Ukraine. Vlad menulis kod, Lilya mereka bentuk. Bersama-sama, kami mencipta permainan yang kami sendiri suka mainkan.",
    "thanks": "Terima kasih kerana bermain!",
    "site": "Laman web kami",
@@ -2458,10 +2460,12 @@
     "other": "tinggal {n} hari"
    },
    "ev_christmas": "Krismas di muzium!",
-   "evText_christmas": "Sehingga 20 Februari, salji turun pada setiap skrin, dan tingkat Krismas menempatkan 22 gambar musim sejuk serta 6 kanvas gergasi, dari pondok bersalji hingga “Burung murai” karya Monet. Enam piring hitam musim sejuk dimainkan di rak muzik.\n\n🎁 BARU: KIUB HADIAH\nTiga kiub hadiah menanti anda: satu setiap 4 jam, satu setiap hari dan harta karun jarang setiap minggu, dengan syiling, kunci, skin kiub, piring hitam dan kostum untuk Pix: Ahli sihir, Angkasawan, Lanun, Lebah comel dan Santa. Kemajuan anda disimpan dalam awan."
+   "evText_christmas": "Sehingga 20 Februari, salji turun pada setiap skrin, dan tingkat Krismas menempatkan 22 gambar musim sejuk serta 6 kanvas gergasi, dari pondok bersalji hingga “Burung murai” karya Monet. Enam piring hitam musim sejuk dimainkan di rak muzik.",
+   "ev_update": "Rupa baharu: kiub jadi lukisan cat air",
+   "evText_update": "CubePix kini tampil dengan rupa serba baharu. Muzium piksel yang gelap kini muzium 3D yang cerah, berhias untuk cuti musim sejuk."
   },
   "bs": {
-   "tagline": "OTKRIJ SLIKU KOCKU PO KOCKU",
+   "tagline": "Otkrij sliku kocku po kocku",
    "lead": "Mirna zagonetka za ljubitelje umjetnosti. Popunjavaj kocke sloj po sloj i oživi čuvene slike, svjetska čuda i mala piksel-blaga. Svaka slika završava muzejskim natpisom i istinitom pričom.",
    "play": "Igraj u pregledniku",
    "soon": "Uskoro na",
@@ -2481,8 +2485,8 @@
     "other": "{n} jezika"
    },
    "free": "Besplatno",
-   "layer": "SLOJ {a} / {b}",
-   "revealed": "SLIKA JE OTKRIVENA",
+   "layer": "Sloj {a} / {b}",
+   "revealed": "Slika je otkrivena",
    "about": "Lewydo je indie studio od dvoje ljudi iz Ukrajine. Vlad programira, Lilya dizajnira. Zajedno pravimo igre koje i sami volimo igrati.",
    "thanks": "Hvala što igraš!",
    "site": "Naša stranica",
@@ -2500,10 +2504,12 @@
     "other": "Još {n} dana"
    },
    "ev_christmas": "Božić u muzeju!",
-   "evText_christmas": "Do 20. februara snijeg pada na svakom ekranu, a Božićni sprat čuva 22 zimske slike i 6 ogromnih platna, od zasnježene kolibe do Monetove «Svrake». Šest zimskih ploča svira na polici s muzikom.\n\n🎁 NOVO: POKLON-KOCKE\nČekaju te tri poklon-kocke: jedna svaka 4 sata, jedna svaki dan i rijetko blago svake sedmice, s novčićima, ključevima, skinovima za kocke, pločama i novim kostimima za Pix: Čarobnjak, Astronaut, Gusar, Pčelica i Djed Božićnjak. Tvoj napredak je spremljen u oblaku."
+   "evText_christmas": "Do 20. februara snijeg pada na svakom ekranu, a Božićni sprat čuva 22 zimske slike i 6 ogromnih platna, od zasnježene kolibe do Monetove «Svrake». Šest zimskih ploča svira na polici s muzikom.",
+   "ev_update": "Kockice postaju akvareli, muzej je svijetao",
+   "evText_update": "CubePix sada izgleda potpuno drugačije. Tamni pikselni muzej postao je svijetao i trodimenzionalan, u zimskom prazničnom ruhu."
   },
   "ca": {
-   "tagline": "DESCOBREIX LA IMATGE CUB A CUB",
+   "tagline": "Descobreix la imatge cub a cub",
    "lead": "Un trencaclosques tranquil per als amants de l'art. Omple els cubs capa a capa i cobraran vida quadres famosos, meravelles del món i petits tresors de píxels. Cada imatge acaba amb una cartel·la de museu i una història real.",
    "play": "Juga al navegador",
    "soon": "Aviat a",
@@ -2523,8 +2529,8 @@
     "other": "{n} idiomes"
    },
    "free": "Gratis",
-   "layer": "CAPA {a} / {b}",
-   "revealed": "IMATGE DESCOBERTA",
+   "layer": "Capa {a} / {b}",
+   "revealed": "Imatge descoberta",
    "about": "Lewydo és un estudi indie de dues persones d'Ucraïna. En Vlad programa, la Lilya dissenya. Junts fem els jocs als quals ens encanta jugar.",
    "thanks": "Gràcies per jugar!",
    "site": "El nostre web",
@@ -2542,10 +2548,12 @@
     "other": "Queden {n} dies"
    },
    "ev_christmas": "Nadal al museu!",
-   "evText_christmas": "Fins al 20 de febrer neva a totes les pantalles, i la planta de Nadal reuneix 22 quadres d’hivern i 6 llenços gegants, des d’una cabana nevada fins a «La garsa» de Monet. Sis discos d’hivern sonen al prestatge de música.\n\n🎁 NOVETAT: CUBS DE REGAL\nEt esperen tres cubs de regal: un cada 4 hores, un cada dia i un tresor rar cada setmana, amb monedes, claus, skins de cubs, discos i disfresses per a Pix: Mag, Astronauta, Pirata, Abelleta i Pare Noel. El teu progrés es desa al núvol."
+   "evText_christmas": "Fins al 20 de febrer neva a totes les pantalles, i la planta de Nadal reuneix 22 quadres d’hivern i 6 llenços gegants, des d’una cabana nevada fins a «La garsa» de Monet. Sis discos d’hivern sonen al prestatge de música.",
+   "ev_update": "Canvi d’imatge: els cubs es fan aquarel·les",
+   "evText_update": "CubePix ha canviat d’imatge del tot. El fosc museu de píxels ara és un museu 3D lluminós, guarnit per a les festes d’hivern."
   },
   "cs": {
-   "tagline": "ODHAL OBRAZ KOSTKU PO KOSTCE",
+   "tagline": "Odhal obraz kostku po kostce",
    "lead": "Klidný hlavolam pro milovníky umění. Zaplňuj kostky vrstvu po vrstvě a uvidíš, jak ožívají slavné obrazy, divy světa i malé pixelové poklady. Každý obraz končí muzejním popiskem a pravdivým příběhem.",
    "play": "Hrát v prohlížeči",
    "soon": "Brzy na",
@@ -2568,8 +2576,8 @@
     "other": "{n} jazyků"
    },
    "free": "Zdarma",
-   "layer": "VRSTVA {a} / {b}",
-   "revealed": "OBRAZ ODHALEN",
+   "layer": "Vrstva {a} / {b}",
+   "revealed": "Obraz odhalen",
    "about": "Lewydo je dvoučlenné nezávislé herní studio z Ukrajiny. Vlad programuje, Lilya se stará o design. Společně tvoříme hry, které sami rádi hrajeme.",
    "thanks": "Děkujeme, že hraješ!",
    "site": "Náš web",
@@ -2588,10 +2596,12 @@
     "other": "ještě {n} dní"
    },
    "ev_christmas": "Vánoce v muzeu!",
-   "evText_christmas": "Do 20. února sněží na každé obrazovce a vánoční patro ukrývá 22 zimních obrázků a 6 obřích pláten, od zasněžené chaloupky po Monetovu „Straku“. Na hudební polici hraje šest zimních desek.\n\n🎁 NOVINKA: DÁRKOVÉ KOSTKY\nČekají na tebe tři dárkové kostky: jedna každé 4 hodiny, jedna každý den a vzácný poklad každý týden, s mincemi, klíči, skiny kostek, deskami a kostýmy pro Pixe: Čaroděj, Astronaut, Pirát, Včelička a Santa. Tvůj postup se ukládá do cloudu."
+   "evText_christmas": "Do 20. února sněží na každé obrazovce a vánoční patro ukrývá 22 zimních obrázků a 6 obřích pláten, od zasněžené chaloupky po Monetovu „Straku“. Na hudební polici hraje šest zimních desek.",
+   "ev_update": "Nový vzhled: z kostek jsou akvarely",
+   "evText_update": "CubePix má úplně nový vzhled. Z tmavého pixelového muzea je teď světlé 3D muzeum vyzdobené na zimní svátky."
   },
   "da": {
-   "tagline": "AFSLØR BILLEDET KUBE FOR KUBE",
+   "tagline": "Afslør billedet kube for kube",
    "lead": "Et roligt puslespil for kunstelskere. Fyld kuberne lag for lag, så vågner berømte malerier, verdens vidundere og små pixelskatte til live. Hvert billede slutter med et museumsskilt og en sand historie.",
    "play": "Spil i browseren",
    "soon": "Kommer snart på",
@@ -2608,8 +2618,8 @@
     "other": "{n} sprog"
    },
    "free": "Gratis",
-   "layer": "LAG {a} / {b}",
-   "revealed": "BILLEDET ER AFSLØRET",
+   "layer": "Lag {a} / {b}",
+   "revealed": "Billedet er afsløret",
    "about": "Lewydo er et indie-spilstudie på to personer fra Ukraine. Vlad koder, Lilya designer. Sammen laver vi de spil, vi selv elsker at spille.",
    "thanks": "Tak, fordi du spiller!",
    "site": "Vores hjemmeside",
@@ -2626,10 +2636,12 @@
     "other": "{n} dage tilbage"
    },
    "ev_christmas": "Jul på museet!",
-   "evText_christmas": "Til og med 20. februar falder der sne på hver skærm, og juleetagen rummer 22 vinterbilleder og 6 kæmpelærreder, fra en snedækket hytte til Monets “Skaden”. Seks vinterplader spiller på musikhylden.\n\n🎁 NYT: GAVEKUBER\nTre gavekuber venter på dig: én hver 4. time, én hver dag og en sjælden skat hver uge, med mønter, nøgler, kubeskins, plader og kostumer til Pix: Troldmand, Astronaut, Pirat, Lille bi og Julemanden. Dine fremskridt gemmes i skyen."
+   "evText_christmas": "Til og med 20. februar falder der sne på hver skærm, og juleetagen rummer 22 vinterbilleder og 6 kæmpelærreder, fra en snedækket hytte til Monets “Skaden”. Seks vinterplader spiller på musikhylden.",
+   "ev_update": "Nyt udseende: kuberne bliver til akvareller",
+   "evText_update": "CubePix har fået et helt nyt udseende. Det mørke pixelmuseum er nu et lyst 3D-museum, pyntet til vinterens højtider."
   },
   "de": {
-   "tagline": "DECK DAS BILD MIT WÜRFELN AUF",
+   "tagline": "Deck das Bild mit Würfeln auf",
    "lead": "Ein entspanntes Puzzle für alle, die Kunst lieben. Füll die Würfel Ebene für Ebene — und berühmte Gemälde, Weltwunder und kleine Pixelschätze erwachen zum Leben. Jedes Bild endet mit einem Museumsschild und einer wahren Geschichte.",
    "play": "Im Browser spielen",
    "soon": "Bald bei",
@@ -2646,8 +2658,8 @@
     "other": "{n} Sprachen"
    },
    "free": "Kostenlos",
-   "layer": "EBENE {a} / {b}",
-   "revealed": "BILD ENTHÜLLT",
+   "layer": "Ebene {a} / {b}",
+   "revealed": "Bild enthüllt",
    "about": "Lewydo ist ein Indie-Studio aus der Ukraine – wir sind zu zweit. Vlad programmiert, Lilya gestaltet. Zusammen machen wir die Spiele, die wir selbst gern spielen.",
    "thanks": "Danke fürs Spielen!",
    "site": "Unsere Website",
@@ -2664,10 +2676,12 @@
     "other": "noch {n} Tage"
    },
    "ev_christmas": "Weihnachten im Museum!",
-   "evText_christmas": "Bis zum 20. Februar fällt auf jedem Bildschirm Schnee, und die Weihnachts-Etage zeigt 22 Winterbilder und 6 Riesenleinwände, von der verschneiten Hütte bis zu Monets „Die Elster“. Sechs winterliche Platten spielen im Musikregal.\n\n🎁 NEU: GESCHENKWÜRFEL\nDrei Geschenkwürfel warten auf dich: einer alle 4 Stunden, einer jeden Tag und ein seltener Schatz jede Woche, mit Münzen, Schlüsseln, Würfel-Skins, Platten und Kostümen für Pix: Zauberer, Astronaut, Pirat, Bienchen und Weihnachtsmann. Dein Fortschritt wird in der Cloud gespeichert."
+   "evText_christmas": "Bis zum 20. Februar fällt auf jedem Bildschirm Schnee, und die Weihnachts-Etage zeigt 22 Winterbilder und 6 Riesenleinwände, von der verschneiten Hütte bis zu Monets „Die Elster“. Sechs winterliche Platten spielen im Musikregal.",
+   "ev_update": "Frischer Look: Würfel werden zu Aquarellen",
+   "evText_update": "CubePix hat sich komplett verwandelt. Aus dem dunklen Pixelmuseum ist ein helles 3D-Museum im Winterschmuck geworden."
   },
   "et": {
-   "tagline": "MAALI PILT KUUBIK KUUBIKU HAAVAL",
+   "tagline": "Maali pilt kuubik kuubiku haaval",
    "lead": "Rahulik mõistatus kunstisõpradele. Täida kuubikud kiht kihi haaval ja kuulsad maalid, maailmaimed ning pisikesed piksliaarded ärkavad ellu. Iga pildi lõpus ootab muuseumisilt ja tõestisündinud lugu.",
    "play": "Mängi brauseris",
    "soon": "Varsti saadaval",
@@ -2684,8 +2698,8 @@
     "other": "{n} keelt"
    },
    "free": "Tasuta",
-   "layer": "KIHT {a} / {b}",
-   "revealed": "PILT ON VALMIS",
+   "layer": "Kiht {a} / {b}",
+   "revealed": "Pilt on valmis",
    "about": "Lewydo on kaheliikmeline indie-mängustuudio Ukrainast. Vlad kirjutab koodi, Lilya disainib. Koos teeme mänge, mida ise armastame mängida.",
    "thanks": "Aitäh mängimast!",
    "site": "Meie veebileht",
@@ -2702,10 +2716,12 @@
     "other": "veel {n} päeva"
    },
    "ev_christmas": "Jõulud muuseumis!",
-   "evText_christmas": "Kuni 20. veebruarini sajab igal ekraanil lund ning jõulukorrusel on 22 talvepilti ja 6 hiigelpilti, lumisest onnist Monet’ „Harakani”. Muusikariiulil mängib kuus talveplaati.\n\n🎁 UUS: KINKEKUUBIKUD\nSind ootab kolm kinkekuubikut: üks iga 4 tunni järel, üks iga päev ja haruldane aare igal nädalal, koos müntide, võtmete, kuubikute skinide, plaatide ja kostüümidega Pixile: Võlur, Astronaut, Piraat, Mesilane ja Jõuluvana. Sinu edasijõudmine salvestatakse pilve."
+   "evText_christmas": "Kuni 20. veebruarini sajab igal ekraanil lund ning jõulukorrusel on 22 talvepilti ja 6 hiigelpilti, lumisest onnist Monet’ „Harakani”. Muusikariiulil mängib kuus talveplaati.",
+   "ev_update": "Uus ilme: kuubikutest saavad akvarellid",
+   "evText_update": "CubePix on saanud täiesti uue ilme. Tume pikslimuuseum on nüüd hele 3D-muuseum, ehitud talvepühadeks."
   },
   "en": {
-   "tagline": "REVEAL THE PICTURE CUBE BY CUBE",
+   "tagline": "Reveal the picture cube by cube",
    "lead": "A calm puzzle for art lovers. Fill the cubes layer by layer, and famous paintings, wonders of the world and little pixel treasures come to life. Every picture ends with a museum label and a true story.",
    "play": "Play in the browser",
    "soon": "Coming soon to",
@@ -2722,14 +2738,14 @@
     "other": "{n} languages"
    },
    "free": "Free",
-   "layer": "LAYER {a} / {b}",
-   "revealed": "PICTURE REVEALED",
+   "layer": "Layer {a} / {b}",
+   "revealed": "Picture revealed",
    "about": "Lewydo is a two-person indie game studio from Ukraine. Vlad codes, Lilya designs. Together we make the games we love to play.",
    "thanks": "Thank you for playing!",
    "site": "Our website",
    "games": "Our games on Google Play",
    "fact": "Fun fact",
-   "how": "Your cube shows a number. Tap the cells with the same number, or swipe across them in one long chain: chains score more.",
+   "how": "Your cube shows a number. Tap the cells with the same number, or simply swipe across them. Everything you paint stays painted, even if you leave.",
    "demo": "A painting from the museum, revealed layer by layer",
    "aboutTitle": "About us",
    "pixTitle": "Meet Pix",
@@ -2740,10 +2756,12 @@
     "other": "{n} days left"
    },
    "ev_christmas": "Christmas at the museum!",
-   "evText_christmas": "Until February 20, snow falls on every screen, and the Christmas floor holds 22 winter pictures and 6 giant canvases, from a snowy cottage to Monet’s “The Magpie”. Six winter records play on the music shelf.\n\n🎁 NEW: GIFT CUBES\nThree gift cubes wait for you: one every 4 hours, one every day and a rare treasure every week, with coins, keys, cube skins, records and new costumes for Pix: Wizard, Astronaut, Pirate, Bee and Santa. Your progress is saved in the cloud."
+   "evText_christmas": "Until February 20, snow falls on every screen, and the Christmas floor holds 22 winter pictures and 6 giant canvases, from a snowy cottage to Monet’s “The Magpie”. Six winter records play on the music shelf.",
+   "ev_update": "Cubes turn into watercolors in a fresh look",
+   "evText_update": "CubePix looks completely different. The dark pixel museum is now a bright 3D one, dressed up for the winter holidays."
   },
   "es": {
-   "tagline": "DESCUBRE LA IMAGEN CUBO A CUBO",
+   "tagline": "Descubre la imagen cubo a cubo",
    "lead": "Un rompecabezas tranquilo para quienes aman el arte. Rellena los cubos capa a capa y verás cobrar vida cuadros famosos, maravillas del mundo y pequeños tesoros en píxeles. Cada imagen termina con una cartela de museo y una historia real.",
    "play": "Jugar en el navegador",
    "soon": "Próximamente en",
@@ -2760,8 +2778,8 @@
     "other": "{n} idiomas"
    },
    "free": "Gratis",
-   "layer": "CAPA {a} / {b}",
-   "revealed": "IMAGEN REVELADA",
+   "layer": "Capa {a} / {b}",
+   "revealed": "Imagen revelada",
    "about": "Lewydo es un estudio indie de dos personas de Ucrania. Vlad programa, Lilya diseña. Juntos hacemos los juegos a los que nos encanta jugar.",
    "thanks": "Gracias por jugar!",
    "site": "Nuestra web",
@@ -2779,10 +2797,12 @@
     "other": "quedan {n} días"
    },
    "ev_christmas": "Navidad en el museo!",
-   "evText_christmas": "Hasta el 20 de febrero cae nieve en todas las pantallas, y la planta de Navidad reúne 22 cuadros de invierno y 6 lienzos gigantes, desde una cabaña nevada hasta «La urraca» de Monet. Seis discos de invierno suenan en la estantería de música.\n\n🎁 NOVEDAD: CUBOS DE REGALO\nTe esperan tres cubos de regalo: uno cada 4 horas, uno cada día y un tesoro raro cada semana, con monedas, llaves, skins de cubos, discos y disfraces para Pix: Mago, Astronauta, Pirata, Abejita y Papá Noel. Tu progreso se guarda en la nube."
+   "evText_christmas": "Hasta el 20 de febrero cae nieve en todas las pantallas, y la planta de Navidad reúne 22 cuadros de invierno y 6 lienzos gigantes, desde una cabaña nevada hasta «La urraca» de Monet. Seis discos de invierno suenan en la estantería de música.",
+   "ev_update": "Cambio de look: los cubos se vuelven acuarelas",
+   "evText_update": "CubePix ha cambiado de look por completo. El oscuro museo de píxeles es ahora un luminoso museo 3D, decorado para las fiestas de invierno."
   },
   "eu": {
-   "tagline": "AGERRARAZI IRUDIA KUBOZ KUBO",
+   "tagline": "Agerrarazi irudia kuboz kubo",
    "lead": "Puzzle lasai bat artearen zaleentzat. Bete kuboak geruzaz geruza, eta margolan ospetsuek, munduko mirariek eta pixel-altxor txikiek bizia hartzen dute. Irudi bakoitza museoko kartel batekin eta benetako istorio batekin amaitzen da.",
    "play": "Jokatu nabigatzailean",
    "soon": "Laster hemen:",
@@ -2799,8 +2819,8 @@
     "other": "{n} hizkuntza"
    },
    "free": "Doan",
-   "layer": "GERUZA {a} / {b}",
-   "revealed": "IRUDIA AGERIAN",
+   "layer": "Geruza {a} / {b}",
+   "revealed": "Irudia agerian",
    "about": "Lewydo Ukrainako indie joko-estudio bat da, bi lagunek osatua. Vlad programatzailea da, eta Lilya diseinatzailea. Elkarrekin, guk geuk gustura jokatzen ditugun jokoak egiten ditugu.",
    "thanks": "Eskerrik asko jokatzeagatik!",
    "site": "Gure webgunea",
@@ -2817,10 +2837,12 @@
     "other": "{n} egun geratzen dira"
    },
    "ev_christmas": "Gabonak museoan!",
-   "evText_christmas": "Otsailaren 20ra arte elurra egiten du pantaila guztietan, eta Gabonetako solairuak neguko 22 irudi eta 6 oihal erraldoi ditu, elurrez estalitako txabolatik Monet-en «Mika» margolanera. Neguko sei diskok jotzen dute musika apalean.\n\n🎁 BERRIA: OPARU-KUBOAK\nHiru oparu-kubo zain dituzu: bat 4 orduro, bat egunero eta altxor bitxi bat astero, txanponekin, giltzekin, kuboen skinekin, diskoekin eta Pixentzako jantziekin: Aztia, Astronauta, Pirata, Erletxoa eta Santa Klaus. Zure aurrerapena hodeian gordetzen da."
+   "evText_christmas": "Otsailaren 20ra arte elurra egiten du pantaila guztietan, eta Gabonetako solairuak neguko 22 irudi eta 6 oihal erraldoi ditu, elurrez estalitako txabolatik Monet-en «Mika» margolanera. Neguko sei diskok jotzen dute musika apalean.",
+   "ev_update": "Itxura aldatua: kuboak akuarela bihurtzen dira",
+   "evText_update": "CubePix-ek itxura erabat aldatu du. Pixelen museo iluna 3D museo argitsu bat da orain, neguko jaietarako apaindua."
   },
   "fil": {
-   "tagline": "ILITAW ANG OBRA, CUBE KADA CUBE",
+   "tagline": "Ilitaw ang obra, cube kada cube",
    "lead": "Isang relaks na puzzle para sa mga mahilig sa sining. Punuin ang mga cube, layer kada layer, at mabubuhay ang mga sikat na painting, mga kamanghaan ng mundo at maliliit na pixel na kayamanan. Nagtatapos ang bawat larawan sa isang label ng museo at isang totoong kuwento.",
    "play": "Maglaro sa browser",
    "soon": "Malapit na sa",
@@ -2837,8 +2859,8 @@
     "other": "{n} wika"
    },
    "free": "Libre",
-   "layer": "LAYER {a} / {b}",
-   "revealed": "LUMITAW ANG LARAWAN!",
+   "layer": "Layer {a} / {b}",
+   "revealed": "Lumitaw ang larawan!",
    "about": "Ang Lewydo ay isang indie game studio ng dalawang tao mula sa Ukraine. Si Vlad ang nagko-code, si Lilya ang nagdidisenyo. Magkasama naming ginagawa ang mga larong gustong-gusto naming laruin.",
    "thanks": "Salamat sa paglalaro!",
    "site": "Ang aming website",
@@ -2855,10 +2877,12 @@
     "other": "{n} araw pa"
    },
    "ev_christmas": "Pasko sa museo!",
-   "evText_christmas": "Hanggang Pebrero 20, umuulan ng niyebe sa bawat screen, at ang palapag ng Pasko ay may 22 larawang pang-taglamig at 6 na higanteng canvas, mula sa kubong may niyebe hanggang sa “Ang Magpie” ni Monet. Anim na rekord pang-taglamig ang tumutugtog sa istante ng musika.\n\n🎁 BAGO: MGA KUBONG REGALO\nNaghihintay sa iyo ang tatlong kubong regalo: isa kada 4 na oras, isa kada araw at isang bihirang yaman kada linggo, na may mga barya, susi, skin ng kubo, rekord at kasuotan para kay Pix: Salamangkero, Astronaut, Pirata, Munting bubuyog at Santa. Naka-save sa cloud ang progreso mo."
+   "evText_christmas": "Hanggang Pebrero 20, umuulan ng niyebe sa bawat screen, at ang palapag ng Pasko ay may 22 larawang pang-taglamig at 6 na higanteng canvas, mula sa kubong may niyebe hanggang sa “Ang Magpie” ni Monet. Anim na rekord pang-taglamig ang tumutugtog sa istante ng musika.",
+   "ev_update": "Bagong itsura: nagiging watercolor ang cube",
+   "evText_update": "Bagong-bago ang itsura ng CubePix. Ang madilim na pixel museum ay maliwanag na 3D museum na ngayon, nakagayak para sa kapaskuhan."
   },
   "fr": {
-   "tagline": "RÉVÈLE L'IMAGE CUBE PAR CUBE",
+   "tagline": "Révèle l'image cube par cube",
    "lead": "Un casse-tête tout en douceur pour les amoureux de l’art. Remplis les cubes couche par couche, et des tableaux célèbres, des merveilles du monde et de petits trésors en pixels prennent vie. Chaque image se termine par un cartel de musée et une histoire vraie.",
    "play": "Jouer dans le navigateur",
    "soon": "Bientôt sur",
@@ -2875,8 +2899,8 @@
     "other": "{n} langues"
    },
    "free": "Gratuit",
-   "layer": "COUCHE {a}/{b}",
-   "revealed": "IMAGE RÉVÉLÉE",
+   "layer": "Couche {a}/{b}",
+   "revealed": "Image révélée",
    "about": "Lewydo est un studio de jeux indépendant de deux personnes, en Ukraine. Vlad code, Lilya fait le design. Ensemble, nous créons les jeux auxquels nous adorons jouer.",
    "thanks": "Merci de jouer !",
    "site": "Notre site",
@@ -2894,10 +2918,12 @@
     "other": "encore {n} jours"
    },
    "ev_christmas": "Noël au musée !",
-   "evText_christmas": "Jusqu’au 20 février, la neige tombe sur chaque écran, et l’étage de Noël réunit 22 tableaux d’hiver et 6 toiles géantes, de la chaumière enneigée à « La Pie » de Monet. Six disques d’hiver jouent sur l’étagère musicale.\n\n🎁 NOUVEAU : CUBES-CADEAUX\nTrois cubes-cadeaux t’attendent : un toutes les 4 heures, un chaque jour et un trésor rare chaque semaine, avec des pièces, des clés, des skins de cubes, des disques et des costumes pour Pix: Magicien, Astronaute, Pirate, Petite abeille et Père Noël. Ta progression est sauvegardée dans le cloud."
+   "evText_christmas": "Jusqu’au 20 février, la neige tombe sur chaque écran, et l’étage de Noël réunit 22 tableaux d’hiver et 6 toiles géantes, de la chaumière enneigée à « La Pie » de Monet. Six disques d’hiver jouent sur l’étagère musicale.",
+   "ev_update": "Relooking : les cubes deviennent aquarelles",
+   "evText_update": "CubePix a été entièrement relooké. Le musée de pixels sombre est devenu un musée 3D lumineux, paré pour les fêtes d'hiver."
   },
   "gl": {
-   "tagline": "DESCOBRE A IMAXE CUBO A CUBO",
+   "tagline": "Descobre a imaxe cubo a cubo",
    "lead": "Un crebacabezas tranquilo para amantes da arte. Enche os cubos capa a capa e cobran vida cadros famosos, marabillas do mundo e pequenos tesouros en píxeles. Cada imaxe remata cunha cartela de museo e unha historia real.",
    "play": "Xogar no navegador",
    "soon": "Moi pronto en",
@@ -2914,8 +2940,8 @@
     "other": "{n} idiomas"
    },
    "free": "Gratis",
-   "layer": "CAPA {a} / {b}",
-   "revealed": "IMAXE DESCUBERTA",
+   "layer": "Capa {a} / {b}",
+   "revealed": "Imaxe descuberta",
    "about": "Lewydo é un estudio indie de dúas persoas de Ucraína. Vlad programa, Lilya deseña. Xuntos facemos os xogos aos que nos encanta xogar.",
    "thanks": "Grazas por xogar!",
    "site": "O noso sitio web",
@@ -2932,10 +2958,12 @@
     "other": "quedan {n} días"
    },
    "ev_christmas": "Nadal no museo!",
-   "evText_christmas": "Ata o 20 de febreiro neva en todas as pantallas, e a planta de Nadal reúne 22 cadros de inverno e 6 lenzos xigantes, desde unha cabana nevada ata «A pega» de Monet. Seis discos de inverno soan no andel da música.\n\n🎁 NOVIDADE: CUBOS DE AGASALLO\nTres cubos de agasallo agárdante: un cada 4 horas, un cada día e un tesouro raro cada semana, con moedas, chaves, skins de cubos, discos e disfraces para Pix: Mago, Astronauta, Pirata, Abelliña e Papá Noel. O teu progreso gárdase na nube."
+   "evText_christmas": "Ata o 20 de febreiro neva en todas as pantallas, e a planta de Nadal reúne 22 cadros de inverno e 6 lenzos xigantes, desde unha cabana nevada ata «A pega» de Monet. Seis discos de inverno soan no andel da música.",
+   "ev_update": "Cambio de imaxe: cubos que son acuarelas",
+   "evText_update": "CubePix cambiou de imaxe por completo. O escuro museo de píxeles agora é un museo 3D luminoso, engalanado para as festas de inverno."
   },
   "ha": {
-   "tagline": "BAYYANA HOTO KUBI BAYAN KUBI",
+   "tagline": "Bayyana hoto kubi bayan kubi",
    "lead": "Wasan wuyar warwarewa mai natsuwa ga masu son fasaha. Cika kubobi shafi bayan shafi, sai shahararrun zane-zane, al'ajaban duniya da ƙananan taskokin pixel su samu rai. Kowane hoto yana ƙarewa da katin bayani na gidan tarihi da labari na gaskiya.",
    "play": "Yi wasa a burauza",
    "soon": "Ba da daɗewa ba a",
@@ -2952,8 +2980,8 @@
     "other": "harsuna {n}"
    },
    "free": "Kyauta",
-   "layer": "SHAFI {a} / {b}",
-   "revealed": "HOTO YA BAYYANA",
+   "layer": "Shafi {a} / {b}",
+   "revealed": "Hoto ya bayyana",
    "about": "Lewydo ƙaramin kamfanin wasanni ne na mutum biyu daga Ukraine. Vlad yana rubuta code, Lilya tana zayyana. Tare muna yin wasannin da mu kanmu muke son yi.",
    "thanks": "Mun gode da wasanka!",
    "site": "Shafinmu na intanet",
@@ -2970,10 +2998,12 @@
     "other": "Saura kwanaki {n}"
    },
    "ev_christmas": "Kirsimeti a gidan tarihi!",
-   "evText_christmas": "Har zuwa 20 ga Fabrairu, ƙanƙara na sauka a kowane allo, kuma benen Kirsimeti yana ɗauke da zane-zane 22 na hunturu da manyan zane guda 6, daga gidan ƙanƙara zuwa “Magpie” na Monet. Faifai shida na hunturu suna kunnawa a kan shiryayyen kiɗa.\n\n🎁 SABO: KUBI NA KYAUTA\nKubi uku na kyauta suna jiranka: ɗaya kowane awa 4, ɗaya kowace rana da taska mai wuyar samu kowane mako, tare da tsabar kuɗi, makullai, kamannin kubi, faifai da sabbin tufafi na Pix: Mai Sihiri, Ɗan Sama Jannati, Ɗan Fashin Teku, Kudan zuma da Santa. An adana ci gaban wasanka a gajimare."
+   "evText_christmas": "Har zuwa 20 ga Fabrairu, ƙanƙara na sauka a kowane allo, kuma benen Kirsimeti yana ɗauke da zane-zane 22 na hunturu da manyan zane guda 6, daga gidan ƙanƙara zuwa “Magpie” na Monet. Faifai shida na hunturu suna kunnawa a kan shiryayyen kiɗa.",
+   "ev_update": "Sabon kama: cubes sun zama zanen ruwa",
+   "evText_update": "CubePix yanzu ya canja gaba ɗaya. Gidan tarihi mai duhu na pixel ya zama mai haske na 3D, cikin adon bikin hunturu."
   },
   "hr": {
-   "tagline": "OTKRIJ SLIKU KOCKICU PO KOCKICU",
+   "tagline": "Otkrij sliku kockicu po kockicu",
    "lead": "Opuštajuća zagonetka za ljubitelje umjetnosti. Ispunjavaj kockice sloj po sloj i oživi slavne slike, čuda svijeta i male pikselne dragocjenosti. Svaka slika završava muzejskom legendom i istinitom pričom.",
    "play": "Igraj u pregledniku",
    "soon": "Uskoro na",
@@ -2993,8 +3023,8 @@
     "other": "{n} jezika"
    },
    "free": "Besplatno",
-   "layer": "SLOJ {a} / {b}",
-   "revealed": "SLIKA OTKRIVENA",
+   "layer": "Sloj {a} / {b}",
+   "revealed": "Slika otkrivena",
    "about": "Lewydo je dvočlani indie studio za igre iz Ukrajine. Vlad programira, Lilya dizajnira. Zajedno radimo igre koje i sami volimo igrati.",
    "thanks": "Hvala što igraš!",
    "site": "Naša web-stranica",
@@ -3012,10 +3042,12 @@
     "other": "još {n} dana"
    },
    "ev_christmas": "Božić u muzeju!",
-   "evText_christmas": "Do 20. veljače snijeg pada na svakom zaslonu, a božićni kat krije 22 zimske slike i 6 divovskih platna, od zasnježene kolibe do Monetove „Svrake”. Šest zimskih ploča svira na glazbenoj polici.\n\n🎁 NOVO: POKLON-KOCKE\nČekaju te tri poklon-kocke: jedna svaka 4 sata, jedna svaki dan i rijetko blago svaki tjedan, s novčićima, ključevima, skinovima kocki, pločama i kostimima za Pixa: Čarobnjak, Astronaut, Gusar, Pčelica i Djed Božićnjak. Tvoj napredak sprema se u oblaku."
+   "evText_christmas": "Do 20. veljače snijeg pada na svakom zaslonu, a božićni kat krije 22 zimske slike i 6 divovskih platna, od zasnježene kolibe do Monetove „Svrake”. Šest zimskih ploča svira na glazbenoj polici.",
+   "ev_update": "Novi izgled: kocke postaju akvareli",
+   "evText_update": "CubePix ima potpuno novi izgled. Mračni muzej od piksela sada je svijetli 3D muzej, ukrašen za zimske blagdane."
   },
   "ig": {
-   "tagline": "KPUGHEE IHE OSISE CUBE NA CUBE",
+   "tagline": "Kpughee ihe osise cube na cube",
    "lead": "Egwuregwu mgbagwoju anya dị jụụ maka ndị hụrụ nka n'anya. Mejupụta cube nkebi na nkebi, ihe osise a ma ama, ihe ịtụnanya ụwa na obere akụ pixel ga-abịa ndụ. Ihe osise ọ bụla na-ejedebe na ndetu ụlọ ngosi na akụkọ eziokwu.",
    "play": "Gwuo n'ihe nchọgharị",
    "soon": "Ọ na-abịa n'oge na-adịghị anya na",
@@ -3029,8 +3061,8 @@
     "other": "asụsụ {n}"
    },
    "free": "N'efu",
-   "layer": "NKEBI {a} / {b}",
-   "revealed": "IHE OSISE APỤTALA",
+   "layer": "Nkebi {a} / {b}",
+   "revealed": "Ihe osise apụtala",
    "about": "Lewydo bụ obere studio egwuregwu nke mmadụ abụọ si Ukraine. Vlad na-ede koodu, Lilya na-ahazi ọdịdị. Anyị abụọ na-eme egwuregwu ndị anyị n'onwe anyị hụrụ n'anya igwu.",
    "thanks": "Daalụ maka igwu egwu!",
    "site": "Websaịtị anyị",
@@ -3046,10 +3078,12 @@
     "other": "Ụbọchị {n} fọdụrụ"
    },
    "ev_christmas": "Ekeresimesi n'ụlọ ngosi!",
-   "evText_christmas": "Ruo February 20, snow na-ezo n'ihuenyo niile, ogo Krismas nwekwara foto oyi 22 na nnukwu canvas 6, site na obere ụlọ snow ruo “Magpie” nke Monet. Ndekọ egwu oyi isii na-egwu n'elu mbadamba egwu.\n\n🎁 ỌHỤRỤ: CUBE ONYINYE\nCube onyinye atọ na-eche gị: otu kwa awa 4, otu kwa ụbọchị na akụ dị ụkọ kwa izu, nwere mkpụrụ ego, igodo, skin cube, ndekọ egwu na uwe ọhụrụ maka Pix: Onye amoosu, Onye ọgba mbara igwe, Onye ohi osimiri, Aṅụ na Santa. A chekwara ọganihu gị n'igwe ojii."
+   "evText_christmas": "Ruo February 20, snow na-ezo n'ihuenyo niile, ogo Krismas nwekwara foto oyi 22 na nnukwu canvas 6, site na obere ụlọ snow ruo “Magpie” nke Monet. Ndekọ egwu oyi isii na-egwu n'elu mbadamba egwu.",
+   "ev_update": "Ọdịdị ọhụrụ: cubes na-aghọ eserese mmiri",
+   "evText_update": "CubePix adịzighị ka ọ dị na mbụ. Ụlọ ihe ngosi pixel gbara ọchịchịrị ghọrọ nke na-enwu enwu na 3D, yiri uwe ememme oyi."
   },
   "zu": {
-   "tagline": "VEZA ISITHOMBE NGAMAKHYUBHU",
+   "tagline": "Veza isithombe ngamakhyubhu",
    "lead": "Iphazili ezolile yabathanda ubuciko. Gcwalisa amakhyubhu ungqimba ngongqimba, futhi imidwebo edumile, izimangaliso zomhlaba namagugu amancane amaphikseli kuyaphila. Isithombe ngasinye siphetha ngelebula yemnyuziyamu nendaba yeqiniso.",
    "play": "Dlala esipheqululini",
    "soon": "Maduze ku-",
@@ -3066,8 +3100,8 @@
     "other": "izilimi ezingu-{n}"
    },
    "free": "Mahhala",
-   "layer": "UNGQIMBA {a} / {b}",
-   "revealed": "ISITHOMBE SIVEZIWE",
+   "layer": "Ungqimba {a} / {b}",
+   "revealed": "Isithombe siveziwe",
    "about": "I-Lewydo yisitudiyo esincane semidlalo sabantu ababili sase-Ukraine. U-Vlad ubhala ikhodi, u-Lilya uyaklama. Ndawonye senza imidlalo esithanda ukuyidlala.",
    "thanks": "Siyabonga ngokudlala!",
    "site": "Iwebhusayithi yethu",
@@ -3084,10 +3118,12 @@
     "other": "Kusele izinsuku ezingu-{n}"
    },
    "ev_christmas": "UKhisimusi emnyuziyamu!",
-   "evText_christmas": "Kuze kube yi-20 kukaFebhuwari kunetha iqhwa ezikrinini zonke, futhi iflora likaKhisimusi linezithombe zasebusika ezingu-22 namakhanvasi amakhulu angu-6, kusuka endlini yeqhwa kuya ku-“Igwababa” likaMonet. Amarekhodi ayisithupha asebusika adlala eshalofini lomculo.\n\n🎁 OKUSHA: AMAKHYUBHU EZIPHO\nAmakhyubhu ezipho amathathu akulindele: elilodwa njalo emahoreni angu-4, elilodwa nsuku zonke nengcebo engavamile ngesonto ngalinye, anezinhlamvu zemali, amakhiye, izikhumba zamakhyubhu, amarekhodi nezingubo zikaPix: Umthakathi, Usonkanyezi, Umphangi wolwandle, Inyoshana noSanta. Intuthuko yakho igcinwa efwini."
+   "evText_christmas": "Kuze kube yi-20 kukaFebhuwari kunetha iqhwa ezikrinini zonke, futhi iflora likaKhisimusi linezithombe zasebusika ezingu-22 namakhanvasi amakhulu angu-6, kusuka endlini yeqhwa kuya ku-“Igwababa” likaMonet. Amarekhodi ayisithupha asebusika adlala eshalofini lomculo.",
+   "ev_update": "Ukubukeka okuhlukile: amakhyubhu abe yimidwebo",
+   "evText_update": "ICubePix ishintshe ukubukeka ngokuphelele. Imnyuziyamu yamaphikseli ebimnyama manje isiyimnyuziyamu ye-3D ekhanyayo, ehlotshiselwe amaholide asebusika."
   },
   "is": {
-   "tagline": "AFHJÚPAÐU MYND KUBB FYRIR KUBB",
+   "tagline": "Afhjúpaðu mynd kubb fyrir kubb",
    "lead": "Róleg þraut fyrir listunnendur. Fylltu kubbana lag fyrir lag og fræg málverk, undur veraldar og litlir pixlafjársjóðir lifna við. Hverri mynd lýkur með safnskilti og sannri sögu.",
    "play": "Spila í vafranum",
    "soon": "Væntanlegt á",
@@ -3104,8 +3140,8 @@
     "other": "{n} tungumál"
    },
    "free": "Ókeypis",
-   "layer": "LAG {a} / {b}",
-   "revealed": "MYNDIN AFHJÚPUÐ",
+   "layer": "Lag {a} / {b}",
+   "revealed": "Myndin afhjúpuð",
    "about": "Lewydo er tveggja manna indie-leikjastúdíó frá Úkraínu. Vlad forritar, Lilya hannar. Saman gerum við leikina sem við elskum að spila.",
    "thanks": "Takk fyrir að spila!",
    "site": "Vefsíðan okkar",
@@ -3122,10 +3158,12 @@
     "other": "{n} dagar eftir"
    },
    "ev_christmas": "Jól á safninu!",
-   "evText_christmas": "Til 20. febrúar snjóar á hverjum skjá og jólahæðin geymir 22 vetrarmyndir og 6 risastóra striga, allt frá snæviþöktum kofa til „Skjórans“ eftir Monet. Sex vetrarplötur hljóma í tónlistarhillunni.\n\n🎁 NÝTT: GJAFATENINGAR\nÞrír gjafateningar bíða þín: einn á 4 klukkustunda fresti, einn á hverjum degi og sjaldgæfur fjársjóður í hverri viku, með myntum, lyklum, teningaskinnum, plötum og búningum fyrir Pix: Galdramaður, Geimfari, Sjóræningi, Býfluga litla og Jólasveinn. Framvinda þín vistast í skýinu."
+   "evText_christmas": "Til 20. febrúar snjóar á hverjum skjá og jólahæðin geymir 22 vetrarmyndir og 6 risastóra striga, allt frá snæviþöktum kofa til „Skjórans“ eftir Monet. Sex vetrarplötur hljóma í tónlistarhillunni.",
+   "ev_update": "Breytt útlit: teningar verða vatnslitamyndir",
+   "evText_update": "CubePix hefur gjörbreytt um útlit. Dimma pixlasafnið er nú bjart þrívíddarsafn, skreytt fyrir vetrarhátíðarnar."
   },
   "it": {
-   "tagline": "SCOPRI IL QUADRO CUBO PER CUBO",
+   "tagline": "Scopri il quadro cubo per cubo",
    "lead": "Un rompicapo rilassante per chi ama l’arte. Riempi i cubi strato dopo strato e prendono vita quadri famosi, meraviglie del mondo e piccoli tesori in pixel. Ogni quadro si chiude con una didascalia da museo e una storia vera.",
    "play": "Gioca nel browser",
    "soon": "Presto su",
@@ -3142,8 +3180,8 @@
     "other": "{n} lingue"
    },
    "free": "Gratis",
-   "layer": "STRATO {a}/{b}",
-   "revealed": "QUADRO SVELATO",
+   "layer": "Strato {a}/{b}",
+   "revealed": "Quadro svelato",
    "about": "Lewydo è uno studio indie di due persone dall’Ucraina. Vlad programma, Lilya disegna. Insieme creiamo i giochi a cui amiamo giocare.",
    "thanks": "Grazie di giocare!",
    "site": "Il nostro sito",
@@ -3161,10 +3199,12 @@
     "other": "ancora {n} giorni"
    },
    "ev_christmas": "Natale al museo!",
-   "evText_christmas": "Fino al 20 febbraio nevica su ogni schermo, e il piano di Natale riunisce 22 immagini invernali e 6 tele giganti, da una casetta innevata a «La gazza» di Monet. Sei dischi invernali suonano sullo scaffale della musica.\n\n🎁 NOVITÀ: CUBI REGALO\nTre cubi regalo ti aspettano: uno ogni 4 ore, uno ogni giorno e un raro tesoro ogni settimana, con monete, chiavi, skin dei cubi, dischi e costumi per Pix: Mago, Astronauta, Pirata, Apetta e Babbo Natale. I tuoi progressi sono salvati nel cloud."
+   "evText_christmas": "Fino al 20 febbraio nevica su ogni schermo, e il piano di Natale riunisce 22 immagini invernali e 6 tele giganti, da una casetta innevata a «La gazza» di Monet. Sei dischi invernali suonano sullo scaffale della musica.",
+   "ev_update": "Look rinnovato: i cubi diventano acquerelli",
+   "evText_update": "CubePix ha cambiato completamente look. Il museo buio di pixel ora è un luminoso museo in 3D, vestito per le feste d'inverno."
   },
   "sw": {
-   "tagline": "FUNUA PICHA TABAKA KWA TABAKA",
+   "tagline": "Funua picha tabaka kwa tabaka",
    "lead": "Fumbo tulivu kwa wapenzi wa sanaa. Jaza michemraba tabaka kwa tabaka, na michoro maarufu, maajabu ya dunia na hazina ndogo za pikseli hupata uhai. Kila picha huishia kwa kibao cha maelezo cha makumbusho na hadithi ya kweli.",
    "play": "Cheza kwenye kivinjari",
    "soon": "Inakuja hivi karibuni kwenye",
@@ -3181,8 +3221,8 @@
     "other": "lugha {n}"
    },
    "free": "Bure",
-   "layer": "TABAKA {a} / {b}",
-   "revealed": "PICHA IMEFUNULIWA",
+   "layer": "Tabaka {a} / {b}",
+   "revealed": "Picha imefunuliwa",
    "about": "Lewydo ni studio ndogo ya michezo ya watu wawili kutoka Ukraine. Vlad anaandika msimbo, Lilya anabuni. Pamoja tunatengeneza michezo tunayopenda kucheza wenyewe.",
    "thanks": "Asante kwa kucheza!",
    "site": "Tovuti yetu",
@@ -3199,10 +3239,12 @@
     "other": "Siku {n} zimebaki"
    },
    "ev_christmas": "Krismasi makumbushoni!",
-   "evText_christmas": "Hadi Februari 20 theluji inanyesha kwenye kila skrini, na ghorofa ya Krismasi ina picha 22 za majira ya baridi na turubai kubwa 6, kuanzia kibanda cha theluji hadi “Kangaja” ya Monet. Santuri sita za majira ya baridi zinachezwa kwenye rafu ya muziki.\n\n🎁 MPYA: KYUBU ZA ZAWADI\nKyubu tatu za zawadi zinakusubiri: moja kila saa 4, moja kila siku na hazina adimu kila wiki, zenye sarafu, funguo, mwonekano wa kyubu, santuri na mavazi ya Pix: Mchawi, Mwanaanga, Haramia, Kinyuki na Santa. Maendeleo yako yanahifadhiwa kwenye wingu."
+   "evText_christmas": "Hadi Februari 20 theluji inanyesha kwenye kila skrini, na ghorofa ya Krismasi ina picha 22 za majira ya baridi na turubai kubwa 6, kuanzia kibanda cha theluji hadi “Kangaja” ya Monet. Santuri sita za majira ya baridi zinachezwa kwenye rafu ya muziki.",
+   "ev_update": "Sura tofauti: michemraba kuwa rangi za maji",
+   "evText_update": "CubePix imebadilika sura kabisa. Makumbusho meusi ya pikseli sasa ni makumbusho angavu ya 3D, yaliyopambwa kwa sikukuu za majira ya baridi."
   },
   "lv": {
-   "tagline": "ATKLĀJ ATTĒLU KUBIŅU PA KUBIŅAM",
+   "tagline": "Atklāj attēlu kubiņu pa kubiņam",
    "lead": "Mierīga mīkla mākslas mīļotājiem. Aizpildi kubiņus slāni pēc slāņa — un atdzīvojas slavenas gleznas, pasaules brīnumi un mazi pikseļu dārgumi. Katrs attēls noslēdzas ar muzeja etiķeti un patiesu stāstu.",
    "play": "Spēlēt pārlūkā",
    "soon": "Drīzumā",
@@ -3222,8 +3264,8 @@
     "other": "{n} valodas"
    },
    "free": "Bez maksas",
-   "layer": "SLĀNIS {a} / {b}",
-   "revealed": "ATTĒLS ATKLĀTS",
+   "layer": "Slānis {a} / {b}",
+   "revealed": "Attēls atklāts",
    "about": "Lewydo ir neatkarīga divu cilvēku spēļu studija no Ukrainas. Vlad raksta kodu, Lilya veido dizainu. Kopā mēs radām spēles, kuras paši mīlam spēlēt.",
    "thanks": "Paldies, ka spēlē!",
    "site": "Mūsu vietne",
@@ -3241,10 +3283,12 @@
     "other": "vēl {n} dienas"
    },
    "ev_christmas": "Ziemassvētki muzejā!",
-   "evText_christmas": "Līdz 20. februārim sniegs krīt katrā ekrānā, un Ziemassvētku stāvā ir 22 ziemas attēli un 6 milzu audekli, no apsnigušas mājiņas līdz Monē gleznai „Žagata”. Mūzikas plauktā skan seši ziemas ieraksti.\n\n🎁 JAUNUMS: DĀVANU KUBIKI\nTevi gaida trīs dāvanu kubiki: viens ik pēc 4 stundām, viens katru dienu un rets dārgums katru nedēļu, ar monētām, atslēgām, kubiku skiniem, ierakstiem un tērpiem Pix: Burvis, Astronauts, Pirāts, Bitīte un Ziemassvētku vecītis. Tavs progress tiek saglabāts mākonī."
+   "evText_christmas": "Līdz 20. februārim sniegs krīt katrā ekrānā, un Ziemassvētku stāvā ir 22 ziemas attēli un 6 milzu audekli, no apsnigušas mājiņas līdz Monē gleznai „Žagata”. Mūzikas plauktā skan seši ziemas ieraksti.",
+   "ev_update": "Jauns izskats: kubiņi kļūst par akvareļiem",
+   "evText_update": "CubePix ir pilnīgi jauns izskats. Tumšais pikseļu muzejs tagad ir gaišs 3D muzejs, izrotāts ziemas svētkiem."
   },
   "lt": {
-   "tagline": "ATIDENK PAVEIKSLĄ PO KUBELĮ",
+   "tagline": "Atidenk paveikslą po kubelį",
    "lead": "Ramus galvosūkis meno mylėtojams. Pildyk kubelius sluoksnis po sluoksnio — ir atgyja garsūs paveikslai, pasaulio stebuklai ir maži pikselių lobiai. Kiekvienas paveikslas baigiasi muziejaus etikete su tikra istorija.",
    "play": "Žaisti naršyklėje",
    "soon": "Netrukus",
@@ -3267,8 +3311,8 @@
     "other": "{n} kalbų"
    },
    "free": "Nemokamai",
-   "layer": "SLUOKSNIS {a} / {b}",
-   "revealed": "PAVEIKSLAS ATIDENGTAS",
+   "layer": "Sluoksnis {a} / {b}",
+   "revealed": "Paveikslas atidengtas",
    "about": "Lewydo — dviejų žmonių nepriklausoma žaidimų studija iš Ukrainos. Vlad rašo kodą, Lilya kuria dizainą. Kartu kuriame žaidimus, kuriuos patys mėgstame žaisti.",
    "thanks": "Ačiū, kad žaidžiate!",
    "site": "Mūsų svetainė",
@@ -3287,10 +3331,12 @@
     "other": "dar {n} dienų"
    },
    "ev_christmas": "Kalėdos muziejuje!",
-   "evText_christmas": "Iki vasario 20 d. kiekviename ekrane sninga, o kalėdinis aukštas slepia 22 žiemos paveikslus ir 6 milžiniškas drobes, nuo apsnigto namelio iki Monė „Šarkos“. Muzikos lentynoje groja šešios žiemos plokštelės.\n\n🎁 NAUJIENA: DOVANŲ KUBELIAI\nTavęs laukia trys dovanų kubeliai: vienas kas 4 valandas, vienas kasdien ir retas lobis kiekvieną savaitę, su monetomis, raktais, kubelių skinais, plokštelėmis ir kostiumais Pix: Burtininkas, Astronautas, Piratas, Bitutė ir Kalėdų Senelis. Tavo pažanga saugoma debesyje."
+   "evText_christmas": "Iki vasario 20 d. kiekviename ekrane sninga, o kalėdinis aukštas slepia 22 žiemos paveikslus ir 6 milžiniškas drobes, nuo apsnigto namelio iki Monė „Šarkos“. Muzikos lentynoje groja šešios žiemos plokštelės.",
+   "ev_update": "Nauja išvaizda: kubeliai virsta akvarelėmis",
+   "evText_update": "CubePix atrodo visiškai naujai. Tamsus pikselių muziejus dabar yra šviesus 3D muziejus, pasipuošęs žiemos šventėms."
   },
   "hu": {
-   "tagline": "KOCKÁNKÉNT TÁRD FEL A KÉPET",
+   "tagline": "Kockánként tárd fel a képet",
    "lead": "Nyugodt fejtörő a művészet szerelmeseinek. Töltsd ki a kockákat rétegről rétegre, és életre kelnek a híres festmények, a világ csodái és az apró pixelkincsek. Minden kép egy múzeumi felirattal és egy igaz történettel zárul.",
    "play": "Játssz a böngészőben",
    "soon": "Hamarosan itt:",
@@ -3307,8 +3353,8 @@
     "other": "{n} nyelv"
    },
    "free": "Ingyenes",
-   "layer": "RÉTEG {a} / {b}",
-   "revealed": "A KÉP FELTÁRVA",
+   "layer": "Réteg {a} / {b}",
+   "revealed": "A kép feltárva",
    "about": "A Lewydo egy kétfős független játékstúdió Ukrajnából. Vlad programoz, Lilya tervez. Együtt olyan játékokat készítünk, amelyekkel mi magunk is szeretünk játszani.",
    "thanks": "Köszönjük, hogy játszol!",
    "site": "Weboldalunk",
@@ -3325,10 +3371,12 @@
     "other": "még {n} nap"
    },
    "ev_christmas": "Karácsony a múzeumban!",
-   "evText_christmas": "Február 20-ig minden képernyőn hull a hó, a karácsonyi emelet pedig 22 téli képet és 6 óriási vásznat rejt, a behavazott kunyhótól Monet „A szarka” című festményéig. A zenepolcon hat téli lemez szól.\n\n🎁 ÚJDONSÁG: AJÁNDÉKKOCKÁK\nHárom ajándékkocka vár rád: egy minden 4 órában, egy minden nap, és egy ritka kincs minden héten, érmékkel, kulcsokkal, kockaskinekkel, lemezekkel és jelmezekkel Pixnek: Varázsló, Űrhajós, Kalóz, Méhecske és Mikulás. A haladásod a felhőben tárolódik."
+   "evText_christmas": "Február 20-ig minden képernyőn hull a hó, a karácsonyi emelet pedig 22 téli képet és 6 óriási vásznat rejt, a behavazott kunyhótól Monet „A szarka” című festményéig. A zenepolcon hat téli lemez szól.",
+   "ev_update": "Új külső: a kockákból akvarell lesz",
+   "evText_update": "A CubePix vadonatúj külsőt kapott. A sötét pixelmúzeum most világos 3D-s múzeum, téli ünnepi díszben."
   },
   "nl": {
-   "tagline": "ONTHUL HET PLAATJE MET BLOKJES",
+   "tagline": "Onthul het plaatje met blokjes",
    "lead": "Een rustige puzzel voor wie van kunst houdt. Vul de blokjes laag voor laag, en beroemde schilderijen, wereldwonderen en kleine pixelschatten komen tot leven. Elk plaatje eindigt met een museumbordje en een waar verhaal.",
    "play": "Speel in de browser",
    "soon": "Binnenkort op",
@@ -3345,8 +3393,8 @@
     "other": "{n} talen"
    },
    "free": "Gratis",
-   "layer": "LAAG {a} / {b}",
-   "revealed": "PLAATJE ONTHULD",
+   "layer": "Laag {a} / {b}",
+   "revealed": "Plaatje onthuld",
    "about": "Lewydo is een indiegamestudio van twee mensen uit Oekraïne. Vlad programmeert, Lilya ontwerpt. Samen maken we de games die we zelf graag spelen.",
    "thanks": "Bedankt voor het spelen!",
    "site": "Onze website",
@@ -3363,10 +3411,12 @@
     "other": "nog {n} dagen"
    },
    "ev_christmas": "Kerst in het museum!",
-   "evText_christmas": "Tot 20 februari sneeuwt het op elk scherm, en de kerstverdieping telt 22 winterse afbeeldingen en 6 gigantische doeken, van een besneeuwd huisje tot Monets “De ekster”. Zes winterplaten spelen in het muziekrek.\n\n🎁 NIEUW: CADEAUKUBUSSEN\nDrie cadeaukubussen wachten op je: een elke 4 uur, een elke dag en elke week een zeldzame schat, met munten, sleutels, kubusskins, platen en kostuums voor Pix: Tovenaar, Astronaut, Piraat, Bijtje en Kerstman. Je voortgang wordt in de cloud bewaard."
+   "evText_christmas": "Tot 20 februari sneeuwt het op elk scherm, en de kerstverdieping telt 22 winterse afbeeldingen en 6 gigantische doeken, van een besneeuwd huisje tot Monets “De ekster”. Zes winterplaten spelen in het muziekrek.",
+   "ev_update": "Frisse look: blokjes worden aquarellen",
+   "evText_update": "CubePix ziet er helemaal anders uit. Het donkere pixelmuseum is nu een licht 3D-museum, aangekleed voor de winterfeesten."
   },
   "nb": {
-   "tagline": "AVDEKK BILDET KUBE FOR KUBE",
+   "tagline": "Avdekk bildet kube for kube",
    "lead": "Et rolig puslespill for kunstelskere. Fyll kubene lag for lag, så våkner kjente malerier, verdens underverker og små pikselskatter til liv. Hvert bilde ender med en museumsetikett og en sann historie.",
    "play": "Spill i nettleseren",
    "soon": "Kommer snart på",
@@ -3383,8 +3433,8 @@
     "other": "{n} språk"
    },
    "free": "Gratis",
-   "layer": "LAG {a} / {b}",
-   "revealed": "BILDET ER AVDEKKET",
+   "layer": "Lag {a} / {b}",
+   "revealed": "Bildet er avdekket",
    "about": "Lewydo er et indiespillstudio på to personer fra Ukraina. Vlad koder, Lilya designer. Sammen lager vi spillene vi selv elsker å spille.",
    "thanks": "Takk for at du spiller!",
    "site": "Nettstedet vårt",
@@ -3401,10 +3451,12 @@
     "other": "{n} dager igjen"
    },
    "ev_christmas": "Jul på museet!",
-   "evText_christmas": "Til 20. februar faller det snø på hver skjerm, og juleetasjen rommer 22 vinterbilder og 6 kjempelerreter, fra en snødekt hytte til Monets «Skjæra». Seks vinterplater spilles i musikkhyllen.\n\n🎁 NYTT: GAVEKUBER\nTre gavekuber venter på deg: én hver 4. time, én hver dag og en sjelden skatt hver uke, med mynter, nøkler, kubeskins, plater og kostymer til Pix: Trollmann, Astronaut, Pirat, Lille bie og Julenissen. Fremgangen din lagres i skyen."
+   "evText_christmas": "Til 20. februar faller det snø på hver skjerm, og juleetasjen rommer 22 vinterbilder og 6 kjempelerreter, fra en snødekt hytte til Monets «Skjæra». Seks vinterplater spilles i musikkhyllen.",
+   "ev_update": "Nytt utseende: kubene blir akvareller",
+   "evText_update": "CubePix har fått et helt nytt utseende. Det mørke pikselmuseet er nå et lyst 3D-museum, pyntet til vinterens høytider."
   },
   "uz": {
-   "tagline": "RASMNI KUBMA-KUB OCH",
+   "tagline": "Rasmni kubma-kub och",
    "lead": "Sanʼatni sevuvchilar uchun sokin boshqotirma. Kublarni qatlamma-qatlam toʻldir — mashhur rasmlar, dunyo moʻjizalari va kichik piksel xazinalar jonlanadi. Har bir rasm muzey yorligʻi va haqiqiy hikoya bilan yakunlanadi.",
    "play": "Brauzerda oʻynash",
    "soon": "Tez kunda:",
@@ -3421,8 +3473,8 @@
     "other": "{n} ta til"
    },
    "free": "Bepul",
-   "layer": "QATLAM {a} / {b}",
-   "revealed": "RASM OCHILDI",
+   "layer": "Qatlam {a} / {b}",
+   "revealed": "Rasm ochildi",
    "about": "Lewydo — Ukrainadagi ikki kishilik indie oʻyin studiyasi. Vlad kod yozadi, Lilya dizayn qiladi. Biz birga oʻzimiz oʻynashni yoqtiradigan oʻyinlarni yaratamiz.",
    "thanks": "Oʻynaganingiz uchun rahmat!",
    "site": "Saytimiz",
@@ -3439,10 +3491,12 @@
     "other": "{n} kun qoldi"
    },
    "ev_christmas": "Muzeyda Rojdestvo!",
-   "evText_christmas": "20-fevralgacha har bir ekranda qor yogʻadi, Rojdestvo qavatida esa 22 ta qishki rasm va 6 ta ulkan kanvas bor — qorli kulbadan Monening «Zagʻizgʻon» asarigacha. Musiqa javonida oltita qishki plastinka chalinadi.\n\n🎁 YANGI: SOVGʻA KUBLARI\nSeni uchta sovgʻa kubi kutmoqda: har 4 soatda bittadan, har kuni bittadan va har hafta noyob xazina — tangalar, kalitlar, kub terilari, plastinkalar va Pix uchun yangi kostyumlar bilan: Sehrgar, Astronavt, Qaroqchi, Asalari va Santa. Yutuqlaring bulutda saqlanadi."
+   "evText_christmas": "20-fevralgacha har bir ekranda qor yogʻadi, Rojdestvo qavatida esa 22 ta qishki rasm va 6 ta ulkan kanvas bor — qorli kulbadan Monening «Zagʻizgʻon» asarigacha. Musiqa javonida oltita qishki plastinka chalinadi.",
+   "ev_update": "Yangi koʻrinish: kubiklar akvarelga aylanadi",
+   "evText_update": "CubePix endi butunlay boshqacha. Qorongʻi pikselli muzey yorugʻ va uch oʻlchamli boʻldi, qishki bayram bezagida."
   },
   "pl": {
-   "tagline": "ODKRYJ OBRAZ KOSTKA PO KOSTCE",
+   "tagline": "Odkryj obraz kostka po kostce",
    "lead": "Spokojna łamigłówka dla miłośników sztuki. Wypełniaj kostki warstwa po warstwie, a ożyją słynne obrazy, cuda świata i małe pikselowe skarby. Każdy obraz kończy się muzealną tabliczką i prawdziwą historią.",
    "play": "Graj w przeglądarce",
    "soon": "Wkrótce w",
@@ -3465,8 +3519,8 @@
     "other": "{n} języka"
    },
    "free": "Za darmo",
-   "layer": "WARSTWA {a} / {b}",
-   "revealed": "OBRAZ ODKRYTY",
+   "layer": "Warstwa {a} / {b}",
+   "revealed": "Obraz odkryty",
    "about": "Lewydo to dwuosobowe niezależne studio gier z Ukrainy. Vlad programuje, Lilya projektuje. Razem robimy gry, w które sami uwielbiamy grać.",
    "thanks": "Dziękujemy, że grasz!",
    "site": "Nasza strona",
@@ -3485,10 +3539,12 @@
     "other": "jeszcze {n} dnia"
    },
    "ev_christmas": "Boże Narodzenie w muzeum!",
-   "evText_christmas": "Do 20 lutego na każdym ekranie pada śnieg, a świąteczne piętro skrywa 22 zimowe obrazy i 6 gigantycznych płócien, od zaśnieżonej chatki po „Srokę” Moneta. Sześć zimowych płyt gra na półce z muzyką.\n\n🎁 NOWOŚĆ: KOSTKI Z PREZENTAMI\nCzekają na ciebie trzy kostki z prezentami: jedna co 4 godziny, jedna codziennie i rzadki skarb co tydzień, a w nich monety, klucze, skórki kostek, płyty i kostiumy dla Pixa: Czarodziej, Astronauta, Pirat, Pszczółka i Mikołaj. Twój postęp jest zapisywany w chmurze."
+   "evText_christmas": "Do 20 lutego na każdym ekranie pada śnieg, a świąteczne piętro skrywa 22 zimowe obrazy i 6 gigantycznych płócien, od zaśnieżonej chatki po „Srokę” Moneta. Sześć zimowych płyt gra na półce z muzyką.",
+   "ev_update": "Odmieniony wygląd: kostki stają się akwarelami",
+   "evText_update": "CubePix zmienił się nie do poznania. Ciemne pikselowe muzeum to teraz jasne muzeum 3D w zimowej, świątecznej oprawie."
   },
   "pt": {
-   "tagline": "REVELE A IMAGEM CUBO A CUBO",
+   "tagline": "Revele a imagem cubo a cubo",
    "lead": "Um quebra-cabeça tranquilo para quem ama arte. Preencha os cubos camada por camada e veja ganhar vida pinturas famosas, maravilhas do mundo e pequenos tesouros em pixel. Cada imagem termina com uma etiqueta de museu e uma história real.",
    "play": "Jogar no navegador",
    "soon": "Em breve no",
@@ -3505,8 +3561,8 @@
     "other": "{n} idiomas"
    },
    "free": "Grátis",
-   "layer": "CAMADA {a}/{b}",
-   "revealed": "IMAGEM REVELADA",
+   "layer": "Camada {a}/{b}",
+   "revealed": "Imagem revelada",
    "about": "Lewydo é um estúdio indie de duas pessoas da Ucrânia. Vlad programa, Lilya faz o design. Juntos fazemos os jogos que adoramos jogar.",
    "thanks": "Obrigado por jogar!",
    "site": "Nosso site",
@@ -3524,10 +3580,12 @@
     "other": "faltam {n} dias"
    },
    "ev_christmas": "Natal no museu!",
-   "evText_christmas": "Até 20 de fevereiro, neva em todas as telas, e o andar de Natal reúne 22 quadros de inverno e 6 telas gigantes, de uma casinha com neve até “A Pega”, de Monet. Seis discos de inverno tocam na estante de música.\n\n🎁 NOVIDADE: CUBOS DE PRESENTE\nTrês cubos de presente esperam por você: um a cada 4 horas, um por dia e um tesouro raro por semana, com moedas, chaves, skins de cubos, discos e fantasias para o Pix: Mago, Astronauta, Pirata, Abelhinha e Papai Noel. Seu progresso fica salvo na nuvem."
+   "evText_christmas": "Até 20 de fevereiro, neva em todas as telas, e o andar de Natal reúne 22 quadros de inverno e 6 telas gigantes, de uma casinha com neve até “A Pega”, de Monet. Seis discos de inverno tocam na estante de música.",
+   "ev_update": "Visual renovado: os cubos viram aquarelas",
+   "evText_update": "O CubePix está com o visual totalmente renovado. O museu escuro de pixels agora é um museu 3D cheio de luz, enfeitado para as festas de inverno."
   },
   "ro": {
-   "tagline": "DEZVĂLUIE TABLOUL CUB CU CUB",
+   "tagline": "Dezvăluie tabloul cub cu cub",
    "lead": "Un puzzle relaxant pentru iubitorii de artă. Umple cuburile strat cu strat și vezi cum prind viață tablouri celebre, minuni ale lumii și mici comori în pixeli. Fiecare tablou se încheie cu o etichetă de muzeu și o poveste adevărată.",
    "play": "Joacă în browser",
    "soon": "În curând pe",
@@ -3547,8 +3605,8 @@
     "other": "{n} de limbi"
    },
    "free": "Gratuit",
-   "layer": "STRATUL {a} / {b}",
-   "revealed": "TABLOU DEZVĂLUIT",
+   "layer": "Stratul {a} / {b}",
+   "revealed": "Tablou dezvăluit",
    "about": "Lewydo este un studio indie de jocuri din Ucraina, format din doi oameni. Vlad scrie codul, Lilya face designul. Împreună facem jocurile pe care ne place să le jucăm.",
    "thanks": "Îți mulțumim că joci!",
    "site": "Site-ul nostru",
@@ -3566,10 +3624,12 @@
     "other": "încă {n} de zile"
    },
    "ev_christmas": "Crăciun la muzeu!",
-   "evText_christmas": "Până pe 20 februarie ninge pe fiecare ecran, iar etajul de Crăciun are 22 de imagini de iarnă și 6 pânze uriașe, de la căsuța înzăpezită până la „Cotofana” lui Monet. Șase discuri de iarnă cântă pe raftul de muzică.\n\n🎁 NOU: CUBURI-CADOU\nTrei cuburi-cadou te așteaptă: unul la fiecare 4 ore, unul în fiecare zi și o comoară rară în fiecare săptămână, cu monede, chei, skinuri de cuburi, discuri și costume pentru Pix: Vrăjitor, Astronaut, Pirat, Albinuță și Moș Crăciun. Progresul tău este salvat în cloud."
+   "evText_christmas": "Până pe 20 februarie ninge pe fiecare ecran, iar etajul de Crăciun are 22 de imagini de iarnă și 6 pânze uriașe, de la căsuța înzăpezită până la „Cotofana” lui Monet. Șase discuri de iarnă cântă pe raftul de muzică.",
+   "ev_update": "Look proaspăt: cuburile devin acuarele",
+   "evText_update": "CubePix și-a schimbat complet înfățișarea. Muzeul întunecat din pixeli este acum un muzeu 3D luminos, împodobit pentru sărbătorile de iarnă."
   },
   "sq": {
-   "tagline": "ZBULO FIGURËN KUB PAS KUBI",
+   "tagline": "Zbulo figurën kub pas kubi",
    "lead": "Një enigmë e qetë për ata që e duan artin. Mbush kubet shtresë pas shtrese dhe piktura të famshme, mrekulli të botës e thesare të vogla piksel marrin jetë. Çdo figurë mbyllet me një etiketë muzeu dhe një histori të vërtetë.",
    "play": "Luaj në shfletues",
    "soon": "Së shpejti në",
@@ -3586,8 +3646,8 @@
     "other": "{n} gjuhë"
    },
    "free": "Falas",
-   "layer": "SHTRESA {a} / {b}",
-   "revealed": "FIGURA U ZBULUA",
+   "layer": "Shtresa {a} / {b}",
+   "revealed": "Figura u zbulua",
    "about": "Lewydo është një studio indie lojërash me dy veta nga Ukraina. Vlad shkruan kodin, Lilya bën dizajnin. Bashkë bëjmë lojërat që na pëlqen t’i luajmë.",
    "thanks": "Faleminderit që luani!",
    "site": "Faqja jonë",
@@ -3604,10 +3664,12 @@
     "other": "Mbeten {n} ditë"
    },
    "ev_christmas": "Krishtlindje në muze!",
-   "evText_christmas": "Deri më 20 shkurt bie borë në çdo ekran, dhe kati i Krishtlindjes ka 22 imazhe dimri dhe 6 telajo gjigante, nga kasollja me dëborë te «Laraska» e Monesë. Gjashtë disqe dimri luajnë në raftin e muzikës.\n\n🎁 E RE: KUBE DHURATASH\nTri kube dhuratash të presin: një çdo 4 orë, një çdo ditë dhe një thesar i rrallë çdo javë, me monedha, çelësa, skina kubesh, disqe dhe kostume për Pix: Magjistar, Astronaut, Pirat, Bletëz dhe Babadimri. Përparimi yt ruhet në re."
+   "evText_christmas": "Deri më 20 shkurt bie borë në çdo ekran, dhe kati i Krishtlindjes ka 22 imazhe dimri dhe 6 telajo gjigante, nga kasollja me dëborë te «Laraska» e Monesë. Gjashtë disqe dimri luajnë në raftin e muzikës.",
+   "ev_update": "Pamje e freskuar: kubet bëhen akuarele",
+   "evText_update": "CubePix ka ndryshuar krejt pamje. Muzeu i errët me piksela tani është një muze 3D i ndritshëm, i stolisur për festat e dimrit."
   },
   "sk": {
-   "tagline": "ODKRY OBRAZ KOCKU PO KOCKE",
+   "tagline": "Odkry obraz kocku po kocke",
    "lead": "Pokojný hlavolam pre milovníkov umenia. Vypĺňaj kocky vrstvu po vrstve a ožijú slávne obrazy, divy sveta aj malé pixelové poklady. Každý obraz sa končí múzejným popiskom a skutočným príbehom.",
    "play": "Hrať v prehliadači",
    "soon": "Už čoskoro na",
@@ -3630,8 +3692,8 @@
     "other": "{n} jazykov"
    },
    "free": "Zadarmo",
-   "layer": "VRSTVA {a} / {b}",
-   "revealed": "OBRAZ ODKRYTÝ",
+   "layer": "Vrstva {a} / {b}",
+   "revealed": "Obraz odkrytý",
    "about": "Lewydo je nezávislé herné štúdio z Ukrajiny, ktoré tvoria dvaja ľudia. Vlad programuje, Lilya robí dizajn. Spolu tvoríme hry, ktoré sami radi hráme.",
    "thanks": "Ďakujeme, že hráte!",
    "site": "Naša webová stránka",
@@ -3650,10 +3712,12 @@
     "other": "ešte {n} dní"
    },
    "ev_christmas": "Vianoce v múzeu!",
-   "evText_christmas": "Do 20. februára sneží na každej obrazovke a vianočné poschodie ukrýva 22 zimných obrázkov a 6 obrovských plátien, od zasneženej chalúpky po Monetovu „Straku“. Na hudobnej polici hrá šesť zimných platní.\n\n🎁 NOVINKA: DARČEKOVÉ KOCKY\nČakajú na teba tri darčekové kocky: jedna každé 4 hodiny, jedna každý deň a vzácny poklad každý týždeň, s mincami, kľúčmi, skinmi kociek, platňami a kostýmami pre Pixa: Čarodejník, Astronaut, Pirát, Včielka a Santa. Tvoj postup sa ukladá do cloudu."
+   "evText_christmas": "Do 20. februára sneží na každej obrazovke a vianočné poschodie ukrýva 22 zimných obrázkov a 6 obrovských plátien, od zasneženej chalúpky po Monetovu „Straku“. Na hudobnej polici hrá šesť zimných platní.",
+   "ev_update": "Nový vzhľad: z kociek sú akvarely",
+   "evText_update": "CubePix má úplne nový vzhľad. Z tmavého pixelového múzea je teraz svetlé 3D múzeum vyzdobené na zimné sviatky."
   },
   "sl": {
-   "tagline": "RAZKRIJ SLIKO KOCKO ZA KOCKO",
+   "tagline": "Razkrij sliko kocko za kocko",
    "lead": "Umirjena uganka za ljubitelje umetnosti. Zapolnjuj kocke plast za plastjo in oživele bodo slavne slike, čudesa sveta in drobni pikselni zakladi. Vsaka slika se konča z muzejsko tablico in resnično zgodbo.",
    "play": "Igraj v brskalniku",
    "soon": "Kmalu v trgovini",
@@ -3676,8 +3740,8 @@
     "other": "{n} jezikov"
    },
    "free": "Brezplačno",
-   "layer": "PLAST {a} / {b}",
-   "revealed": "SLIKA RAZKRITA",
+   "layer": "Plast {a} / {b}",
+   "revealed": "Slika razkrita",
    "about": "Lewydo je dvočlanski neodvisen studio za videoigre iz Ukrajine. Vlad programira, Lilya oblikuje. Skupaj ustvarjava igre, ki jih tudi sama rada igrava.",
    "thanks": "Hvala, ker igraš!",
    "site": "Naša spletna stran",
@@ -3696,10 +3760,12 @@
     "other": "še {n} dni"
    },
    "ev_christmas": "Božič v muzeju!",
-   "evText_christmas": "Do 20. februarja sneži na vsakem zaslonu, božično nadstropje pa skriva 22 zimskih slik in 6 orjaških platen, od zasnežene kočke do Monetove »Srake«. Na glasbeni polici igra šest zimskih plošč.\n\n🎁 NOVO: DARILNE KOCKE\nČakajo te tri darilne kocke: ena vsake 4 ure, ena vsak dan in redek zaklad vsak teden, s kovanci, ključi, skini kock, ploščami in kostumi za Pixa: Čarovnik, Astronavt, Pirat, Čebelica in Božiček. Tvoj napredek se shranjuje v oblaku."
+   "evText_christmas": "Do 20. februarja sneži na vsakem zaslonu, božično nadstropje pa skriva 22 zimskih slik in 6 orjaških platen, od zasnežene kočke do Monetove »Srake«. Na glasbeni polici igra šest zimskih plošč.",
+   "ev_update": "Prenovljena podoba: kocke postanejo akvareli",
+   "evText_update": "CubePix je dobil povsem prenovljeno podobo. Temni muzej iz pikslov je zdaj svetel 3D muzej, okrašen za zimske praznike."
   },
   "so": {
-   "tagline": "MUUJI SAWIRKA KUUB-KUUB",
+   "tagline": "Muuji sawirka kuub-kuub",
    "lead": "Halxiraale degan oo loogu talagalay kuwa farshaxanka jecel. Kuubabka lakab-lakab u buuxi, sawirro caan ah, yaababka adduunka iyo khasnado pixel ah oo yaryar ayaa nolol yeesha. Sawir kasta wuxuu ku dhammaadaa sharraxaad matxaf iyo sheeko run ah.",
    "play": "Ku ciyaar browser-ka",
    "soon": "Dhowaan ku imanaya",
@@ -3716,8 +3782,8 @@
     "other": "{n} luuqadood"
    },
    "free": "Bilaash",
-   "layer": "LAKAB {a} / {b}",
-   "revealed": "SAWIRKU WAA MUUQDAA",
+   "layer": "Lakab {a} / {b}",
+   "revealed": "Sawirku waa muuqdaa",
    "about": "Lewydo waa istuudiyo ciyaaro oo madax-bannaan oo laba qof ah, kana yimid Yukreeyn. Vlad wuxuu qoraa koodka, Lilya waxay samaysaa naqshadda. Wadajir ayaannu u samaynaa ciyaaraha aan jecel nahay inaan ciyaarno.",
    "thanks": "Mahadsanid inaad ciyaartay!",
    "site": "Websaydkayaga",
@@ -3734,10 +3800,12 @@
     "other": "{n} maalmood ayaa dhiman"
    },
    "ev_christmas": "Kirismaska matxafka!",
-   "evText_christmas": "Ilaa 20-ka Febraayo, baraf ayaa ka da'a shaashad kasta, dabaqa Kirismaskuna wuxuu hayaa 22 sawir oo jiilaal ah iyo 6 cambaas oo waaweyn, laga bilaabo guri baraf ku dabooshay ilaa Monet “Magpie”. Lix rikoodh oo jiilaal ah ayaa ka ciyaara khaanadda muusikada.\n\n🎁 CUSUB: KUUBKA HADIYADAHA\nSaddex kuub oo hadiyad ah ayaa kuu sugaya: mid 4 saacadood kasta, mid maalin kasta iyo khasnad dhif ah toddobaad kasta, oo ay ku jiraan lacag, furayaal, dhogorta kuubka, rikoodho iyo dhar cusub oo Pix ah: Sixirle, Hawlgalaha Dayax, Budhcad-badeed, Shinni iyo Santa. Horumarkaaga waxa lagu keydiyay daruurta."
+   "evText_christmas": "Ilaa 20-ka Febraayo, baraf ayaa ka da'a shaashad kasta, dabaqa Kirismaskuna wuxuu hayaa 22 sawir oo jiilaal ah iyo 6 cambaas oo waaweyn, laga bilaabo guri baraf ku dabooshay ilaa Monet “Magpie”. Lix rikoodh oo jiilaal ah ayaa ka ciyaara khaanadda muusikada.",
+   "ev_update": "Muuqaal cusub: kuubyadu waxay noqdaan rinji biyood",
+   "evText_update": "CubePix hadda gebi ahaanba wuu ka duwan yahay. Matxafkii pixel-ka ee mugdiga ahaa wuxuu noqday mid iftiin badan oo 3D ah, oo ku labisan ciidda jiilaalka."
   },
   "fi": {
-   "tagline": "PALJASTA KUVA KUUTIO KERRALLAAN",
+   "tagline": "Paljasta kuva kuutio kerrallaan",
    "lead": "Rauhallinen pulmapeli taiteen ystäville. Täytä kuutiot taso tasolta, ja kuuluisat maalaukset, maailman ihmeet ja pienet pikseliaarteet heräävät eloon. Jokainen kuva päättyy museon teoskylttiin ja todelliseen tarinaan.",
    "play": "Pelaa selaimessa",
    "soon": "Tulossa pian",
@@ -3754,8 +3822,8 @@
     "other": "{n} kieltä"
    },
    "free": "Ilmainen",
-   "layer": "TASO {a} / {b}",
-   "revealed": "KUVA PALJASTETTU",
+   "layer": "Taso {a} / {b}",
+   "revealed": "Kuva paljastettu",
    "about": "Lewydo on kahden hengen indiepelistudio Ukrainasta. Vlad koodaa, Lilya suunnittelee. Yhdessä teemme pelejä, joita itse rakastamme pelata.",
    "thanks": "Kiitos, että pelaat!",
    "site": "Verkkosivumme",
@@ -3772,10 +3840,12 @@
     "other": "vielä {n} päivää"
    },
    "ev_christmas": "Joulu museossa!",
-   "evText_christmas": "20. helmikuuta asti lunta sataa jokaisella ruudulla, ja joulukerroksessa on 22 talvikuvaa ja 6 jättiläiskangasta, lumisesta mökistä Monet’n ”Harakkaan”. Musiikkihyllyllä soi kuusi talvilevyä.\n\n🎁 UUTTA: LAHJAKUUTIOT\nKolme lahjakuutiota odottaa sinua: yksi 4 tunnin välein, yksi joka päivä ja harvinainen aarre joka viikko, mukana kolikoita, avaimia, kuutioskinejä, levyjä ja asuja Pixille: Velho, Astronautti, Merirosvo, Pikku mehiläinen ja Joulupukki. Edistymisesi tallentuu pilveen."
+   "evText_christmas": "20. helmikuuta asti lunta sataa jokaisella ruudulla, ja joulukerroksessa on 22 talvikuvaa ja 6 jättiläiskangasta, lumisesta mökistä Monet’n ”Harakkaan”. Musiikkihyllyllä soi kuusi talvilevyä.",
+   "ev_update": "Uusi ilme: kuutioista tulee akvarelleja",
+   "evText_update": "CubePix on saanut upouuden ilmeen. Tumma pikselimuseo on nyt valoisa 3D-museo, koristeltu talven juhliin."
   },
   "sv": {
-   "tagline": "AVSLÖJA BILDEN KUB FÖR KUB",
+   "tagline": "Avslöja bilden kub för kub",
    "lead": "Ett lugnt pussel för alla som älskar konst. Fyll kuberna lager för lager, så vaknar berömda målningar, världens underverk och små pixelskatter till liv. Varje bild avslutas med en museiskylt och en sann historia.",
    "play": "Spela i webbläsaren",
    "soon": "Kommer snart till",
@@ -3792,8 +3862,8 @@
     "other": "{n} språk"
    },
    "free": "Gratis",
-   "layer": "LAGER {a} / {b}",
-   "revealed": "BILDEN ÄR AVSLÖJAD",
+   "layer": "Lager {a} / {b}",
+   "revealed": "Bilden är avslöjad",
    "about": "Lewydo är en ukrainsk indiespelstudio på två personer. Vlad kodar, Lilya designar. Tillsammans gör vi spelen som vi själva älskar att spela.",
    "thanks": "Tack för att du spelar!",
    "site": "Vår webbplats",
@@ -3810,10 +3880,12 @@
     "other": "{n} dagar kvar"
    },
    "ev_christmas": "Jul på museet!",
-   "evText_christmas": "Till och med 20 februari faller snö på varje skärm, och julvåningen rymmer 22 vinterbilder och 6 jättestora dukar, från en snötäckt stuga till Monets ”Skatan”. Sex vinterskivor spelas på musikhyllan.\n\n🎁 NYTT: PRESENTKUBER\nTre presentkuber väntar på dig: en var 4:e timme, en varje dag och en sällsynt skatt varje vecka, med mynt, nycklar, kubskins, skivor och kostymer till Pix: Trollkarl, Astronaut, Pirat, Lilla biet och Tomten. Dina framsteg sparas i molnet."
+   "evText_christmas": "Till och med 20 februari faller snö på varje skärm, och julvåningen rymmer 22 vinterbilder och 6 jättestora dukar, från en snötäckt stuga till Monets ”Skatan”. Sex vinterskivor spelas på musikhyllan.",
+   "ev_update": "Ny look: kuberna blir akvareller",
+   "evText_update": "CubePix har fått en helt ny look. Det mörka pixelmuseet är nu ett ljust 3D-museum, uppklätt för vinterns högtider."
   },
   "vi": {
-   "tagline": "HÉ LỘ BỨC TRANH TỪNG KHỐI MỘT",
+   "tagline": "Hé lộ bức tranh từng khối một",
    "lead": "Trò chơi giải đố thư thái cho người yêu nghệ thuật. Tô đầy các khối theo từng lớp, và những bức tranh nổi tiếng, kỳ quan thế giới cùng các báu vật pixel nhỏ xinh sẽ sống dậy. Mỗi bức tranh khép lại bằng một tấm nhãn bảo tàng và một câu chuyện có thật.",
    "play": "Chơi trên trình duyệt",
    "soon": "Sắp có trên",
@@ -3827,8 +3899,8 @@
     "other": "{n} ngôn ngữ"
    },
    "free": "Miễn phí",
-   "layer": "LỚP {a} / {b}",
-   "revealed": "BỨC TRANH ĐÃ LỘ DIỆN",
+   "layer": "Lớp {a} / {b}",
+   "revealed": "Bức tranh đã lộ diện",
    "about": "Lewydo là studio game indie hai người đến từ Ukraina. Vlad viết code, Lilya thiết kế. Cùng nhau, chúng tôi làm những trò chơi mà chính mình yêu thích.",
    "thanks": "Cảm ơn bạn đã chơi!",
    "site": "Trang web của chúng tôi",
@@ -3844,10 +3916,12 @@
     "other": "còn {n} ngày"
    },
    "ev_christmas": "Giáng sinh ở bảo tàng!",
-   "evText_christmas": "Đến 20 tháng 2, tuyết rơi trên mọi màn hình, và tầng Giáng sinh có 22 bức tranh mùa đông cùng 6 khung tranh khổng lồ, từ ngôi nhà gỗ phủ tuyết đến “Chim ác là” của Monet. Sáu đĩa nhạc mùa đông vang lên trên kệ nhạc.\n\n🎁 MỚI: KHỐI QUÀ\nBa khối quà đang chờ bạn: một khối mỗi 4 giờ, một khối mỗi ngày và một kho báu hiếm mỗi tuần, có xu, chìa khóa, skin khối, đĩa nhạc và trang phục cho Pix: Phù thủy, Phi hành gia, Cướp biển, Ong nhỏ và Ông già Noel. Tiến trình của bạn được lưu trên đám mây."
+   "evText_christmas": "Đến 20 tháng 2, tuyết rơi trên mọi màn hình, và tầng Giáng sinh có 22 bức tranh mùa đông cùng 6 khung tranh khổng lồ, từ ngôi nhà gỗ phủ tuyết đến “Chim ác là” của Monet. Sáu đĩa nhạc mùa đông vang lên trên kệ nhạc.",
+   "ev_update": "Diện mạo mới: khối hóa tranh màu nước",
+   "evText_update": "CubePix có diện mạo hoàn toàn mới. Bảo tàng pixel tối màu giờ là bảo tàng 3D tươi sáng, trang hoàng đón lễ hội mùa đông."
   },
   "tr": {
-   "tagline": "RESMİ KÜP KÜP ORTAYA ÇIKAR",
+   "tagline": "Resmi küp küp ortaya çıkar",
    "lead": "Sanatı sevenler için sakin bir bulmaca. Küpleri katman katman doldur; ünlü tablolar, dünya harikaları ve küçük piksel hazineleri canlansın. Her resim bir müze etiketi ve gerçek bir hikâyeyle biter.",
    "play": "Tarayıcıda oyna",
    "soon": "Çok yakında",
@@ -3864,8 +3938,8 @@
     "other": "{n} dil"
    },
    "free": "Ücretsiz",
-   "layer": "KATMAN {a}/{b}",
-   "revealed": "RESİM AÇILDI",
+   "layer": "Katman {a}/{b}",
+   "revealed": "Resim açıldı",
    "about": "Lewydo, Ukrayna’dan iki kişilik bağımsız bir oyun stüdyosu. Vlad kodluyor, Lilya tasarlıyor. Birlikte oynamayı sevdiğimiz oyunları yapıyoruz.",
    "thanks": "Oynadığın için teşekkürler!",
    "site": "Web sitemiz",
@@ -3882,10 +3956,12 @@
     "other": "{n} gün kaldı"
    },
    "ev_christmas": "Müzede Noel!",
-   "evText_christmas": "20 Şubat’a kadar her ekrana kar yağıyor, Noel katında 22 kış resmi ve 6 dev tuval var, karlı kulübeden Monet’nin “Saksağan”ına kadar. Müzik rafında altı kış plağı çalıyor.\n\n🎁 YENİ: HEDİYE KÜPLERİ\nSeni üç hediye küpü bekliyor: biri her 4 saatte, biri her gün, nadir bir hazine de her hafta, içinde madeni paralar, anahtarlar, küp görünümleri, plaklar ve Pix için kostümler: Büyücü, Astronot, Korsan, Arıcık ve Noel Baba. İlerlemen bulutta saklanır."
+   "evText_christmas": "20 Şubat’a kadar her ekrana kar yağıyor, Noel katında 22 kış resmi ve 6 dev tuval var, karlı kulübeden Monet’nin “Saksağan”ına kadar. Müzik rafında altı kış plağı çalıyor.",
+   "ev_update": "Tazelenen görünüm: küpler suluboyaya dönüşüyor",
+   "evText_update": "CubePix baştan aşağı değişti. Karanlık piksel müzesi artık kış bayramları için süslenmiş, aydınlık bir 3D müze."
   },
   "tk": {
-   "tagline": "SURATY KUBMA-KUB AÇ",
+   "tagline": "Suraty kubma-kub aç",
    "lead": "Sungaty söýýänler üçin rahat başgatyny. Kublary gatlak-gatlak doldur — meşhur suratlar, dünýä täsinlikleri we kiçijik piksel hazynalary janlanar. Her surat muzeý ýazgysy we hakyky hekaýa bilen tamamlanýar.",
    "play": "Brauzerde oýna",
    "soon": "Ýakyn wagtda:",
@@ -3902,8 +3978,8 @@
     "other": "{n} dil"
    },
    "free": "Mugt",
-   "layer": "GATLAK {a} / {b}",
-   "revealed": "SURAT AÇYLDY",
+   "layer": "Gatlak {a} / {b}",
+   "revealed": "Surat açyldy",
    "about": "Lewydo — Ukrainadan iki adamlyk garaşsyz oýun studiýasy. Vlad kod ýazýar, Lilya dizaýn edýär. Biz özümiziň oýnamagy halaýan oýunlarymyzy bile döredýäris.",
    "thanks": "Oýnaýanyň üçin sag bol!",
    "site": "Saýtymyz",
@@ -3920,10 +3996,12 @@
     "other": "{n} gün galdy"
    },
    "ev_christmas": "Muzeýde Roždestwo!",
-   "evText_christmas": "20-nji fewrala çenli her ekranda gar ýagýar, Roždestwo gatynda bolsa 22 gyşky surat we 6 ägirt uly kanwa bar, garly kümmeden Moneniň «Saksagan» eserine çenli. Altysy gyşky plastinka aýdym-saz tekjesinde çalýar.\n\n🎁 TÄZE: SOWGAT KUBLARY\nÜç sowgat kuby sizi garaşýar: biri her 4 sagatdan, biri her gün we seýrek hazyna her hepde, teňňeler, açarlar, kub örtükleri, plastinkalar we Pix üçin täze eşikler bilen: Jadygöý, Kosmonawt, Derýa garakçysy, Arysy we Santa. Ösüşiňiz bulutda saklanýar."
+   "evText_christmas": "20-nji fewrala çenli her ekranda gar ýagýar, Roždestwo gatynda bolsa 22 gyşky surat we 6 ägirt uly kanwa bar, garly kümmeden Moneniň «Saksagan» eserine çenli. Altysy gyşky plastinka aýdym-saz tekjesinde çalýar.",
+   "ev_update": "Täze görnüş: kubjagazlar akwarele öwrülýär",
+   "evText_update": "CubePix indi düýbünden başga görünýär. Garaňky piksel muzeýi ýagty we 3D boldy, gyş baýramçylygynyň bezeginde."
   },
   "yo": {
-   "tagline": "ṢÍ ÀWÒRÁN PAYÁ KÚBÙ LẸ́YÌN KÚBÙ",
+   "tagline": "Ṣí àwòrán payá kúbù lẹ́yìn kúbù",
    "lead": "Eré àdììtú tó dákẹ́ jẹ́ẹ́ fún àwọn olùfẹ́ ọnà. Kún àwọn kúbù ní ìpele-ìpele, àwọn àwòrán olókìkí, ìyanu àgbáyé àti ìṣúra pixel kékeré yóò sì di alààyè. Gbogbo àwòrán ló ń parí pẹ̀lú àkọlé ilé ọnà àti ìtàn òtítọ́.",
    "play": "Ṣeré nínú ẹ̀rọ aṣàwákiri",
    "soon": "Ó ń bọ̀ láìpẹ́ sí",
@@ -3937,8 +4015,8 @@
     "other": "èdè {n}"
    },
    "free": "Ọ̀fẹ́",
-   "layer": "ÌPELE {a} / {b}",
-   "revealed": "ÀWÒRÁN TI HÀN",
+   "layer": "Ìpele {a} / {b}",
+   "revealed": "Àwòrán ti hàn",
    "about": "Lewydo jẹ́ ilé-iṣẹ́ eré indie ti ènìyàn méjì láti Ukraine. Vlad ń kọ kóòdù, Lilya ń ṣe àwòrán. Papọ̀, à ń ṣe àwọn eré tí àwa náà fẹ́ràn láti ṣe.",
    "thanks": "O ṣeun fún ṣíṣeré!",
    "site": "Ojú-òpó wẹ́ẹ̀bù wa",
@@ -3954,10 +4032,12 @@
     "other": "Ọjọ́ {n} ló kù"
    },
    "ev_christmas": "Kérésìmesì ní ilé ọnà!",
-   "evText_christmas": "Títí di ọjọ́ 20 oṣù Kejì, yìnyín ń rọ̀ lórí gbogbo ojú-ìwé, àjà Kérésìmesì sì ní àwòrán òtútù 22 àti kànfásì ńlá 6, láti ilé yìnyín dé “Magpie” ti Monet. Àwọn àwo orin òtútù mẹ́fà ń dún lórí pẹpẹ orin.\n\n🎁 TUNTUN: KÚBÙ Ẹ̀BÙN\nKúbù ẹ̀bùn mẹ́ta ń dúró de ọ: ọ̀kan ní wákàtí mẹ́rin-mẹ́rin, ọ̀kan lójoojúmọ́ àti ìṣúra tó ṣọ̀wọ́n lọ́sọ̀ọ̀sẹ̀, pẹ̀lú owó, kọ́kọ́rọ́, àwọ̀ kúbù, àwo orin àti aṣọ tuntun fún Pix: Oṣó, Awakọ̀ òfuurufú, Ajalèlókun, Oyin àti Santa. A fi ìtẹ̀síwájú rẹ pamọ́ sínú awọsanma."
+   "evText_christmas": "Títí di ọjọ́ 20 oṣù Kejì, yìnyín ń rọ̀ lórí gbogbo ojú-ìwé, àjà Kérésìmesì sì ní àwòrán òtútù 22 àti kànfásì ńlá 6, láti ilé yìnyín dé “Magpie” ti Monet. Àwọn àwo orin òtútù mẹ́fà ń dún lórí pẹpẹ orin.",
+   "ev_update": "Ìrísí tuntun: àwọn cube di àwòrán aláwọ̀ omi",
+   "evText_update": "CubePix ti yàtọ̀ pátápátá báyìí. Ilé ọnà pixel tó ṣókùnkùn ti di èyí tó mọ́lẹ̀ tó sì jẹ́ 3D, nínú ẹ̀ṣọ́ àjọyọ̀ ìgbà òtútù."
   },
   "el": {
-   "tagline": "ΑΠΟΚΑΛΥΨΕ ΤΗΝ ΕΙΚΟΝΑ ΚΥΒΟ-ΚΥΒΟ",
+   "tagline": "Αποκάλυψε την εικόνα κύβο-κύβο",
    "lead": "Ένα ήρεμο παζλ για όσους αγαπούν την τέχνη. Γέμισε τους κύβους στρώση-στρώση και ζωντανεύουν διάσημοι πίνακες, θαύματα του κόσμου και μικροί θησαυροί σε pixel. Κάθε εικόνα τελειώνει με μια λεζάντα μουσείου και μια αληθινή ιστορία.",
    "play": "Παίξε στον browser",
    "soon": "Σύντομα στο",
@@ -3974,8 +4054,8 @@
     "other": "{n} γλώσσες"
    },
    "free": "Δωρεάν",
-   "layer": "ΣΤΡΩΣΗ {a} / {b}",
-   "revealed": "ΕΙΚΟΝΑ ΑΠΟΚΑΛΥΦΘΗΚΕ",
+   "layer": "Στρώση {a} / {b}",
+   "revealed": "Εικόνα αποκαλύφθηκε",
    "about": "Η Lewydo είναι ένα indie στούντιο παιχνιδιών δύο ατόμων από την Ουκρανία. Ο Vlad γράφει τον κώδικα, η Lilya σχεδιάζει. Μαζί φτιάχνουμε τα παιχνίδια που μας αρέσει να παίζουμε.",
    "thanks": "Ευχαριστούμε που παίζετε!",
    "site": "Η ιστοσελίδα μας",
@@ -3992,10 +4072,12 @@
     "other": "απομένουν {n} μέρες"
    },
    "ev_christmas": "Χριστούγεννα στο μουσείο!",
-   "evText_christmas": "Έως τις 20 Φεβρουαρίου χιονίζει σε κάθε οθόνη και ο χριστουγεννιάτικος όροφος φιλοξενεί 22 χειμερινές εικόνες και 6 γιγάντιους καμβάδες, από το χιονισμένο εξοχικό ως «Η καρακάξα» του Μονέ. Έξι χειμερινοί δίσκοι παίζουν στο ράφι της μουσικής.\n\n🎁 ΝΕΟ: ΚΥΒΟΙ-ΔΩΡΑ\nΤρεις κύβοι-δώρα σε περιμένουν: ένας κάθε 4 ώρες, ένας κάθε μέρα και ένας σπάνιος θησαυρός κάθε εβδομάδα, με νομίσματα, κλειδιά, skins κύβων, δίσκους και κοστούμια για τον Pix: Μάγος, Αστροναύτης, Πειρατής, Μελισσούλα και Άγιος Βασίλης. Η πρόοδός σου αποθηκεύεται στο cloud."
+   "evText_christmas": "Έως τις 20 Φεβρουαρίου χιονίζει σε κάθε οθόνη και ο χριστουγεννιάτικος όροφος φιλοξενεί 22 χειμερινές εικόνες και 6 γιγάντιους καμβάδες, από το χιονισμένο εξοχικό ως «Η καρακάξα» του Μονέ. Έξι χειμερινοί δίσκοι παίζουν στο ράφι της μουσικής.",
+   "ev_update": "Ανανεωμένη όψη: οι κύβοι γίνονται ακουαρέλες",
+   "evText_update": "Το CubePix έχει ολοκαίνουργια όψη. Το σκοτεινό μουσείο από πίξελ είναι πια ένα φωτεινό 3D μουσείο, στολισμένο για τις γιορτές του χειμώνα."
   },
   "be": {
-   "tagline": "РАСКРЫЙ КАРЦІНУ КУБІКАМІ",
+   "tagline": "Раскрый карціну кубікамі",
    "lead": "Спакойная галаваломка для тых, хто любіць мастацтва. Запаўняй кубікі слой за слоем — і ажываюць знакамітыя карціны, цуды свету і маленькія піксельныя скарбы. Кожная карціна заканчваецца музейнай этыкеткай з праўдзівай гісторыяй.",
    "play": "Гуляць у браўзеры",
    "soon": "Хутка ў",
@@ -4018,8 +4100,8 @@
     "other": "{n} мовы"
    },
    "free": "Бясплатна",
-   "layer": "СЛОЙ {a} / {b}",
-   "revealed": "КАРЦІНУ РАСКРЫТА",
+   "layer": "Слой {a} / {b}",
+   "revealed": "Карціну раскрыта",
    "about": "Lewydo — інды-студыя з двух чалавек з Украіны. Улад піша код, Ліля робіць дызайн. Разам мы робім гульні, у якія самі любім гуляць.",
    "thanks": "Дзякуй, што гуляеш!",
    "site": "Наш сайт",
@@ -4038,10 +4120,12 @@
     "other": "яшчэ {n} дня"
    },
    "ev_christmas": "Каляды ў музеі!",
-   "evText_christmas": "Да 20 лютага на кожным экране ідзе снег, а калядны паверх хавае 22 зімовыя карціны і 6 гіганцкіх палотнаў, ад занесенай снегам хаты да «Сарокі» Мане. На музычнай паліцы іграюць шэсць зімовых пласцінак.\n\n🎁 НОВАЕ: КУБІКІ-ПАДАРУНКІ\nЦябе чакаюць тры кубікі-падарункі: адзін кожныя 4 гадзіны, адзін кожны дзень і рэдкі скарб кожны тыдзень, з манетамі, ключамі, скінамі кубікаў, пласцінкамі і строямі для Pix: Чараўнік, Астранаўт, Пірат, Пчолка і Санта-Клаўс. Твой прагрэс захоўваецца ў воблаку."
+   "evText_christmas": "Да 20 лютага на кожным экране ідзе снег, а калядны паверх хавае 22 зімовыя карціны і 6 гіганцкіх палотнаў, ад занесенай снегам хаты да «Сарокі» Мане. На музычнай паліцы іграюць шэсць зімовых пласцінак.",
+   "ev_update": "Абноўлены выгляд: кубікі становяцца акварэллю",
+   "evText_update": "CubePix выглядае зусім інакш. Цёмны піксельны музей стаў светлым 3D-музеем, прыбраным да зімовых свят."
   },
   "bg": {
-   "tagline": "РАЗКРИЙ КАРТИНА КУБЧЕ ПО КУБЧЕ",
+   "tagline": "Разкрий картина кубче по кубче",
    "lead": "Спокоен пъзел за любителите на изкуството. Запълвай кубчетата слой по слой и прочути картини, чудеса на света и малки пикселни съкровища оживяват. Всяка картина завършва с музеен етикет и истинска история.",
    "play": "Играй в браузъра",
    "soon": "Скоро в",
@@ -4058,8 +4142,8 @@
     "other": "{n} езика"
    },
    "free": "Безплатно",
-   "layer": "СЛОЙ {a} / {b}",
-   "revealed": "КАРТИНАТА Е РАЗКРИТА",
+   "layer": "Слой {a} / {b}",
+   "revealed": "Картината е разкрита",
    "about": "Lewydo е инди студио за игри от Украйна, в което сме двама души. Vlad пише кода, Lilya прави дизайна. Заедно създаваме игрите, които самите ние обичаме да играем.",
    "thanks": "Благодарим, че играете!",
    "site": "Нашият сайт",
@@ -4076,10 +4160,12 @@
     "other": "още {n} дни"
    },
    "ev_christmas": "Коледа в музея!",
-   "evText_christmas": "До 20 февруари вали сняг на всеки екран, а коледният етаж крие 22 зимни картини и 6 гигантски платна, от заснежената къщичка до „Сврака“ на Моне. Шест зимни плочи звучат на музикалния рафт.\n\n🎁 НОВО: КУБЧЕТА-ПОДАРЪЦИ\nТри кубчета-подаръци те очакват: по едно на всеки 4 часа, всеки ден и рядко съкровище всяка седмица, с монети, ключове, скинове за кубчета, плочи и костюми за Pix: Вълшебник, Астронавт, Пират, Пчеличка и Дядо Коледа. Напредъкът ти се запазва в облака."
+   "evText_christmas": "До 20 февруари вали сняг на всеки екран, а коледният етаж крие 22 зимни картини и 6 гигантски платна, от заснежената къщичка до „Сврака“ на Моне. Шест зимни плочи звучат на музикалния рафт.",
+   "ev_update": "Нов вид: кубчетата стават акварели",
+   "evText_update": "CubePix има съвсем нов вид. Тъмният пикселен музей вече е светъл 3D музей, украсен за зимните празници."
   },
   "ky": {
-   "tagline": "СҮРӨТТҮ КУБ-КУБ МЕНЕН АЧ",
+   "tagline": "Сүрөттү куб-куб менен ач",
    "lead": "Искусствону сүйгөндөр үчүн тынч пазл. Кубдарды катмар-катмар толтур — атактуу сүрөттөр, дүйнө кереметтери жана кичинекей пиксель кенчтер жанданат. Ар бир сүрөт музей этикеткасы жана чыныгы окуя менен аяктайт.",
    "play": "Браузерде ойноо",
    "soon": "Жакында:",
@@ -4096,8 +4182,8 @@
     "other": "{n} тил"
    },
    "free": "Акысыз",
-   "layer": "КАТМАР {a} / {b}",
-   "revealed": "СҮРӨТ АЧЫЛДЫ",
+   "layer": "Катмар {a} / {b}",
+   "revealed": "Сүрөт ачылды",
    "about": "Lewydo — Украинадагы эки кишилик инди оюн студиясы. Влад код жазат, Лиля дизайн жасайт. Өзүбүз ойногонду жакшы көргөн оюндарды чогуу жасайбыз.",
    "thanks": "Ойногонуң үчүн рахмат!",
    "site": "Биздин сайт",
@@ -4114,10 +4200,12 @@
     "other": "{n} күн калды"
    },
    "ev_christmas": "Музейде Рождество!",
-   "evText_christmas": "20-февралга чейин ар бир экранга кар жаайт, ал эми Рождество кабатында 22 кышкы сүрөт жана 6 алп полотно бар: карлуу кепеден Монену «Сагызган» картинасына чейин. Музыка текчесинде алты кышкы пластинка ойнойт.\n\n🎁 ЖАҢЫ: БЕЛЕК КУБДАР\nСизди үч белек куб күтөт: бири ар 4 саат сайын, бири күн сайын, ал сейрек казына ар апта сайын, ичинде тыйындар, ачкычтар, куб скиндери, пластинкалар жана Pix үчүн кийимдер: Сыйкырчы, Космонавт, Каракчы, Бал аарычак жана Санта. Прогрессиңиз булутта сакталат."
+   "evText_christmas": "20-февралга чейин ар бир экранга кар жаайт, ал эми Рождество кабатында 22 кышкы сүрөт жана 6 алп полотно бар: карлуу кепеден Монену «Сагызган» картинасына чейин. Музыка текчесинде алты кышкы пластинка ойнойт.",
+   "ev_update": "Башкача көрүнүш: кубдар акварелге айланат",
+   "evText_update": "CubePix таптакыр башкача көрүнөт. Караңгы пиксел музейи эми кышкы майрамдарга жасалгаланган жарык 3D музей."
   },
   "kk": {
-   "tagline": "СУРЕТТІ ТЕКШЕЛЕП АШ",
+   "tagline": "Суретті текшелеп аш",
    "lead": "Өнерді сүйетіндерге арналған жайбарақат басқатырғыш. Текшелерді қат-қатымен толтыр — атақты суреттер, әлем ғажайыптары мен кішкентай пиксель қазыналары жанданады. Әр сурет шынайы оқиғасы бар музей түсініктемесімен аяқталады.",
    "play": "Браузерде ойнау",
    "soon": "Жақында",
@@ -4134,8 +4222,8 @@
     "other": "{n} тіл"
    },
    "free": "Тегін",
-   "layer": "ҚАТ {a} / {b}",
-   "revealed": "СУРЕТ АШЫЛДЫ",
+   "layer": "Қат {a} / {b}",
+   "revealed": "Сурет ашылды",
    "about": "Lewydo — Украинадан шыққан екі адамдық инди ойын студиясы. Vlad код жазады, Lilya дизайн жасайды. Біз өзіміз ойнағанды жақсы көретін ойындарды бірге жасаймыз.",
    "thanks": "Ойнағаның үшін рақмет!",
    "site": "Біздің сайт",
@@ -4152,10 +4240,12 @@
     "other": "{n} күн қалды"
    },
    "ev_christmas": "Музейде Рождество!",
-   "evText_christmas": "20 ақпанға дейін әр экранға қар жауады, ал Рождество қабатында 22 қысқы сурет пен 6 алып кенеп бар: қарлы саятшылықтан бастап Моненің «Сауысқан» картинасына дейін. Музыка сөресінде алты қысқы күйтабақ ойнайды.\n\n🎁 ЖАҢА: СЫЙЛЫҚ КУБТАР\nСізді үш сыйлық куб күтеді: бірі әр 4 сағат сайын, бірі күн сайын, ал сирек қазына апта сайын, ішінде тиындар, кілттер, куб скиндері, күйтабақтар және Pix үшін киімдер: Сиқыршы, Ғарышкер, Қарақшы, Ара балақай және Аяз ата. Прогресіңіз бұлтта сақталады."
+   "evText_christmas": "20 ақпанға дейін әр экранға қар жауады, ал Рождество қабатында 22 қысқы сурет пен 6 алып кенеп бар: қарлы саятшылықтан бастап Моненің «Сауысқан» картинасына дейін. Музыка сөресінде алты қысқы күйтабақ ойнайды.",
+   "ev_update": "Жаңа келбет: текшелер акварельге айналады",
+   "evText_update": "CubePix келбеті мүлде жаңарды. Қараңғы пиксель музейі енді қысқы мерекелерге безендірілген жарық 3D музей болды."
   },
   "mk": {
-   "tagline": "ОТКРИЈ ЈА СЛИКАТА КОЦКА ПО КОЦКА",
+   "tagline": "Откриј ја сликата коцка по коцка",
    "lead": "Мирна сложувалка за љубителите на уметноста. Пополнувај ги коцките слој по слој — и оживуваат познати слики, светски чуда и мали пиксел-богатства. Секоја слика завршува со музејска табличка и вистинска приказна.",
    "play": "Играј во прелистувачот",
    "soon": "Наскоро на",
@@ -4172,8 +4262,8 @@
     "other": "{n} јазици"
    },
    "free": "Бесплатно",
-   "layer": "СЛОЈ {a} / {b}",
-   "revealed": "СЛИКАТА Е ОТКРИЕНА",
+   "layer": "Слој {a} / {b}",
+   "revealed": "Сликата е откриена",
    "about": "Lewydo е инди студио за игри од двајца луѓе од Украина. Влад програмира, Лиља дизајнира. Заедно правиме игри што и самите сакаме да ги играме.",
    "thanks": "Ти благодариме што играш!",
    "site": "Нашиот сајт",
@@ -4190,10 +4280,12 @@
     "other": "Уште {n} дена"
    },
    "ev_christmas": "Божиќ во музејот!",
-   "evText_christmas": "До 20 февруари снег паѓа на секој екран, а божиќниот кат крие 22 зимски слики и 6 џиновски платна, од снежната колиба до „Сврака“ на Моне. Шест зимски плочи свират на музичката полица.\n\n🎁 НОВО: КОЦКИ-ПОДАРОЦИ\nТе чекаат три коцки-подароци: една на секои 4 часа, една секој ден и ретко богатство секоја недела, со монети, клучеви, скинови за коцки, плочи и костуми за Pix: Волшебник, Астронаут, Пират, Пчеличка и Дедо Мраз. Твојот напредок се чува во облакот."
+   "evText_christmas": "До 20 февруари снег паѓа на секој екран, а божиќниот кат крие 22 зимски слики и 6 џиновски платна, од снежната колиба до „Сврака“ на Моне. Шест зимски плочи свират на музичката полица.",
+   "ev_update": "Освежен изглед: коцките стануваат акварели",
+   "evText_update": "CubePix изгледа сосема поинаку. Темниот пиксел музеј сега е светол 3D музеј, украсен за зимските празници."
   },
   "mn": {
-   "tagline": "ЗУРГИЙГ КУБ КУБААР НЭЭ",
+   "tagline": "Зургийг куб кубаар нээ",
    "lead": "Урлагт дуртай хүмүүст зориулсан тайван таавар. Кубуудыг давхарга давхаргаар дүүргэхэд алдартай уран зургууд, дэлхийн гайхамшгууд, жижигхэн пиксел эрдэнэсүүд амилна. Зураг бүр музейн тайлбар, бодит түүхээр төгсдөг.",
    "play": "Хөтөч дээр тоглох",
    "soon": "Удахгүй гарна",
@@ -4210,8 +4302,8 @@
     "other": "{n} хэл"
    },
    "free": "Үнэгүй",
-   "layer": "ДАВХАРГА {a} / {b}",
-   "revealed": "ЗУРАГ НЭЭГДЛЭЭ",
+   "layer": "Давхарга {a} / {b}",
+   "revealed": "Зураг нээгдлээ",
    "about": "Lewydo бол Украины хоёр хүний бие даасан тоглоомын студи. Влад код бичдэг, Лиля дизайн хийдэг. Бид хамтдаа өөрсдийн тоглох дуртай тоглоомуудаа бүтээдэг.",
    "thanks": "Тоглосонд баярлалаа!",
    "site": "Манай сайт",
@@ -4228,10 +4320,12 @@
     "other": "{n} өдөр үлдлээ"
    },
    "ev_christmas": "Музейд Мэндэлсний баяр!",
-   "evText_christmas": "2-р сарын 20 хүртэл дэлгэц бүр дээр цас орно, Мэндэлсний давхарт өвлийн 22 зураг, 6 аварга зотон байна: цастай овооноос Монегийн «Шаазгай» хүртэл. Хөгжмийн тавиур дээр өвлийн зургаан пянз эгшиглэнэ.\n\n🎁 ШИНЭ: БЭЛЭГ КУБУУД\nГурван бэлэг куб чамайг хүлээж байна: нэг нь 4 цаг тутам, нэг нь өдөр бүр, ховор эрдэнэ нь долоо хоног бүр, дотор нь зоос, түлхүүр, кубын скин, пянз, Pix-ийн хувцас байна: Шидтэн, Сансрын нисгэгч, Далайн дээрэмчин, Зөгийхөн ба Өвлийн өвөө. Таны ахиц үүлэнд хадгалагдана."
+   "evText_christmas": "2-р сарын 20 хүртэл дэлгэц бүр дээр цас орно, Мэндэлсний давхарт өвлийн 22 зураг, 6 аварга зотон байна: цастай овооноос Монегийн «Шаазгай» хүртэл. Хөгжмийн тавиур дээр өвлийн зургаан пянз эгшиглэнэ.",
+   "ev_update": "Өөр төрх: кубууд усан будгийн зураг болно",
+   "evText_update": "CubePix-ийн төрх бүрэн өөрчлөгдлөө. Бараан пикселийн музей одоо өвлийн баярт зориулан чимсэн, гэрэл гэгээтэй 3D музей болсон."
   },
   "sr": {
-   "tagline": "ОТКРИЈ СЛИКУ КОЦКУ ПО КОЦКУ",
+   "tagline": "Откриј слику коцку по коцку",
    "lead": "Мирна загонетка за љубитеље уметности. Попуњавај коцке слој по слој и оживеће чувене слике, светска чуда и мала пиксел-блага. Свака слика се завршава музејским натписом и истинитом причом.",
    "play": "Играј у прегледачу",
    "soon": "Ускоро на",
@@ -4251,8 +4345,8 @@
     "other": "{n} језика"
    },
    "free": "Бесплатно",
-   "layer": "СЛОЈ {a} / {b}",
-   "revealed": "СЛИКА ЈЕ ОТКРИВЕНА",
+   "layer": "Слој {a} / {b}",
+   "revealed": "Слика је откривена",
    "about": "Lewydo је инди студио од двоје људи из Украјине. Влад програмира, Лиља дизајнира. Заједно правимо игре које и сами волимо да играмо.",
    "thanks": "Хвала што играш!",
    "site": "Наш сајт",
@@ -4270,10 +4364,12 @@
     "other": "Још {n} дана"
    },
    "ev_christmas": "Божић у музеју!",
-   "evText_christmas": "До 20. фебруара снег пада на сваком екрану, а божићни спрат крије 22 зимске слике и 6 џиновских платна, од залеђене колибе до Монеове „Сврака”. Шест зимских плоча свира на музичкој полици.\n\n🎁 НОВО: ПОКЛОН-КОЦКЕ\nЧекају вас три поклон-коцке: једна на сваких 4 сата, једна сваког дана и ретко благо сваке недеље, са новчићима, кључевима, скинама коцки, плочама и костимима за Pix: Чаробњак, Астронаут, Гусар, Пчелица и Деда Мраз. Ваш напредак се чува у облаку."
+   "evText_christmas": "До 20. фебруара снег пада на сваком екрану, а божићни спрат крије 22 зимске слике и 6 џиновских платна, од залеђене колибе до Монеове „Сврака”. Шест зимских плоча свира на музичкој полици.",
+   "ev_update": "Освежен изглед: коцке постају акварели",
+   "evText_update": "CubePix изгледа сасвим другачије. Тамни пиксел музеј сада је светао 3D музеј, украшен за зимске празнике."
   },
   "tg": {
-   "tagline": "РАСМРО КУБИК БА КУБИК КУШО",
+   "tagline": "Расмро кубик ба кубик кушо",
    "lead": "Муаммои ором барои дӯстдорони санъат. Кубикҳоро қабат ба қабат пур кун, ва асарҳои машҳур, аҷоиботи ҷаҳон ва ганҷҳои хурди пикселӣ ҷон мегиранд. Ҳар расм бо лавҳаи музей ва қиссаи воқеӣ анҷом меёбад.",
    "play": "Дар браузер бозӣ кун",
    "soon": "Ба наздикӣ дар",
@@ -4290,8 +4386,8 @@
     "other": "{n} забон"
    },
    "free": "Ройгон",
-   "layer": "ҚАБАТИ {a} / {b}",
-   "revealed": "РАСМ КУШОДА ШУД",
+   "layer": "Қабати {a} / {b}",
+   "revealed": "Расм кушода шуд",
    "about": "Lewydo — студияи инди-бозиҳо аз ду нафар аз Украина. Влад код менависад, Лиля тарроҳӣ мекунад. Якҷоя бозиҳое месозем, ки худамон бозӣ карданашро дӯст медорем.",
    "thanks": "Ташаккур, ки бозӣ мекунӣ!",
    "site": "Сайти мо",
@@ -4308,10 +4404,12 @@
     "other": "боз {n} рӯз"
    },
    "ev_christmas": "Крисмас дар осорхона!",
-   "evText_christmas": "То 20 феврал дар ҳар экран барф меборад, ва ошёнаи Солинав 22 расми зимистона ва 6 матои азим дорад, аз кулбаи барфпӯш то «Акка»-и Моне. Шаш пластинкаи зимистона дар рафи мусиқӣ садо медиҳад.\n\n🎁 НАВ: КУБИКҲОИ ТӮҲФА\nСе кубики тӯҳфа интизори шумост: яке ҳар 4 соат, яке ҳар рӯз ва хазинаи нодир ҳар ҳафта, бо танга, калид, пӯсти кубик, пластинка ва либосҳои нав барои Pix: Ҷодугар, Кайҳоннавард, Роҳзан, Занбӯр ва Санта. Пешрафти шумо дар абр захира мешавад."
+   "evText_christmas": "То 20 феврал дар ҳар экран барф меборад, ва ошёнаи Солинав 22 расми зимистона ва 6 матои азим дорад, аз кулбаи барфпӯш то «Акка»-и Моне. Шаш пластинкаи зимистона дар рафи мусиқӣ садо медиҳад.",
+   "ev_update": "Намуди нав: мукаабҳо акварел мешаванд",
+   "evText_update": "CubePix ҳоло тамоман дигар аст. Осорхонаи торики пикселӣ равшан ва сеченака шуд, дар ороиши иди зимистон."
   },
   "uk": {
-   "tagline": "РОЗКРИЙ КАРТИНУ КУБИКАМИ",
+   "tagline": "Розкрий картину кубиками",
    "lead": "Спокійна головоломка для тих, хто любить мистецтво. Заповнюй кубики шар за шаром — і оживають знамениті картини, чудеса світу й маленькі піксельні скарби. Кожна картина закінчується музейною етикеткою з правдивою історією.",
    "play": "Грати в браузері",
    "soon": "Скоро в",
@@ -4334,14 +4432,14 @@
     "other": "{n} мови"
    },
    "free": "Безкоштовно",
-   "layer": "ШАР {a} / {b}",
-   "revealed": "КАРТИНУ РОЗКРИТО",
+   "layer": "Шар {a} / {b}",
+   "revealed": "Картину розкрито",
    "about": "Lewydo — інді-студія з двох людей з України. Влад пише код, Ліля робить дизайн. Разом ми робимо ігри, у які самі любимо грати.",
    "thanks": "Дякуємо, що граєте!",
    "site": "Наш сайт",
    "games": "Наші ігри в Google Play",
    "fact": "Цікавий факт",
-   "how": "На твоєму кубі — номер. Тисни на клітинки з тим самим номером або веди по них пальцем одним довгим ланцюжком: ланцюжки дають більше очок.",
+   "how": "На твоєму кубі — номер. Тисни на клітинки з тим самим номером або просто веди по них пальцем. Усе зафарбоване лишається, навіть якщо вийдеш.",
    "demo": "Картина з музею розкривається шар за шаром",
    "aboutTitle": "Про нас",
    "pixTitle": "Знайомся: Pix",
@@ -4354,7 +4452,9 @@
     "other": "ще {n} дня"
    },
    "ev_christmas": "Різдво в музеї!",
-   "evText_christmas": "До 20 лютого на кожному екрані падає сніг, а на поверсі «Різдво» — 22 зимові картини й 6 велетенських полотен, від засніженої хатинки до «Сороки» Моне. На полиці з платівками — шість зимових мелодій.\n\n🎁 НОВЕ: КУБИКИ-ПОДАРУНКИ\nНа тебе чекають три кубики-подарунки: кожні 4 години, щодня й рідкісний скарб щотижня — монети, ключі, скіни кубиків, платівки й нові костюми для Pix: Чарівник, Астронавт, Пірат, Бджілка й Санта. Прогрес зберігається в хмарі."
+   "evText_christmas": "До 20 лютого на кожному екрані падає сніг, а на поверсі «Різдво» — 22 зимові картини й 6 велетенських полотен, від засніженої хатинки до «Сороки» Моне. На полиці з платівками — шість зимових мелодій.",
+   "ev_update": "Кубики стають акварелями, музей — світлим",
+   "evText_update": "CubePix тепер виглядає зовсім інакше. Темний піксельний музей став світлим і тривимірним, у зимовому святковому вбранні."
   },
   "ka": {
    "tagline": "გამოაჩინე სურათი კუბ-კუბად",
@@ -4392,10 +4492,12 @@
     "other": "დარჩა {n} დღე"
    },
    "ev_christmas": "შობა მუზეუმში!",
-   "evText_christmas": "20 თებერვლამდე ყველა ეკრანზე თოვს, ხოლო შობის სართულზე ზამთრის 22 სურათი და 6 გიგანტური ტილოა, თოვლიანი ქოხიდან მონეს «კაჭკაჭამდე». მუსიკის თაროზე ზამთრის ექვსი ფირფიტა უკრავს.\n\n🎁 ახალი: საჩუქრის კუბები\nსამი საჩუქრის კუბი გელოდება: ერთი ყოველ 4 საათში, ერთი ყოველდღე და იშვიათი განძი ყოველ კვირას, მონეტებით, გასაღებებით, კუბის სკინებით, ფირფიტებით და Pix-ის კოსტიუმებით: ჯადოქარი, ასტრონავტი, მეკობრე, ფუტკრუნა და შობა ბაბუა. შენი პროგრესი ინახება ღრუბელში."
+   "evText_christmas": "20 თებერვლამდე ყველა ეკრანზე თოვს, ხოლო შობის სართულზე ზამთრის 22 სურათი და 6 გიგანტური ტილოა, თოვლიანი ქოხიდან მონეს «კაჭკაჭამდე». მუსიკის თაროზე ზამთრის ექვსი ფირფიტა უკრავს.",
+   "ev_update": "შეცვლილი იერი: კუბები აკვარელებად იქცევა",
+   "evText_update": "CubePix-ის იერი მთლიანად შეიცვალა. მუქი პიქსელური მუზეუმი ახლა ნათელი 3D მუზეუმია, ზამთრის დღესასწაულებისთვის მორთული."
   },
   "hy": {
-   "tagline": "ՆԿԱՐԸ՝ ԽՈՐԱՆԱՐԴ ԱՌ ԽՈՐԱՆԱՐԴ",
+   "tagline": "Նկարը՝ խորանարդ առ խորանարդ",
    "lead": "Հանգիստ գլուխկոտրուկ արվեստի սիրահարների համար։ Լրացրու խորանարդները շերտ առ շերտ, և կենդանանում են հայտնի կտավներ, աշխարհի հրաշալիքներ ու պիքսելային փոքրիկ գանձեր։ Յուրաքանչյուր նկար ավարտվում է թանգարանային պիտակով և իրական պատմությամբ։",
    "play": "Խաղալ բրաուզերում",
    "soon": "Շուտով՝",
@@ -4412,8 +4514,8 @@
     "other": "{n} լեզու"
    },
    "free": "Անվճար",
-   "layer": "ՇԵՐՏ {a} / {b}",
-   "revealed": "ՆԿԱՐԸ ԲԱՑՎԱԾ Է",
+   "layer": "Շերտ {a} / {b}",
+   "revealed": "Նկարը բացված է",
    "about": "Lewydo-ն երկու հոգուց բաղկացած ինդի խաղային ստուդիա է Ուկրաինայից։ Վլադը գրում է կոդը, Լիլյան՝ դիզայնը։ Միասին ստեղծում ենք խաղեր, որոնք ինքներս ենք սիրում խաղալ։",
    "thanks": "Շնորհակալ ենք, որ խաղում ես!",
    "site": "Մեր կայքը",
@@ -4430,7 +4532,9 @@
     "other": "{n} օր է մնացել"
    },
    "ev_christmas": "Սուրբ Ծնունդ թանգարանում!",
-   "evText_christmas": "Փետրվարի 20-ը ներառյալ՝ ամեն էկրանին ձյուն է գալիս, իսկ Սուրբ Ծննդյան հարկում ձմեռային 22 նկար և 6 հսկայական կտավ կա՝ ձյունածածկ խրճիթից մինչև Մոնեի «Կաչաղակ»-ը։ Երաժշտության դարակում ձմեռային վեց ձայնապնակ է հնչում։\n\n🎁 ՆՈՐՈՒԹՅՈՒՆ. ՆՎԵՐ-ԽՈՐԱՆԱՐԴՆԵՐ\nԵրեք նվեր-խորանարդ սպասում է քեզ՝ մեկը ամեն 4 ժամը մեկ, մեկը ամեն օր և հազվագյուտ գանձ ամեն շաբաթ՝ մետաղադրամներով, բանալիներով, խորանարդների սքինով, ձայնապնակներով և Pix-ի համար հագուստով: Կախարդ, Տիեզերագնաց, Ծովահեն, Մեղվիկ և Ձմեռ պապ։ Քո առաջընթացը պահվում է ամպում։"
+   "evText_christmas": "Փետրվարի 20-ը ներառյալ՝ ամեն էկրանին ձյուն է գալիս, իսկ Սուրբ Ծննդյան հարկում ձմեռային 22 նկար և 6 հսկայական կտավ կա՝ ձյունածածկ խրճիթից մինչև Մոնեի «Կաչաղակ»-ը։ Երաժշտության դարակում ձմեռային վեց ձայնապնակ է հնչում։",
+   "ev_update": "Փոխված տեսք. խորանարդները դառնում են ջրաներկ",
+   "evText_update": "CubePix-ի տեսքն ամբողջությամբ փոխվել է։ Մուգ պիքսելային թանգարանն այժմ լուսավոր 3D թանգարան է՝ զարդարված ձմեռային տոներին։"
   },
   "he": {
    "tagline": "חשפו את התמונה קובייה אחר קובייה",
@@ -4472,7 +4576,9 @@
     "other": "נותרו {n} ימים"
    },
    "ev_christmas": "חג המולד במוזיאון!",
-   "evText_christmas": "עד 20 בפברואר יורד שלג בכל מסך, ובקומת חג המולד יש 22 תמונות חורף ו-6 קנבסים ענקיים, מהצריף המושלג ועד «העורבני» של מונה. שישה תקליטי חורף מתנגנים על מדף המוזיקה.\n\n🎁 חדש: קוביות מתנה\nשלוש קוביות מתנה מחכות לך: אחת כל 4 שעות, אחת בכל יום ואוצר נדיר בכל שבוע, עם מטבעות, מפתחות, סקינים לקוביות, תקליטים ותחפושות בשביל Pix: קוסם, אסטרונאוט, פיראט, דבורה קטנה וסנטה. ההתקדמות שלך נשמרת בענן."
+   "evText_christmas": "עד 20 בפברואר יורד שלג בכל מסך, ובקומת חג המולד יש 22 תמונות חורף ו-6 קנבסים ענקיים, מהצריף המושלג ועד «העורבני» של מונה. שישה תקליטי חורף מתנגנים על מדף המוזיקה.",
+   "ev_update": "מראה מרענן: קוביות הופכות לציורי מים",
+   "evText_update": "ל-CubePix יש מראה אחר לגמרי. מוזיאון הפיקסלים הכהה הפך למוזיאון תלת־ממדי ומואר, מקושט לחגי החורף."
   },
   "ur": {
    "tagline": "کیوب بہ کیوب تصویر ظاہر کرو",
@@ -4510,7 +4616,9 @@
     "other": "{n} دن باقی"
    },
    "ev_christmas": "میوزیم میں کرسمس!",
-   "evText_christmas": "20 فروری تک ہر اسکرین پر برف گرتی ہے، اور کرسمس منزل پر سردیوں کی 22 تصویریں اور 6 بڑے کینوس ہیں، برف سے ڈھکی جھونپڑی سے لے کر مونے کی «کاگ» تک۔ موسیقی کی شیلف پر سردیوں کے چھ ریکارڈ بجتے ہیں۔\n\n🎁 نیا: تحفے کے کیوب\nتین تحفے کے کیوب آپ کے منتظر ہیں: ایک ہر 4 گھنٹے بعد، ایک ہر روز اور ایک نایاب خزانہ ہر ہفتے، جن میں سکے، چابیاں، کیوب اسکن، ریکارڈ اور Pix کے لیے لباس ہیں: جادوگر، خلاباز، بحری قزاق، ننھی مکھی اور سانتا۔ آپ کی پیش رفت کلاؤڈ میں محفوظ ہوتی ہے۔"
+   "evText_christmas": "20 فروری تک ہر اسکرین پر برف گرتی ہے، اور کرسمس منزل پر سردیوں کی 22 تصویریں اور 6 بڑے کینوس ہیں، برف سے ڈھکی جھونپڑی سے لے کر مونے کی «کاگ» تک۔ موسیقی کی شیلف پر سردیوں کے چھ ریکارڈ بجتے ہیں۔",
+   "ev_update": "بدلا روپ: کیوب بنتے ہیں واٹر کلر",
+   "evText_update": "CubePix کا روپ بالکل بدل گیا ہے۔ گہرے رنگ کا پکسل میوزیم اب ایک روشن تھری ڈی میوزیم ہے، جو سردیوں کے تہواروں کے لیے سجا ہوا ہے۔"
   },
   "ar": {
    "tagline": "اكشف اللوحة مكعبًا بعد مكعب",
@@ -4564,7 +4672,9 @@
     "other": "بقي {n} يوم"
    },
    "ev_christmas": "عيد الميلاد في المتحف!",
-   "evText_christmas": "حتى 20 فبراير يتساقط الثلج على كل شاشة، ويضم طابق الميلاد 22 لوحة شتوية و6 لوحات عملاقة، من الكوخ المثلج حتى «العقعق» لمونيه. وتدور ستة أسطوانات شتوية على رف الموسيقى.\n\n🎁 جديد: مكعبات الهدايا\nثلاثة مكعبات هدايا تنتظرك: واحد كل 4 ساعات، وواحد كل يوم، وكنز نادر كل أسبوع، فيها عملات ومفاتيح وأشكال للمكعبات وأسطوانات وأزياء لـ Pix: ساحر ورائد فضاء وقرصان ونحلة صغيرة وبابا نويل. يُحفظ تقدّمك في السحابة."
+   "evText_christmas": "حتى 20 فبراير يتساقط الثلج على كل شاشة، ويضم طابق الميلاد 22 لوحة شتوية و6 لوحات عملاقة، من الكوخ المثلج حتى «العقعق» لمونيه. وتدور ستة أسطوانات شتوية على رف الموسيقى.",
+   "ev_update": "حلّة متجدّدة: المكعبات تصير لوحات مائية",
+   "evText_update": "تغيّر شكل CubePix تمامًا. متحف البكسلات المعتم صار متحفًا ثلاثي الأبعاد مشرقًا، متزيّنًا لأعياد الشتاء."
   },
   "ps": {
    "tagline": "انځور مکعب په مکعب څرګند کړه",
@@ -4602,7 +4712,9 @@
     "other": "{n} ورځې پاتې دي"
    },
    "ev_christmas": "په موزیم کې کریسمس!",
-   "evText_christmas": "تر 20 فبرورۍ پورې په هر سکرین کې واوره اوري، او د کرسمس پوړ 22 ژمني انځورونه او 6 لوی کینوسونه لري، له واورین کوټۍ څخه د مونې «زاغي» پورې. شپږ ژمني ریکارډونه د موسیقۍ په المارۍ کې غږیږي.\n\n🎁 نوی: ډالۍ مکعبونه\nدرې ډالۍ مکعبونه ستا انتظار باسي: هر 4 ساعته یو، هره ورځ یو او هره اونۍ یو نادر خزانه، له سکو، کیلیو، د مکعب پوستکو، ریکارډونو او د Pix لپاره له نویو جامو سره: جادوګر، فضانورد، سمندري ډاکو، مچۍ او سانتا. ستا پرمختګ په کلاوډ کې ساتل کیږي."
+   "evText_christmas": "تر 20 فبرورۍ پورې په هر سکرین کې واوره اوري، او د کرسمس پوړ 22 ژمني انځورونه او 6 لوی کینوسونه لري، له واورین کوټۍ څخه د مونې «زاغي» پورې. شپږ ژمني ریکارډونه د موسیقۍ په المارۍ کې غږیږي.",
+   "ev_update": "نوې بڼه: مکعبونه د اوبو رنګ انځورونه کېږي",
+   "evText_update": "CubePix اوس بېخي بل ډول ښکاري. تیاره پکسلي موزیم اوس روښانه او درې بعدي شو، د ژمي د جشن په جامه کې."
   },
   "fa": {
    "tagline": "تصویر را مکعب به مکعب آشکار کن",
@@ -4640,7 +4752,9 @@
     "other": "{n} روز مانده"
    },
    "ev_christmas": "کریسمس در موزه!",
-   "evText_christmas": "تا ۲۰ فوریه روی هر صفحه برف می‌بارد و طبقهٔ کریسمس ۲۲ تصویر زمستانی و ۶ بوم غول‌پیکر دارد، از کلبهٔ برفی تا «زاغی» اثر مونه. شش صفحه‌گرام زمستانی روی قفسهٔ موسیقی پخش می‌شود.\n\n🎁 جدید: مکعب‌های هدیه\nسه مکعب هدیه منتظر توست: یکی هر ۴ ساعت، یکی هر روز و یک گنج کمیاب هر هفته، با سکه، کلید، پوستهٔ مکعب، صفحه‌گرام و لباس برای Pix: جادوگر، فضانورد، دزد دریایی، زنبور کوچولو و بابانوئل. پیشرفت تو در ابر ذخیره می‌شود."
+   "evText_christmas": "تا ۲۰ فوریه روی هر صفحه برف می‌بارد و طبقهٔ کریسمس ۲۲ تصویر زمستانی و ۶ بوم غول‌پیکر دارد، از کلبهٔ برفی تا «زاغی» اثر مونه. شش صفحه‌گرام زمستانی روی قفسهٔ موسیقی پخش می‌شود.",
+   "ev_update": "ظاهری تازه: مکعب‌ها آبرنگ می‌شوند",
+   "evText_update": "CubePix ظاهری کاملاً تازه دارد. موزه تیره پیکسلی حالا یک موزه سه‌بعدی روشن است که برای جشن‌های زمستانی آراسته شده."
   },
   "am": {
    "tagline": "ሥዕሉን ኪዩብ በኪዩብ ግለጥ",
@@ -4678,7 +4792,9 @@
     "other": "{n} ቀናት ቀርተዋል"
    },
    "ev_christmas": "በሙዚየሙ ገና!",
-   "evText_christmas": "እስከ የካቲት 20 ድረስ በእያንዳንዱ ማያ ላይ በረዶ ይወርዳል፣ የገና ወለሉም 22 የክረምት ሥዕሎችና 6 ግዙፍ ሸራዎች አሉት፣ ከበረዶ ከተሸፈነ ጎጆ እስከ የሞኔ “አርጓጓ ወፍ” ድረስ። በሙዚቃ መደርደሪያው ላይ ስድስት የክረምት ሸክላዎች ይጫወታሉ።\n\n🎁 አዲስ፦ የስጦታ ኩቦች\nሦስት የስጦታ ኩቦች ይጠብቁዎታል፦ አንዱ በየ4 ሰዓቱ፣ አንዱ በየቀኑ እና ብርቅ ሀብት በየሳምንቱ፣ ሳንቲሞች፣ ቁልፎች፣ የኩብ ቆዳዎች፣ ሸክላዎች እና ለPix ልብሶች ይዘዋል: ጠንቋይ፣ ጠፈርተኛ፣ የባሕር ወንበዴ፣ ትንሿ ንብ እና ሳንታ። እድገትዎ በደመና ውስጥ ይቀመጣል።"
+   "evText_christmas": "እስከ የካቲት 20 ድረስ በእያንዳንዱ ማያ ላይ በረዶ ይወርዳል፣ የገና ወለሉም 22 የክረምት ሥዕሎችና 6 ግዙፍ ሸራዎች አሉት፣ ከበረዶ ከተሸፈነ ጎጆ እስከ የሞኔ “አርጓጓ ወፍ” ድረስ። በሙዚቃ መደርደሪያው ላይ ስድስት የክረምት ሸክላዎች ይጫወታሉ።",
+   "ev_update": "የተለወጠ መልክ፦ ኩቦች የውኃ ቀለም ሥዕል ይሆናሉ",
+   "evText_update": "CubePix መልኩ ሙሉ በሙሉ ተለውጧል። ጨለማው የፒክስል ሙዚየም አሁን ለክረምት በዓላት ያጌጠ ብሩህ 3D ሙዚየም ሆኗል።"
   },
   "ne": {
    "tagline": "क्युब-क्युब गर्दै चित्र खोल",
@@ -4716,7 +4832,9 @@
     "other": "{n} दिन बाँकी"
    },
    "ev_christmas": "संग्रहालयमा क्रिसमस!",
-   "evText_christmas": "फेब्रुअरी 20 सम्म हरेक स्क्रिनमा हिउँ पर्छ, र क्रिसमस तलामा जाडोका 22 चित्र र 6 विशाल क्यानभास छन्, हिउँले ढाकिएको कुटीदेखि मोनेको «मगपाई» सम्म। संगीतको दराजमा जाडोका छ वटा रेकर्ड बज्छन्।\n\n🎁 नयाँ: उपहार क्यूब\nतीन उपहार क्यूब तपाईंलाई पर्खिरहेका छन्: एउटा हरेक 4 घण्टामा, एउटा हरेक दिन र एउटा दुर्लभ खजाना हरेक हप्ता, जसमा सिक्का, साँचो, क्यूब स्किन, रेकर्ड र Pix का लागि पोसाक छन्: जादुगर, अन्तरिक्ष यात्री, समुद्री डाँकु, सानो मौरी र सान्ता। तपाईंको प्रगति क्लाउडमा सुरक्षित हुन्छ।"
+   "evText_christmas": "फेब्रुअरी 20 सम्म हरेक स्क्रिनमा हिउँ पर्छ, र क्रिसमस तलामा जाडोका 22 चित्र र 6 विशाल क्यानभास छन्, हिउँले ढाकिएको कुटीदेखि मोनेको «मगपाई» सम्म। संगीतको दराजमा जाडोका छ वटा रेकर्ड बज्छन्।",
+   "ev_update": "बदलिएको रूप: क्युब बन्छन् वाटरकलर",
+   "evText_update": "CubePix को रूप पूरै बदलिएको छ। गाढा पिक्सेल संग्रहालय अब हिउँदे चाडका लागि सजिएको, उज्यालो 3D संग्रहालय बनेको छ।"
   },
   "mr": {
    "tagline": "क्यूब-क्यूबने चित्र उलगड",
@@ -4754,7 +4872,9 @@
     "other": "{n} दिवस बाकी"
    },
    "ev_christmas": "संग्रहालयात ख्रिसमस!",
-   "evText_christmas": "20 फेब्रुवारीपर्यंत प्रत्येक स्क्रीनवर बर्फ पडतो, आणि ख्रिसमस मजल्यावर हिवाळ्यातील 22 चित्रे आणि 6 अवाढव्य कॅनव्हास आहेत, बर्फाच्छादित झोपडीपासून मोनेच्या «मॅगपाय»पर्यंत. संगीताच्या कपाटात हिवाळ्यातील सहा रेकॉर्ड वाजतात.\n\n🎁 नवीन: भेट-क्यूब\nतीन भेट-क्यूब तुमची वाट पाहत आहेत: एक दर 4 तासांनी, एक रोज आणि एक दुर्मिळ खजिना दर आठवड्याला, ज्यांत नाणी, चाव्या, क्यूब स्किन, रेकॉर्ड आणि Pix साठी पोशाख आहेत: जादूगार, अंतराळवीर, समुद्री चाचा, छोटी मधमाशी आणि सांता. तुमची प्रगती क्लाउडमध्ये सेव्ह होते."
+   "evText_christmas": "20 फेब्रुवारीपर्यंत प्रत्येक स्क्रीनवर बर्फ पडतो, आणि ख्रिसमस मजल्यावर हिवाळ्यातील 22 चित्रे आणि 6 अवाढव्य कॅनव्हास आहेत, बर्फाच्छादित झोपडीपासून मोनेच्या «मॅगपाय»पर्यंत. संगीताच्या कपाटात हिवाळ्यातील सहा रेकॉर्ड वाजतात.",
+   "ev_update": "बदललेलं रूप: क्यूब बनतात जलरंग",
+   "evText_update": "CubePix चं रूप पूर्णपणे बदललं आहे. गडद पिक्सेल संग्रहालय आता हिवाळी सणांसाठी सजलेलं, उजळ 3D संग्रहालय आहे."
   },
   "hi": {
    "tagline": "क्यूब-दर-क्यूब तस्वीर खोलो",
@@ -4792,7 +4912,9 @@
     "other": "{n} दिन बाकी"
    },
    "ev_christmas": "म्यूज़ियम में क्रिसमस!",
-   "evText_christmas": "20 फ़रवरी तक हर स्क्रीन पर बर्फ़ गिरती है, और क्रिसमस मंज़िल पर 22 सर्दियों की तस्वीरें और 6 विशाल कैनवास हैं, बर्फ़ीली झोपड़ी से लेकर मोने की «मैगपाई» तक। संगीत की अलमारी में सर्दियों के छह रिकॉर्ड बजते हैं।\n\n🎁 नया: तोहफ़ा-क्यूब\nतीन तोहफ़ा-क्यूब आपका इंतज़ार कर रहे हैं: एक हर 4 घंटे में, एक हर दिन और एक दुर्लभ ख़ज़ाना हर हफ़्ते, जिनमें सिक्के, चाबियाँ, क्यूब स्किन, रिकॉर्ड और Pix के लिए पोशाकें हैं: जादूगर, अंतरिक्ष यात्री, समुद्री डाकू, नन्ही मधुमक्खी और सांता। आपकी प्रगति क्लाउड में सेव होती है।"
+   "evText_christmas": "20 फ़रवरी तक हर स्क्रीन पर बर्फ़ गिरती है, और क्रिसमस मंज़िल पर 22 सर्दियों की तस्वीरें और 6 विशाल कैनवास हैं, बर्फ़ीली झोपड़ी से लेकर मोने की «मैगपाई» तक। संगीत की अलमारी में सर्दियों के छह रिकॉर्ड बजते हैं।",
+   "ev_update": "बदला रूप: क्यूब बनते हैं वॉटरकलर",
+   "evText_update": "CubePix का रूप पूरी तरह बदल गया है। गहरे रंग का पिक्सेल म्यूज़ियम अब एक रोशन 3D म्यूज़ियम है, जो सर्दियों के त्योहारों के लिए सजा है।"
   },
   "as": {
    "tagline": "কিউবে কিউবে ছবিখন প্ৰকাশ কৰা",
@@ -4830,7 +4952,9 @@
     "other": "আৰু {n} দিন বাকী"
    },
    "ev_christmas": "সংগ্ৰহালয়ত বৰদিন!",
-   "evText_christmas": "20 ফেব্ৰুৱাৰীলৈকে প্ৰতিখন স্ক্ৰীনত বৰফ পৰে, আৰু ক্ৰিছমাছ মহলাত 22খন শীতৰ ছবি আৰু 6খন বিশাল কেনভাছ আছে, বৰফেৰে ঢকা কুঁৰাঘৰৰ পৰা মনেৰ “মেগপাই” লৈকে। সংগীতৰ থাকত ছখন শীতৰ ৰেকৰ্ড বাজে।\n\n🎁 নতুন: উপহাৰ কিউব\nতিনিটা উপহাৰ কিউবে আপোনাৰ বাবে অপেক্ষা কৰি আছে: প্ৰতি 4 ঘণ্টাত এটা, প্ৰতিদিনে এটা আৰু প্ৰতি সপ্তাহত এটা দুৰ্লভ ভাণ্ডাৰ, মুদ্ৰা, চাবি, কিউব স্কিন, ৰেকৰ্ড আৰু Pix ৰ বাবে নতুন সাজৰ সৈতে: যাদুকৰ, মহাকাশচাৰী, জলদস্যু, মৌমাখি আৰু ছান্টা। আপোনাৰ প্ৰগতি ক্লাউডত সংৰক্ষিত হয়।"
+   "evText_christmas": "20 ফেব্ৰুৱাৰীলৈকে প্ৰতিখন স্ক্ৰীনত বৰফ পৰে, আৰু ক্ৰিছমাছ মহলাত 22খন শীতৰ ছবি আৰু 6খন বিশাল কেনভাছ আছে, বৰফেৰে ঢকা কুঁৰাঘৰৰ পৰা মনেৰ “মেগপাই” লৈকে। সংগীতৰ থাকত ছখন শীতৰ ৰেকৰ্ড বাজে।",
+   "ev_update": "নতুন ৰূপ: কিউববোৰ জলৰঙৰ ছবি হয়",
+   "evText_update": "CubePix এতিয়া সম্পূৰ্ণ বেলেগ দেখি। আন্ধাৰ পিক্সেল সংগ্ৰহালয়খন এতিয়া উজ্জ্বল আৰু ত্ৰিমাত্ৰিক, শীতৰ উৎসৱৰ সাজত।"
   },
   "bn": {
    "tagline": "কিউবে কিউবে ছবি ফুটিয়ে তোলো",
@@ -4868,7 +4992,9 @@
     "other": "আর {n} দিন বাকি"
    },
    "ev_christmas": "জাদুঘরে বড়দিন!",
-   "evText_christmas": "20 ফেব্রুয়ারি পর্যন্ত প্রতিটি স্ক্রিনে তুষার ঝরছে, আর বড়দিনের তলায় আছে শীতের 22টি ছবি ও 6টি বিশাল ক্যানভাস, তুষারে ঢাকা কুটির থেকে মোনের «ম্যাগপাই» পর্যন্ত। সংগীতের তাকে শীতের ছয়টি গানের রেকর্ড বাজে।\n\n🎁 নতুন: উপহার-কিউব\nতিনটি উপহার-কিউব আপনার অপেক্ষায়: একটি প্রতি 4 ঘণ্টায়, একটি প্রতিদিন আর একটি বিরল ধন প্রতি সপ্তাহে, যাতে আছে মুদ্রা, চাবি, কিউব স্কিন, গানের রেকর্ড আর Pix-এর পোশাক: জাদুকর, মহাকাশচারী, জলদস্যু, ছোট্ট মৌমাছি আর সান্তা। আপনার অগ্রগতি ক্লাউডে সংরক্ষিত থাকে।"
+   "evText_christmas": "20 ফেব্রুয়ারি পর্যন্ত প্রতিটি স্ক্রিনে তুষার ঝরছে, আর বড়দিনের তলায় আছে শীতের 22টি ছবি ও 6টি বিশাল ক্যানভাস, তুষারে ঢাকা কুটির থেকে মোনের «ম্যাগপাই» পর্যন্ত। সংগীতের তাকে শীতের ছয়টি গানের রেকর্ড বাজে।",
+   "ev_update": "বদলে যাওয়া সাজ: কিউব হয় জলরং",
+   "evText_update": "CubePix-এর সাজ একেবারে বদলে গেছে। গাঢ় রঙের পিক্সেল জাদুঘর হয়ে উঠেছে উজ্জ্বল 3D জাদুঘর, শীতের উৎসবের সাজে সাজানো।"
   },
   "pa": {
    "tagline": "ਕਿਊਬ-ਦਰ-ਕਿਊਬ ਤਸਵੀਰ ਉਭਾਰੋ",
@@ -4906,7 +5032,9 @@
     "other": "{n} ਦਿਨ ਬਾਕੀ"
    },
    "ev_christmas": "ਅਜਾਇਬਘਰ ਵਿੱਚ ਕ੍ਰਿਸਮਸ!",
-   "evText_christmas": "20 ਫ਼ਰਵਰੀ ਤੱਕ ਹਰ ਸਕ੍ਰੀਨ ਉੱਤੇ ਬਰਫ਼ ਪੈਂਦੀ ਹੈ, ਅਤੇ ਕ੍ਰਿਸਮਸ ਮੰਜ਼ਿਲ ਉੱਤੇ ਸਰਦੀਆਂ ਦੀਆਂ 22 ਤਸਵੀਰਾਂ ਅਤੇ 6 ਵਿਸ਼ਾਲ ਕੈਨਵਸ ਹਨ, ਬਰਫ਼ ਨਾਲ ਢਕੀ ਝੌਂਪੜੀ ਤੋਂ ਲੈ ਕੇ ਮੋਨੇ ਦੀ «ਮੈਗਪਾਈ» ਤੱਕ। ਸੰਗੀਤ ਦੀ ਸ਼ੈਲਫ਼ ਉੱਤੇ ਸਰਦੀਆਂ ਦੇ ਛੇ ਰਿਕਾਰਡ ਵੱਜਦੇ ਹਨ।\n\n🎁 ਨਵਾਂ: ਤੋਹਫ਼ਾ-ਕਿਊਬ\nਤਿੰਨ ਤੋਹਫ਼ਾ-ਕਿਊਬ ਤੁਹਾਡਾ ਇੰਤਜ਼ਾਰ ਕਰ ਰਹੇ ਹਨ: ਇੱਕ ਹਰ 4 ਘੰਟੇ ਬਾਅਦ, ਇੱਕ ਹਰ ਰੋਜ਼ ਅਤੇ ਇੱਕ ਦੁਰਲੱਭ ਖ਼ਜ਼ਾਨਾ ਹਰ ਹਫ਼ਤੇ, ਜਿਨ੍ਹਾਂ ਵਿੱਚ ਸਿੱਕੇ, ਚਾਬੀਆਂ, ਕਿਊਬ ਸਕਿਨ, ਰਿਕਾਰਡ ਅਤੇ Pix ਲਈ ਪੋਸ਼ਾਕਾਂ ਹਨ: ਜਾਦੂਗਰ, ਪੁਲਾੜ ਯਾਤਰੀ, ਸਮੁੰਦਰੀ ਡਾਕੂ, ਨਿੱਕੀ ਮਧੂਮੱਖੀ ਅਤੇ ਸਾਂਤਾ। ਤੁਹਾਡੀ ਪ੍ਰਗਤੀ ਕਲਾਊਡ ਵਿੱਚ ਸੁਰੱਖਿਅਤ ਹੁੰਦੀ ਹੈ।"
+   "evText_christmas": "20 ਫ਼ਰਵਰੀ ਤੱਕ ਹਰ ਸਕ੍ਰੀਨ ਉੱਤੇ ਬਰਫ਼ ਪੈਂਦੀ ਹੈ, ਅਤੇ ਕ੍ਰਿਸਮਸ ਮੰਜ਼ਿਲ ਉੱਤੇ ਸਰਦੀਆਂ ਦੀਆਂ 22 ਤਸਵੀਰਾਂ ਅਤੇ 6 ਵਿਸ਼ਾਲ ਕੈਨਵਸ ਹਨ, ਬਰਫ਼ ਨਾਲ ਢਕੀ ਝੌਂਪੜੀ ਤੋਂ ਲੈ ਕੇ ਮੋਨੇ ਦੀ «ਮੈਗਪਾਈ» ਤੱਕ। ਸੰਗੀਤ ਦੀ ਸ਼ੈਲਫ਼ ਉੱਤੇ ਸਰਦੀਆਂ ਦੇ ਛੇ ਰਿਕਾਰਡ ਵੱਜਦੇ ਹਨ।",
+   "ev_update": "ਬਦਲੀ ਦਿੱਖ: ਕਿਊਬ ਬਣਦੇ ਹਨ ਵਾਟਰਕਲਰ",
+   "evText_update": "CubePix ਦੀ ਦਿੱਖ ਪੂਰੀ ਤਰ੍ਹਾਂ ਬਦਲ ਗਈ ਹੈ। ਗੂੜ੍ਹਾ ਪਿਕਸਲ ਅਜਾਇਬਘਰ ਹੁਣ ਸਰਦੀਆਂ ਦੇ ਤਿਉਹਾਰਾਂ ਲਈ ਸਜਿਆ, ਰੌਸ਼ਨ 3D ਅਜਾਇਬਘਰ ਹੈ।"
   },
   "gu": {
    "tagline": "ક્યુબે ક્યુબે ચિત્ર ખોલ",
@@ -4944,7 +5072,9 @@
     "other": "{n} દિવસ બાકી"
    },
    "ev_christmas": "મ્યુઝિયમમાં ક્રિસમસ!",
-   "evText_christmas": "20 ફેબ્રુઆરી સુધી દરેક સ્ક્રીન પર બરફ પડે છે, અને ક્રિસમસ માળે શિયાળાના 22 ચિત્રો અને 6 વિશાળ કેનવાસ છે, બરફથી ઢંકાયેલી ઝૂંપડીથી લઈને મોનેના «મેગપાઇ» સુધી. સંગીતના છાજલા પર શિયાળાના છ રેકોર્ડ વાગે છે.\n\n🎁 નવું: ભેટ-ક્યુબ\nત્રણ ભેટ-ક્યુબ તમારી રાહ જુએ છે: એક દર 4 કલાકે, એક રોજ અને એક દુર્લભ ખજાનો દર અઠવાડિયે, જેમાં સિક્કા, ચાવીઓ, ક્યુબ સ્કિન, રેકોર્ડ અને Pix માટે પોશાક છે: જાદુગર, અવકાશયાત્રી, ચાંચિયો, નાની મધમાખી અને સાન્ટા. તમારી પ્રગતિ ક્લાઉડમાં સેવ થાય છે."
+   "evText_christmas": "20 ફેબ્રુઆરી સુધી દરેક સ્ક્રીન પર બરફ પડે છે, અને ક્રિસમસ માળે શિયાળાના 22 ચિત્રો અને 6 વિશાળ કેનવાસ છે, બરફથી ઢંકાયેલી ઝૂંપડીથી લઈને મોનેના «મેગપાઇ» સુધી. સંગીતના છાજલા પર શિયાળાના છ રેકોર્ડ વાગે છે.",
+   "ev_update": "બદલાયેલો દેખાવ: ક્યુબ બને છે વૉટરકલર",
+   "evText_update": "CubePix નો દેખાવ પૂરેપૂરો બદલાઈ ગયો છે. ઘેરા રંગનું પિક્સેલ મ્યુઝિયમ હવે શિયાળાના તહેવારો માટે શણગારેલું, ઝળહળતું 3D મ્યુઝિયમ છે."
   },
   "or": {
    "tagline": "କ୍ୟୁବ୍ ପରେ କ୍ୟୁବ୍, ଛବି ଫୁଟାଅ",
@@ -4982,7 +5112,9 @@
     "other": "{n} ଦିନ ବାକି"
    },
    "ev_christmas": "ସଂଗ୍ରହାଳୟରେ ବଡ଼ଦିନ!",
-   "evText_christmas": "ଫେବୃଆରୀ 20 ପର୍ଯ୍ୟନ୍ତ ପ୍ରତ୍ୟେକ ସ୍କ୍ରିନ୍‌ରେ ବରଫ ପଡ଼ୁଥାଏ, ଆଉ କ୍ରିସମାସ୍ ମହଲାରେ 22ଟି ଶୀତକାଳୀନ ଚିତ୍ର ଏବଂ 6ଟି ବିଶାଳ କ୍ୟାନଭାସ୍ ଅଛି, ବରଫାବୃତ କୁଡ଼ିଆ ଠାରୁ ମୋନେଙ୍କ “ମାଗପାଏ” ପର୍ଯ୍ୟନ୍ତ। ସଙ୍ଗୀତ ତାକରେ ଛଅଟି ଶୀତକାଳୀନ ରେକର୍ଡ୍ ବାଜେ।\n\n🎁 ନୂଆ: ଉପହାର କ୍ୟୁବ୍\nତିନୋଟି ଉପହାର କ୍ୟୁବ୍ ଆପଣଙ୍କ ପାଇଁ ଅପେକ୍ଷା କରିଛି: ପ୍ରତି 4 ଘଣ୍ଟାରେ ଗୋଟିଏ, ପ୍ରତିଦିନ ଗୋଟିଏ ଏବଂ ପ୍ରତି ସପ୍ତାହରେ ଏକ ବିରଳ ଭଣ୍ଡାର, ମୁଦ୍ରା, ଚାବି, କ୍ୟୁବ୍ ସ୍କିନ୍, ରେକର୍ଡ୍ ଏବଂ Pix ପାଇଁ ନୂଆ ପୋଷାକ ସହିତ: ଯାଦୁଗର, ମହାକାଶଚାରୀ, ଜଳଦସ୍ୟୁ, ମହୁମାଛି ଏବଂ ସାଣ୍ଟା। ଆପଣଙ୍କ ପ୍ରଗତି କ୍ଲାଉଡ୍‌ରେ ସେଭ୍ ହୋଇଛି।"
+   "evText_christmas": "ଫେବୃଆରୀ 20 ପର୍ଯ୍ୟନ୍ତ ପ୍ରତ୍ୟେକ ସ୍କ୍ରିନ୍‌ରେ ବରଫ ପଡ଼ୁଥାଏ, ଆଉ କ୍ରିସମାସ୍ ମହଲାରେ 22ଟି ଶୀତକାଳୀନ ଚିତ୍ର ଏବଂ 6ଟି ବିଶାଳ କ୍ୟାନଭାସ୍ ଅଛି, ବରଫାବୃତ କୁଡ଼ିଆ ଠାରୁ ମୋନେଙ୍କ “ମାଗପାଏ” ପର୍ଯ୍ୟନ୍ତ। ସଙ୍ଗୀତ ତାକରେ ଛଅଟି ଶୀତକାଳୀନ ରେକର୍ଡ୍ ବାଜେ।",
+   "ev_update": "ନୂଆ ରୂପ: କ୍ୟୁବ୍ ହୁଏ ଜଳରଙ୍ଗ ଚିତ୍ର",
+   "evText_update": "CubePix ଏବେ ସମ୍ପୂର୍ଣ୍ଣ ଅଲଗା ଦେଖାଯାଏ। ଅନ୍ଧାର ପିକ୍ସେଲ ସଂଗ୍ରହାଳୟ ଏବେ ଉଜ୍ଜ୍ୱଳ ଓ 3D, ଶୀତ ଉତ୍ସବ ସାଜରେ।"
   },
   "ta": {
    "tagline": "க்யூப் க்யூபாகப் படத்தை வெளிப்படுத்து",
@@ -5020,7 +5152,9 @@
     "other": "இன்னும் {n} நாட்கள்"
    },
    "ev_christmas": "அருங்காட்சியகத்தில் கிறிஸ்துமஸ்!",
-   "evText_christmas": "பிப்ரவரி 20 வரை ஒவ்வொரு திரையிலும் பனி பொழிகிறது. கிறிஸ்துமஸ் தளத்தில் 22 குளிர்காலப் படங்களும் 6 பெரிய கேன்வாஸ்களும் உள்ளன, பனி மூடிய குடிசை முதல் மோனேயின் “மேக்பை” வரை. இசை அலமாரியில் ஆறு குளிர்கால இசைத்தட்டுகள் ஒலிக்கின்றன.\n\n🎁 புதியது: பரிசு கியூப்கள்\nமூன்று பரிசு கியூப்கள் உங்களுக்காகக் காத்திருக்கின்றன: ஒன்று ஒவ்வொரு 4 மணி நேரத்திலும், ஒன்று தினமும், அரிய புதையல் வாரந்தோறும், அவற்றில் நாணயங்கள், சாவிகள், கியூப் ஸ்கின்கள், இசைத்தட்டுகள், Pix-க்கான உடைகள் உள்ளன: மந்திரவாதி, விண்வெளி வீரர், கடற்கொள்ளையன், குட்டித் தேனீ மற்றும் சாண்டா. உங்கள் முன்னேற்றம் கிளவுடில் சேமிக்கப்படும்."
+   "evText_christmas": "பிப்ரவரி 20 வரை ஒவ்வொரு திரையிலும் பனி பொழிகிறது. கிறிஸ்துமஸ் தளத்தில் 22 குளிர்காலப் படங்களும் 6 பெரிய கேன்வாஸ்களும் உள்ளன, பனி மூடிய குடிசை முதல் மோனேயின் “மேக்பை” வரை. இசை அலமாரியில் ஆறு குளிர்கால இசைத்தட்டுகள் ஒலிக்கின்றன.",
+   "ev_update": "மாறிய தோற்றம்: க்யூப்கள் நீர்வண்ணமாகும்",
+   "evText_update": "CubePix-இன் தோற்றம் முழுவதும் மாறிவிட்டது. இருண்ட பிக்சல் அருங்காட்சியகம் இப்போது ஒளிமயமான 3D அருங்காட்சியகம், குளிர்காலப் பண்டிகைகளுக்காக அலங்கரிக்கப்பட்டுள்ளது."
   },
   "te": {
    "tagline": "క్యూబ్ క్యూబ్‌గా చిత్రాన్ని బయటపెట్టు",
@@ -5058,7 +5192,9 @@
     "other": "{n} రోజులు మిగిలాయి"
    },
    "ev_christmas": "మ్యూజియంలో క్రిస్మస్!",
-   "evText_christmas": "ఫిబ్రవరి 20 వరకు ప్రతి స్క్రీన్‌పై మంచు కురుస్తుంది, క్రిస్మస్ అంతస్తులో 22 శీతాకాలపు చిత్రాలు, 6 భారీ కాన్వాస్‌లు ఉన్నాయి, మంచుతో కప్పబడిన కుటీరం నుంచి మోనే «మాగ్పై» వరకు. సంగీత అరలో శీతాకాలపు ఆరు రికార్డులు వినిపిస్తాయి.\n\n🎁 కొత్తది: బహుమతి క్యూబ్‌లు\nమూడు బహుమతి క్యూబ్‌లు మీ కోసం ఎదురుచూస్తున్నాయి: ఒకటి ప్రతి 4 గంటలకు, ఒకటి ప్రతిరోజూ, అరుదైన నిధి ప్రతి వారం, వాటిలో నాణేలు, తాళాలు, క్యూబ్ స్కిన్‌లు, రికార్డులు, Pix కోసం దుస్తులు ఉంటాయి: మాంత్రికుడు, వ్యోమగామి, సముద్రపు దొంగ, చిన్ని తేనెటీగ, శాంటా. మీ పురోగతి క్లౌడ్‌లో సేవ్ అవుతుంది."
+   "evText_christmas": "ఫిబ్రవరి 20 వరకు ప్రతి స్క్రీన్‌పై మంచు కురుస్తుంది, క్రిస్మస్ అంతస్తులో 22 శీతాకాలపు చిత్రాలు, 6 భారీ కాన్వాస్‌లు ఉన్నాయి, మంచుతో కప్పబడిన కుటీరం నుంచి మోనే «మాగ్పై» వరకు. సంగీత అరలో శీతాకాలపు ఆరు రికార్డులు వినిపిస్తాయి.",
+   "ev_update": "మారిన రూపం: క్యూబ్‌లు వాటర్‌కలర్‌లవుతాయి",
+   "evText_update": "CubePix రూపం పూర్తిగా మారిపోయింది. ముదురు రంగు పిక్సెల్ మ్యూజియం ఇప్పుడు శీతాకాలపు పండుగల కోసం అలంకరించిన ప్రకాశవంతమైన 3D మ్యూజియం."
   },
   "kn": {
    "tagline": "ಒಂದೊಂದೇ ಕ್ಯೂಬ್‌ನಿಂದ ಚಿತ್ರ ಮೂಡಿಸು",
@@ -5096,7 +5232,9 @@
     "other": "{n} ದಿನಗಳು ಬಾಕಿ"
    },
    "ev_christmas": "ಮ್ಯೂಸಿಯಂನಲ್ಲಿ ಕ್ರಿಸ್‌ಮಸ್!",
-   "evText_christmas": "ಫೆಬ್ರವರಿ 20ರವರೆಗೆ ಪ್ರತಿ ಪರದೆಯ ಮೇಲೆ ಹಿಮ ಬೀಳುತ್ತದೆ, ಕ್ರಿಸ್‌ಮಸ್ ಮಹಡಿಯಲ್ಲಿ 22 ಚಳಿಗಾಲದ ಚಿತ್ರಗಳು ಮತ್ತು 6 ದೈತ್ಯ ಕ್ಯಾನ್ವಾಸ್‌ಗಳಿವೆ, ಹಿಮಾವೃತ ಗುಡಿಸಲಿನಿಂದ ಮೋನೆಯ «ಮ್ಯಾಗ್‌ಪೈ»ವರೆಗೆ. ಸಂಗೀತದ ಕಪಾಟಿನಲ್ಲಿ ಚಳಿಗಾಲದ ಆರು ರೆಕಾರ್ಡ್‌ಗಳು ಮೊಳಗುತ್ತವೆ.\n\n🎁 ಹೊಸದು: ಉಡುಗೊರೆ ಕ್ಯೂಬ್‌ಗಳು\nಮೂರು ಉಡುಗೊರೆ ಕ್ಯೂಬ್‌ಗಳು ನಿಮಗಾಗಿ ಕಾಯುತ್ತಿವೆ: ಒಂದು ಪ್ರತಿ 4 ಗಂಟೆಗೆ, ಒಂದು ಪ್ರತಿದಿನ, ಅಪರೂಪದ ನಿಧಿ ಪ್ರತಿ ವಾರ, ಅವುಗಳಲ್ಲಿ ನಾಣ್ಯಗಳು, ಕೀಲಿಗಳು, ಕ್ಯೂಬ್ ಸ್ಕಿನ್‌ಗಳು, ರೆಕಾರ್ಡ್‌ಗಳು ಮತ್ತು Pix ಗಾಗಿ ವೇಷಗಳಿವೆ: ಮಾಂತ್ರಿಕ, ಗಗನಯಾತ್ರಿ, ಕಡಲ್ಗಳ್ಳ, ಪುಟ್ಟ ಜೇನುನೊಣ ಮತ್ತು ಸಾಂತಾ. ನಿಮ್ಮ ಪ್ರಗತಿ ಕ್ಲೌಡ್‌ನಲ್ಲಿ ಉಳಿಯುತ್ತದೆ."
+   "evText_christmas": "ಫೆಬ್ರವರಿ 20ರವರೆಗೆ ಪ್ರತಿ ಪರದೆಯ ಮೇಲೆ ಹಿಮ ಬೀಳುತ್ತದೆ, ಕ್ರಿಸ್‌ಮಸ್ ಮಹಡಿಯಲ್ಲಿ 22 ಚಳಿಗಾಲದ ಚಿತ್ರಗಳು ಮತ್ತು 6 ದೈತ್ಯ ಕ್ಯಾನ್ವಾಸ್‌ಗಳಿವೆ, ಹಿಮಾವೃತ ಗುಡಿಸಲಿನಿಂದ ಮೋನೆಯ «ಮ್ಯಾಗ್‌ಪೈ»ವರೆಗೆ. ಸಂಗೀತದ ಕಪಾಟಿನಲ್ಲಿ ಚಳಿಗಾಲದ ಆರು ರೆಕಾರ್ಡ್‌ಗಳು ಮೊಳಗುತ್ತವೆ.",
+   "ev_update": "ಬದಲಾದ ರೂಪ: ಕ್ಯೂಬ್‌ಗಳು ಜಲವರ್ಣವಾಗುತ್ತವೆ",
+   "evText_update": "CubePix ರೂಪ ಸಂಪೂರ್ಣ ಬದಲಾಗಿದೆ. ಗಾಢ ಬಣ್ಣದ ಪಿಕ್ಸೆಲ್ ಮ್ಯೂಸಿಯಂ ಈಗ ಚಳಿಗಾಲದ ಹಬ್ಬಗಳಿಗೆ ಸಿಂಗರಿಸಿದ, ಬೆಳಕು ತುಂಬಿದ 3D ಮ್ಯೂಸಿಯಂ."
   },
   "ml": {
    "tagline": "ക്യൂബ് ക്യൂബായി ചിത്രം തെളിയിക്കൂ",
@@ -5134,7 +5272,9 @@
     "other": "{n} ദിവസം ബാക്കി"
    },
    "ev_christmas": "മ്യൂസിയത്തിൽ ക്രിസ്മസ്!",
-   "evText_christmas": "ഫെബ്രുവരി 20 വരെ ഓരോ സ്ക്രീനിലും മഞ്ഞ് പെയ്യുന്നു, ക്രിസ്മസ് നിലയിൽ 22 ശൈത്യകാല ചിത്രങ്ങളും 6 കൂറ്റൻ ക്യാൻവാസുകളുമുണ്ട്, മഞ്ഞുമൂടിയ കുടിൽ മുതൽ മോണെയുടെ «മാഗ്പൈ» വരെ. സംഗീത ഷെൽഫിൽ ശൈത്യകാലത്തെ ആറ് റെക്കോർഡുകൾ കേൾക്കാം.\n\n🎁 പുതിയത്: സമ്മാന ക്യൂബുകൾ\nമൂന്ന് സമ്മാന ക്യൂബുകൾ നിങ്ങളെ കാത്തിരിക്കുന്നു: ഒന്ന് ഓരോ 4 മണിക്കൂറിലും, ഒന്ന് ദിവസവും, അപൂർവ നിധി ആഴ്ചതോറും, അവയിൽ നാണയങ്ങൾ, താക്കോലുകൾ, ക്യൂബ് സ്കിനുകൾ, റെക്കോർഡുകൾ, Pix-നുള്ള വേഷങ്ങൾ എന്നിവയുണ്ട്: മാന്ത്രികൻ, ബഹിരാകാശയാത്രികൻ, കടൽക്കൊള്ളക്കാരൻ, കുഞ്ഞു തേനീച്ച, സാന്ത. നിങ്ങളുടെ പുരോഗതി ക്ലൗഡിൽ സേവ് ചെയ്യപ്പെടുന്നു."
+   "evText_christmas": "ഫെബ്രുവരി 20 വരെ ഓരോ സ്ക്രീനിലും മഞ്ഞ് പെയ്യുന്നു, ക്രിസ്മസ് നിലയിൽ 22 ശൈത്യകാല ചിത്രങ്ങളും 6 കൂറ്റൻ ക്യാൻവാസുകളുമുണ്ട്, മഞ്ഞുമൂടിയ കുടിൽ മുതൽ മോണെയുടെ «മാഗ്പൈ» വരെ. സംഗീത ഷെൽഫിൽ ശൈത്യകാലത്തെ ആറ് റെക്കോർഡുകൾ കേൾക്കാം.",
+   "ev_update": "മാറിയ രൂപം: ക്യൂബുകൾ ജലച്ചായമാകുന്നു",
+   "evText_update": "CubePix-ന്റെ രൂപം അപ്പാടെ മാറി. ഇരുണ്ട പിക്സൽ മ്യൂസിയം ഇപ്പോൾ ശൈത്യകാല ആഘോഷങ്ങൾക്കായി അണിഞ്ഞൊരുങ്ങിയ, തെളിച്ചമുള്ള 3D മ്യൂസിയമാണ്."
   },
   "si": {
    "tagline": "කියුබෙන් කියුබ පින්තූරය මතු කරන්න",
@@ -5172,7 +5312,9 @@
     "other": "තව දින {n}යි"
    },
    "ev_christmas": "කෞතුකාගාරයේ නත්තල!",
-   "evText_christmas": "පෙබරවාරි 20 දක්වා සෑම තිරයකම හිම වැටේ, නත්තල් මහලේ ශීත ඍතුවේ පින්තූර 22ක් සහ දැවැන්ත රෙදි කැන්වස් 6ක් ඇත, හිමෙන් වැසුණු පැල්පතේ සිට මොනේගේ «මැග්පයි» දක්වා. සංගීත රාක්කයේ ශීත ඍතුවේ සංගීත තැටි හයක් වාදනය වේ.\n\n🎁 අලුත්: තෑගි කියුබ්\nතෑගි කියුබ් තුනක් ඔබ බලා සිටී: එකක් පැය 4 කට වරක්, එකක් සෑම දිනකම, දුර්ලභ නිධානයක් සෑම සතියකම, ඒවායේ කාසි, යතුරු, කියුබ් ස්කින්, සංගීත තැටි සහ Pix සඳහා ඇඳුම් ඇත: මායාකාරයා, අභ්‍යවකාශගාමියා, මුහුදු කොල්ලකරු, පුංචි මීමැස්සා සහ සැන්ටා. ඔබේ ප්‍රගතිය වලාකුළේ සුරැකේ."
+   "evText_christmas": "පෙබරවාරි 20 දක්වා සෑම තිරයකම හිම වැටේ, නත්තල් මහලේ ශීත ඍතුවේ පින්තූර 22ක් සහ දැවැන්ත රෙදි කැන්වස් 6ක් ඇත, හිමෙන් වැසුණු පැල්පතේ සිට මොනේගේ «මැග්පයි» දක්වා. සංගීත රාක්කයේ ශීත ඍතුවේ සංගීත තැටි හයක් වාදනය වේ.",
+   "ev_update": "අලුත් පෙනුම: කියුබ් දියසායම් වෙයි",
+   "evText_update": "CubePix වෙත අලුත්ම පෙනුමක් ලැබී ඇත. අඳුරු පික්සල් කෞතුකාගාරය දැන් සීත සෘතුවේ උත්සව සඳහා සැරසූ, දීප්තිමත් 3D කෞතුකාගාරයකි."
   },
   "th": {
    "tagline": "เผยภาพทีละคิวบ์",
@@ -5206,7 +5348,9 @@
     "other": "เหลืออีก {n} วัน"
    },
    "ev_christmas": "คริสต์มาสที่พิพิธภัณฑ์!",
-   "evText_christmas": "ถึงวันที่ 20 กุมภาพันธ์ หิมะโปรยบนทุกหน้าจอ และชั้นคริสต์มาสมีภาพฤดูหนาว 22 ภาพกับผืนผ้าใบยักษ์ 6 ผืน ตั้งแต่กระท่อมหิมะไปจนถึง “นกกางเขน” ของโมเนต์ ชั้นดนตรีมีแผ่นเสียงฤดูหนาวหกแผ่นให้ฟัง\n\n🎁 ใหม่: คิวบ์ของขวัญ\nคิวบ์ของขวัญสามก้อนรอคุณอยู่: ก้อนหนึ่งทุก 4 ชั่วโมง ก้อนหนึ่งทุกวัน และสมบัติหายากทุกสัปดาห์ ภายในมีเหรียญ กุญแจ สกินคิวบ์ แผ่นเสียง และชุดสำหรับ Pix: พ่อมด นักบินอวกาศ โจรสลัด ผึ้งน้อย และซานตาคลอส ความคืบหน้าของคุณจะถูกบันทึกบนคลาวด์"
+   "evText_christmas": "ถึงวันที่ 20 กุมภาพันธ์ หิมะโปรยบนทุกหน้าจอ และชั้นคริสต์มาสมีภาพฤดูหนาว 22 ภาพกับผืนผ้าใบยักษ์ 6 ผืน ตั้งแต่กระท่อมหิมะไปจนถึง “นกกางเขน” ของโมเนต์ ชั้นดนตรีมีแผ่นเสียงฤดูหนาวหกแผ่นให้ฟัง",
+   "ev_update": "โฉมสดใส: คิวบ์กลายเป็นภาพสีน้ำ",
+   "evText_update": "CubePix เปลี่ยนโฉมไปทั้งหมด พิพิธภัณฑ์พิกเซลสีเข้มกลายเป็นพิพิธภัณฑ์ 3 มิติที่สว่างสดใส แต่งรับเทศกาลฤดูหนาว"
   },
   "lo": {
    "tagline": "ເປີດເຜີຍຮູບ ເທື່ອລະລູກບາດ",
@@ -5240,7 +5384,9 @@
     "other": "ເຫຼືອ {n} ມື້"
    },
    "ev_christmas": "ຄຣິດສະມາດທີ່ຫໍພິພິທະພັນ!",
-   "evText_christmas": "ຮອດວັນທີ 20 ກຸມພາ ຫິມະຕົກໃນທຸກໜ້າຈໍ ແລະຊັ້ນຄຣິດສະມາດມີຮູບລະດູໜາວ 22 ຮູບ ກັບຜ້າໃບຍັກ 6 ຜືນ ຕັ້ງແຕ່ກະຕູບຫິມະຈົນເຖິງ “ນົກກາງແກ” ຂອງໂມເນ. ແຜ່ນສຽງລະດູໜາວຫົກແຜ່ນດັງຢູ່ຊັ້ນດົນຕີ.\n\n🎁 ໃໝ່: ກ້ອນຄິວບ໌ຂອງຂວັນ\nກ້ອນຄິວບ໌ຂອງຂວັນສາມອັນລໍຖ້າເຈົ້າຢູ່: ອັນໜຶ່ງທຸກ 4 ຊົ່ວໂມງ ອັນໜຶ່ງທຸກວັນ ແລະສົມບັດຫາຍາກທຸກອາທິດ ມີຫຼຽນ ກະແຈ ສະກິນຄິວບ໌ ແຜ່ນສຽງ ແລະຊຸດສຳລັບ Pix: ພໍ່ມົດ, ນັກອາວະກາດ, ໂຈນສະລັດ, ເຜິ້ງນ້ອຍ ແລະຊານຕາ ຄວາມຄືບໜ້າຂອງເຈົ້າຖືກບັນທຶກໃນຄລາວ"
+   "evText_christmas": "ຮອດວັນທີ 20 ກຸມພາ ຫິມະຕົກໃນທຸກໜ້າຈໍ ແລະຊັ້ນຄຣິດສະມາດມີຮູບລະດູໜາວ 22 ຮູບ ກັບຜ້າໃບຍັກ 6 ຜືນ ຕັ້ງແຕ່ກະຕູບຫິມະຈົນເຖິງ “ນົກກາງແກ” ຂອງໂມເນ. ແຜ່ນສຽງລະດູໜາວຫົກແຜ່ນດັງຢູ່ຊັ້ນດົນຕີ.",
+   "ev_update": "ໂສມໜ້າປ່ຽນໄປ: ລູກບາດກາຍເປັນສີນ້ຳ",
+   "evText_update": "CubePix ປ່ຽນໂສມໜ້າໄປທັງໝົດ. ຫໍພິພິທະພັນພິກເຊວສີເຂັ້ມ ດຽວນີ້ເປັນຫໍພິພິທະພັນ 3D ທີ່ສະຫວ່າງສົດໃສ ແລະ ປະດັບຮັບເທດສະການລະດູໜາວ."
   },
   "my": {
    "tagline": "ပုံကို ကုဗတစ်တုံးချင်း ဖော်ပါ",
@@ -5274,7 +5420,9 @@
     "other": "{n} ရက် ကျန်တယ်"
    },
    "ev_christmas": "ပြတိုက်မှာ ခရစ္စမတ်!",
-   "evText_christmas": "ဖေဖော်ဝါရီ 20 အထိ မျက်နှာပြင်တိုင်းတွင် နှင်းကျပြီး ခရစ္စမတ်ထပ်တွင် ဆောင်းရာသီပုံ 22 ပုံနှင့် ကြီးမားသော ကင်းဗတ် 6 ချပ် ရှိသည်၊ နှင်းဖုံးတဲမှ မိုနေး၏ “ငှက်ကျား” အထိ။ ဂီတစင်ပေါ်တွင် ဆောင်းရာသီ ဓာတ်ပြား ခြောက်ချပ် တီးခတ်နေသည်။\n\n🎁 အသစ်: လက်ဆောင်ကုဗများ\nလက်ဆောင်ကုဗ သုံးခု သင့်ကို စောင့်နေသည်: တစ်ခု 4 နာရီတိုင်း၊ တစ်ခု နေ့တိုင်း၊ ရှားပါးရတနာ တစ်ခု အပတ်တိုင်း၊ အထဲတွင် ဒင်္ဂါးများ၊ သော့များ၊ ကုဗ ဆင်ကင်များ၊ ဓာတ်ပြားများနှင့် Pix အတွက် အဝတ်အစားများ ပါသည်: မှော်ဆရာ၊ အာကာသယာဉ်မှူး၊ ပင်လယ်ဓားပြ၊ ပျားကလေးနှင့် ဆန်တာ။ သင်၏ တိုးတက်မှုကို cloud တွင် သိမ်းဆည်းထားသည်။"
+   "evText_christmas": "ဖေဖော်ဝါရီ 20 အထိ မျက်နှာပြင်တိုင်းတွင် နှင်းကျပြီး ခရစ္စမတ်ထပ်တွင် ဆောင်းရာသီပုံ 22 ပုံနှင့် ကြီးမားသော ကင်းဗတ် 6 ချပ် ရှိသည်၊ နှင်းဖုံးတဲမှ မိုနေး၏ “ငှက်ကျား” အထိ။ ဂီတစင်ပေါ်တွင် ဆောင်းရာသီ ဓာတ်ပြား ခြောက်ချပ် တီးခတ်နေသည်။",
+   "ev_update": "ပုံစံပြောင်း: ကုဗတွေ ရေဆေးပန်းချီဖြစ်လာ",
+   "evText_update": "CubePix ရဲ့ပုံစံ လုံးဝ ပြောင်းသွားပါပြီ။ မှောင်တဲ့ ပစ်ဇယ်ပြတိုက်ဟာ အခု ဆောင်းရာသီပွဲတော်တွေအတွက် အလှဆင်ထားတဲ့ လင်းလက်တဲ့ 3D ပြတိုက် ဖြစ်လာပါပြီ။"
   },
   "km": {
    "tagline": "បង្ហាញរូបភាពម្ដងមួយគូបៗ",
@@ -5308,7 +5456,9 @@
     "other": "នៅសល់ {n} ថ្ងៃ"
    },
    "ev_christmas": "បុណ្យណូអែលនៅសារមន្ទីរ!",
-   "evText_christmas": "រហូតដល់ថ្ងៃទី 20 ខែកុម្ភៈ មានព្រិលធ្លាក់លើគ្រប់អេក្រង់ ហើយជាន់ណូអែលមានរូបភាពរដូវរងា 22 និងផ្ទាំងក្រណាត់យក្ស 6 ចាប់ពីខ្ទមព្រិលរហូតដល់ «ស្លាបអៀម» របស់ម៉ូណេ។ ថាសចម្រៀងរដូវរងាចំនួនប្រាំមួយលេងនៅលើធ្នើតន្ត្រី។\n\n🎁 ថ្មី: គូបអំណោយ\nគូបអំណោយបីដុំកំពុងរង់ចាំអ្នក: មួយរាល់ 4 ម៉ោង មួយរាល់ថ្ងៃ និងកំណប់កម្រមួយរាល់សប្តាហ៍ មានកាក់ កូនសោ ស្បែកគូប ថាសចម្រៀង និងសម្លៀកបំពាក់សម្រាប់ Pix: គ្រូមន្ត អវកាសយានិក ចោរសមុទ្រ ឃ្មុំតូច និងសាន់តា។ ដំណើរការរបស់អ្នកត្រូវបានរក្សាទុកក្នុង cloud។"
+   "evText_christmas": "រហូតដល់ថ្ងៃទី 20 ខែកុម្ភៈ មានព្រិលធ្លាក់លើគ្រប់អេក្រង់ ហើយជាន់ណូអែលមានរូបភាពរដូវរងា 22 និងផ្ទាំងក្រណាត់យក្ស 6 ចាប់ពីខ្ទមព្រិលរហូតដល់ «ស្លាបអៀម» របស់ម៉ូណេ។ ថាសចម្រៀងរដូវរងាចំនួនប្រាំមួយលេងនៅលើធ្នើតន្ត្រី។",
+   "ev_update": "រូបរាងប្លែក៖ គូបក្លាយជាគំនូរពណ៌ទឹក",
+   "evText_update": "CubePix បានប្ដូររូបរាងទាំងស្រុង។ សារមន្ទីរភីកសែលពណ៌ងងឹត ឥឡូវជាសារមន្ទីរ 3D ភ្លឺស្រស់ ដែលតុបតែងសម្រាប់បុណ្យរដូវរងា។"
   },
   "ko": {
    "tagline": "큐브 하나씩 그림을 드러내요",
@@ -5342,7 +5492,9 @@
     "other": "{n}일 남음"
    },
    "ev_christmas": "박물관의 크리스마스!",
-   "evText_christmas": "2월 20일까지 모든 화면에 눈이 내리고, 크리스마스 층에는 눈 덮인 오두막부터 모네의 「까치」까지 22점의 겨울 그림과 6개의 거대한 캔버스가 있습니다. 음악 선반에서는 겨울 레코드 6장이 흘러나옵니다.\n\n🎁 신규: 선물 큐브\n선물 큐브 세 개가 기다립니다. 4시간마다 하나, 매일 하나, 매주 희귀한 보물 하나가 열리며, 코인, 열쇠, 큐브 스킨, 레코드, 그리고 Pix의 의상이 들어 있습니다: 마법사, 우주비행사, 해적, 꿀벌, 산타. 진행 상황은 클라우드에 저장됩니다."
+   "evText_christmas": "2월 20일까지 모든 화면에 눈이 내리고, 크리스마스 층에는 눈 덮인 오두막부터 모네의 「까치」까지 22점의 겨울 그림과 6개의 거대한 캔버스가 있습니다. 음악 선반에서는 겨울 레코드 6장이 흘러나옵니다.",
+   "ev_update": "새 모습: 큐브가 수채화로",
+   "evText_update": "CubePix가 완전히 새로워졌어요. 어두운 픽셀 박물관이 겨울 명절 장식을 한 환한 3D 박물관이 되었어요."
   },
   "ja": {
    "tagline": "キューブで絵を描き出そう",
@@ -5376,7 +5528,9 @@
     "other": "あと{n}日"
    },
    "ev_christmas": "美術館でクリスマス！",
-   "evText_christmas": "2月20日まで、すべての画面に雪が降り、クリスマスの階には22枚の冬の絵と6枚の巨大キャンバスが並びます。雪の小屋からモネの「カササギ」まで。音楽の棚では6枚の冬のレコードが流れます。\n\n🎁 登場：プレゼントキューブ\nプレゼントキューブが3つ待っています。4時間ごとに1つ、毎日1つ、毎週レアな宝物が1つ。コイン、鍵、キューブのスキン、レコード、そしてPixの衣装が手に入ります：魔法使い、宇宙飛行士、海賊、ハチさん、サンタ。進行状況はクラウドに保存されます。"
+   "evText_christmas": "2月20日まで、すべての画面に雪が降り、クリスマスの階には22枚の冬の絵と6枚の巨大キャンバスが並びます。雪の小屋からモネの「カササギ」まで。音楽の棚では6枚の冬のレコードが流れます。",
+   "ev_update": "新デザイン：キューブが水彩画に",
+   "evText_update": "CubePixが生まれ変わりました。暗いピクセル美術館は、冬の飾りをまとった明るい3D美術館に。"
   },
   "zh-CN": {
    "tagline": "用方块一块块揭开画作",
@@ -5410,7 +5564,9 @@
     "other": "还剩 {n} 天"
    },
    "ev_christmas": "博物馆里过圣诞！",
-   "evText_christmas": "到 2 月 20 日，每个屏幕都在飘雪，圣诞楼层陈列着 22 幅冬日画作和 6 幅巨幅画布，从雪中小屋到莫奈的《喜鹊》。音乐架上还有六张冬日唱片。\n\n🎁 新增：礼物方块\n三个礼物方块在等你：每 4 小时一个，每天一个，每周还有一份稀有宝藏，里面有金币、钥匙、方块皮肤、唱片和 Pix 的服装：魔法师、宇航员、海盗、小蜜蜂和圣诞老人。你的进度会保存在云端。"
+   "evText_christmas": "到 2 月 20 日，每个屏幕都在飘雪，圣诞楼层陈列着 22 幅冬日画作和 6 幅巨幅画布，从雪中小屋到莫奈的《喜鹊》。音乐架上还有六张冬日唱片。",
+   "ev_update": "焕然一新：方块化作水彩画",
+   "evText_update": "CubePix换了一番模样。昏暗的像素博物馆，如今成了明亮的3D博物馆，还披上了冬日节庆盛装。"
   },
   "zh-TW": {
    "tagline": "用方塊一塊塊揭開畫作",
@@ -5444,8 +5600,10 @@
     "other": "剩 {n} 天"
    },
    "ev_christmas": "博物館裡過聖誕！",
-   "evText_christmas": "到 2 月 20 日，每個螢幕都在飄雪，聖誕樓層陳列著 22 幅冬日畫作和 6 幅巨幅畫布，從雪中小屋到莫內的《喜鵲》。音樂架上還有六張冬日唱片。\n\n🎁 新增：禮物方塊\n三個禮物方塊在等你：每 4 小時一個，每天一個，每週還有一份稀有寶藏，裡面有金幣、鑰匙、方塊外觀、唱片和 Pix 的服裝：魔法師、太空人、海盜、小蜜蜂和聖誕老人。你的進度會儲存在雲端。"
+   "evText_christmas": "到 2 月 20 日，每個螢幕都在飄雪，聖誕樓層陳列著 22 幅冬日畫作和 6 幅巨幅畫布，從雪中小屋到莫內的《喜鵲》。音樂架上還有六張冬日唱片。",
+   "ev_update": "煥然一新：方塊化作水彩畫",
+   "evText_update": "CubePix換了一番模樣。昏暗的像素博物館，如今成了明亮的3D博物館，還披上了冬日節慶盛裝。"
   }
  },
- "logo": "<div class=\"plogo\" role=\"img\" aria-label=\"CubePix\"><div class=\"pl-row\"><div class=\"pl-l\" style=\"--cols:4;--dl:0.00s\"><b></b><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.00s\"></i><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.00s\"></i><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.00s\"></i><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.05s\"></i><b></b><b></b><b></b><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.10s\"></i><b></b><b></b><b></b><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.15s\"></i><b></b><b></b><b></b><b></b><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.20s\"></i><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.20s\"></i><i style=\"--c:#FF3CAC;--ex:#6b1948;--pd:0.20s\"></i></div><div class=\"pl-l\" style=\"--cols:4;--dl:0.16s\"><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.07s\"></i><b></b><b></b><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.07s\"></i><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.12s\"></i><b></b><b></b><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.12s\"></i><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.17s\"></i><b></b><b></b><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.17s\"></i><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.22s\"></i><b></b><b></b><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.22s\"></i><b></b><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.27s\"></i><i style=\"--c:#FFD60A;--ex:#6b5a04;--pd:0.27s\"></i><b></b></div><div class=\"pl-l\" style=\"--cols:4;--dl:0.32s\"><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.14s\"></i><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.14s\"></i><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.14s\"></i><b></b><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.19s\"></i><b></b><b></b><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.19s\"></i><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.24s\"></i><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.24s\"></i><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.24s\"></i><b></b><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.29s\"></i><b></b><b></b><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.29s\"></i><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.34s\"></i><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.34s\"></i><i style=\"--c:#00F5D4;--ex:#006759;--pd:0.34s\"></i><b></b></div><div class=\"pl-l\" style=\"--cols:4;--dl:0.48s\"><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.21s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.21s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.21s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.21s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.26s\"></i><b></b><b></b><b></b><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.31s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.31s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.31s\"></i><b></b><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.36s\"></i><b></b><b></b><b></b><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.41s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.41s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.41s\"></i><i style=\"--c:#B07CFF;--ex:#4a346b;--pd:0.41s\"></i></div></div><div class=\"pl-row\"><div class=\"pl-l\" style=\"--cols:4;--dl:0.64s\"><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.28s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.28s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.28s\"></i><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.33s\"></i><b></b><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.33s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.38s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.38s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.38s\"></i><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.43s\"></i><b></b><b></b><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.48s\"></i><b></b><b></b><b></b></div><div class=\"pl-l\" style=\"--cols:3;--dl:0.80s\"><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.35s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.35s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.35s\"></i><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.40s\"></i><b></b><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.45s\"></i><b></b><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.50s\"></i><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.55s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.55s\"></i><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.55s\"></i></div><div class=\"pl-l\" style=\"--cols:5;--dl:0.96s\"><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.42s\"></i><b></b><b></b><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.42s\"></i><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.47s\"></i><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.47s\"></i><b></b><b></b><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.52s\"></i><b></b><b></b><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.57s\"></i><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.57s\"></i><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.62s\"></i><b></b><b></b><b></b><i style=\"--c:#ffffff;--ex:#ff3cac;--pd:0.62s\"></i></div></div></div>"
+ "logo": "<img class=\"cp-logo\" src=\"/assets/games/cubepix-logo.webp\" alt=\"CubePix\" width=\"720\" height=\"144\">"
 }
