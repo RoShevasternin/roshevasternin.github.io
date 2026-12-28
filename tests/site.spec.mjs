@@ -155,7 +155,7 @@ test('both games show themselves right on the page: CubePix plays, Orbit Dash is
   await page.locator('#cpThumbs .thumb').nth(2).click(); await expect.poll(cur).toBe('2');               // a tap on a picture
   let m = null;                                                                                       // a swipe across the painting —
   for (let i = 0, b; i < 40; i++) {                                                                   // once the page stopped scrolling
-    b = await page.locator('#cpStage .mat').boundingBox(); if (m && b && b.x === m.x && b.y === m.y) break; m = b; await page.waitForTimeout(50); }
+    b = { ...(await page.locator('#cpStage .mat').boundingBox()), s: await page.evaluate(() => scrollY) }; if (m && b.x === m.x && b.y === m.y && b.s === m.s) break; m = b; await page.waitForTimeout(100); }   // the painting is sticky: the page may still move under it
   await page.mouse.move(m.x + m.width * .8, m.y + m.height / 2); await page.mouse.down();
   await page.mouse.move(m.x + m.width * .2, m.y + m.height / 2, { steps: 8 }); await page.mouse.up();
   await expect.poll(cur).toBe('3');
@@ -284,7 +284,7 @@ test('a CubePix update: its card in the CubePix world while it lasts — picture
   await expect(card).toBeVisible();
   await expect(card.locator('b')).toContainText(`CubePix ${e.ver}`);
   await expect(card.locator('b')).toContainText(JSON.parse(disk('src/cubepix.json')).S.uk.ev_update);   // the CubePix site's own title (its upd.title)
-  await expect(card.locator('img')).toHaveAttribute('src', '/assets/games/cubepix-update.webp');
+  await expect(card.locator('.od-up-fig img').first()).toHaveAttribute('src', '/assets/games/cubepix-update.webp');
   await expect(card.locator('a').first()).toHaveAttribute('href', `${CP}/?${MARK}&lang=uk#update`);
   await expect(card.locator(`a[href="https://www.youtube.com/watch?v=${e.youtube}"]`)).toHaveCount(1);
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
