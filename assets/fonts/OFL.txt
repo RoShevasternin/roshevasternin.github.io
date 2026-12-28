@@ -1,5 +1,7 @@
 Nunito — Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)
 Inter — Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
+Ysabeau — Copyright 2022 The Ysabeau Project Authors (https://github.com/CatharsisFonts/Ysabeau)
+Alegreya Sans — Copyright 2013 The Alegreya Sans Project Authors (https://github.com/huertatipografica/Alegreya-Sans)
 
 These Font Software are licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at: https://openfontlicense.org

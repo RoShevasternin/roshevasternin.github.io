@@ -254,9 +254,9 @@ const cpUpdate = (ev, e) => { const pic = `assets/games/cubepix-${ev}`, has = (f
     (has(pic + '.json') ? `<span class="od-up-lot" data-lottie="/${pic}.json" aria-hidden="true"></span>` : '') +
     `</figure><span class="od-ev-tx"><b><span lang="en">CubePix ${e.ver || ''}</span> · <span data-t="cp:ev_${ev}"></span></b><span data-t="cp:evText_${ev}"></span><span class="od-up-go">` +
     `<a href="${cpLink(G.cubepix.site)}#update" data-lang-link="cp"><span data-t="game.site"></span> →</a>` +
-    (e.youtube ? `<a href="https://www.youtube.com/watch?v=${e.youtube}" rel="noopener"><span aria-hidden="true">▶</span> <span data-t="od.yt"></span></a>` : '') +
+    (e.youtube ? `<a class="od-up-yt" href="https://www.youtube.com/watch?v=${e.youtube}" rel="noopener">` + (has('assets/games/cubepix-video.webp') ? `<span class="od-up-yt-pic" aria-hidden="true"><img src="/assets/games/cubepix-video.webp" alt="" width="640" height="360" loading="lazy" decoding="async"><i></i></span>` : `<span aria-hidden="true">▶</span> `) + `<span data-t="od.yt"></span></a>` : '') +
     `</span></span></div>`; };
-const cpEvents = Object.keys(CP.events || {}).map((ev) => { if (CP.events[ev].kind === 'update') return cpUpdate(ev, CP.events[ev]); const pic = `assets/games/cubepix-${ev}.webp`;
+const cpEvents = Object.keys(CP.events || {}).sort((a, b) => (CP.events[b].kind === 'update') - (CP.events[a].kind === 'update')).map((ev) => { if (CP.events[ev].kind === 'update') return cpUpdate(ev, CP.events[ev]); const pic = `assets/games/cubepix-${ev}.webp`;
   return `<a class="cp-ev" href="${cpLink(G.cubepix.site)}#event" data-lang-link="cp" data-ev="${ev}" hidden>` +
     (existsSync(new URL(pic, ROOT)) ? `<img src="/${pic}" alt="" width="480" height="270" loading="lazy" decoding="async">` : '') +
     `<span class="cp-ev-tx"><b data-t="cp:ev_${ev}"></b><span data-t="cp:evText_${ev}"></span>` +
@@ -322,7 +322,7 @@ out('index.html', fill(read('src/index.html').replace('{{langBoot}}', () => lang
   // [WINTER] the winter season on the main page (owner 13.12.2026): its window (src/games.json → winter, both days inclusive) for the <head>
   // switch, the look (src/winter.css) and the decor (src/winter.js). The /brand/ and /press/ pages are the standard — never dressed up
   .replace('{{winter.season}}', () => JSON.stringify(G.winter || null))
-  .replace('{{winterCss}}', () => read('src/winter.css')).replace('{{winterJs}}', () => read('src/winter.js'))));
+  .replace('{{winterCss}}', () => read('src/winter.css')).replace('{{cpLookCss}}', () => read('src/cubepix-look.css')).replace('{{winterJs}}', () => read('src/winter.js'))));
 // the privacy page (English, like the games' policies): what lewydo.com itself does — only the visit counter
 out('privacy.html', fill(read('src/privacy.html')));
 const NF = Object.fromEntries(IDS.map((L) => [L, Object.fromEntries(['nf.title', 'nf.text', 'nf.home', 'contact.mail'].map((k) => [k, S[L][k]]))]));

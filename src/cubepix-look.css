@@ -1,0 +1,63 @@
+/* CubePix in its new look (28.12.2026, owner: «повністю онови сайти гри під новий стиль … і потім на сайті студії»): the dark pixel world became a bright paper
+   room, as in the game 5.0 and on cubepix.lewydo.com — warm paper, porcelain cards, an oak frame, ink-blue words in Ysabeau and Alegreya Sans, sentence case.
+   This sheet comes last and repaints the .cp rules of index.html; the section itself stays a page of the studio's dark site — the paper is one big sheet on it.
+   The game's tokens: cubepix-prototype/docs/look-maisternia.md (day). */
+.w-cubepix{background:radial-gradient(60% 52% at 20% 10%,rgba(255,214,150,.2),transparent 72%),radial-gradient(52% 48% at 90% 88%,rgba(110,160,235,.18),transparent 72%),#131a26;}
+body[data-world="cubepix"]{--acc:#8fb4ff;}
+.cp{--ink:#1f3147;--ink2:#4d4a45;--ink3:#5b5751;--cp-blue:#2453b8;--cp-line:#e2dccf;--cp-surf:#fffefa;--cp-read:'Alegreya Sans',Nunito,system-ui,sans-serif;--cp-head:Ysabeau,'Alegreya Sans',Nunito,system-ui,sans-serif;
+  --cp-sh:0 1px 2px rgba(84,68,58,.12),0 6px 18px rgba(84,68,58,.12);}
+.cp .chap-in{position:relative;font-family:var(--cp-read);color:var(--ink);background:#fbf8f1 url(/assets/games/cubepix-paper.webp) 0 0/512px;border-radius:32px;padding:clamp(26px,4.4vw,60px) clamp(18px,4.2vw,58px);
+  width:min(1240px,calc(100% - 24px));max-width:none;box-shadow:0 30px 80px rgba(0,0,0,.45),inset 0 0 0 1px rgba(255,255,255,.7);}
+.cp .chap-in :is(button,a.btn){font-family:var(--cp-read);}
+.cp-tags{margin:0;}
+.cp .badge{background:#e3f2e9;color:#12623e;box-shadow:none;border-radius:99px;font:700 15px/1 var(--cp-read);letter-spacing:0;text-transform:none;padding:8px 13px;}
+.cp .badge::before{background:#1c8a5a;border-radius:50%;}
+.cp-ver{margin:0;padding:8px 13px;border-radius:99px;background:#f3eee3;color:#1f3147;box-shadow:none;font:700 15px/1 var(--cp-read);letter-spacing:0;}
+.cp-logo{width:min(430px,100%);height:auto;margin:24px 0 0;}
+.cp-tagline{font:750 clamp(24px,2.5vw,32px)/1.18 var(--cp-head);letter-spacing:0;text-transform:none;color:var(--ink);text-shadow:none;margin-top:16px;text-wrap:balance;}
+.cp .chap-lead{color:var(--ink2);font-size:19px;line-height:1.5;}
+.px-chips{gap:8px;}
+.px-chips li{margin:0;padding:8px 14px;border-radius:99px;background:var(--cp-surf);color:var(--ink);font:700 16px/1.2 var(--cp-read);letter-spacing:0;box-shadow:inset 0 0 0 1px var(--cp-line),0 1px 2px rgba(84,68,58,.08);}
+.px-btn{margin:0;min-height:54px;border-radius:14px;text-transform:none;letter-spacing:0;font-size:18px;font-weight:700;box-shadow:var(--cp-sh);}
+.px-btn.btn-sm{min-height:46px;font-size:16.5px;padding-inline:18px;}
+.px-pink,.px-yellow{background:var(--cp-blue);color:#fff;text-shadow:none;box-shadow:0 2px 0 #183b87,0 8px 20px rgba(36,83,184,.28);}
+.px-dark{background:var(--cp-surf);color:var(--ink);box-shadow:inset 0 0 0 1.5px #cfc6b4,0 2px 6px rgba(84,68,58,.1);}
+@media (hover:hover){.px-btn:hover{filter:none;transform:translateY(-2px);} .px-pink:hover,.px-yellow:hover{background:#1f4aa6;} .px-dark:hover{background:#fff;}}
+.cp :is(.btn,.pix-meet,.cp-ev,.pic-nav,.thumb):focus-visible{outline:3px solid var(--cp-blue);outline-offset:3px;}
+.cp .ctas{gap:12px;}
+.btn.store.cp-store{margin:0;border-radius:14px;background:#000;box-shadow:0 6px 16px rgba(31,49,71,.22);}
+@media (hover:hover){.btn.store.cp-store:hover{box-shadow:0 10px 22px rgba(31,49,71,.3);}}
+.cp .since{--sc:#2453b8;--sc2:rgba(36,83,184,.18);border-radius:16px;background:var(--cp-surf);color:var(--ink);box-shadow:inset 0 0 0 1px var(--cp-line),var(--cp-sh);}
+.cp .since :is(.since-h,.since-v,.since-c){color:var(--ink);font-family:var(--cp-read);text-shadow:none;} .cp .since .since-h{color:var(--ink3);text-transform:none;letter-spacing:0;font-size:16px;}
+.cp .since-c::before{box-shadow:none;}
+/* the cards: porcelain, the picture on top, sentence case */
+.cp :is(.cp-up,.cp-ev,.pix-meet){background:var(--cp-surf);border-radius:22px;box-shadow:inset 0 0 0 1px var(--cp-line),var(--cp-sh);color:var(--ink);}
+@media (hover:hover){.cp .cp-up:hover{box-shadow:inset 0 0 0 1px var(--cp-line),var(--cp-sh);} .cp :is(.cp-ev,.pix-meet):hover{transform:translateY(-2px);box-shadow:inset 0 0 0 1.5px #9db4e6,0 10px 26px rgba(84,68,58,.18);}}
+.cp .cp-up .od-up-fig{background:#f3eee3;border-radius:14px;}
+.cp :is(.od-ev-tx b,.cp-ev-tx b,.pix-tx b){font:750 22px/1.22 var(--cp-head);letter-spacing:0;text-transform:none;color:var(--ink);text-wrap:balance;}
+.cp :is(.od-ev-tx,.cp-ev-tx,.pix-tx) b span{font:inherit;color:inherit;}
+.cp :is(.od-ev-tx>span,.cp-ev-tx>span,.pix-tx>span){color:var(--ink2);font-size:17px;line-height:1.45;}
+.cp :is(.cp-ev-tx,.pix-tx) em{color:var(--cp-blue);font-weight:700;font-size:16.5px;} .cp .cp-ev-tx .cp-ev-dress{color:var(--ink3);font-size:16px;}
+.cp .cp-up .od-up-go{align-items:center;gap:12px 20px;margin-top:8px;} .cp .cp-up .od-up-go a{color:var(--cp-blue);font-weight:700;font-size:17px;}
+.cp .cp-up .od-up-go a:focus-visible{outline-color:var(--cp-blue);}
+.cp .od-up-yt-pic{width:128px;border-radius:10px;box-shadow:0 0 0 1px rgba(84,68,58,.2),0 3px 8px rgba(84,68,58,.18);}
+.cp .cp-ev{margin-top:14px;} .cp .cp-ev img{width:172px;border-radius:14px;box-shadow:none;}
+@media (max-width:520px){.cp .cp-ev img{width:100%;}}
+.cp .pix-meet{padding:16px 18px 16px 14px;margin-top:14px;}
+.pix-hi{border-radius:12px;background:#fdeed2;color:#4d3408;font:700 14.5px/1.2 var(--cp-read);padding:6px 10px;box-shadow:none;} .pix-hi::after{border-top-color:#fdeed2;}
+.pix-pic img{width:92px;height:92px;}
+/* the painting: an oak frame on the paper wall, light empty cells (src/index.html → Board), a brass plate */
+.spot{background:radial-gradient(ellipse at 50% 0,rgba(255,222,150,.5),transparent 70%);}
+.gframe{padding:16px;border-radius:6px;background:#c08a50 url(/assets/games/cubepix-oak.webp) 50% 50%/cover;box-shadow:0 18px 34px rgba(84,68,58,.34),0 3px 6px rgba(84,68,58,.25),inset 0 1px 0 rgba(255,255,255,.45),inset 0 -2px 4px rgba(70,40,14,.35);}
+.gframe::before{inset:13px;border-radius:2px;box-shadow:0 0 0 1px rgba(84,50,20,.55),inset 0 0 0 2px rgba(60,34,12,.28);}
+.mat{background:#fffefa;box-shadow:inset 0 2px 9px rgba(84,68,58,.26);}
+.layer-t{color:var(--ink);font:700 18px/1.25 var(--cp-read);letter-spacing:0;text-transform:none;}
+.plq{border-radius:6px;background:linear-gradient(180deg,#f3e2b0,#dcbb6c);color:#3c2a08;font:700 17px/1.25 var(--cp-read);padding:7px 13px;box-shadow:0 1px 3px rgba(84,60,20,.35),inset 0 1px 0 rgba(255,255,255,.7);} .plq span{font-weight:500;font-size:15px;opacity:1;}
+.pic-nav{color:var(--ink);background:var(--cp-surf);box-shadow:inset 0 0 0 1px var(--cp-line),0 4px 14px rgba(84,68,58,.3);}
+.thumb{border-radius:10px;background:var(--cp-surf);box-shadow:inset 0 0 0 1px #d8cfbd;} .thumb canvas{opacity:.85;}
+.thumb[aria-current="true"]{box-shadow:inset 0 0 0 2.5px var(--cp-blue);}
+.cp .pz-hint{color:var(--ink2);font-size:17px;}
+.cp .pz-done{border-radius:18px;background:var(--cp-surf);color:var(--ink);box-shadow:inset 0 0 0 1px var(--cp-line),var(--cp-sh);} .cp .pz-done .tag{color:#7a5410;font:700 15px/1.2 var(--cp-read);letter-spacing:0;text-transform:none;} .cp .pz-done p{font-size:17px;}
+.cp .since-v b,.cp .since-c span,.cp .since-c b{color:var(--ink);text-shadow:none;background:none;-webkit-text-fill-color:currentColor;}
+.cp .chap-in{font-variant-numeric:lining-nums;}
+@media (min-width:960px){.cp .stage{align-self:start;position:sticky;top:104px;margin-top:26px;}}   /* the painting keeps the reader company down the long column */

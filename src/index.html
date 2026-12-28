@@ -965,6 +965,7 @@ html.kit #kit{display:flex;flex-wrap:wrap;align-items:flex-start;gap:20px;}
 }
 /* [WINTER] the season's look — src/winter.css (the build puts it here) */
 {{winterCss}}
+{{cpLookCss}}
 </style>
 </head>
 <body data-world="lewydo">
@@ -1494,17 +1495,17 @@ const gridOf = (k) => grids[k] ??= D.cp.art[k].rows.split('/').map((r) => Array.
 const shade = (hx, t) => { const n = parseInt(hx.slice(1), 16), r = n >> 16, g = (n >> 8) & 255, b = n & 255, f = t < 0 ? 0 : 255, a = Math.abs(t);
   return `rgb(${Math.round(r + (f - r) * a)},${Math.round(g + (f - g) * a)},${Math.round(b + (f - b) * a)})`; };
 function cubeSvg(el, color, n) {                          // the player's cube, with the layer's number on its face (the game's IsoCube)
-  const top = shade(color, .38), right = shade(color, -.4), edge = shade(color, .75), ink = shade(color, -.66);
+  const top = shade(color, .38), right = shade(color, -.4), edge = shade(color, .75), ink = parseInt(color.slice(1, 3), 16) * .3 + parseInt(color.slice(3, 5), 16) * .59 + parseInt(color.slice(5, 7), 16) * .11 < 110 ? '#fff' : shade(color, -.66);
   el.innerHTML = `<polygon points="50,6 92,28 50,50 8,28" fill="${top}"/><polygon points="8,28 50,50 50,96 8,74" fill="${color}"/><polygon points="92,28 50,50 50,96 92,74" fill="${right}"/>` +
     `<polygon points="40,17 52,11 62,16 50,22" fill="rgba(255,255,255,.55)"/><polyline points="8,28 50,6 92,28" fill="none" stroke="${edge}" stroke-width="3"/>` +
     `<polyline points="8,28 50,50 92,28" fill="none" stroke="rgba(255,255,255,.4)" stroke-width="2"/>` +
     (n != null ? `<text x="0" y="0" transform="translate(29 63) skewY(27.6)" text-anchor="middle" dominant-baseline="central" font-size="${n > 9 ? 34 : 44}" font-weight="900" font-family="Nunito,sans-serif" fill="${ink}">${n}</text>` : '');
 }
-class Board {                                              // the same board as the CubePix site: dark numbered cells, cubes popping in, layers merging
+class Board {                                              // the same board as the CubePix site: light numbered cells (the new look, 28.12.2026), cubes popping in, layers merging
   constructor(cv, key, w, h) { this.cv = cv; this.key = key; this.A = D.cp.art[key]; this.g = gridOf(key); this.fit(w, h); }
   fit(w, h) { const A = this.A, cell = Math.max(2, Math.floor(Math.min(w / A.w, (h || w) / A.h) * DPR));
     this.cell = cell; this.cv.width = A.w * cell; this.cv.height = A.h * cell; this.cv.style.width = (A.w * cell / DPR) + 'px'; this.cv.style.height = (A.h * cell / DPR) + 'px';
-    this.x = this.cv.getContext('2d'); this.x.textAlign = 'center'; this.x.textBaseline = 'middle'; this.x.font = `900 ${Math.round(cell * .5)}px Nunito, sans-serif`; }
+    this.x = this.cv.getContext('2d'); this.x.textAlign = 'center'; this.x.textBaseline = 'middle'; this.x.font = `700 ${Math.round(cell * .56)}px 'Alegreya Sans', Nunito, sans-serif`; }
   cellsOf(v) { const out = [], A = this.A; for (let r = 0; r < A.h; r++) { const row = []; for (let c = 0; c < A.w; c++) if (this.g[r][c] === v) row.push([r, c]); if (r % 2) row.reverse(); out.push(...row); } return out; }
   cube(X, Y, cell, col, k) { const x = this.x, f = k < .6 ? .5 + k / .6 * .72 : 1.22 - (k - .6) / .4 * .22, s = cell * Math.min(1.22, f), o = (cell - s) / 2;
     x.fillStyle = col; x.fillRect(X + o, Y + o, s, s);
@@ -1516,17 +1517,17 @@ class Board {                                              // the same board as 
     for (let r = 0; r < A.h; r++) for (let c = 0; c < A.w; c++) {
       const v = g[r][c]; if (!v) continue; const X = c * cell, Y = r * cell, col = A.pal[v - 1];
       const k = v < L ? 1 : v === L && p.filled && p.filled.has(r * 999 + c) ? (RM ? 1 : clamp((now - p.filled.get(r * 999 + c)) / 230)) : 0;
-      if (!k) { x.fillStyle = v === L ? '#221d52' : '#141132'; x.fillRect(X + .5, Y + .5, cell - 1, cell - 1);
-        if (v === L) { if (big) { x.fillStyle = shade(col, .35); x.fillText(String(v), X + cell / 2, Y + cell / 2 + 1); }
+      if (!k) { x.fillStyle = v === L ? shade(col, .8) : '#ece5d6'; x.fillRect(X + .5, Y + .5, cell - 1, cell - 1);
+        if (v === L) { if (big) { x.fillStyle = shade(col, -.62); x.fillText(String(v), X + cell / 2, Y + cell / 2 + 1); }
           else { const d = Math.max(1, Math.round(cell * .34)); x.globalAlpha = .6; x.fillStyle = col; x.fillRect(X + (cell - d) / 2, Y + (cell - d) / 2, d, d); x.globalAlpha = 1; } }
         continue; }
       this.cube(X, Y, cell, col, k);
       if (p.flash && v === L - 1) { x.fillStyle = `rgba(255,255,255,${p.flash})`; x.fillRect(X, Y, cell, cell); } }
-    if (p.dim) { x.fillStyle = `rgba(11,10,24,${p.dim})`; x.fillRect(0, 0, this.cv.width, this.cv.height); } }
+    if (p.dim) { x.fillStyle = `rgba(255,254,250,${p.dim})`; x.fillRect(0, 0, this.cv.width, this.cv.height); } }
   wave(t) { const { x, cell, A, g } = this, cy = (A.h - 1) / 2, cx = (A.w - 1) / 2, far = Math.hypot(cx, cy) || 1; x.clearRect(0, 0, this.cv.width, this.cv.height);
     for (let r = 0; r < A.h; r++) for (let c = 0; c < A.w; c++) { const v = g[r][c]; if (!v) continue;
       const k = clamp((t - Math.hypot(c - cx, r - cy) / far * 900 - ((r * 7 + c * 13) % 5) * 18) / 300);
-      if (!k) { x.fillStyle = '#141132'; x.fillRect(c * cell + .5, r * cell + .5, cell - 1, cell - 1); } else this.cube(c * cell, r * cell, cell, A.pal[v - 1], k); } }
+      if (!k) { x.fillStyle = '#ece5d6'; x.fillRect(c * cell + .5, r * cell + .5, cell - 1, cell - 1); } else this.cube(c * cell, r * cell, cell, A.pal[v - 1], k); } }
 }
 function play(board, o) {                                  // a board through its layers: the chain fills, the layer merges, the next number; hold, fade, next
   const Lmax = board.A.pal.length, vis = o.vis || (() => true);
@@ -1561,7 +1562,7 @@ const cubepix = (() => {
     $('#cpLayer').textContent = done ? T('cp:revealed') : T('cp:layer').replace('{a}', curL).replace('{b}', Lm);
     $('#cpPlq').hidden = !done; $('#cpName').textContent = pic(key, 'n'); $('#cpBy').textContent = [pic(key, 'a'), pic(key, 'y')].filter(Boolean).join(', ');
     $('#cpBy').hidden = !$('#cpBy').textContent;
-    cubeSvg($('#cpCube'), done ? '#FFD60A' : A.pal[curL - 1], done ? null : curL);
+    cubeSvg($('#cpCube'), done ? '#E3A72F' : A.pal[curL - 1], done ? null : curL);
     $$('button', dots).forEach((b, i) => { b.setAttribute('aria-current', String(i === idx)); b.setAttribute('aria-label', pic(C.hero[i], 'n')); b.title = pic(C.hero[i], 'n'); });
     $('#pzFact').textContent = pic(C.puzzle, 'f'); }
   function stop() { ctl && ctl.stop(); ctl = null; if (pz) cancelAnimationFrame(pz.raf); }
