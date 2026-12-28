@@ -1221,7 +1221,7 @@ test('Space Ball: the story entry (20.12.2026) and the wide card — both stores
 });
 
 // CubePix in its new look (owner 27.12.2026: «ми повністю змінили візуальний стиль… пункт історії не кружок зелений, а новий піксик»): the newest
-// entry; the new Pix is the dot (48 px, centred on the line) and the thumbnail; the photo «then and now» — ours, 4:3; the video comes later
+// entry; the new Pix is the dot (48 px, centred on the line) and the thumbnail; the owner's video «then and now» (YouTube's player only on a tap, 28.12) and the photo — ours, 4:3
 test('the story: CubePix gets a whole new look (27.12.2026) — the new Pix on the line, the photo of both looks; RTL; 320 px', async ({ browser }) => {
   for (const [w, L] of [[1440, 'uk'], [768, 'de'], [390, 'ar'], [320, 'ta'], [320, 'en']]) {
     const page = await browser.newPage({ viewport: { width: w, height: 900 } }), tag = `${w} ${L}`; await page.goto(`./?lang=${L}#new-look`);
@@ -1232,8 +1232,14 @@ test('the story: CubePix gets a whole new look (27.12.2026) — the new Pix on t
     await expect(li, tag).toContainText(T['story.look.d'].slice(-30)); await expect(li, tag).toContainText(T['story.look.d2'].slice(-25));
     await img.scrollIntoViewIfNeeded(); await expect.poll(() => img.evaluate((e) => e.complete && e.naturalWidth), tag).toBe(1200);
     await expect(li.locator('figcaption'), tag).toContainText(T['story.look.photo'].slice(-15));
+    const yt = li.locator('.tl-yt'), play = yt.locator('button'), vb = await yt.boundingBox(); await expect(play, tag).toHaveAttribute('aria-label', T['story.look.photo']);
+    expect(vb.width / vb.height, tag).toBeCloseTo(16 / 9, 1); expect(Math.abs(vb.width - (await li.locator('.tl-reel').boundingBox()).width), tag).toBeLessThan(1);
+    await yt.scrollIntoViewIfNeeded(); await expect.poll(() => yt.locator('> img').evaluate((e) => e.complete && e.naturalWidth), tag).toBe(960);
+    if (process.env.PNG) await li.screenshot({ path: `${process.env.PNG}/look-${w}-${L}.png` });
     expect(await li.evaluate((e) => getComputedStyle(e, '::before').backgroundImage), tag).toContain('/assets/story/pix-new.webp');
     await expect(li.locator('.tl-thumb'), tag).toHaveAttribute('src', '/assets/story/pix-new.webp');
+    await page.route('https://www.youtube-nocookie.com/**', (r) => r.fulfill({ contentType: 'text/html', body: '' }));
+    await play.click(); await expect(yt.locator('iframe'), tag).toHaveAttribute('src', /youtube-nocookie\.com\/embed\/2zwjL1G_En0\?/);
     const dot = await li.evaluate((e) => { const c = getComputedStyle(e, '::before'); return [parseFloat(c.width), parseFloat(c.top) + parseFloat(c.height) / 2]; });
     expect(dot, tag).toEqual([48, 37.5]);
     const off = await li.evaluate((e) => { const c = getComputedStyle(e, '::before'), tl = e.closest('.tl'), l = getComputedStyle(tl, '::before'), r = e.getBoundingClientRect(), lr = tl.getBoundingClientRect();
