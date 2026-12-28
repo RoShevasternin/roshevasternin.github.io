@@ -613,7 +613,7 @@ html:not(.js) .since{display:none;}
 .tl-reel{display:flex;gap:12px;margin:14px 0 0;max-width:640px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;border-radius:18px;}
 .tl-reel::-webkit-scrollbar{display:none;}
 .tl-yt{position:relative;flex:0 0 calc(100% - 48px);margin:0;scroll-snap-align:start;border-radius:18px;overflow:hidden;background:#05060f;aspect-ratio:16/9;box-shadow:inset 0 0 0 1px rgba(0,229,255,.38),0 14px 40px rgba(0,0,0,.4);}
-.tl-yt:last-child{scroll-snap-align:end;}
+.tl-yt:last-child{scroll-snap-align:end;} .tl-yt:only-child{flex-basis:100%;}
 .tl-yt.cp{box-shadow:inset 0 0 0 1px rgba(255,79,216,.4),0 14px 40px rgba(0,0,0,.4);}
 .tl-yt > img,.tl-yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover;}
 .tl-yt button{position:absolute;inset:0;width:100%;border:0;padding:0;background:linear-gradient(180deg,transparent 45%,rgba(5,6,15,.78));cursor:pointer;color:#fff;font:inherit;}
@@ -1244,8 +1244,9 @@ html.kit #kit{display:flex;flex-wrap:wrap;align-items:flex-start;gap:20px;}
           <div class="tl-links" data-plane-avoid><a href="https://www.tiktok.com/@lewydo_game/video/7706895199229758740" rel="noopener">{{ico:tiktok}}<span data-t="story.million.watch"></span></a><a href="https://youtube.com/shorts/byGRUYK0C-g" rel="noopener">{{ico:youtube}}<span dir="ltr">YouTube Shorts</span></a></div></li>
         <li class="tl-i sball rv" id="space-ball" data-thumb="/assets/games/spaceball-icon.webp"><p class="tl-when" data-t="story.sb.when"></p><h3 data-t="story.sb.t"></h3><p data-t="story.sb.d"></p>
           <div class="tl-links" data-plane-avoid><a class="tl-store" href="{{sb.play}}" rel="noopener">{{gpIn}}</a><a class="tl-store" href="{{sb.appstore}}" rel="noopener">{{asIn}}</a></div></li>
-        <!-- 27.12.2026: the owner's «then and now» video goes here once it is on YouTube — a .tl-reel with one .tl-yt, like #first-video -->
         <li class="tl-i fresh rv" id="new-look" data-thumb="/assets/story/pix-new.webp" data-fit="contain"><p class="tl-when" data-t="story.look.when"></p><h3 data-t="story.look.t"></h3><p data-t="story.look.d"></p><p data-t="story.look.d2"></p>
+          <!-- 28.12.2026: the owner's «then and now» video -->
+          <div class="tl-reel" data-plane-avoid><figure class="tl-yt cp" data-yt="2zwjL1G_En0"><img src="/assets/story/new-look-video.webp" width="960" height="540" loading="lazy" decoding="async" alt=""><button type="button" data-ta="aria-label:story.look.photo"><b><img src="{{cp.icon}}" alt="" width="22" height="22">CubePix</b><small>YouTube</small></button></figure></div>
           <figure class="tl-photo"><img src="/assets/story/new-look.webp" width="1200" height="900" loading="lazy" decoding="async" data-ta="alt:story.look.photo"><figcaption data-t="story.look.photo"></figcaption></figure></li>
       </ol>
       <!-- the fold (31.10.2026): only with JS (the script shows it when there are more than 4 entries); without it every entry simply shows -->
