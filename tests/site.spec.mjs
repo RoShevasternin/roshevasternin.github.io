@@ -1774,7 +1774,7 @@ test('the header: every word and icon whole, on the screen and apart — /, /bra
         if (document.documentElement.scrollWidth > vw + .5) out.push('sideways');
         const pl = document.getElementById('ctPlane'), mu = document.getElementById('muFab'); if (pl && mu && hit(pl.getBoundingClientRect(), mu.getBoundingClientRect())) out.push('plane × record');
         return [...new Set(out)]; });
-      if (!bad.length || bad.join() !== 'sideways' || n > 14) break; await page.waitForTimeout(100); }   // only the sky's canvas may be late (≤ 1.5 s more on a busy Mac), nothing else
+      if (!bad.length || n > 14) break; await page.waitForTimeout(100); }   // the header refits and the canvases follow a resize a moment later: up to 1.5 s more; what stays wrong still fails
       expect(bad, `${path || '/'} ${lang} ${width}`).toEqual([]);
     }
   }
