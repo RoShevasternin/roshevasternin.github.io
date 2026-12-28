@@ -1760,7 +1760,7 @@ test('the header: every word and icon whole, on the screen and apart — /, /bra
     await page.evaluate(() => document.fonts.ready); await page.evaluate(() => window.scrollTo(0, 1600));
     for (const width of [320, 360, 390, 430, 600, 768, 1000, 1100]) {
       await page.setViewportSize({ width, height: 800 }); await page.waitForTimeout(400);   // the sky's canvas follows a resize a moment later
-      const bad = await page.evaluate(() => { const vw = innerWidth, out = [];
+      let bad; for (let n = 0; ; n++) { bad = await page.evaluate(() => { const vw = innerWidth, out = [];
         const vis = (e) => getComputedStyle(e).display !== 'none' && getComputedStyle(e).visibility !== 'hidden' && e.getClientRects().length > 0;
         const items = [...document.querySelectorAll('.top-in > a, .top-in > nav > a, .top-in .more-btn, .top-in .lang-btn')].filter(vis);
         const parts = (el) => { const rs = [], tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
@@ -1774,6 +1774,7 @@ test('the header: every word and icon whole, on the screen and apart — /, /bra
         if (document.documentElement.scrollWidth > vw + .5) out.push('sideways');
         const pl = document.getElementById('ctPlane'), mu = document.getElementById('muFab'); if (pl && mu && hit(pl.getBoundingClientRect(), mu.getBoundingClientRect())) out.push('plane × record');
         return [...new Set(out)]; });
+      if (!bad.length || n > 14) break; await page.waitForTimeout(100); }   // the header refits and the canvases follow a resize a moment later: up to 1.5 s more; what stays wrong still fails
       expect(bad, `${path || '/'} ${lang} ${width}`).toEqual([]);
     }
   }
