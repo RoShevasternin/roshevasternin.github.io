@@ -470,7 +470,7 @@ test('Orbit Dash 6.0: ORBS, DAILY, records, the gift, the Christmas icon and Bli
   await expect(od.locator('.od-trails li').last()).toHaveText('GARLAND');
   await expect(od.locator('.od-trails li[lang="uk"]')).toHaveText('ЛАСТІВКА');
   await expect(od.locator('.od-gift')).toContainText('NOEL + GARLAND + MERRY');
-  await expect(page.locator('.jump img').nth(1)).toHaveAttribute('src', '/assets/games/orbitdash-icon-christmas.webp');
+  await expect(page.locator('.jump a[href="#orbitdash"] img')).toHaveAttribute('src', '/assets/games/orbitdash-icon-christmas.webp');
   const blip = od.locator('#blipBtn'), say = od.locator('#blipSay');
   await expect(blip).toHaveAttribute('aria-label', 'Торкнись Бліпа');
   await expect(od.locator('.blip-tx b')).toHaveText('ЗНАЙОМСЯ: БЛІП, ТВІЙ ГІД');
