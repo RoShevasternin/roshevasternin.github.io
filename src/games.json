@@ -5,12 +5,14 @@
   "_about": "The live «time since» timers (src/index.html, «since»): each counts calendar years · months · days (+ a ticking hh:mm:ss) from its start day, 00:00 UTC, to the visitor's clock now. The one place for these dates — change a date only here. Format yyyy-mm-dd.",
   "studio": "Lewydo — the studio's own history on this site: «2025 · Lewydo is born» (story.brand.when; the press page's «Founded» says the same); the exact day — 19.09.2025, from the owner (18.11.2026).",
   "orbitdash": "Orbit Dash — the first release on Google Play, 30.08.2026 (Play «Released on»; Game-Orbit-Dash-PRIVATE market/claude/tools/gd-fans-kit/texts/igdb.md, «Статус»; the history here: story.od.when «30 · 08 · 2026»).",
-  "cubepix": "CubePix — the first release on Google Play (production), 30.10.2026 (the history here: story.next.when «30 · 10 · 2026»; Game-CubePix-PRIVATE docs/claude/memory/store-listing.md, «30.10.2026 — CubePix у продакшні Google Play»; its commit 23f930e3 «Site: CubePix is released»)."
+  "cubepix": "CubePix — the first release on Google Play (production), 30.10.2026 (the history here: story.next.when «30 · 10 · 2026»; Game-CubePix-PRIVATE docs/claude/memory/store-listing.md, «30.10.2026 — CubePix у продакшні Google Play»; its commit 23f930e3 «Site: CubePix is released»).",
+  "cubepix3d": "CubePix 3D — the day its life began for the players, 29.12.2026 (owner 29.12.2026: «почни таймер життя гри з сьогоднішнього дня»); the same day counts on cubepix3d.lewydo.com."
  },
  "since": {
   "studio": "2025-09-19",
   "orbitdash": "2026-08-30",
-  "cubepix": "2026-10-30"
+  "cubepix": "2026-10-30",
+  "cubepix3d": "2026-12-29"
  },
  "cubepix": {
   "site": "https://cubepix.lewydo.com/",
@@ -185,6 +187,15 @@
   "appStore": "https://apps.apple.com/app/apple-store/id6824944395?pt=129589688&ct=studio_site&mt=8",
   "_icon": "The Christmas icon 2.1 with the Lewydo corner (the store icon of 6.0.0, market/claude/need/icon-lewydo-corner/out/christmas/store/play-icon-512.png of Game-Orbit-Dash-PRIVATE); the everyday one — orbitdash-icon.webp — comes back with the first update after the holiday (docs/ux/holiday-icon.md).",
   "icon": "/assets/games/orbitdash-icon-christmas.webp"
+ },
+ "cubepix3d": {
+  "_about": "Our third world (owner 29.12.2026: «на сайт студії теж додай нашу нову гру»). Not in the stores yet: no store buttons and no «soon» — its site and its film. Released → play + appStore here, the two store badges in its world (src/index.html, #cubepix3d; docs/ux/store-badges.md), the badge → badge.live, a card on /press/ (tools/build.mjs, PGAMES). Its words c3.* are the game site's own (Game-CubePix-3D-PRIVATE, market/claude/tools/site).",
+  "site": "https://cubepix3d.lewydo.com/",
+  "mark": "utm_source=lewydo&utm_medium=studio_site",
+  "privacy": "https://cubepix3d.lewydo.com/privacy.html",
+  "released": false,
+  "youtube": "7XAJphcaXdc",
+  "icon": "/assets/games/cubepix3d-icon.webp"
  },
  "more": [
   {

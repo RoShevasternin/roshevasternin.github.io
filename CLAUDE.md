@@ -6,6 +6,7 @@
 окремі репозиторії, **кожен на своєму піддомені** (інше походження, ніж ця сторінка — див. Orbit Dash у «Що на сторінці» і «Мова» нижче):
 - https://cubepix.lewydo.com/ — RoShevasternin/Game-CubePix (збирається з приватного Game-CubePix-PRIVATE; колись `/Game-CubePix/`);
 - https://orbitdash.lewydo.com/ — RoShevasternin/Game-Orbit-Dash (збирається з `site/` приватного Game-Orbit-Dash-PRIVATE; колись `/Game-Orbit-Dash/`).
+- https://cubepix3d.lewydo.com/ — RoShevasternin/Game-CubePix-3D (збирається з `market/claude/tools/site/` приватного Game-CubePix-3D-PRIVATE).
 
 **Переїзд на домен — спершу сайт Orbit Dash, потім ця сторінка, і перевірка HTTPS після.** Порядок і перевірки — «Git і публікація» →
 «Переїзд на lewydo.com».
@@ -297,6 +298,12 @@ lewydo, slogan, brand_line, Lewydo/Lockup → lockup.png, Lewydo/Signature → p
      кореня на `localhost:N+1` (`OD_PORT`), і в сторінках, які віддає, міняє https://orbitdash.lewydo.com на цю адресу (файли на диску —
      з бойовими адресами, їх перевіряє тест «the built pages name the games by their own addresses»). Тож рукостискання — справжнє, між
      різними походженнями.
+   - **CubePix 3D** (власник 29.12.2026: «на сайт студії теж додай нашу нову гру»; між Orbit Dash і «ще»): світ `cubes` — небо й хмарки з гри,
+     кошеня з кубиків спить; воно фарбується шар за шаром і прокидається, коли доходить до екрана (тап — ще раз; «менше руху» — одразу розбуджене).
+     Три картинки одного кадру — `assets/games/cubepix3d-{sleep,painted,awake}.webp` (рушій прототипу гри), логотип, іконка, обкладинка ролика YouTube.
+     Місце під кошеня тримає `aspect-ratio` і `width:100%`: без них ледачі картинки росли під час прокрутки, і «Контакти» зупинялись не там.
+     Слова — `c3.*` (82 мови); дата таймера — `src/games.json` → `since.cubepix3d` (29.12.2026, слово власника). `released: false`, доки гри немає в Google Play:
+     вийде — поставити `true` і посилання магазину; картка на `/press/` — теж тоді. Назва гри не перекладається.
 3. **Більше від Lewydo:** картки інших ігор, що нахиляються за курсором.
    **20.12.2026 — першою широка картка Space Ball** (власник: «на сайті студії додай картку Space Ball»): `src/games.json` → `more[0]`, `wide: true` (з 680 px — на весь ряд, банер поруч зі словами;
    на телефоні — звичайна картка), `appStore` — друга кнопка. Слова — `game.spaceball.genre/.d`, 82 мови; у `more.lead` першим стоїть «космічний платформер».

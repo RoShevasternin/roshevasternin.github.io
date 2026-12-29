@@ -188,10 +188,10 @@ const card = (g) => `<article class="gcard${g.wide ? ' wide' : ''} rv" id="game-
   `<img class="ico" src="${g.icon}" alt="" width="64" height="64" loading="lazy" decoding="async">` +
   `<div class="body"><span class="genre" data-t="game.${g.id}.genre"></span><h3>${esc(g.name)}</h3><p data-t="game.${g.id}.d"></p>` +
   `<div class="gb"><a class="btn btn-sm" href="${g.play}" rel="noopener">${gpIcon}<span>Google Play</span></a>${g.appStore ? `<a class="btn btn-sm" href="${g.appStore}" rel="noopener">${asIcon}<span>App Store</span></a>` : ''}</div></div><i class="shine"></i></article>`;
-const ogGames = [G.cubepix.icon, G.orbitdash.icon, ...G.more.map((g) => g.icon)].map((s) => `<img src="${s}" alt="" width="74" height="74">`).join('');
+const ogGames = [G.cubepix.icon, G.orbitdash.icon, G.cubepix3d.icon, ...G.more.map((g) => g.icon)].map((s) => `<img src="${s}" alt="" width="74" height="74">`).join('');
 
 const SB = G.more.find((g) => g.id === 'spaceball');   // Space Ball's store links — its card and its entry in the story
-const counts = { people: 2, games: 2 + G.more.length, langs: IDS.length, pics: CP.counts.pics, floors: CP.counts.floors, cpLangs: CP.counts.langs };
+const counts = { people: 2, games: 3 + G.more.length, langs: IDS.length, pics: CP.counts.pics, floors: CP.counts.floors, cpLangs: CP.counts.langs };
 const SMAIN = Object.fromEntries(IDS.map((L) => [L, Object.fromEntries(Object.entries(S[L]).filter(([k]) => !k.startsWith('b.') && !k.startsWith('press.')))]));   // the brand and press pages' words stay on their pages
 const enPics = Object.fromEntries(Object.keys(CP.pics).map((p) => [p, CP.pics[p].en]));
 // Orbit Dash's cards (src/orbitdash.json → events) that can show at all: a window switched off (on: false) builds nothing
@@ -200,7 +200,7 @@ const DATA = { langs: LANGS, base: '/lang/', S: { en: SMAIN.en }, stop: STOP, cp
   cp: { hero: CP.hero, puzzle: CP.puzzle, art: CP.art, pics: enPics, events: CP.events || {} }, od: ODLV, odEvents: ODEV, since: G.since };
 // the live «time since» timers (src/index.html, «since»): the studio, Orbit Dash, CubePix — their start days live in src/games.json → since
 // (where each one comes from — _since); a real calendar day each, and every page element [data-since] names one of them
-for (const id of ['studio', 'orbitdash', 'cubepix']) { const v = (G.since || {})[id], m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v || ''), d = m && new Date(Date.UTC(+m[1], m[2] - 1, +m[3]));
+for (const id of ['studio', 'orbitdash', 'cubepix', 'cubepix3d']) { const v = (G.since || {})[id], m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v || ''), d = m && new Date(Date.UTC(+m[1], m[2] - 1, +m[3]));
   if (!d || d.getUTCDate() !== +m[3] || d.getUTCMonth() !== m[2] - 1) { console.error(`✗ src/games.json → since.${id}: «${v}» is not a yyyy-mm-dd day`); process.exit(1); } }
 for (const id of read('src/index.html').match(/data-since="\w+"/g) || []) if (!(id.slice(12, -1) in G.since)) { console.error(`✗ src/index.html: ${id} — no such date in src/games.json → since`); process.exit(1); }
 // a CubePix holiday (its site's own dates and words, src/cubepix.json → events): a card in the CubePix world, shown by the page only
@@ -226,7 +226,7 @@ if (G.winter) { const ok = (v) => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v
 // Written here as English (the page before its script runs); src/lang.js sets the visitor's language on every [data-lang-link="od|cp"].
 // Only hrefs: `site` also builds picture addresses. The privacy pages: the language, no mark
 const gameLink = (path, mark) => path + '?' + [mark, 'lang=en'].filter(Boolean).join('&').replace(/&/g, '&amp;');
-const odLink = (path) => gameLink(path, G.orbitdash.mark), cpLink = (path) => gameLink(path, G.cubepix.mark);
+const odLink = (path) => gameLink(path, G.orbitdash.mark), cpLink = (path) => gameLink(path, G.cubepix.mark), c3Link = (path) => gameLink(path, G.cubepix3d.mark);
 const odUpdate = (ev, e) => { const pic = `assets/games/orbitdash-${ev}`, has = (f) => existsSync(new URL(f, ROOT));
   return `<div class="od-ev od-up" data-ev="${ev}" hidden><figure class="od-up-fig">` +
     (has(pic + '.webp') ? `<img src="/${pic}.webp"${has(pic + '-1280.webp') ? ` srcset="/${pic}.webp 480w, /${pic}-1280.webp 1280w" sizes="(max-width:600px) 100vw, 560px"` : ''} alt="" width="480" height="270" loading="lazy" decoding="async">` : '') +
@@ -299,9 +299,10 @@ const fill = (html) => {
     .replace('{{od.calendar}}', () => '<span class="od-cal">' + Array.from({ length: 31 }, (_, i) => { const d = i + 1;
       const c = d === 31 ? 'd' : d % 7 === 0 ? 'g' : d % 7 === 3 ? 's' : d < 13 ? 'y' : ''; return `<i${c || d === 13 ? ` class="${[c, d === 13 ? 't' : ''].filter(Boolean).join(' ')}"` : ''}></i>`; }).join('') + '</span>')
     .replace('{{od.trailsAria}}', () => esc(G.orbitdash.trails.map(([n]) => n).join(', ')))
-    .replace(/\{\{(url|sb\.play|sb\.appstore|host|mail|year|devPage|cp\.site|cp\.demo|cp\.privacy|cp\.icon|cp\.play|cp\.appstore|cp\.version|od\.site|od\.web|od\.embed|od\.poster|od\.play|od\.appstore|od\.privacy|od\.icon|od\.version)\}\}/g, (m, k) => ({
+    .replace(/\{\{(url|sb\.play|sb\.appstore|host|mail|year|devPage|cp\.site|cp\.demo|cp\.privacy|cp\.icon|cp\.play|cp\.appstore|cp\.version|od\.site|od\.web|od\.embed|od\.poster|od\.play|od\.appstore|od\.privacy|od\.icon|od\.version|c3\.site|c3\.privacy|c3\.icon|c3\.youtube)\}\}/g, (m, k) => ({
       url: SITE, host: HOST, mail: MAIL, year: YEAR, devPage: G.devPage, 'cp.site': cpLink(G.cubepix.site), 'cp.demo': cpLink(G.cubepix.demo), 'cp.privacy': gameLink(G.cubepix.privacy), 'cp.icon': G.cubepix.icon, 'cp.play': G.cubepix.play, 'cp.appstore': G.cubepix.appStore || '', 'cp.version': G.cubepix.version,
       'od.site': odLink(G.orbitdash.site), 'od.web': odLink(G.orbitdash.demo), 'od.embed': G.orbitdash.embed, 'od.poster': G.orbitdash.poster,
+      'c3.site': c3Link(G.cubepix3d.site), 'c3.privacy': G.cubepix3d.privacy, 'c3.icon': G.cubepix3d.icon, 'c3.youtube': G.cubepix3d.youtube,
       'sb.play': SB.play, 'sb.appstore': SB.appStore, 'od.play': G.orbitdash.play, 'od.appstore': G.orbitdash.appStore, 'od.privacy': gameLink(G.orbitdash.privacy), 'od.icon': G.orbitdash.icon, 'od.version': G.orbitdash.version }[k]))
     .replace(/\{\{langCss\}\}/g, () => langCss).replace('{{langFonts}}', () => langFonts).replace('{{langJs}}', () => langJs)
     .replace('{{hreflang}}', () => [...IDS.map((L) => `<link rel="alternate" hreflang="${L}" href="${SITE}?lang=${L}">`), `<link rel="alternate" hreflang="x-default" href="${SITE}">`].join('\n'))

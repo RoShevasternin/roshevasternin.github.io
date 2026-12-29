@@ -1789,7 +1789,7 @@ const sinceOf = (page) => page.evaluate(() => Object.fromEntries([...document.qu
   { u: [...e.querySelectorAll('.since-u')].map((s) => s.textContent.trim()), c: [...e.querySelectorAll('.since-c span')].map((s) => s.textContent.trim()) }])));
 test('«time since»: the studio, Orbit Dash and CubePix count calendar years · months · days and tick — any time zone, month ends, leap years, reduced motion', async ({ browser }) => {
   test.setTimeout(240_000);
-  expect(JSON.parse(disk('src/games.json')).since).toEqual({ studio: '2025-09-19', orbitdash: '2026-08-30', cubepix: '2026-10-30' });
+  expect(JSON.parse(disk('src/games.json')).since).toEqual({ studio: '2025-09-19', orbitdash: '2026-08-30', cubepix: '2026-10-30', cubepix3d: '2026-12-29' });
   // the clock stands one second before each moment (in time order — a paused clock only goes forward), then the page's own tick brings it there
   const CASES = [
     ['2026-11-18T12:34:56Z', { studio: ['1 year', '1 month', '30 days'], orbitdash: ['2 months', '19 days'], cubepix: ['0 months', '19 days'] }, ['12 hr', '34 min', '56 sec']],
@@ -1838,11 +1838,11 @@ test('«time since»: the studio, Orbit Dash and CubePix count calendar years ·
   { const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } }), page = await ctx.newPage(); await page.goto('./?lang=en');
     expect(await page.evaluate(() => ['studio', 'orbitdash', 'cubepix'].map((id) => document.querySelector(`[data-since="${id}"]`).closest('section').id))).toEqual(['studio', 'orbitdash', 'cubepix']);
     // …and the studio's once more at the very bottom: in the footer, above the © line, no card (the footer's own plain look)
-    expect(await page.evaluate(() => [...document.querySelectorAll('[data-since]')].map((e) => e.closest('section, footer').id || e.closest('section, footer').className))).toEqual(['cubepix', 'orbitdash', 'studio', 'foot']);
+    expect(await page.evaluate(() => [...document.querySelectorAll('[data-since]')].map((e) => e.closest('section, footer').id || e.closest('section, footer').className))).toEqual(['cubepix', 'orbitdash', 'cubepix3d', 'studio', 'foot']);
     expect(await page.locator('footer .since-foot').evaluate((e) => [e.nextElementSibling.className, getComputedStyle(e).backgroundColor, getComputedStyle(e).boxShadow])).toEqual(['foot-c', 'rgba(0, 0, 0, 0)', 'none']);
     await ctx.close(); }
   { const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, javaScriptEnabled: false }), page = await ctx.newPage(); await page.goto('./');
-    await expect(page.locator('[data-since]')).toHaveCount(4); for (const e of await page.locator('[data-since]').all()) await expect(e).toBeHidden();
+    await expect(page.locator('[data-since]')).toHaveCount(5); for (const e of await page.locator('[data-since]').all()) await expect(e).toBeHidden();
     await ctx.close(); }
 });
 
@@ -1930,4 +1930,25 @@ test('the story: the secret story — five taps on the Lewydo heart swap in the 
     expect(w.errs, tag).toEqual([]); expect([...w.ext], tag).toEqual([]);
     await ctx.close();
   }
+});
+
+// CubePix 3D (owner 29.12.2026): the third world — its own site and film, no store buttons before the release; the kitten sleeps, wakes by itself
+// when seen, a tap colors it again; every language fits at 320 px
+test('CubePix 3D: its world, links, the kitten wakes up; every language fits at 320 px', async ({ browser }) => {
+  test.setTimeout(240_000);
+  { const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 } }), page = await ctx.newPage(), w = watch(page); await page.goto('./?lang=uk');
+    await expect(page.locator('html')).toHaveAttribute('data-words', 'uk'); const sec = page.locator('#cubepix3d'), win = page.locator('#c3Win');
+    await expect(page.locator('.jump a[href="#cubepix3d"]')).toContainText('CubePix 3D');
+    await expect(sec.locator('.c3-go')).toHaveAttribute('href', 'https://cubepix3d.lewydo.com/?utm_source=lewydo&utm_medium=studio_site&lang=uk');
+    await expect(sec.locator('.c3-yt')).toHaveAttribute('href', 'https://www.youtube.com/watch?v=7XAJphcaXdc'); await expect(sec.locator('.store')).toHaveCount(0);
+    await expect(win).not.toHaveClass(/up/); await win.scrollIntoViewIfNeeded(); await expect(win).toHaveClass(/up/, { timeout: 6000 }); await expect(page.locator('body')).toHaveAttribute('data-world', 'cubes');
+    await page.waitForTimeout(2600); await expect(win.locator('.c3-bit')).toHaveCount(0, { timeout: 4000 });
+    await win.locator('.c3-cat').click(); await expect(win).not.toHaveClass(/up/); await expect(win).toHaveClass(/up/, { timeout: 3000 });
+    expect(await page.evaluate(() => [...document.querySelectorAll('#cubepix3d img')].filter((i) => i.complete && !i.naturalWidth).length)).toBe(0);
+    if (w && w.errors) expect(w.errors).toEqual([]); await ctx.close(); }
+  { const ctx = await browser.newContext({ viewport: { width: 320, height: 700 }, reducedMotion: 'reduce' }), page = await ctx.newPage();
+    for (const L of LANGS) { await page.goto(`./?lang=${L}`); await expect(page.locator('html')).toHaveAttribute('data-words', L);
+      const bad = await page.evaluate(() => { const o = [], W = document.documentElement.clientWidth; if (document.documentElement.scrollWidth > W) o.push('sideways');
+        for (const e of document.querySelectorAll('#cubepix3d :is(.badge,.c3-kind,.chap-lead,.c3-chips li,.btn,.c3-say,.since-h)')) { const r = e.getBoundingClientRect(); if (!e.textContent.trim()) o.push('empty ' + e.className); if (r.left < 0 || r.right > W || e.scrollWidth > e.clientWidth + 1 && getComputedStyle(e).display !== 'inline') o.push(e.className + ' ' + e.textContent.trim()); } return o; });
+      expect(bad, L).toEqual([]); } await ctx.close(); }
 });
