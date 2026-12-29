@@ -33,8 +33,14 @@
 4. **Слухач стану** (`InstallStateUpdatedListener`) — щоразу, як Play каже PENDING / DOWNLOADING, і на свіжому старті (завантаження з
    минулого процесу теж треба чути); FAILED / CANCELED після `completeUpdate` — звірити з Play, не застрягати.
 5. Вікна Play й «Installing…» — наш вихід: App Open після них не показувати.
+5а. **Рядок «Доступне оновлення» в Налаштуваннях** (власник 29.12.2026: «якщо юзер відхилить, то чи в налаштуваннях буде якісна кнопка,
+   що доступне оновлення» → «Так, додай»), як на iPhone (`ios-updates.md`): після «No thanks» лист Play мовчить кілька днів, а гравець може
+   передумати. Рядок угорі з позначкою «НОВЕ» — лише поки в Play справді є оновлення (відповідь Play запам'ятати зі старту, меню й
+   кожного повернення). Тап — Налаштування закриваються, вікно Play одразу: пауза після «ні» тут не рахується. Завантажене — картка
+   «Оновлення готове»; качається — рядка немає (хід показує Play); Play не відповів — сторінка гри в магазині. Знову «ні» — пауза
+   для листа, що приходить сам, наново, а рядок лишається.
 6. Аналітика `update_flow` {outcome: shown | accept | later | downloaded | install | failed, source: flexible | immediate | card |
-   background | cold_start | return}.
+   background | cold_start | return | settings (рядок)}.
 
 Перевірка: фейковий Play (`FakeAppUpdateManager`) у DEBUG — лист → Update → картка → ПЕРЕЗАПУСТИТИ; Пізніше → HOME → тихе
 встановлення задачею; Пізніше → HOME → одразу назад (< 2 хв) → «Installing…» на поверненні (2а), а з паузи рівня — ні; закрити гру з завантаженим → старт ставить одразу; справжній Play — Internal app sharing (кроки — Orbit Dash 381).
@@ -44,3 +50,4 @@
 `UpdateManager.backCheck` на onResume, `ReturnGuard.lastAway`, App Open — `MainActivity.updateInstalling`) (`services/update/UpdateManager.kt`, `UpdateAwayWorker.kt`, `:core`
 `PlayUpdateState`). CubePix — прототип 27.11.2026 (`UpdateReadyCard`, `updateReadyCard`, `updateInstallNow` з 30 хв з картини,
 установка на лоадері; `tests/update.spec.js`), гра — патчем після прототипу.
+Рядок у Налаштуваннях (5а) — CubePix, Патч 263 (29.12.2026): `updateRow` у прототипі = `UpdateRules.row` у грі, `UpdateUtil.available / open`.
