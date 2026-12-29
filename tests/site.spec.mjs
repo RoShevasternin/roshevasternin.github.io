@@ -470,7 +470,7 @@ test('Orbit Dash 6.0: ORBS, DAILY, records, the gift, the Christmas icon and Bli
   await expect(od.locator('.od-trails li').last()).toHaveText('GARLAND');
   await expect(od.locator('.od-trails li[lang="uk"]')).toHaveText('ЛАСТІВКА');
   await expect(od.locator('.od-gift')).toContainText('NOEL + GARLAND + MERRY');
-  await expect(page.locator('.jump img').nth(1)).toHaveAttribute('src', '/assets/games/orbitdash-icon-christmas.webp');
+  await expect(page.locator('.jump a[href="#orbitdash"] img')).toHaveAttribute('src', '/assets/games/orbitdash-icon-christmas.webp');
   const blip = od.locator('#blipBtn'), say = od.locator('#blipSay');
   await expect(blip).toHaveAttribute('aria-label', 'Торкнись Бліпа');
   await expect(od.locator('.blip-tx b')).toHaveText('ЗНАЙОМСЯ: БЛІП, ТВІЙ ГІД');
@@ -1838,7 +1838,7 @@ test('«time since»: the studio, Orbit Dash and CubePix count calendar years ·
   { const ctx = await browser.newContext({ viewport: { width: 1280, height: 800 } }), page = await ctx.newPage(); await page.goto('./?lang=en');
     expect(await page.evaluate(() => ['studio', 'orbitdash', 'cubepix'].map((id) => document.querySelector(`[data-since="${id}"]`).closest('section').id))).toEqual(['studio', 'orbitdash', 'cubepix']);
     // …and the studio's once more at the very bottom: in the footer, above the © line, no card (the footer's own plain look)
-    expect(await page.evaluate(() => [...document.querySelectorAll('[data-since]')].map((e) => e.closest('section, footer').id || e.closest('section, footer').className))).toEqual(['cubepix', 'orbitdash', 'cubepix3d', 'studio', 'foot']);
+    expect(await page.evaluate(() => [...document.querySelectorAll('[data-since]')].map((e) => e.closest('section, footer').id || e.closest('section, footer').className))).toEqual(['cubepix3d', 'cubepix', 'orbitdash', 'studio', 'foot']);
     expect(await page.locator('footer .since-foot').evaluate((e) => [e.nextElementSibling.className, getComputedStyle(e).backgroundColor, getComputedStyle(e).boxShadow])).toEqual(['foot-c', 'rgba(0, 0, 0, 0)', 'none']);
     await ctx.close(); }
   { const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, javaScriptEnabled: false }), page = await ctx.newPage(); await page.goto('./');
