@@ -188,7 +188,7 @@ const card = (g) => `<article class="gcard${g.wide ? ' wide' : ''} rv" id="game-
   `<img class="ico" src="${g.icon}" alt="" width="64" height="64" loading="lazy" decoding="async">` +
   `<div class="body"><span class="genre" data-t="game.${g.id}.genre"></span><h3>${esc(g.name)}</h3><p data-t="game.${g.id}.d"></p>` +
   `<div class="gb"><a class="btn btn-sm" href="${g.play}" rel="noopener">${gpIcon}<span>Google Play</span></a>${g.appStore ? `<a class="btn btn-sm" href="${g.appStore}" rel="noopener">${asIcon}<span>App Store</span></a>` : ''}</div></div><i class="shine"></i></article>`;
-const ogGames = [G.cubepix.icon, G.orbitdash.icon, G.cubepix3d.icon, ...G.more.map((g) => g.icon)].map((s) => `<img src="${s}" alt="" width="74" height="74">`).join('');
+const ogGames = [G.cubepix3d.icon, G.cubepix.icon, G.orbitdash.icon, ...G.more.map((g) => g.icon)].map((s) => `<img src="${s}" alt="" width="74" height="74">`).join('');
 
 const SB = G.more.find((g) => g.id === 'spaceball');   // Space Ball's store links — its card and its entry in the story
 const counts = { people: 2, games: 3 + G.more.length, langs: IDS.length, pics: CP.counts.pics, floors: CP.counts.floors, cpLangs: CP.counts.langs };
